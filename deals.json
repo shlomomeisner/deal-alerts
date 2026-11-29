@@ -15,7 +15,8 @@
   "source_url": "https://www.dealnews.com/Best-Buy-Refurb-Tech-Black-Friday-Deals-Up-to-91-off-free-shipping/22430877.html?iref=rss",
   "store": "Bestbuy",
   "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=Best+Buy+Refurb+Tech+Black+Friday+Deals+Up+to+91+off+%2B",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T13:26:17Z"
  },
  {
   "id": "698f66b5b5bf1f36",
@@ -33,7 +34,8 @@
   "source_url": "https://www.dealnews.com/Best-Buy-Half-Price-or-Better-Black-Friday-Appliance-Deals-At-least-50-off-everything-free-shipping/22430918.html?iref=rss",
   "store": "Bestbuy",
   "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=Best+Buy+Half-Price+Black+Friday+Appliance+Deals+At+least+50+off+everything+%2B",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T13:26:25Z"
  },
  {
   "id": "9ae3b4e89e26cce8",
@@ -27365,7 +27367,7 @@
  {
   "id": "ce1fdfb8493f76b4",
   "title": "32GB Nintendo Switch Monster Hunter Rise Del. Ed. Console w/ Monster Hunter Rise Game $300 + Free S/H",
-  "url": "https://slickdeals.net/f/20427582-32gb-nintendo-switch-monster-hunter-rise-del-ed-console-w-monster-hunter-rise-game-300-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=32GB+Nintendo+Switch+Monster+Hunter+Rise+Del.+Ed.+Console+w+Monster+Hunter+Rise+",
   "why": "",
   "category": "tech",
   "source": "Slickdeals Frontpage",
@@ -27377,7 +27379,8 @@
   "source_url": "https://slickdeals.net/f/20427582-32gb-nintendo-switch-monster-hunter-rise-del-ed-console-w-monster-hunter-rise-game-300-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=32GB+Nintendo+Switch+Monster+Hunter+Rise+Del.+Ed.+Console+w+Monster+Hunter+Rise+",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "239fa1b05cfc599d",
@@ -27654,7 +27657,7 @@
  {
   "id": "9a80c495314dedfb",
   "title": "🌏✈️ The world’s longest flight in premium economy! One-way flights from New York to Singapore from €484",
-  "url": "https://www.fly4free.com/flight-deals/europe/longest-flight-in-the-world-new-york-to-singapore/",
+  "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDgtMTBqBRIDTllDcgUSA1NJThoaEgoyMDI3LTA4LTE5agUSA1NJTnIFEgNOWUNAAUgBmAEB&hl=en&gl=us&curr=USD",
   "why": "premium cabin from NEW YORK",
   "category": "flights",
   "source": "Fly4free USA",
@@ -27675,12 +27678,13 @@
    "SIN"
   ],
   "exact": true,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20SIN&hl=en&gl=us&curr=USD"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20SIN&hl=en&gl=us&curr=USD",
+  "link_tried3": true
  },
  {
   "id": "ce310f9bd6e31531",
   "title": "EXOTIC! 2 in 1 trip from Berlin to New York and Bermuda 🌴 for €684",
-  "url": "https://www.fly4free.com/flight-deals/europe/flights-from-berlin-new-york-and-bermuda/",
+  "url": "https://www.google.com/travel/flights?q=Flights%20EXOTIC%21%202%20in%201%20trip%20from%20Berlin%20to%20New%20York%20and%20Bermuda%20%F0%9F%8C%B4%20for%20%E2%82%AC684",
   "why": "🌴 NEW YORK → Bermuda",
   "category": "flights",
   "source": "Fly4free USA",
@@ -27693,12 +27697,13 @@
   "dates_tried3": true,
   "source_url": "https://www.fly4free.com/flight-deals/europe/flights-from-berlin-new-york-and-bermuda/",
   "exact": false,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20EXOTIC%21%202%20in%201%20trip%20from%20Berlin%20to%20New%20York%20and%20Bermuda%20%F0%9F%8C%B4%20for%20%E2%82%AC684"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20EXOTIC%21%202%20in%201%20trip%20from%20Berlin%20to%20New%20York%20and%20Bermuda%20%F0%9F%8C%B4%20for%20%E2%82%AC684",
+  "link_tried3": true
  },
  {
   "id": "78a26aa3ae70e338",
   "title": "EXOTIC! 2 in 1 trip from Budapest to New York and Bermuda 🌴 for €797",
-  "url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-new-york-and-bermuda/",
+  "url": "https://www.google.com/travel/flights?q=Flights%20EXOTIC%21%202%20in%201%20trip%20from%20Budapest%20to%20New%20York%20and%20Bermuda%20%F0%9F%8C%B4%20for%20%E2%82%AC797",
   "why": "🌴 NEW YORK → Bermuda",
   "category": "flights",
   "source": "Fly4free USA",
@@ -27712,7 +27717,8 @@
   "dates_tried3": true,
   "source_url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-new-york-and-bermuda/",
   "exact": false,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20EXOTIC%21%202%20in%201%20trip%20from%20Budapest%20to%20New%20York%20and%20Bermuda%20%F0%9F%8C%B4%20for%20%E2%82%AC797"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20EXOTIC%21%202%20in%201%20trip%20from%20Budapest%20to%20New%20York%20and%20Bermuda%20%F0%9F%8C%B4%20for%20%E2%82%AC797",
+  "link_tried3": true
  },
  {
   "id": "c7839b31f87a89a0",
@@ -27914,7 +27920,7 @@
  {
   "id": "8ab2fb9178b46bd9",
   "title": "Fragrances: $49.99 or Less! at Woot!",
-  "url": "https://slickdeals.net/f/19852344-fragrances-49-99-or-less-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Fragrances",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Montblanc",
@@ -27926,7 +27932,8 @@
   "source_url": "https://slickdeals.net/f/19852344-fragrances-49-99-or-less-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Fragrances",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "fb6b38357deb992c",
@@ -27963,7 +27970,7 @@
  {
   "id": "9754f42a38ff2186",
   "title": "Fragrances for $49.99 or Less! at Woot!",
-  "url": "https://slickdeals.net/f/19739346-fragrances-for-49-99-or-less-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Fragrances+for",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Montblanc",
@@ -27975,7 +27982,8 @@
   "source_url": "https://slickdeals.net/f/19739346-fragrances-for-49-99-or-less-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Fragrances+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "397d2778d3cb3e1c",
@@ -27996,7 +28004,7 @@
  {
   "id": "1bdd6641d04eb51a",
   "title": "Mont Blanc Explorer tester $38.97",
-  "url": "https://slickdeals.net/f/19372356-mont-blanc-explorer-tester-38-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Mont+Blanc+Explorer+tester",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Montblanc",
@@ -28008,12 +28016,13 @@
   "source_url": "https://slickdeals.net/f/19372356-mont-blanc-explorer-tester-38-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Mont+Blanc+Explorer+tester",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b3775a117136056f",
   "title": "Gucci Black Sunglasses $149.95 & More + Free Shipping",
-  "url": "https://slickdeals.net/f/19227940-gucci-black-sunglasses-149-95-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Gucci+Black+Sunglasses",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Montblanc",
@@ -28025,7 +28034,8 @@
   "source_url": "https://slickdeals.net/f/19227940-gucci-black-sunglasses-149-95-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Gucci+Black+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "060826f912096139",
@@ -28046,7 +28056,7 @@
  {
   "id": "e0101bf56760e909",
   "title": "Montblanc Men's Explorer Ultra Blue Eau de Parfum 3.3-oz.",
-  "url": "https://slickdeals.net/f/18858139-montblanc-men-s-explorer-ultra-blue-eau-de-parfum-3-3-oz?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Montblanc+Men%27s+Explorer+Ultra+Blue+Eau+de+Parfum+3.3-oz.",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Montblanc",
@@ -28058,7 +28068,8 @@
   "source_url": "https://slickdeals.net/f/18858139-montblanc-men-s-explorer-ultra-blue-eau-de-parfum-3-3-oz?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Montblanc+Men%27s+Explorer+Ultra+Blue+Eau+de+Parfum+3.3-oz.",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "8a28829786e50eb5",
@@ -28081,7 +28092,7 @@
  {
   "id": "fa0a04ae91e32bcd",
   "title": "Montblanc Star Legacy 39MM Automatic Silvery White Dial Men's Watch $1245 + Free Shipping",
-  "url": "https://slickdeals.net/f/18421630-montblanc-star-legacy-39mm-automatic-silvery-white-dial-men-s-watch-1245-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Montblanc+Star+Legacy+39MM+Automatic+Silvery+White+Dial+Men%27s+Watch",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Montblanc",
@@ -28093,12 +28104,13 @@
   "source_url": "https://slickdeals.net/f/18421630-montblanc-star-legacy-39mm-automatic-silvery-white-dial-men-s-watch-1245-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Montblanc+Star+Legacy+39MM+Automatic+Silvery+White+Dial+Men%27s+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "99787b2210b4fa4e",
   "title": "26-Piece Men's Fragrance Cologne Sampler Set $24 + Free Store Pickup",
-  "url": "https://slickdeals.net/f/18319231-26-piece-men-s-fragrance-cologne-sampler-set-24-free-store-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=26-Piece+Men%27s+Fragrance+Cologne+Sampler+Set",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Montblanc",
@@ -28110,12 +28122,13 @@
   "source_url": "https://slickdeals.net/f/18319231-26-piece-men-s-fragrance-cologne-sampler-set-24-free-store-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=26-Piece+Men%27s+Fragrance+Cologne+Sampler+Set",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "2d1ce5da6e6f8dfd",
   "title": "Montblanc Legend Red EDP 3-Piece Set $47.99 at Woot",
-  "url": "https://slickdeals.net/f/18293875-montblanc-legend-red-edp-3-piece-set-47-99-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Montblanc+Legend+Red+EDP+3-Piece+Set",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Montblanc",
@@ -28127,12 +28140,13 @@
   "source_url": "https://slickdeals.net/f/18293875-montblanc-legend-red-edp-3-piece-set-47-99-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Montblanc+Legend+Red+EDP+3-Piece+Set",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "1d762a8a5404ea0f",
   "title": "Montblanc Legend Red EDP Set with Shower Gel $45.99 @ Woot!",
-  "url": "https://slickdeals.net/f/18293872-montblanc-legend-red-edp-set-with-shower-gel-45-99-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Montblanc+Legend+Red+EDP+Set+with+Shower+Gel",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Montblanc",
@@ -28144,7 +28158,8 @@
   "source_url": "https://slickdeals.net/f/18293872-montblanc-legend-red-edp-set-with-shower-gel-45-99-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Montblanc+Legend+Red+EDP+Set+with+Shower+Gel",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "171606f3479ebc8a",
@@ -28181,7 +28196,7 @@
  {
   "id": "b2d271285c69e4ac",
   "title": "Extra 20% off on Ray-Ban, Oakley, & More! at Woot!",
-  "url": "https://slickdeals.net/f/19652295-extra-20-off-on-ray-ban-oakley-more-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Extra+20+off+on+Ray-Ban+Oakley+%26+More",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Oakley",
@@ -28193,12 +28208,13 @@
   "source_url": "https://slickdeals.net/f/19652295-extra-20-off-on-ray-ban-oakley-more-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Extra+20+off+on+Ray-Ban+Oakley+%26+More",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "996c13185e8d90ca",
   "title": "UGG Women's GoldenGlow Toggle Sandals $34.99 + Free Store Pick-Up at Urban Outfitters or FS on $60+",
-  "url": "https://slickdeals.net/f/20428314-ugg-women-s-goldenglow-toggle-sandals-34-99-free-store-pick-up-at-urban-outfitters-or-fs-on-60?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=UGG+Women%27s+GoldenGlow+Toggle+Sandals",
   "why": "",
   "category": "fashion",
   "source": "Web search: UGG sale",
@@ -28210,12 +28226,13 @@
   "source_url": "https://slickdeals.net/f/20428314-ugg-women-s-goldenglow-toggle-sandals-34-99-free-store-pick-up-at-urban-outfitters-or-fs-on-60?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=UGG+Women%27s+GoldenGlow+Toggle+Sandals",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "313cf298cfc8719a",
   "title": "Shear delight: UGG Black Friday deals take 50% off boots and slippers - New York Post",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mVll4LVhuLTBYa0k3TERUOEd4ZGp6UEU3WndGSGNMYkc5WmV0QVFLdzJzMnRpeEQxTHZ6TUZSMHRzMG5qNmZNYkhNRWw2d3RfTmFneFQ3eXo5eXRTRU9fby04UVN2MGJJRzd0bENVaGU?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=Shear+delight+UGG+Black+Friday+deals+take+50+off+boots+and+slippers+-+York+Post",
   "why": "",
   "category": "fashion",
   "source": "Web search: UGG price drop",
@@ -28227,12 +28244,13 @@
   "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mVll4LVhuLTBYa0k3TERUOEd4ZGp6UEU3WndGSGNMYkc5WmV0QVFLdzJzMnRpeEQxTHZ6TUZSMHRzMG5qNmZNYkhNRWw2d3RfTmFneFQ3eXo5eXRTRU9fby04UVN2MGJJRzd0bENVaGU?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Shear+delight+UGG+Black+Friday+deals+take+50+off+boots+and+slippers+-+York+Post",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "3a91b63794e20eb4",
   "title": "UGG’s Black Friday sale is live with up to 50% off boots, slippers, clogs, and more - Yahoo",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYndYMGlKOWNTcElvelpaR0pIUUsydzFycHNway1YdUVpQmp1dmJfZGtac2ZLTUR4WGhNNkY1S2hMSFlIWHBkem1qOWEzd1kxTTc2UENPajJuUFhtemdUVzNhVFdSbW9MWXZtbVZueC1HQ1hVbnFpM3VPZzNNYm5jRW9Za2lwTWJBam9JWXNNVXduSWc?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=UGG+s+Black+Friday+is+live+with+up+to+50+off+boots+slippers+clogs+and+more+-+Yah",
   "why": "",
   "category": "fashion",
   "source": "Web search: UGG price drop",
@@ -28244,7 +28262,8 @@
   "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYndYMGlKOWNTcElvelpaR0pIUUsydzFycHNway1YdUVpQmp1dmJfZGtac2ZLTUR4WGhNNkY1S2hMSFlIWHBkem1qOWEzd1kxTTc2UENPajJuUFhtemdUVzNhVFdSbW9MWXZtbVZueC1HQ1hVbnFpM3VPZzNNYm5jRW9Za2lwTWJBam9JWXNNVXduSWc?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=UGG+s+Black+Friday+is+live+with+up+to+50+off+boots+slippers+clogs+and+more+-+Yah",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "56379a7baff4071c",
@@ -28355,7 +28374,7 @@
  {
   "id": "71b7f5dcf41e5b1f",
   "title": "HyperX Cloud III Wired Gaming Headset, Black/Red $35.88",
-  "url": "https://slickdeals.net/f/20428455-hyperx-cloud-iii-wired-gaming-headset-black-red-35-88?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=HyperX+Cloud+III+Wired+Gaming+Headset+Black+Red",
   "why": "",
   "category": "everything",
   "source": "Web search: On Cloud sale",
@@ -28367,7 +28386,8 @@
   "source_url": "https://slickdeals.net/f/20428455-hyperx-cloud-iii-wired-gaming-headset-black-red-35-88?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=HyperX+Cloud+III+Wired+Gaming+Headset+Black+Red",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "8d74f9c38b8075c2",
@@ -28390,7 +28410,7 @@
  {
   "id": "1f2e90720f60fe87",
   "title": "This Black Friday deal drops Oakley Jawbreakers by up to $80 - Cyclingnews",
-  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSkp0OS1kamdvb2Rrc3hZT0l1RXQtc2dNRjItbThvX01TeEVDVkJPZVBwQzNxdDRRQ2ZFUzJyU05sR0N0TFN2TU5mWjZLek5tZzR0OXRLdTM2YWhUZzlPRkI1dU8zX0pvR2lqblNLY3NYUEE4czZXWGxDdFlfaU5pV2RMLUs5eFJrSi1LRUtheDR6eWVKcElDMXRuR3pIbkl2UXdQajFIc0xyX3pOQ3JQX0FMVV9COW1OOFpSc0NHdjJyUVEwV0dLM2FTSVZUbUZWZDdNaFNVeExMMlBjZ1hQVkdNWjBMMXdpSXNGRjQyaVZmZTRRUDBDV1RyYXF2V18ycHh2SXBMNE5la2pBT3I0?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=This+Black+Friday+drops+Oakley+Jawbreakers+by+up+to",
   "why": "",
   "category": "fashion",
   "source": "Web search: Oakley price drop",
@@ -28402,7 +28422,8 @@
   "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSkp0OS1kamdvb2Rrc3hZT0l1RXQtc2dNRjItbThvX01TeEVDVkJPZVBwQzNxdDRRQ2ZFUzJyU05sR0N0TFN2TU5mWjZLek5tZzR0OXRLdTM2YWhUZzlPRkI1dU8zX0pvR2lqblNLY3NYUEE4czZXWGxDdFlfaU5pV2RMLUs5eFJrSi1LRUtheDR6eWVKcElDMXRuR3pIbkl2UXdQajFIc0xyX3pOQ3JQX0FMVV9COW1OOFpSc0NHdjJyUVEwV0dLM2FTSVZUbUZWZDdNaFNVeExMMlBjZ1hQVkdNWjBMMXdpSXNGRjQyaVZmZTRRUDBDV1RyYXF2V18ycHh2SXBMNE5la2pBT3I0?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=This+Black+Friday+drops+Oakley+Jawbreakers+by+up+to",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "1687159dca08d180",
@@ -28443,7 +28464,7 @@
  {
   "id": "d3d0225906cb9676",
   "title": "Sonos: Arc Ultra Soundbar + Sub 4 + 2x Era 300 BT Speakers (Black or White) $1999 + Free S&H",
-  "url": "https://slickdeals.net/f/20431098-sonos-arc-ultra-soundbar-sub-4-2x-era-300-bt-speakers-black-or-white-1999-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Sonos+Arc+Ultra+Soundbar+%2B+Sub+4+%2B+2x+Era+300+BT+Speakers",
   "why": "",
   "category": "tech",
   "source": "Slickdeals Frontpage",
@@ -28455,7 +28476,8 @@
   "source_url": "https://slickdeals.net/f/20431098-sonos-arc-ultra-soundbar-sub-4-2x-era-300-bt-speakers-black-or-white-1999-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sonos+Arc+Ultra+Soundbar+%2B+Sub+4+%2B+2x+Era+300+BT+Speakers",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "67f66c2093798de8",
@@ -28566,7 +28588,7 @@
  {
   "id": "e0c430b282c94ca3",
   "title": "Disney's Wish Valentino Magical Moving & Talking Toy $8.49 + Free Shipping w/ Prime or on $35+",
-  "url": "https://slickdeals.net/f/19919517-disney-s-wish-valentino-magical-moving-talking-toy-8-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Disney%27s+Wish+Valentino+Magical+Moving+%26+Talking+Toy",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Valentino",
@@ -28578,7 +28600,8 @@
   "source_url": "https://slickdeals.net/f/19919517-disney-s-wish-valentino-magical-moving-talking-toy-8-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Disney%27s+Wish+Valentino+Magical+Moving+%26+Talking+Toy",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d48d667605641bea",
@@ -29171,7 +29194,7 @@
  {
   "id": "6d64b44e962e8823",
   "title": "6.7-oz Versace Pour Homme Dylan Blue for Men Eau de Toilette Spray $72.85 + Free S&H",
-  "url": "https://slickdeals.net/f/20126115-6-7-oz-versace-pour-homme-dylan-blue-for-men-eau-de-toilette-spray-72-85-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=6.7-oz+Versace+Pour+Homme+Dylan+Blue+for+Men+Eau+de+Toilette+Spray",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Versace",
@@ -29183,12 +29206,13 @@
   "source_url": "https://slickdeals.net/f/20126115-6-7-oz-versace-pour-homme-dylan-blue-for-men-eau-de-toilette-spray-72-85-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=6.7-oz+Versace+Pour+Homme+Dylan+Blue+for+Men+Eau+de+Toilette+Spray",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "f89456044edaffb1",
   "title": "3.4 oz Versace Eros for Men Parfum Spray $69 + Free S&H",
-  "url": "https://slickdeals.net/f/20098365-3-4-oz-versace-eros-for-men-parfum-spray-69-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=3.4+oz+Versace+Eros+for+Men+Parfum+Spray",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Versace",
@@ -29200,12 +29224,13 @@
   "source_url": "https://slickdeals.net/f/20098365-3-4-oz-versace-eros-for-men-parfum-spray-69-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=3.4+oz+Versace+Eros+for+Men+Parfum+Spray",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "f87f64256bfc7a01",
   "title": "Versace Pour Homme Dylan Blue for Men 6.7 oz Eau de Toilette Spray $74.93",
-  "url": "https://slickdeals.net/f/20045001-versace-pour-homme-dylan-blue-for-men-6-7-oz-eau-de-toilette-spray-74-93?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Versace+Pour+Homme+Dylan+Blue+for+Men+6.7+oz+Eau+de+Toilette+Spray",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Versace",
@@ -29217,12 +29242,13 @@
   "source_url": "https://slickdeals.net/f/20045001-versace-pour-homme-dylan-blue-for-men-6-7-oz-eau-de-toilette-spray-74-93?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Versace+Pour+Homme+Dylan+Blue+for+Men+6.7+oz+Eau+de+Toilette+Spray",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "78ad0eb583f44be6",
   "title": "3.4-Oz Versace Pour Homme Dylan Blue Eau de Toilette Spray $47.36 + Free Shipping",
-  "url": "https://slickdeals.net/f/20016222-3-4-oz-versace-pour-homme-dylan-blue-eau-de-toilette-spray-47-36-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Versace+Pour+Homme+Dylan+Blue+Eau+de+Toilette+Spray",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Versace",
@@ -29234,7 +29260,8 @@
   "source_url": "https://slickdeals.net/f/20016222-3-4-oz-versace-pour-homme-dylan-blue-eau-de-toilette-spray-47-36-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Versace+Pour+Homme+Dylan+Blue+Eau+de+Toilette+Spray",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "3e0146970f45744a",
@@ -29255,7 +29282,7 @@
  {
   "id": "f9622b11b360a6b0",
   "title": "Designer Fragrances - Versace, Chloe, Marc Jacobs, Mugler, Carolina Herrera, etc... $59.99",
-  "url": "https://slickdeals.net/f/20009682-designer-fragrances-versace-chloe-marc-jacobs-mugler-carolina-herrera-etc-59-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Designer+Fragrances+-+Versace+Chloe+Marc+Jacobs+Mugler+Carolina+Herrera+etc...",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Versace",
@@ -29267,7 +29294,8 @@
   "source_url": "https://slickdeals.net/f/20009682-designer-fragrances-versace-chloe-marc-jacobs-mugler-carolina-herrera-etc-59-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Designer+Fragrances+-+Versace+Chloe+Marc+Jacobs+Mugler+Carolina+Herrera+etc...",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "5997ad6df2ceff4a",
@@ -29336,7 +29364,7 @@
  {
   "id": "d23e0eaf9ef03b93",
   "title": "Versace Pour Homme Dylan Blue for Men 6.7 oz Eau de Toilette Spray $69.99",
-  "url": "https://slickdeals.net/f/19917957-versace-pour-homme-dylan-blue-for-men-6-7-oz-eau-de-toilette-spray-69-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Versace+Pour+Homme+Dylan+Blue+for+Men+6.7+oz+Eau+de+Toilette+Spray",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Versace",
@@ -29348,7 +29376,8 @@
   "source_url": "https://slickdeals.net/f/19917957-versace-pour-homme-dylan-blue-for-men-6-7-oz-eau-de-toilette-spray-69-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Versace+Pour+Homme+Dylan+Blue+for+Men+6.7+oz+Eau+de+Toilette+Spray",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "062ef7128435712d",
@@ -29389,7 +29418,7 @@
  {
   "id": "5351878bcee3a949",
   "title": "12 Days Of Luxury Beauty Advent Calendar $60 + Free Shipping",
-  "url": "https://slickdeals.net/f/19010416-12-days-of-luxury-beauty-advent-calendar-60-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=12+Days+Of+Luxury+Beauty+Advent+Calendar",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Cartier",
@@ -29401,12 +29430,13 @@
   "source_url": "https://slickdeals.net/f/19010416-12-days-of-luxury-beauty-advent-calendar-60-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=12+Days+Of+Luxury+Beauty+Advent+Calendar",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "a222464102e82f09",
   "title": "26-Piece Men's Fragrance Cologne Sampler Set $24 + Free Store Pickup",
-  "url": "https://slickdeals.net/f/18319231-26-piece-men-s-fragrance-cologne-sampler-set-24-free-store-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=26-Piece+Men%27s+Fragrance+Cologne+Sampler+Set",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Cartier",
@@ -29418,7 +29448,8 @@
   "source_url": "https://slickdeals.net/f/18319231-26-piece-men-s-fragrance-cologne-sampler-set-24-free-store-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=26-Piece+Men%27s+Fragrance+Cologne+Sampler+Set",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "5efc9b6d0e0dc4b0",
@@ -29477,7 +29508,7 @@
  {
   "id": "b56daef39c347b65",
   "title": "British Airways Travel Tuesday sale: New York to London return flights in Club World business class from $4,057 - KarloBag.eu",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSV8yZ0pCbXkxU2UwYlczNTJlQ3pnR3NEMTQ5Z3lQUzlkSHNxaUxXS1FqS2NzTDUtVnB1N3dTTzUwYVF3VXZOWm5yWGdKdlNOSHU2WXBzU1ZocmliTy05c1cyR21vT0xVS1hvTUNSS2wwSzFpRlhnWXRYeXFoSWFPYkNCZjFsT010QV9BVnhRdklZZU9aOVlxWVpOdG9WQ0dlTTlUcFp3S2RjUjFUNFVGOGlITG5aNlJK?oc=5",
+  "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTJqBRIDTllDcgUSA0xIUhoaEgoyMDI3LTAxLTE3agUSA0xIUnIFEgNOWUNAAUgBmAEB&hl=en&gl=us&curr=USD",
   "why": "",
   "category": "flights",
   "source": "Google: airline sale",
@@ -29497,7 +29528,8 @@
   ],
   "exact": true,
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20LHR&hl=en&gl=us&curr=USD",
-  "route_fixed2": true
+  "route_fixed2": true,
+  "link_tried3": true
  },
  {
   "id": "b53711646812bf11",
@@ -31822,11 +31854,11 @@
   "pct": null,
   "price": 249.99,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20091009-hugo-by-hugo-boss-men-s-modern-fit-wool-blend-2-piece-suit-249-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=HUGO+by+Hugo+Boss+Men%27s+Modern-Fit+Wool+Blend+2-Piece+Suit",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b8f5f7877acb0b0d",
@@ -31840,11 +31872,11 @@
   "pct": null,
   "price": 38.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20015364-hugo-boss-sunglasses-various-styles-38-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Hugo+Boss+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "97c8a1810b78d56b",
@@ -31858,11 +31890,11 @@
   "pct": null,
   "price": 108.5,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19681608-hugo-boss-bottled-beyond-eau-de-parfum-3-3-oz-108-5?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=HUGO+BOSS+Bottled+Beyond+Eau+de+Parfum+3.3+oz",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "3715d7e165b51d11",
@@ -31894,11 +31926,11 @@
   "pct": null,
   "price": null,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19585512-fragrances-from-polo-hugo-boss-and-more-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Fragrances+from+Polo+Hugo+Boss+and+More",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b9d8ad42143f189b",
@@ -31930,11 +31962,11 @@
   "pct": null,
   "price": null,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19561482-best-selling-fragrances-from-creed-and-more-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Best+Selling+Fragrances+from+Creed+and+More",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "97020fd56f62dbff",
@@ -31948,11 +31980,11 @@
   "pct": null,
   "price": null,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19467591-fragrances-from-hugo-boss-polo-burberry-and-more-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Fragrances+from+Hugo+Boss+Polo+Burberry+and+More",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "adc6a11504452709",
@@ -31982,11 +32014,11 @@
   "pct": null,
   "price": null,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19252714-hugo-boss-bottled-bold-citrus-eau-de-parfum-200-ml-6-7oz?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Hugo+Boss+Bottled+Bold+Citrus+Eau+De+Parfum+200+ML+6.7oz",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "8a914e2ea8620f6f",
@@ -32036,11 +32068,11 @@
   "pct": null,
   "price": 1619.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20356515-longines-master-collection-moonphase-42mm-automatic-watch-blue-dial-strap-1619-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Longines+Master+Collection+Moonphase+42mm+Automatic+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4c17fe09f2772265",
@@ -32054,11 +32086,11 @@
   "pct": null,
   "price": 222.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20286702-oceaneva-men-s-oceantrek-gmt-automatic-nh34-200m-watch-222?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Oceaneva+Men%27s+OceanTrek+GMT+Automatic+NH34+200m+watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "2bc83dd56b39bec2",
@@ -32072,11 +32104,11 @@
   "pct": null,
   "price": 3750.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20008227-omega-seamaster-olympic-timekeeper-automatic-black-dial-men-s-watch-3750?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Omega+Seamaster+Olympic+Timekeeper+Automatic+Black+Dial+Men%27s+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4b88ae3f7a7d8797",
@@ -32138,11 +32170,11 @@
   "pct": null,
   "price": 5295.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19918122-43-5mm-omega-seamaster-planet-ocean-600m-automatic-diving-watch-5295-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=43.5mm+Omega+Seamaster+Planet+Ocean+600M+Automatic+Diving+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "105e2e68f1cf4665",
@@ -32192,11 +32224,11 @@
   "pct": null,
   "price": 359.2,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20400939-tissot-t-sport-sideral-41mm-black-dial-men-s-automatic-watch-359-2?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Tissot+T-Sport+Sideral+41mm+Black+Dial+Men%27s+Automatic+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "a34c4a7db6f23f94",
@@ -32368,11 +32400,11 @@
   "pct": null,
   "price": 595.68,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20379816-tissot-classic-blue-dial-mens-watch-40mm-595-68?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Tissot-Classic+Blue+dial+Mens+watch+40MM",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "f38bbea25337daec",
@@ -32582,11 +32614,11 @@
   "pct": null,
   "price": 480.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20389584-pixel-11-pro-pixel-watch-5-for-480-google-fi-flex-plan-20-for-24-mo-new-fi-customers-only-bonus-6mo-of-google-ai-pro?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Pixel+11+Pro+%26+Pixel+Watch+5+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "25f26f30cf49efb3",
@@ -32600,11 +32632,11 @@
   "pct": null,
   "price": 0.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20359323-at-t-google-pixel-11-pro-xl-0-plus-get-pixel-buds-2a-free-offer?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=AT%26T+Google+Pixel+11+Pro+XL",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "875eebc301754a02",
@@ -32618,11 +32650,11 @@
   "pct": null,
   "price": 574.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20358555-google-pixel-9-pro-128gb-unlocked-certified-refurbished-574-ir-75-during-black-friday?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Google+Pixel+9+Pro+128GB",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4a5cce051b050365",
@@ -32636,11 +32668,11 @@
   "pct": null,
   "price": null,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20349330-mint-mobile-pixel-11-deals?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Mint+mobile+pixel+11+deals",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b8cd13a7c77f520b",
@@ -32720,11 +32752,11 @@
   "pct": null,
   "price": 199.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20336640-google-pixel-10a-google-fi-199-for-existing-customers-free-after-24-monthly-bill-credits-for-new-customers?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Google+Pixel+10a+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "75adfa19b44a2ebd",
@@ -32772,11 +32804,11 @@
   "pct": null,
   "price": 139.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20405100-refurbished-bose-quietcomfort-around-ear-bluetooth-headphones-various-colors-139-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Around+Ear+Bluetooth+Headphones",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "991cb7aa52acb182",
@@ -32806,11 +32838,11 @@
   "pct": null,
   "price": 249.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20401575-new-bose-quietcomfort-ultra-headphones-1st-generation-249?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Bose+QuietComfort+Ultra+Headphones",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b82df8d067f56400",
@@ -32842,11 +32874,11 @@
   "pct": null,
   "price": 199.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20399571-bose-quietcomfort-headphones-2nd-gen-various-colors-199-bose-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Headphones+Various+Colors",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4b4bec47ece0f5ba",
@@ -32860,11 +32892,11 @@
   "pct": null,
   "price": 169.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20399544-bose-quietcomfort-headphones-various-colors-169-bose-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Headphones+Various+Colors",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "2293221b1340c611",
@@ -32914,11 +32946,11 @@
   "pct": null,
   "price": 335.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20384184-bose-quietcomfort-ultra-2nd-gen-wireless-over-ear-noise-cancelling-headphones-midnight-violet-335-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Ultra+2nd+Gen+Wireless+Over-Ear+Noise+Cancelling+Headphones",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "13ca038aa4e41da5",
@@ -32932,11 +32964,11 @@
   "pct": null,
   "price": 124.88,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20370693-bose-quietcomfort-bluetooth-over-ear-noise-cancelling-headphones-black-124-88-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Bluetooth+Over-Ear+Noise+Cancelling+Headphones",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "53248ca64f1655b1",
@@ -32986,11 +33018,11 @@
   "pct": null,
   "price": 112.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20332275-open-box-bose-quietcomfort-headphones-bluetooth-over-ear-noise-cancelling-headphones-black-112?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Open+Box+Bose+QuietComfort+Headphones+Bluetooth+Over+Ear+Noise+Cancelling+Headph",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "fdd426fdc652e51d",
@@ -33004,11 +33036,11 @@
   "pct": null,
   "price": 312.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20330379-ymmv-bose-quietcomfort-ultra-2nd-generation-headphones-for-312-taxes-included-in-ma-only-till-tomorrow-on-bose-website?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Ultra+2nd+generation+headphones+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "2b762df59d2d5ac7",
@@ -33022,11 +33054,11 @@
   "pct": 10,
   "price": null,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20330151-bose-com-extra-10-off-black-friday-deals-need-to-be-signed-in?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose.com+Extra+10+Off+Black+Friday+Deals",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "e610aa0929303ce2",
@@ -33058,11 +33090,11 @@
   "pct": null,
   "price": 152.1,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20324481-bose-quietcomfort-gen-1-2023-wireless-noise-cancelling-headphones-black-152-10-after-10-new-customer-discount?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Gen+1+Wireless+Noise+Cancelling+Headphones+Black",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d4d6e3ee9855c3d2",
@@ -33076,11 +33108,11 @@
   "pct": null,
   "price": 305.77,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20324130-bose-quietcomfort-ultra-2nd-gen-wireless-over-ear-noise-cancelling-headphones-w-spatial-audio-black-305-77-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Ultra+2nd+Gen+Wireless+Over-Ear+Noise+Cancelling+Headphones+w+",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ec23eb06ec2666cd",
@@ -33094,11 +33126,11 @@
   "pct": null,
   "price": 79.99,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20323119-baseus-inspire-xc1-open-ear-clip-on-earbuds-w-sound-by-bose-dolby-spatial-audio-79-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Baseus+Inspire+XC1+Open+Ear+Clip-On+Earbuds+w+Sound+by+Bose+%26+Dolby+Spatial+Audi",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d9cf625f311cd727",
@@ -33148,11 +33180,11 @@
   "pct": null,
   "price": 539.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20414712-dji-mini-5-pro-1-inch-cmos-4k-drone-with-225-gimbal-539-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=DJI+Mini+5+Pro+1-Inch+CMOS+4K+Drone+with+225+Gimbal",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "451dfc32ceaa8b3f",
@@ -33166,11 +33198,11 @@
   "pct": null,
   "price": 665.39,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20412999-refurbished-dji-mini-5-pro-fly-more-combo-plus-with-dji-rc-2-drone-with-camera-1-inch-cmos-obstacle-sensing-active-track-360-extended-battery-life-used-665-39?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Refurbished+DJI+Mini+5+Pro+Fly+More+Combo+Plus+with+DJI+RC+2+Drone+with+Camera+1",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "fb88fb2c68d3f44c",
@@ -33184,11 +33216,11 @@
   "pct": null,
   "price": 919.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20412033-new-dji-mini-5-pro-fly-more-combo-with-dji-rc-2-919?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+DJI+Mini+5+Pro+%2B+Fly+More+Combo+with+DJI+RC+2",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4c7f3dbdbb917809",
@@ -33202,11 +33234,11 @@
   "pct": null,
   "price": 349.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20409162-dji-neo-2-4k-drone-fly-more-combo-with-rc-n3-remote-controller-bundle-with-15-7-landing-pad-and-strobe-light-349?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=DJI+Neo+2+4K+Drone+Fly+More+Combo+with+RC-N3+Remote+Controller+Bundle+with+15.7+",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "f94cdd3ba6d8a18d",
@@ -33254,11 +33286,11 @@
   "pct": null,
   "price": 39.84,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20358432-open-box-dji-mic-mini-1-tx-1-rx-ultralight-detail-rich-audio-noise-cancelling-automatic-limiting-wireless-microphone-for-camera-iphone-android-vlog-streaming-39-84?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Open+Box+DJI+Mic+Mini+Ultralight+Detail-Rich+Audio+Noise+Cancelling+Automatic+Li",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "2b350a90570327b3",
@@ -33342,11 +33374,11 @@
   "pct": null,
   "price": 81.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20392638-refurb-grade-a-unit-32gb-apple-ipad-10-2-unlocked-tablet-silver-81-more-free-s-h-w-amazon-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Refurb+Grade+A+Unit+32GB+Apple+iPad+10.2+Unlocked+Tablet",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6a696ae4efcf94f8",
@@ -33536,11 +33568,11 @@
   "pct": null,
   "price": 370.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20358522-geek-squad-refurb-256gb-ipad-air-5th-gen-370?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Geek+Squad+Refurb+256GB+iPad+Air+5th+Gen",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c984d23971c81b49",
@@ -33572,11 +33604,11 @@
   "pct": null,
   "price": 331.0,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20338629-refurb-s-d-128gb-apple-iphone-14-pro-5g-unlocked-smartphone-2-yr-warranty-331-more-free-s-h-w-amazon-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Refurb+S%26D+128GB+Apple+iPhone+14+Pro+5G+Unlocked+Smartphone+%2B+2-Yr+Warranty",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "7ba051f6159bd29b",
@@ -33608,23 +33640,657 @@
   "pct": null,
   "price": null,
   "found_at": "2026-11-29T13:14:04Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20331906-apple-iphones-and-watches-grade-a-holiday-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Apple+iPhones+and+Watches+Grade+A+Holiday",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
-  "id": "ef5054aea0ef0b7c",
-  "title": "Wipeout Omega Collection (PS4) $24 + Free Store Pick-up",
-  "url": "https://slickdeals.net/e/11380003-wipeout-omega-collection-ps4-24-free-store-pick-up?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "id": "32fa883f2d7a015d",
+  "title": "YMMV airpods 5 with wireless charging and applecare for $103",
+  "url": "https://www.google.com/search?tbm=shop&q=airpods+5+with+wireless+charging+and+applecare+for",
   "why": "",
-  "category": "watches",
-  "source": "Web search: Omega price drop",
+  "category": "tech",
+  "source": "Slickdeals: Airpods",
   "urgent": false,
   "hot": false,
   "pct": null,
-  "price": 24.0,
-  "found_at": "2026-11-29T13:17:30Z"
+  "price": 103.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20405727-ymmv-airpods-5-with-wireless-charging-and-applecare-for-103?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=airpods+5+with+wireless+charging+and+applecare+for",
+  "exact": false
+ },
+ {
+  "id": "d10a6f34f1da2808",
+  "title": "$399.99 | Apple Watch Series 12 GPS 46mm Smartwatch at Amazon",
+  "url": "https://slickdeals.net/f/20405709-399-99-apple-watch-series-12-gps-46mm-smartwatch-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Apple Watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 399.99,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "97e06286da422b09",
+  "title": "49mm Apple Watch Ultra 4 GPS + Cellular Smartwatch (Varios Bands) $650 + Free S&H $649.99",
+  "url": "https://www.apple.com/us/search/49mm%20Apple%20Watch%20Ultra%204%20GPS%20%2B%20Cellular%20Smartwatch",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Apple Watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 650.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20404086-49mm-apple-watch-ultra-4-gps-cellular-smartwatch-varios-bands-650-free-s-h-649-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Apple",
+  "similar": "https://www.apple.com/us/search/49mm%20Apple%20Watch%20Ultra%204%20GPS%20%2B%20Cellular%20Smartwatch",
+  "exact": false
+ },
+ {
+  "id": "d4a0d3d40a2e9f81",
+  "title": "[Prime] $464.12* | Refurb: 49mm Apple Watch Ultra 3 GPS + Cellular Smartwatch + 10% Back w/ Prime Visa Card at Amazon",
+  "url": "https://slickdeals.net/f/20403780-prime-464-12-refurb-49mm-apple-watch-ultra-3-gps-cellular-smartwatch-10-back-w-prime-visa-card-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Apple Watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 464.12,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "6cae2c06feec8909",
+  "title": "Total Wireless - In-Store ONLY - Samsung Galaxy S26 FE $55",
+  "url": "https://www.samsung.com/us/search/searchMain/?searchTerm=Total+Wireless+-+ONLY+-+Samsung+Galaxy+S26+FE",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Samsung Galaxy",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 55.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20407059-total-wireless-in-store-only-samsung-galaxy-s26-fe-55?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Samsung",
+  "similar": "https://www.samsung.com/us/search/searchMain/?searchTerm=Total+Wireless+-+ONLY+-+Samsung+Galaxy+S26+FE",
+  "exact": false
+ },
+ {
+  "id": "487b1a6598a5f916",
+  "title": "Bose Lifestyle Ultra Soundbar $799 + Free S/H",
+  "url": "https://www.google.com/search?tbm=shop&q=Bose+Lifestyle+Ultra+Soundbar",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Bose",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 799.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20407644-bose-lifestyle-ultra-soundbar-799-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Bose+Lifestyle+Ultra+Soundbar",
+  "exact": false
+ },
+ {
+  "id": "88dff2fb011ae14f",
+  "title": "Bose TV Speaker 2nd Gen $219 + Free S/H",
+  "url": "https://www.google.com/search?tbm=shop&q=Bose+TV+Speaker+2nd+Gen",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Bose",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 219.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20405931-bose-tv-speaker-2nd-gen-219-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Bose+TV+Speaker+2nd+Gen",
+  "exact": false
+ },
+ {
+  "id": "21c9eb300882cf37",
+  "title": "(Refurbished) Bose QuietComfort Around Ear Bluetooth Headphones (various colors) $139 + Free S&H",
+  "url": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Around+Ear+Bluetooth+Headphones",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Bose",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 139.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20405100-refurbished-bose-quietcomfort-around-ear-bluetooth-headphones-various-colors-139-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Around+Ear+Bluetooth+Headphones",
+  "exact": false
+ },
+ {
+  "id": "5083387842a1b075",
+  "title": "Bose Smart Ultra Dolby Atmos Soundbar (Black) $629 + Free Shipping",
+  "url": "https://www.amazon.com/s?k=Bose+Smart+Ultra+Dolby+Atmos+Soundbar",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Bose",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 629.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20396469-bose-smart-ultra-dolby-atmos-soundbar-black-629-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Bose+Smart+Ultra+Dolby+Atmos+Soundbar",
+  "exact": false
+ },
+ {
+  "id": "b87d0acebd195bef",
+  "title": "Bose QuietComfort Wireless Noise Canceling Headphones Open Box $109 FS Walmart.com",
+  "url": "https://www.walmart.com/search?q=Bose+QuietComfort+Wireless+Noise+Canceling+Headphones+Open+Box",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Bose",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 109.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20395311-bose-quietcomfort-wireless-noise-canceling-headphones-open-box-109-fs-walmart-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Walmart",
+  "similar": "https://www.walmart.com/search?q=Bose+QuietComfort+Wireless+Noise+Canceling+Headphones+Open+Box",
+  "exact": false
+ },
+ {
+  "id": "a706a62153e7f84b",
+  "title": "Panasonic Z95BP Series 65 inch OLED 4K Ultra HD Smart Fire TV + Bose TV Speaker Bundle $1999",
+  "url": "https://www.google.com/search?tbm=shop&q=Panasonic+Z95BP+Series+65+inch+OLED+4K+Ultra+HD+Smart+Fire+TV+%2B+Bose+TV+Speaker+",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Bose",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1999.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20394669-panasonic-z95bp-series-65-inch-oled-4k-ultra-hd-smart-fire-tv-bose-tv-speaker-bundle-1999?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Panasonic+Z95BP+Series+65+inch+OLED+4K+Ultra+HD+Smart+Fire+TV+%2B+Bose+TV+Speaker+",
+  "exact": false
+ },
+ {
+  "id": "2a4a65e899923ff2",
+  "title": "Bose SoundLink Micro 2nd Gen Portable Bluetooth Speaker (Various) $79 + Free Shipping",
+  "url": "https://www.amazon.com/s?k=Bose+SoundLink+Micro+2nd+Gen+Portable+Bluetooth+Speaker",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Bose",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 79.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20383329-bose-soundlink-micro-2nd-gen-portable-bluetooth-speaker-various-79-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Bose+SoundLink+Micro+2nd+Gen+Portable+Bluetooth+Speaker",
+  "exact": false
+ },
+ {
+  "id": "4df5dea5fec9f3d7",
+  "title": "Dyson Purifier Hot+Cool Formaldehyde HP09 (White/Gold) - Refurbished $249.98 + Free Shipping",
+  "url": "https://www.walmart.com/search?q=Dyson+Purifier+Hot%2BCool+Formaldehyde+HP09+-+Refurbished",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Dyson",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 249.98,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20405829-dyson-purifier-hot-cool-formaldehyde-hp09-white-gold-refurbished-249-98-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Walmart",
+  "similar": "https://www.walmart.com/search?q=Dyson+Purifier+Hot%2BCool+Formaldehyde+HP09+-+Refurbished",
+  "exact": false
+ },
+ {
+  "id": "504d5b08842e48d8",
+  "title": "Sealegend Dryer Vent Cleaner Kit Compatible with Dyson $7.64 + Free Shipping w/ Prime or on $35+",
+  "url": "https://www.amazon.com/s?k=Sealegend+Dryer+Vent+Cleaner+Kit+Compatible+with+Dyson",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Dyson",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 7.64,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20396550-sealegend-dryer-vent-cleaner-kit-compatible-with-dyson-7-64-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Sealegend+Dryer+Vent+Cleaner+Kit+Compatible+with+Dyson",
+  "exact": false
+ },
+ {
+  "id": "7560117020bf6957",
+  "title": "Dyson Purifier Cool Formaldehyde TP09 HEPA Air Purifier & Fan (White/Gold) $494.99 + Free Shipping",
+  "url": "https://www.amazon.com/s?k=Dyson+Purifier+Cool+Formaldehyde+TP09+HEPA+Air+Purifier+%26+Fan",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Dyson",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 494.99,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20391243-dyson-purifier-cool-formaldehyde-tp09-hepa-air-purifier-fan-white-gold-494-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Dyson+Purifier+Cool+Formaldehyde+TP09+HEPA+Air+Purifier+%26+Fan",
+  "exact": false
+ },
+ {
+  "id": "f687fb8ec63c3407",
+  "title": "$199.99, FS, 2 yr warr, REFURB Dyson Outsize Plus Extra Cordless Vacuum Cleaner | Nickel , ebay",
+  "url": "https://slickdeals.net/f/20371761-199-99-fs-2-yr-warr-refurb-dyson-outsize-plus-extra-cordless-vacuum-cleaner-nickel-ebay?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Dyson",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 199.99,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "d998b822b0bdfc07",
+  "title": "$1098* | 65\" LG C5 OLED evo AI 4K UHD TV at Amazon",
+  "url": "https://slickdeals.net/f/20425767-1098-65-lg-c5-oled-evo-ai-4k-uhd-tv-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Lg C5",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1098.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "1b4810d7cbeadb6b",
+  "title": "Select BJ's Wholesale Stores: 65\" LG OLED C5 evo AI 4K Smart TV w/ 5-Yr Warranty $850 (In-Store Only)",
+  "url": "https://www.google.com/search?q=site%3Abjs.com+Select+BJ%27s+Wholesale+Stores+65+LG+OLED+C5+evo+AI+4K+Smart+TV+w+5-Yr+Warranty",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Lg C5",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 850.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20297193-select-bj-s-wholesale-stores-65-lg-oled-c5-evo-ai-4k-smart-tv-w-5-yr-warranty-850-in-store-only?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?q=site%3Abjs.com+Select+BJ%27s+Wholesale+Stores+65+LG+OLED+C5+evo+AI+4K+Smart+TV+w+5-Yr+Warranty",
+  "exact": false
+ },
+ {
+  "id": "5a7bfc2e9d6c532f",
+  "title": "LG 77\" C5 Series OLED evo AI 4K Smart webOS 25 TV $1680 + Free S/H",
+  "url": "https://www.walmart.com/search?q=LG+77+C5+Series+OLED+evo+AI+4K+Smart+webOS+25+TV",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Lg C5",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1680.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20294802-lg-77-c5-series-oled-evo-ai-4k-smart-webos-25-tv-1680-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Walmart",
+  "similar": "https://www.walmart.com/search?q=LG+77+C5+Series+OLED+evo+AI+4K+Smart+webOS+25+TV",
+  "exact": false
+ },
+ {
+  "id": "95713d416b89cc12",
+  "title": "Buydig: Save up to $500 on select LG OLED TVs. From $949.99",
+  "url": "https://www.google.com/search?tbm=shop&q=Buydig+Save+up+to",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Lg C5",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 500.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20281224-buydig-save-up-to-500-on-select-lg-oled-tvs-from-949-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Buydig+Save+up+to",
+  "exact": false
+ },
+ {
+  "id": "df8aca2c168ede1e",
+  "title": "LG - 65\" Class C5 Series OLED evo AI 4K UHD Smart webOS TV (2025) Open Box From $738",
+  "url": "https://www.google.com/search?tbm=shop&q=LG+-+65+Class+C5+Series+OLED+evo+AI+4K+UHD+Smart+webOS+TV+Open+Box+From",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Lg C5",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 738.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20243076-lg-65-class-c5-series-oled-evo-ai-4k-uhd-smart-webos-tv-2025-open-box-from-738?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=LG+-+65+Class+C5+Series+OLED+evo+AI+4K+UHD+Smart+webOS+TV+Open+Box+From",
+  "exact": false
+ },
+ {
+  "id": "d728e73ac8612df5",
+  "title": "$1900 BJs Members to 11/15: LG 77\" OLED C5 evo AI 4K Smart TV with 5-Year Coverage",
+  "url": "https://slickdeals.net/f/20199792-1900-bjs-members-to-11-15-lg-77-oled-c5-evo-ai-4k-smart-tv-with-5-year-coverage?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Lg C5",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1900.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "dce8028281cfadff",
+  "title": "LG 55\" Class OLED evo AI 4K C5 Series Smart TV (OLED55C5PUA, 2025) + Newegg $200.00 Promotional Gift Card $1299.99",
+  "url": "https://www.newegg.com/p/pl?d=LG+55+Class+OLED+evo+AI+4K+C5+Series+Smart+TV+%2B+Newegg",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Lg C5",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 200.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20130435-lg-55-class-oled-evo-ai-4k-c5-series-smart-tv-oled55c5pua-2025-newegg-200-00-promotional-gift-card-1299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Newegg",
+  "similar": "https://www.newegg.com/p/pl?d=LG+55+Class+OLED+evo+AI+4K+C5+Series+Smart+TV+%2B+Newegg",
+  "exact": false
+ },
+ {
+  "id": "a60e6f9aa4dbd2a3",
+  "title": "YMMV - 83\" LG C5 OLED Evo AI Walmart Clearancr",
+  "url": "https://www.walmart.com/search?q=-+83+LG+C5+OLED+Evo+AI+Walmart+Clearancr",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Lg C5",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": null,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20065266-ymmv-83-lg-c5-oled-evo-ai-walmart-clearancr?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Walmart",
+  "similar": "https://www.walmart.com/search?q=-+83+LG+C5+OLED+Evo+AI+Walmart+Clearancr",
+  "exact": false
+ },
+ {
+  "id": "5b22e926b88541be",
+  "title": "LG OLED55C5PUA evo AI C5 Series Smart TV, $1299.99 with $200 Gift Card",
+  "url": "https://www.newegg.com/p/pl?d=LG+OLED55C5PUA+evo+AI+C5+Series+Smart+TV",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Lg C5",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1299.99,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20003460-lg-oled55c5pua-evo-ai-c5-series-smart-tv-1299-99-with-200-gift-card?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Newegg",
+  "similar": "https://www.newegg.com/p/pl?d=LG+OLED55C5PUA+evo+AI+C5+Series+Smart+TV",
+  "exact": false
+ },
+ {
+  "id": "77749b71cc24c599",
+  "title": "Costco Samsung S90F and LG C5 77 inch $1499.97 and 65 inch $999.97 (YMMV) in store",
+  "url": "https://www.samsung.com/us/search/searchMain/?searchTerm=Costco+Samsung+S90F+and+LG+C5+77+inch",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Lg C5",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1499.97,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19963653-costco-samsung-s90f-and-lg-c5-77-inch-1499-97-and-65-inch-999-97-ymmv-in-store?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Samsung",
+  "similar": "https://www.samsung.com/us/search/searchMain/?searchTerm=Costco+Samsung+S90F+and+LG+C5+77+inch",
+  "exact": false
+ },
+ {
+  "id": "d28d1c6bdcfa52f6",
+  "title": "Select Area Only: LG Partner Store 77\" LG C5 OLED evo AI 4K 120Hz TV $1499.99",
+  "url": "https://www.google.com/search?tbm=shop&q=Select+Area+Only+LG+Partner+Store+77+LG+C5+OLED+evo+AI+4K+120Hz+TV",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Lg C5",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1499.99,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19961523-select-area-only-lg-partner-store-77-lg-c5-oled-evo-ai-4k-120hz-tv-1499-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Select+Area+Only+LG+Partner+Store+77+LG+C5+OLED+evo+AI+4K+120Hz+TV",
+  "exact": false
+ },
+ {
+  "id": "f8d09e79301613a7",
+  "title": "$699.99: Samsung 55” Class LS03FA The Frame Series QLED 4K UHD Art Mode SamsungVision AI Smart TV w/ Wall Mount (2025) at BestBuy",
+  "url": "https://slickdeals.net/f/20432517-699-99-samsung-55-class-ls03fa-the-frame-series-qled-4k-uhd-art-mode-samsungvision-ai-smart-tv-w-wall-mount-2025-at-bestbuy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Samsung Frame Tv",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 699.99,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "456f9c3fca7c63ba",
+  "title": "Sealegend Dryer Vent Cleaner Kit Compatible with Dyson $7.64 + Free Shipping w/ Prime or on $35+",
+  "url": "https://www.amazon.com/s?k=Sealegend+Dryer+Vent+Cleaner+Kit+Compatible+with+Dyson",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Dyson Supersonic",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 7.64,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20396550-sealegend-dryer-vent-cleaner-kit-compatible-with-dyson-7-64-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Sealegend+Dryer+Vent+Cleaner+Kit+Compatible+with+Dyson",
+  "exact": false
+ },
+ {
+  "id": "30fb46307d37e3a7",
+  "title": "$199.99: GoPro MAX 5.6K 360° Waterproof Action Camera with Touchscreen at Walmart.com",
+  "url": "https://slickdeals.net/f/20427150-199-99-gopro-max-5-6k-360-waterproof-action-camera-with-touchscreen-at-walmart-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Gopro Hero",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 199.99,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "31ed674fa4309eac",
+  "title": "MacBook Pro Laptop (16-inch) - Apple M5 Pro Chip, 48GB Memory, 1TB Storage $3099.99",
+  "url": "https://www.apple.com/us/search/MacBook%20Pro%20Laptop%20-%20Apple%20M5%20Pro%20Chip%2048GB%20Memory%201TB%20Storage",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Costco Apple",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 3099.99,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20433006-macbook-pro-laptop-16-inch-apple-m5-pro-chip-48gb-memory-1tb-storage-3099-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Apple",
+  "similar": "https://www.apple.com/us/search/MacBook%20Pro%20Laptop%20-%20Apple%20M5%20Pro%20Chip%2048GB%20Memory%201TB%20Storage",
+  "exact": false
+ },
+ {
+  "id": "54d0a70d4e0e0b1f",
+  "title": "YMMV: Apple Watch Series 12 (GPS) 42mm ~$248 After Tax (Stack: Best Buy via Uber Eats $40 Off + Costco Uber Gift Cards)",
+  "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Apple+Watch+Series+12+42mm",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Costco Apple",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 248.0,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20432040-ymmv-apple-watch-series-12-gps-42mm-248-after-tax-stack-best-buy-via-uber-eats-40-off-costco-uber-gift-cards?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Bestbuy",
+  "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=Apple+Watch+Series+12+42mm",
+  "exact": false
+ },
+ {
+  "id": "d37632d2cef744f3",
+  "title": "Galaxy S26 FE Black Friday Deal: $499.99 Record Low - shattered.io",
+  "url": "https://www.google.com/search?tbm=shop&q=Galaxy+S26+FE+Black+Friday",
+  "why": "Galaxy — record low",
+  "category": "tech",
+  "source": "Google: Samsung deal",
+  "urgent": false,
+  "hot": true,
+  "pct": null,
+  "price": 499.99,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3lLQzUxdzZRbUIwTmNmbkppN1lXOEUyX2ZWU0RMRjhZYjBZeTM3Vlh3N1ZDTllKVjRnU0VQTndhcHJIWDZxYm9JQ05XTndURDdmZXZmdnN3X2dtazZzR0U2YV9DLTJfTnFldmZLODlJTnFIS3BTYU03NXlXZXRtRk1lQVVxR0VzWkE3Y0MyQmJLc0k?oc=5",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Galaxy+S26+FE+Black+Friday",
+  "exact": false
+ },
+ {
+  "id": "4ebaae8c7317c0cf",
+  "title": "This large 75\" TCL QLED, 144Hz TV is at an all-time low price in Amazon's Cyber Monday Sale - PC Guide",
+  "url": "https://www.amazon.com/s?k=This+large+75+TCL+QLED+144Hz+TV+is+at+an+price+in+Amazon%27s+Cyber+Monday+-+PC+Gui",
+  "why": "Qled — all-time low",
+  "category": "tech",
+  "source": "Google: Samsung deal",
+  "urgent": false,
+  "hot": true,
+  "pct": null,
+  "price": null,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2VyVWlQZkNOaVRmckJIY2xMV1JNX2pqbTg4anNycWVWeHhqcDVRRFVCN0JTbl9SYkhtM08xbUdnZTE4TFlOOFpDWVhzdzdzaGNuTTVOd1JLNzhpQW9IdURQMHVSNnhoY2d4bUtCRGVGdGlBbDFVcmlxNjROQ0g1LXpmWEdjQzQxYmU3dUxEZFZxM1ZkYUpqQURRM2VvYmZ0MlZILWpKbXNpOGhWeTMtcTFFU2ZxcnJGeF9z?oc=5",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=This+large+75+TCL+QLED+144Hz+TV+is+at+an+price+in+Amazon%27s+Cyber+Monday+-+PC+Gui",
+  "exact": false
+ },
+ {
+  "id": "d32c184c6f3c37b9",
+  "title": "AirPods Pro 3 Alternative That's 7x Cheaper, Here's CMF Buds Pro 2 at a Record Low on Amazon - Kotaku",
+  "url": "https://www.amazon.com/s?k=AirPods+Pro+3+Alternative+That%27s+7x+Cheaper+Here%27s+CMF+Buds+Pro+2+at+a+Record+Lo",
+  "why": "Airpods — record low",
+  "category": "tech",
+  "source": "Google: Samsung deal",
+  "urgent": false,
+  "hot": true,
+  "pct": null,
+  "price": null,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQME1nQ3lsdzJQM2NBWGxwSjBOT0V5bWsxMlFOd0p2a1dZaHBxMk4tcFpjMnI2aHotTHFEYS1Ec0UtLWUzSWlDelZrb1ZvcUFZV001YXh2OTRaS0cxR3RuQURxM3NpSFphTGl4U3puSDhSanhNYV9FWllnLU5hMU1mbGhBT3N5WmI2WU9FZGw5N2F4SW1kSEUycTQ1cWJ6Ni1iRnoyZGkzQjhONXk3YUlQZ1Rlc1p2SW5UNHc4?oc=5",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=AirPods+Pro+3+Alternative+That%27s+7x+Cheaper+Here%27s+CMF+Buds+Pro+2+at+a+Record+Lo",
+  "exact": false
+ },
+ {
+  "id": "d30c01c8669d0da9",
+  "title": "Apple AirPods Pro 3 Are Still in Stock at Their Lowest Price Ever - New York Magazine",
+  "url": "https://www.apple.com/us/search/Apple%20AirPods%20Pro%203%20Are%20Still%20in%20Stock%20at%20Their%20Lowest%20Price%20Ever%20-%20York%20Magazin",
+  "why": "Airpods — lowest price ever",
+  "category": "tech",
+  "source": "Google: Samsung deal",
+  "urgent": false,
+  "hot": true,
+  "pct": null,
+  "price": null,
+  "found_at": "2026-11-29T13:22:59Z",
+  "link_tried3": true,
+  "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPenJqSFByVGw0SnlGbTNuX1hlSVdGS2JhRkVHdll3V09zV29nMHpSaE1yZFhnV2Vxa2dIS1pBTjlpUUEyY3dPTGdUMmJVTWhfazRISF8ya0pKR0RqNk1ua3ZJQVJ6cU43MEFWVlhQNGk2WENoWUl2V2R0cWFtTWpSQnpvczM?oc=5",
+  "store": "Apple",
+  "similar": "https://www.apple.com/us/search/Apple%20AirPods%20Pro%203%20Are%20Still%20in%20Stock%20at%20Their%20Lowest%20Price%20Ever%20-%20York%20Magazin",
+  "exact": false
+ },
+ {
+  "id": "d8beb90970b1ec59",
+  "title": "Gucci is 30% off. But the champagne tower won't be discounted—The price tags of luxury",
+  "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2805ee2f4717843a5b40feb8a8a4&url=https%3a%2f%2fnote.com%2fdamatsucon%2fn%2fnf5a98a3fcbd5%3fhl%3den&c=4980103286331445567&mkt=en-us",
+  "why": "",
+  "category": "fashion",
+  "source": "Web search: Gucci price drop",
+  "urgent": false,
+  "hot": false,
+  "pct": 30,
+  "price": null,
+  "found_at": "2026-11-29T13:26:29Z"
  }
 ]
