@@ -332,7 +332,8 @@
   "price": null,
   "found_at": "2026-11-28T10:59:43Z",
   "exact": false,
-  "similar": "https://www.google.com/search?q=site%3Awoot.com+Apple+iPhones+and+Watches+Grade+A+Holiday"
+  "similar": "https://www.google.com/search?q=site%3Awoot.com+Apple+iPhones+and+Watches+Grade+A+Holiday",
+  "checked_at": "2026-11-29T04:55:33Z"
  },
  {
   "id": "64df9a937cbb5e0b",
@@ -347,7 +348,8 @@
   "price": 44.0,
   "found_at": "2026-11-28T10:59:43Z",
   "exact": false,
-  "similar": "https://www.google.com/search?q=site%3Adirect.playstation.com+Certified+Refurb+Sony+PlayStation+5+DualSense+Wireless+Controller+from"
+  "similar": "https://www.google.com/search?q=site%3Adirect.playstation.com+Certified+Refurb+Sony+PlayStation+5+DualSense+Wireless+Controller+from",
+  "checked_at": "2026-11-29T04:55:34Z"
  },
  {
   "id": "a369ac3571a6a829",
@@ -362,7 +364,8 @@
   "price": 78.29,
   "found_at": "2026-11-28T10:59:43Z",
   "exact": false,
-  "similar": "https://www.apple.com/us/search/Refurbished%20Apple%20AirPods%204%20w%20Active%20Noise%20Cancellation%20%26%20True%20Wireless%20White"
+  "similar": "https://www.apple.com/us/search/Refurbished%20Apple%20AirPods%204%20w%20Active%20Noise%20Cancellation%20%26%20True%20Wireless%20White",
+  "checked_at": "2026-11-29T04:55:35Z"
  },
  {
   "id": "dc0539dbb62d35ec",
@@ -377,7 +380,8 @@
   "price": 1749.0,
   "found_at": "2026-11-28T10:59:43Z",
   "exact": false,
-  "similar": "https://www.apple.com/us/search/Apple%20MacBook%20Pro%2014%20M6%2016GB%20RAM%201TB%20SSD%20Space%20Black"
+  "similar": "https://www.apple.com/us/search/Apple%20MacBook%20Pro%2014%20M6%2016GB%20RAM%201TB%20SSD%20Space%20Black",
+  "checked_at": "2026-11-29T04:55:36Z"
  },
  {
   "id": "5d10d1db0c3f7fff",
@@ -392,23 +396,8 @@
   "price": 1749.0,
   "found_at": "2026-11-28T10:59:43Z",
   "exact": false,
-  "similar": "https://www.apple.com/us/search/Apple%20MacBook%20Pro%2014%20M6%2016GB%20RAM%201TB%20SSD%20%26%20More"
- },
- {
-  "id": "9f868906894e9182",
-  "title": "DJI Osmo Action 6 Waterproof 8K Video Action Camera Capture More Combo $404",
-  "url": "https://www.amazon.com/gp/product/B0GT4JVFPF/ref=ox_sc_act_title_1?smid=A1TQCX1P8WQSDY&psc=1",
-  "why": "",
-  "category": "tech",
-  "source": "TechBargains",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 404.0,
-  "found_at": "2026-11-28T10:59:43Z",
-  "store_url": "https://www.amazon.com/gp/product/B0GT4JVFPF/ref=ox_sc_act_title_1?smid=A1TQCX1P8WQSDY&psc=1",
-  "exact": true,
-  "similar": "https://www.google.com/search?tbm=shop&q=DJI+Osmo+Action+6+Waterproof+8K+Video+Action+Camera+Capture+More+Combo"
+  "similar": "https://www.apple.com/us/search/Apple%20MacBook%20Pro%2014%20M6%2016GB%20RAM%201TB%20SSD%20%26%20More",
+  "checked_at": "2026-11-29T04:55:37Z"
  },
  {
   "id": "efe950de98f5322d",
@@ -424,7 +413,8 @@
   "found_at": "2026-11-28T10:59:43Z",
   "store_url": "https://www.amazon.com/gp/product/B0DJ2WQ498/ref=ox_sc_act_image_1?smid=A20D0M8L9NGH5J&psc=1",
   "exact": true,
-  "similar": "https://www.google.com/search?tbm=shop&q=DJI+RS+4+Mini+Combo+Intelligent+Tracking+Module+Gimbal+Camera+Stabilizer"
+  "similar": "https://www.google.com/search?tbm=shop&q=DJI+RS+4+Mini+Combo+Intelligent+Tracking+Module+Gimbal+Camera+Stabilizer",
+  "checked_at": "2026-11-29T04:55:38Z"
  },
  {
   "id": "086c925615199da9",
@@ -441,7 +431,8 @@
   "exact": false,
   "similar": "https://www.google.com/search?tbm=shop&q=VERSACE+Medusa+Stud+Icon+Gold+Dial+Ladies+Watches+-",
   "source_url": "https://slickdeals.net/e/14228099-versace-medusa-stud-icon-gold-dial-ladies-watches-299-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Google"
+  "store": "Google",
+  "checked_at": "2026-11-29T04:55:39Z"
  },
  {
   "id": "36b588ec9adb0d55",
@@ -458,7 +449,8 @@
   "source_url": "https://slickdeals.net/f/16570106-fendi-baby-blanket-386-40-w-free-shipping-at-saks-fifth-avenue?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Asaksfifthavenue.com+Fendi+Baby+Blanket",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T04:55:40Z"
  },
  {
   "id": "0312b9d32fec7c75",
@@ -475,7 +467,8 @@
   "source_url": "https://slickdeals.net/f/15888064-fendi-women-s-eyeglasses-frame-only-f664-618-burgundy-53-14-140-14-50-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Fendi+Women%27s+Eyeglasses+F664+618+Burgundy+53+14+140",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T04:55:42Z"
  },
  {
   "id": "53ad38e623bb2720",
@@ -492,7 +485,8 @@
   "source_url": "https://slickdeals.net/f/15873880-jomashop-summer-sunglasses-ray-ban-fendi-oakley-costa-del-mar-from-67-19-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+Summer+Sunglasses+-+Ray-Ban+Fendi+Oakley+Costa+Del+Mar+from",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T04:55:43Z"
  },
  {
   "id": "fad6f4380269e2be",
@@ -510,7 +504,8 @@
   "source_url": "https://slickdeals.net/f/15690799-fendi-womens-embellished-leather-trim-turnlock-peekaboo-satchel-handbag-black-ebay-3000?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Ebay",
   "similar": "https://www.ebay.com/sch/i.html?_nkw=Fendi+Womens+Embellished+Leather+Trim+Turnlock+Peekaboo+Satchel+Handbag+Black+eB",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T04:55:45Z"
  },
  {
   "id": "195339d432a2c3f8",
@@ -527,7 +522,8 @@
   "source_url": "https://slickdeals.net/f/15686962-extra-50-off-sunglasses-various-styles-costa-from-59-ray-ban-from-61-gucci-from-118-fendi-from-75-5?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Extra+50+Off+Sunglasses+Costa+from",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T04:55:46Z"
  },
  {
   "id": "c30fcb21d597eafe",
@@ -544,7 +540,8 @@
   "source_url": "https://slickdeals.net/f/15685954-fendi-women-s-brown-ochre-round-sunglasses-ff-75-50-5-99-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=FENDI+Women%27s+Brown+Ochre+Round+Sunglasses+FF",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T04:55:47Z"
  },
  {
   "id": "1e8dd20604e21186",
@@ -561,7 +558,8 @@
   "source_url": "https://slickdeals.net/f/15664330-sunglasses-super-sale-dior-fendi-gucci-ray-ban-extra-50-off-starting-at-14?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sunglasses+Super+Dior+Fendi+Gucci+Ray-Ban-+Extra+50+Off+Starting+at",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T04:55:49Z"
  },
  {
   "id": "be68edbf7906a4ea",
@@ -27869,7 +27867,7 @@
  {
   "id": "be41c765760dd236",
   "title": "Clue Board Game Treachery at Tudor Mansion, Clue Escape Room Game, Murder Mystery Games, Cooperative Family Board Game, Ages 10 and up, 1-6 Players $8.98",
-  "url": "https://www.google.com/search?tbm=shop&q=Clue+Board+Game+Treachery+at+Tudor+Mansion+Clue+Escape+Room+Game+Murder+Mystery+",
+  "url": "https://slickdeals.net/f/18661039-clue-board-game-treachery-at-tudor-mansion-clue-escape-room-game-murder-mystery-games-cooperative-family-board-game-ages-10-and-up-1-6-players-8-98?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "watches",
   "source": "Web search: Tudor sale",
@@ -27881,13 +27879,12 @@
   "source_url": "https://slickdeals.net/f/18661039-clue-board-game-treachery-at-tudor-mansion-clue-escape-room-game-murder-mystery-games-cooperative-family-board-game-ages-10-and-up-1-6-players-8-98?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Clue+Board+Game+Treachery+at+Tudor+Mansion+Clue+Escape+Room+Game+Murder+Mystery+",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "eff292113ae46b3b",
   "title": "Tudor 41mm 1926 Automatic Silver Dial Men's Watch $1795 + Free Shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=Tudor+41mm+1926+Automatic+Silver+Dial+Men%27s+Watch",
+  "url": "https://slickdeals.net/f/18487291-tudor-41mm-1926-automatic-silver-dial-men-s-watch-1795-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "watches",
   "source": "Web search: Tudor sale",
@@ -27899,13 +27896,12 @@
   "source_url": "https://slickdeals.net/f/18487291-tudor-41mm-1926-automatic-silver-dial-men-s-watch-1795-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Tudor+41mm+1926+Automatic+Silver+Dial+Men%27s+Watch",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "9e5c693186574078",
   "title": "Clue Board Game Treachery at Tudor Mansion $6.99, Clipology Game- The Premier Streaming Game $5.99 & More + Free Shipping w/ Prime",
-  "url": "https://www.google.com/search?tbm=shop&q=Clue+Board+Game+Treachery+at+Tudor+Mansion",
+  "url": "https://slickdeals.net/f/18457618-clue-board-game-treachery-at-tudor-mansion-6-99-clipology-game-the-premier-streaming-game-5-99-more-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "watches",
   "source": "Web search: Tudor sale",
@@ -27917,8 +27913,7 @@
   "source_url": "https://slickdeals.net/f/18457618-clue-board-game-treachery-at-tudor-mansion-6-99-clipology-game-the-premier-streaming-game-5-99-more-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Clue+Board+Game+Treachery+at+Tudor+Mansion",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "66c983cab1c7f185",
@@ -34156,7 +34151,10 @@
   "hot": false,
   "pct": null,
   "price": 979.99,
-  "found_at": "2026-11-29T04:47:14Z"
+  "found_at": "2026-11-29T04:47:14Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
  },
  {
   "id": "7db52b3e65e3b376",
@@ -34169,12 +34167,15 @@
   "hot": false,
   "pct": null,
   "price": 1298.99,
-  "found_at": "2026-11-29T04:47:14Z"
+  "found_at": "2026-11-29T04:47:14Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
  },
  {
   "id": "12a8b3709efae7dc",
   "title": "Dyson V8 Cyclone Cordless Vacuum with Anti-Tangle Brush $279",
-  "url": "https://slickdeals.net/f/20430330-dyson-v8-cyclone-cordless-vacuum-with-anti-tangle-brush-279?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.samsclub.com/s/Dyson%20V8%20Cyclone%20Cordless%20Vacuum%20with%20Anti-Tangle%20Brush",
   "why": "",
   "category": "tech",
   "source": "Web search: Dyson deal",
@@ -34182,7 +34183,12 @@
   "hot": false,
   "pct": null,
   "price": 279.0,
-  "found_at": "2026-11-29T04:47:24Z"
+  "found_at": "2026-11-29T04:47:24Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20430330-dyson-v8-cyclone-cordless-vacuum-with-anti-tangle-brush-279?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Samsclub",
+  "similar": "https://www.samsclub.com/s/Dyson%20V8%20Cyclone%20Cordless%20Vacuum%20with%20Anti-Tangle%20Brush",
+  "exact": false
  },
  {
   "id": "e0cd580f5607502d",
@@ -34195,7 +34201,10 @@
   "hot": false,
   "pct": null,
   "price": 22.77,
-  "found_at": "2026-11-29T04:47:24Z"
+  "found_at": "2026-11-29T04:47:24Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
  },
  {
   "id": "7e2d1ca2c1f767d7",
@@ -34208,19 +34217,8 @@
   "hot": false,
   "pct": null,
   "price": 700.0,
-  "found_at": "2026-11-29T04:47:25Z"
- },
- {
-  "id": "133cff1ceada7610",
-  "title": "DJI Mic Mini (2 TX + 1 RX + Charging Case), Ultralight, Detail-Rich Audio, & More $79",
-  "url": "https://slickdeals.net/f/20414910-dji-mic-mini-2-tx-1-rx-charging-case-ultralight-detail-rich-audio-more-79?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "why": "",
-  "category": "tech",
-  "source": "Web search: DJI deal",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 79.0,
-  "found_at": "2026-11-29T04:47:26Z"
+  "found_at": "2026-11-29T04:47:25Z",
+  "similar": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bae5d6d684b2394616eabe38b0368&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fdyson-vacuums-hair-tools-air-purifiers-and-more-are-at-record-low-prices-this-black-friday-save-more-than-700%2far-AA2ilPlz&c=8470547052953843126&mkt=en-us",
+  "exact": false
  }
 ]
