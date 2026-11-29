@@ -290,7 +290,8 @@
   "source_url": "https://slickdeals.net/f/18888286-givenchy-men-s-gentleman-reserve-privee-eau-de-parfum-spray-6-7-oz-free-shipping-131?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Givenchy+Men%27s+Gentleman+Reserve+Privee+Eau+de+Parfum+Spray+6.7+oz.+%2B",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T13:08:17Z"
  },
  {
   "id": "8703f9777fe6c807",
@@ -307,7 +308,8 @@
   "source_url": "https://slickdeals.net/f/18625768-amarige-givenchy-edt-spray-no-cap-tester-3-3-oz-w-49-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Amarige+Givenchy+EDT+Spray+No+Cap+Tester+3.3+Oz",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T13:08:18Z"
  },
  {
   "id": "303059b38a65e2ef",
@@ -323,7 +325,8 @@
   "found_at": "2026-11-28T11:03:11Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-11-29T13:08:20Z"
  },
  {
   "id": "cbc85877bec86c27",
@@ -340,7 +343,8 @@
   "source_url": "https://slickdeals.net/f/19682640-neiman-marcus-70-off-select-beauty-styles-include-estee-lauder-dior-bobbi-brown-kiehls-lancome?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Neiman+Marcus+70+Off+Select+Beauty+Styles",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T13:08:21Z"
  },
  {
   "id": "43cb25979017526a",
@@ -356,7 +360,8 @@
   "found_at": "2026-11-28T11:03:11Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-11-29T13:08:23Z"
  },
  {
   "id": "bd2ced4dc114d0c4",
@@ -373,7 +378,8 @@
   "source_url": "https://slickdeals.net/f/18938728-1-7-oz-dior-fahrenheit-eau-de-toilette-spray-10-walgreens-cash-54-40-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=1.7-oz+Dior+Fahrenheit+Eau+De+Toilette+Spray+%2B",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T13:08:25Z"
  },
  {
   "id": "a661a01d0c76545a",
@@ -27457,7 +27463,7 @@
  {
   "id": "958c31983441607d",
   "title": "3.4-Oz Versace Eros Energy Pour Homme Eau de Parfum $42.39 + F/S w/ Prime",
-  "url": "https://slickdeals.net/f/20430558-3-4-oz-versace-eros-energy-pour-homme-eau-de-parfum-42-39-f-s-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+3.4-Oz+Versace+Eros+Energy+Pour+Homme+Eau+de+Parfum",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Versace",
@@ -27469,12 +27475,13 @@
   "source_url": "https://slickdeals.net/f/20430558-3-4-oz-versace-eros-energy-pour-homme-eau-de-parfum-42-39-f-s-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+3.4-Oz+Versace+Eros+Energy+Pour+Homme+Eau+de+Parfum",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "2e2c1d76947b7a60",
   "title": "Tag Heuer Men's Connected Calibre E4 Smart Watch",
-  "url": "https://slickdeals.net/f/19498533-tag-heuer-men-s-connected-calibre-e4-smart-watch?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Tag+Heuer+Men%27s+Connected+Calibre+E4+Smart+Watch",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Tag Heuer",
@@ -27486,7 +27493,8 @@
   "source_url": "https://slickdeals.net/f/19498533-tag-heuer-men-s-connected-calibre-e4-smart-watch?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Tag+Heuer+Men%27s+Connected+Calibre+E4+Smart+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "8eeac57c6dae2147",
@@ -27509,7 +27517,7 @@
  {
   "id": "9adf12abccc23abb",
   "title": "Men's Tag Heuer Connected Golf Quartz Titanium 45mm Smart Watch $1098 + Free Shipping",
-  "url": "https://slickdeals.net/f/18599761-men-s-tag-heuer-connected-golf-quartz-titanium-45mm-smart-watch-1098-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Men%27s+Tag+Heuer+Connected+Golf+Quartz+Titanium+45mm+Smart+Watch",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Tag Heuer",
@@ -27521,12 +27529,13 @@
   "source_url": "https://slickdeals.net/f/18599761-men-s-tag-heuer-connected-golf-quartz-titanium-45mm-smart-watch-1098-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Men%27s+Tag+Heuer+Connected+Golf+Quartz+Titanium+45mm+Smart+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "7606f18f8c66ce3e",
   "title": "Tag Heuer Formula 1 Blue/Black Dial Stainless Steel Men's Watch $1150 & More + Free Shipping",
-  "url": "https://slickdeals.net/f/17702592-tag-heuer-formula-1-blue-black-dial-stainless-steel-men-s-watch-1150-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Tag+Heuer+Formula+1+Blue+Black+Dial+Stainless+Steel+Men%27s+Watch",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Tag Heuer",
@@ -27538,7 +27547,8 @@
   "source_url": "https://slickdeals.net/f/17702592-tag-heuer-formula-1-blue-black-dial-stainless-steel-men-s-watch-1150-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Tag+Heuer+Formula+1+Blue+Black+Dial+Stainless+Steel+Men%27s+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "25761c41d171ec3e",
@@ -27597,7 +27607,7 @@
  {
   "id": "fd287b9c196fa9ee",
   "title": "Watchbox has 10% off Select Pre-Owned Luxury Watches: Tag Heuer Link Calibre 5 Auto 41mm Steel Mens Bracelet Watch $1823, Zenith Elite Ultra Thin Watch $2713 & More + Free Shipping",
-  "url": "https://slickdeals.net/f/16854125-watchbox-has-10-off-select-pre-owned-luxury-watches-tag-heuer-link-calibre-5-auto-41mm-steel-mens-bracelet-watch-1823-zenith-elite-ultra-thin-watch-2713-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Watchbox+has+10+off+Select+Pre-Owned+Luxury+Watches+Tag+Heuer+Link+Calibre+5+Aut",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Tag Heuer",
@@ -27609,12 +27619,13 @@
   "source_url": "https://slickdeals.net/f/16854125-watchbox-has-10-off-select-pre-owned-luxury-watches-tag-heuer-link-calibre-5-auto-41mm-steel-mens-bracelet-watch-1823-zenith-elite-ultra-thin-watch-2713-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Watchbox+has+10+off+Select+Pre-Owned+Luxury+Watches+Tag+Heuer+Link+Calibre+5+Aut",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "0ddde23b7d03ac97",
   "title": "Pre-owned Tag Heuer Carrera Tourbillon Chrono Titanium 46mm Automatic Men's Watch ACBF5A80 $8950",
-  "url": "https://slickdeals.net/f/16616249-pre-owned-tag-heuer-carrera-tourbillon-chrono-titanium-46mm-automatic-men-s-watch-acbf5a80-8950?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Pre-owned+Tag+Heuer+Carrera+Tourbillon+Chrono+Titanium+46mm+Automatic+Men%27s+Watc",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Tag Heuer",
@@ -27626,12 +27637,13 @@
   "source_url": "https://slickdeals.net/f/16616249-pre-owned-tag-heuer-carrera-tourbillon-chrono-titanium-46mm-automatic-men-s-watch-acbf5a80-8950?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Pre-owned+Tag+Heuer+Carrera+Tourbillon+Chrono+Titanium+46mm+Automatic+Men%27s+Watc",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "57c27b550230f20c",
   "title": "Tag Heuer Connect Watch orange band $200",
-  "url": "https://slickdeals.net/f/16266094-tag-heuer-connect-watch-orange-band-200?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Tag+Heuer+Connect+Watch+orange+band",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Tag Heuer",
@@ -27643,12 +27655,13 @@
   "source_url": "https://slickdeals.net/f/16266094-tag-heuer-connect-watch-orange-band-200?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Tag+Heuer+Connect+Watch+orange+band",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b91c4598dcf536c3",
   "title": "JomaShop TAG HEUER Formula 1 Black Dial Men's Watch $980 + Free S&H",
-  "url": "https://slickdeals.net/f/16146640-jomashop-tag-heuer-formula-1-black-dial-men-s-watch-980-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+JomaShop+TAG+HEUER+Formula+1+Black+Dial+Men%27s+Watch",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Tag Heuer",
@@ -27660,12 +27673,13 @@
   "source_url": "https://slickdeals.net/f/16146640-jomashop-tag-heuer-formula-1-black-dial-men-s-watch-980-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+JomaShop+TAG+HEUER+Formula+1+Black+Dial+Men%27s+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9af26ed9eafbb65f",
   "title": "3.4-Oz Versace Eros Energy Pour Homme Eau de Parfum $42.39 + F/S w/ Prime",
-  "url": "https://slickdeals.net/f/20430558-3-4-oz-versace-eros-energy-pour-homme-eau-de-parfum-42-39-f-s-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+3.4-Oz+Versace+Eros+Energy+Pour+Homme+Eau+de+Parfum",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Amazon",
@@ -27677,7 +27691,8 @@
   "source_url": "https://slickdeals.net/f/20430558-3-4-oz-versace-eros-energy-pour-homme-eau-de-parfum-42-39-f-s-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+3.4-Oz+Versace+Eros+Energy+Pour+Homme+Eau+de+Parfum",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "dfb02a46a694e800",
@@ -27892,7 +27907,7 @@
  {
   "id": "3535b45d53007783",
   "title": "LG G6 83\" OLED evo AI 4K Smart TV (2026) + FREE S95AR Soundbar + FREE Installation + $300 Rinse Credit – $3,394.99 (Military/Partner Store) $3394.99",
-  "url": "https://slickdeals.net/f/20425179-lg-g6-83-oled-evo-ai-4k-smart-tv-2026-free-s95ar-soundbar-free-installation-300-rinse-credit-3-394-99-military-partner-store-3394-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=LG+G6+83+OLED+evo+AI+4K+Smart+TV+%2B+FREE+S95AR+Soundbar+%2B+FREE+Installation+%2B",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Oled Tv",
@@ -27904,7 +27919,8 @@
   "source_url": "https://slickdeals.net/f/20425179-lg-g6-83-oled-evo-ai-4k-smart-tv-2026-free-s95ar-soundbar-free-installation-300-rinse-credit-3-394-99-military-partner-store-3394-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+G6+83+OLED+evo+AI+4K+Smart+TV+%2B+FREE+S95AR+Soundbar+%2B+FREE+Installation+%2B",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "0377fcc73364f1e7",
@@ -27997,7 +28013,7 @@
  {
   "id": "2a3291cd970e4e59",
   "title": "The 2025 65\" LG Evo C5 4K OLED TV Gets Slashed to its Lowest Price Ever for Black Friday - IGN",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLUIzalBBVzlBbjlpb1ZQVlFwTEdXeGEtR3R0X0ctN0JZTjNCUDJsbVhRM3ktdGFOUGRmWGlZTzFjZnZKQ2pHREVRRjBYTDBnMkhJY1o4a1ZtTm5TTjFCRGtUTGExUWI4dTljWkpoZC0taEE5UEh6QWRoSTBwU254ekNRNA?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=The+2025+65+LG+Evo+C5+4K+OLED+TV+Gets+Slashed+to+its+Lowest+Price+Ever+for+Black",
   "why": "Oled — lowest price ever",
   "category": "tech",
   "source": "Google: OLED TV deal",
@@ -28009,7 +28025,8 @@
   "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLUIzalBBVzlBbjlpb1ZQVlFwTEdXeGEtR3R0X0ctN0JZTjNCUDJsbVhRM3ktdGFOUGRmWGlZTzFjZnZKQ2pHREVRRjBYTDBnMkhJY1o4a1ZtTm5TTjFCRGtUTGExUWI4dTljWkpoZC0taEE5UEh6QWRoSTBwU254ekNRNA?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=The+2025+65+LG+Evo+C5+4K+OLED+TV+Gets+Slashed+to+its+Lowest+Price+Ever+for+Black",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "2d9fef0036d482b6",
@@ -28438,7 +28455,7 @@
  {
   "id": "24371147bd5a6590",
   "title": "Disney's Wish Valentino Magical Moving & Talking Toy $8.49 + Free Shipping w/ Prime or on $35+",
-  "url": "https://slickdeals.net/f/19919517-disney-s-wish-valentino-magical-moving-talking-toy-8-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Disney%27s+Wish+Valentino+Magical+Moving+%26+Talking+Toy",
   "why": "",
   "category": "fashion",
   "source": "Web search: Valentino sale",
@@ -28450,7 +28467,8 @@
   "source_url": "https://slickdeals.net/f/19919517-disney-s-wish-valentino-magical-moving-talking-toy-8-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Disney%27s+Wish+Valentino+Magical+Moving+%26+Talking+Toy",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "0a287f7dc094ee0c",
@@ -28487,7 +28505,7 @@
  {
   "id": "0c6815f60dc67129",
   "title": "0.33-Oz Valentino Donna Born in Roma Eau de Parfum Spray (Women's) $16.99 + Free Shipping w/ Prime or on $35+",
-  "url": "https://slickdeals.net/f/19517094-0-33-oz-valentino-donna-born-in-roma-eau-de-parfum-spray-women-s-16-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=0.33-Oz+Valentino+Donna+Born+in+Roma+Eau+de+Parfum+Spray",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Valentino sale",
@@ -28499,7 +28517,8 @@
   "source_url": "https://slickdeals.net/f/19517094-0-33-oz-valentino-donna-born-in-roma-eau-de-parfum-spray-women-s-16-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=0.33-Oz+Valentino+Donna+Born+in+Roma+Eau+de+Parfum+Spray",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4cf0b8fca83c5549",
@@ -28522,7 +28541,7 @@
  {
   "id": "772a9684a89b7c2e",
   "title": "Valentino Uomo Born In Roma Yellow Dream for Men - 3.4 oz EDT Spray $70.99",
-  "url": "https://slickdeals.net/f/19459398-valentino-uomo-born-in-roma-yellow-dream-for-men-3-4-oz-edt-spray-70-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Valentino+Uomo+Born+In+Roma+Yellow+Dream+for+Men+-+3.4+oz+EDT+Spray",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Valentino sale",
@@ -28534,12 +28553,13 @@
   "source_url": "https://slickdeals.net/f/19459398-valentino-uomo-born-in-roma-yellow-dream-for-men-3-4-oz-edt-spray-70-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Valentino+Uomo+Born+In+Roma+Yellow+Dream+for+Men+-+3.4+oz+EDT+Spray",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "21887c22df721275",
   "title": "Valentino Voce Viva Eau de Parfum Spray for Women, 0.33 Ounce/ 10 ml $19.99",
-  "url": "https://slickdeals.net/f/19445865-valentino-voce-viva-eau-de-parfum-spray-for-women-0-33-ounce-10-ml-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Valentino+Voce+Viva+Eau+de+Parfum+Spray+for+Women+0.33+Ounce+10+ml",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Valentino sale",
@@ -28551,7 +28571,8 @@
   "source_url": "https://slickdeals.net/f/19445865-valentino-voce-viva-eau-de-parfum-spray-for-women-0-33-ounce-10-ml-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Valentino+Voce+Viva+Eau+de+Parfum+Spray+for+Women+0.33+Ounce+10+ml",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ee759b3d50ca1569",
@@ -28574,7 +28595,7 @@
  {
   "id": "13107a90e69b86c8",
   "title": "2-Piece Valentino Donna Born In Roma Eau de Parfum Travel Gift Set $25 + Free Store Pickup at Ulta or FS $35+",
-  "url": "https://slickdeals.net/f/19125388-2-piece-valentino-donna-born-in-roma-eau-de-parfum-travel-gift-set-25-free-store-pickup-at-ulta-or-fs-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Aulta.com+2-Piece+Valentino+Donna+Born+In+Roma+Eau+de+Parfum+Travel+Gift+Set",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Valentino sale",
@@ -28586,12 +28607,13 @@
   "source_url": "https://slickdeals.net/f/19125388-2-piece-valentino-donna-born-in-roma-eau-de-parfum-travel-gift-set-25-free-store-pickup-at-ulta-or-fs-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Aulta.com+2-Piece+Valentino+Donna+Born+In+Roma+Eau+de+Parfum+Travel+Gift+Set",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b6033ac8c145bcc4",
   "title": "Nab £500 off Valentino boots and 40% off Dune in Selfridges Black Friday sale - The Sun",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QLWRHdlZLQjlSZmdvQlFlSFVFckVuVHk4TVV6RVNoa3pCOGRUZFFTemIxOEhLdEIyeHhyY3p6VHZhM0FzOGxUT0ZROU1YZ2k0aHNTV1ZoY2llcnBuTmNIRkFuMGg5Ui1nSzNvRGRBb19sUFhubkE?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=Nab+500+off+Valentino+boots+and+40+off+Dune+in+Selfridges+Black+Friday+-+The+Sun",
   "why": "",
   "category": "fashion",
   "source": "Web search: Valentino price drop",
@@ -28603,7 +28625,8 @@
   "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QLWRHdlZLQjlSZmdvQlFlSFVFckVuVHk4TVV6RVNoa3pCOGRUZFFTemIxOEhLdEIyeHhyY3p6VHZhM0FzOGxUT0ZROU1YZ2k0aHNTV1ZoY2llcnBuTmNIRkFuMGg5Ui1nSzNvRGRBb19sUFhubkE?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Nab+500+off+Valentino+boots+and+40+off+Dune+in+Selfridges+Black+Friday+-+The+Sun",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "8cf14b6ada7aaa4a",
@@ -28909,7 +28932,7 @@
  {
   "id": "7acf3ca97c3af964",
   "title": "Select Accounts: 1.6-Oz Prada Paradoxe Men Eau de Parfum Refillable Spray $59.46 w/ S&S + Free Shipping",
-  "url": "https://slickdeals.net/f/20032959-select-accounts-1-6-oz-prada-paradoxe-men-eau-de-parfum-refillable-spray-59-46-w-s-s-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Select+Accounts+1.6-Oz+Prada+Paradoxe+Men+Eau+de+Parfum+Refillable+Spray",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Prada sale",
@@ -28921,7 +28944,8 @@
   "source_url": "https://slickdeals.net/f/20032959-select-accounts-1-6-oz-prada-paradoxe-men-eau-de-parfum-refillable-spray-59-46-w-s-s-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Select+Accounts+1.6-Oz+Prada+Paradoxe+Men+Eau+de+Parfum+Refillable+Spray",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "03bf1f92abeb8466",
@@ -28942,7 +28966,7 @@
  {
   "id": "dd60addd5a82e98e",
   "title": "1.6-Ounce Prada Paradigme Eau de Parfum Rechargeable Spray $81.80 + Free Shipping",
-  "url": "https://slickdeals.net/f/19890237-1-6-ounce-prada-paradigme-eau-de-parfum-rechargeable-spray-81-80-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=1.6-Ounce+Prada+Paradigme+Eau+de+Parfum+Rechargeable+Spray",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Prada sale",
@@ -28954,7 +28978,8 @@
   "source_url": "https://slickdeals.net/f/19890237-1-6-ounce-prada-paradigme-eau-de-parfum-rechargeable-spray-81-80-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=1.6-Ounce+Prada+Paradigme+Eau+de+Parfum+Rechargeable+Spray",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b3219facb07183c0",
@@ -28995,7 +29020,7 @@
  {
   "id": "a697edc37637e6af",
   "title": "Prada Paradigme Eau de Parfum Refillable Spray 1.6-Ounce $86.50 + Free Shipping",
-  "url": "https://slickdeals.net/f/19706106-prada-paradigme-eau-de-parfum-refillable-spray-1-6-ounce-86-50-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Prada+Paradigme+Eau+de+Parfum+Refillable+Spray+1.6-Ounce",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Prada sale",
@@ -29007,7 +29032,8 @@
   "source_url": "https://slickdeals.net/f/19706106-prada-paradigme-eau-de-parfum-refillable-spray-1-6-ounce-86-50-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Prada+Paradigme+Eau+de+Parfum+Refillable+Spray+1.6-Ounce",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "7bd61845735a881f",
@@ -29045,7 +29071,7 @@
  {
   "id": "9e255ae112c37865",
   "title": "Free Dior Sauvage with Purchase of Yves Saint Laurent Men's Mini Cologne Duo Set $40",
-  "url": "https://slickdeals.net/f/20328447-free-dior-sauvage-with-purchase-of-yves-saint-laurent-men-s-mini-cologne-duo-set-40?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Free+Dior+Sauvage+with+Purchase+of+Yves+Saint+Laurent+Men%27s+Mini+Cologne+Duo+Set",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Saint Laurent sale",
@@ -29057,7 +29083,8 @@
   "source_url": "https://slickdeals.net/f/20328447-free-dior-sauvage-with-purchase-of-yves-saint-laurent-men-s-mini-cologne-duo-set-40?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Free+Dior+Sauvage+with+Purchase+of+Yves+Saint+Laurent+Men%27s+Mini+Cologne+Duo+Set",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4b174c791c7a0e43",
@@ -29080,7 +29107,7 @@
  {
   "id": "8bf144d8b5b11e19",
   "title": "Men's 3.3oz + 0.34oz. Yves Saint Laurent Y EDP Fragrance Travel Gift Set $99.75 + Free S&H on $100+",
-  "url": "https://slickdeals.net/f/20084511-men-s-3-3oz-0-34oz-yves-saint-laurent-y-edp-fragrance-travel-gift-set-99-75-free-s-h-on-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Men%27s+3.3oz+%2B+0.34oz.+Yves+Saint+Laurent+Y+EDP+Fragrance+Travel+Gift+Set",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Saint Laurent sale",
@@ -29092,7 +29119,8 @@
   "source_url": "https://slickdeals.net/f/20084511-men-s-3-3oz-0-34oz-yves-saint-laurent-y-edp-fragrance-travel-gift-set-99-75-free-s-h-on-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Men%27s+3.3oz+%2B+0.34oz.+Yves+Saint+Laurent+Y+EDP+Fragrance+Travel+Gift+Set",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "0dfee97fb73a6d14",
@@ -29115,7 +29143,7 @@
  {
   "id": "266a8a1e72063bba",
   "title": "3.4-Oz Yves Saint Laurent YSL Myslf Eau de Parfum Spray for Men $60 Free Shipping w/ Prime",
-  "url": "https://slickdeals.net/f/19883823-3-4-oz-yves-saint-laurent-ysl-myslf-eau-de-parfum-spray-for-men-60-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Yves+Saint+Laurent+YSL+Myslf+Eau+de+Parfum+Spray+for+Men",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Saint Laurent sale",
@@ -29127,7 +29155,8 @@
   "source_url": "https://slickdeals.net/f/19883823-3-4-oz-yves-saint-laurent-ysl-myslf-eau-de-parfum-spray-for-men-60-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Yves+Saint+Laurent+YSL+Myslf+Eau+de+Parfum+Spray+for+Men",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "328618f6dd15452b",
@@ -29148,7 +29177,7 @@
  {
   "id": "71fe1ef8a749cd9c",
   "title": "3.4-Oz Yves Saint Laurent YSL Myslf Eau de Parfum Spray for Men $68.98 Free Shipping w/ Prime",
-  "url": "https://slickdeals.net/f/19749792-3-4-oz-yves-saint-laurent-ysl-myslf-eau-de-parfum-spray-for-men-68-98-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Yves+Saint+Laurent+YSL+Myslf+Eau+de+Parfum+Spray+for+Men",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Saint Laurent sale",
@@ -29160,12 +29189,13 @@
   "source_url": "https://slickdeals.net/f/19749792-3-4-oz-yves-saint-laurent-ysl-myslf-eau-de-parfum-spray-for-men-68-98-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Yves+Saint+Laurent+YSL+Myslf+Eau+de+Parfum+Spray+for+Men",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "fdc30b86b4c0fad7",
   "title": "Yves Saint Laurent Y Eau de Parfum $14.30 + Free Shipping w/ Prime or on $35+",
-  "url": "https://slickdeals.net/f/19389798-yves-saint-laurent-y-eau-de-parfum-14-30-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Yves+Saint+Laurent+Y+Eau+de+Parfum",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Saint Laurent sale",
@@ -29177,7 +29207,8 @@
   "source_url": "https://slickdeals.net/f/19389798-yves-saint-laurent-y-eau-de-parfum-14-30-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Yves+Saint+Laurent+Y+Eau+de+Parfum",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "bc89fc6e45c331e3",
@@ -29198,7 +29229,7 @@
  {
   "id": "85af1dabb548d21a",
   "title": "Yves Saint Laurent Black Opium Eau de Parfum Glitter with Marshmallow & Coffee 3 oz / 90 ml eau de parfum spray $86",
-  "url": "https://slickdeals.net/f/19290402-yves-saint-laurent-black-opium-eau-de-parfum-glitter-with-marshmallow-coffee-3-oz-90-ml-eau-de-parfum-spray-86?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Yves+Saint+Laurent+Black+Opium+Eau+de+Parfum+Glitter+with+Marshmallow+%26+Coffee+3",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Saint Laurent sale",
@@ -29210,12 +29241,13 @@
   "source_url": "https://slickdeals.net/f/19290402-yves-saint-laurent-black-opium-eau-de-parfum-glitter-with-marshmallow-coffee-3-oz-90-ml-eau-de-parfum-spray-86?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Yves+Saint+Laurent+Black+Opium+Eau+de+Parfum+Glitter+with+Marshmallow+%26+Coffee+3",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "323c4486b408229a",
   "title": "Jomashop Spring Sunglasses Blowout Sale Extra 40% Off (Up to 90% Off some items) Gucci, Prada, Oakley, Tom Ford, Ferragamo, Saint Laurent",
-  "url": "https://slickdeals.net/f/19275045-jomashop-spring-sunglasses-blowout-sale-extra-40-off-up-to-90-off-some-items-gucci-prada-oakley-tom-ford-ferragamo-saint-laurent?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+Spring+Sunglasses+Blowout+Extra+40+Off+Gucci+Prada+Oakley+Tom+Ford+Ferr",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Saint Laurent sale",
@@ -29227,12 +29259,13 @@
   "source_url": "https://slickdeals.net/f/19275045-jomashop-spring-sunglasses-blowout-sale-extra-40-off-up-to-90-off-some-items-gucci-prada-oakley-tom-ford-ferragamo-saint-laurent?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+Spring+Sunglasses+Blowout+Extra+40+Off+Gucci+Prada+Oakley+Tom+Ford+Ferr",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6d5b12d47797c849",
   "title": "Bottega Veneta Men's Mix Of Stripes Shirt $6900",
-  "url": "https://slickdeals.net/f/16720601-bottega-veneta-men-s-mix-of-stripes-shirt-6900?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Bottega+Veneta+Men%27s+Mix+Of+Stripes+Shirt",
   "why": "",
   "category": "fashion",
   "source": "Web search: Bottega Veneta sale",
@@ -29244,12 +29277,13 @@
   "source_url": "https://slickdeals.net/f/16720601-bottega-veneta-men-s-mix-of-stripes-shirt-6900?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bottega+Veneta+Men%27s+Mix+Of+Stripes+Shirt",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "82415a9d3c31c545",
   "title": "Jomashop.com: BOTTEGA VENETA intrecciato Weave 3.5 CM Belt - $299 + FS",
-  "url": "https://slickdeals.net/f/14804311-jomashop-com-bottega-veneta-intrecciato-weave-3-5-cm-belt-299-fs?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop.com+BOTTEGA+VENETA+intrecciato+Weave+3.5+CM+Belt+-",
   "why": "",
   "category": "fashion",
   "source": "Web search: Bottega Veneta sale",
@@ -29261,12 +29295,13 @@
   "source_url": "https://slickdeals.net/f/14804311-jomashop-com-bottega-veneta-intrecciato-weave-3-5-cm-belt-299-fs?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop.com+BOTTEGA+VENETA+intrecciato+Weave+3.5+CM+Belt+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "5e42c9c2fe702d20",
   "title": "Luxomo: Bottega Veneta Sunglasses - $74.99 + Free Shipping",
-  "url": "https://slickdeals.net/e/11675607-luxomo-bottega-veneta-sunglasses-74-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Luxomo+Bottega+Veneta+Sunglasses+-",
   "why": "",
   "category": "fashion",
   "source": "Web search: Bottega Veneta sale",
@@ -29278,12 +29313,13 @@
   "source_url": "https://slickdeals.net/e/11675607-luxomo-bottega-veneta-sunglasses-74-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Luxomo+Bottega+Veneta+Sunglasses+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b993519523d185ac",
   "title": "VIOFO A229 Plus 2K Front & Rear Dual STARVIS 2 HDR Dash Cam for $160 + free shipping",
-  "url": "https://www.dealnews.com/VIOFO-A229-Plus-2-K-Front-Rear-Dual-STARVIS-2-HDR-Dash-Cam-for-160-free-shipping/22443966.html?iref=rss",
+  "url": "https://www.google.com/search?tbm=shop&q=VIOFO+A229+Plus+2K+Front+%26+Rear+Dual+STARVIS+2+HDR+Dash+Cam+for",
   "why": "",
   "category": "amazon",
   "source": "DealNews",
@@ -29295,7 +29331,8 @@
   "source_url": "https://www.dealnews.com/VIOFO-A229-Plus-2-K-Front-Rear-Dual-STARVIS-2-HDR-Dash-Cam-for-160-free-shipping/22443966.html?iref=rss",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=VIOFO+A229+Plus+2K+Front+%26+Rear+Dual+STARVIS+2+HDR+Dash+Cam+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9c26aa902fda366b",
@@ -29316,7 +29353,7 @@
  {
   "id": "f182a6cff0f80687",
   "title": "3.4-Oz Versace Eros Energy Pour Homme Eau de Parfum $42.39 + F/S w/ Prime",
-  "url": "https://slickdeals.net/f/20430558-3-4-oz-versace-eros-energy-pour-homme-eau-de-parfum-42-39-f-s-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+3.4-Oz+Versace+Eros+Energy+Pour+Homme+Eau+de+Parfum",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Versace Eros",
@@ -29328,7 +29365,8 @@
   "source_url": "https://slickdeals.net/f/20430558-3-4-oz-versace-eros-energy-pour-homme-eau-de-parfum-42-39-f-s-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+3.4-Oz+Versace+Eros+Energy+Pour+Homme+Eau+de+Parfum",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "f7c8174e1d6a48f3",
@@ -29367,7 +29405,7 @@
  {
   "id": "332f13031ae21951",
   "title": "Ferragamo Oversized Classic Rectangle Sunglasses $59 + Free Shipping",
-  "url": "https://slickdeals.net/f/19766538-ferragamo-oversized-classic-rectangle-sunglasses-59-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Ferragamo+Oversized+Classic+Rectangle+Sunglasses",
   "why": "",
   "category": "fashion",
   "source": "Web search: Ferragamo sale",
@@ -29379,12 +29417,13 @@
   "source_url": "https://slickdeals.net/f/19766538-ferragamo-oversized-classic-rectangle-sunglasses-59-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Ferragamo+Oversized+Classic+Rectangle+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "3df34b2067a854aa",
   "title": "Discounted FERRAGAMO Salvatore Ferragamo Cat Eye Sunglasses $89.97",
-  "url": "https://slickdeals.net/f/19401279-discounted-ferragamo-salvatore-ferragamo-cat-eye-sunglasses-89-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Discounted+FERRAGAMO+Salvatore+Ferragamo+Cat+Eye+Sunglasses",
   "why": "",
   "category": "fashion",
   "source": "Web search: Ferragamo sale",
@@ -29396,12 +29435,13 @@
   "source_url": "https://slickdeals.net/f/19401279-discounted-ferragamo-salvatore-ferragamo-cat-eye-sunglasses-89-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Discounted+FERRAGAMO+Salvatore+Ferragamo+Cat+Eye+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "525c56d751b846ef",
   "title": "Ferragamo Womens Rook Chelsea Boots $377.99",
-  "url": "https://slickdeals.net/f/19305972-ferragamo-womens-rook-chelsea-boots-377-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Ferragamo+Womens+Rook+Chelsea+Boots",
   "why": "",
   "category": "fashion",
   "source": "Web search: Ferragamo sale",
@@ -29413,12 +29453,13 @@
   "source_url": "https://slickdeals.net/f/19305972-ferragamo-womens-rook-chelsea-boots-377-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Ferragamo+Womens+Rook+Chelsea+Boots",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ed265c06aadfb260",
   "title": "3.4-Oz Signorina Libera by Salvatore Ferragamo EDP Perfume Spray for Women $32.99 + Free Shipping w/ Prime or on $35+ $37.99",
-  "url": "https://slickdeals.net/f/18360847-3-4-oz-signorina-libera-by-salvatore-ferragamo-edp-perfume-spray-for-women-32-99-free-shipping-w-prime-or-on-35-37-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Signorina+Libera+by+Salvatore+Ferragamo+EDP+Perfume+Spray+for+Women",
   "why": "",
   "category": "fashion",
   "source": "Web search: Ferragamo sale",
@@ -29430,12 +29471,13 @@
   "source_url": "https://slickdeals.net/f/18360847-3-4-oz-signorina-libera-by-salvatore-ferragamo-edp-perfume-spray-for-women-32-99-free-shipping-w-prime-or-on-35-37-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Signorina+Libera+by+Salvatore+Ferragamo+EDP+Perfume+Spray+for+Women",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "e2452531bb766e98",
   "title": "3.4-Oz Salvatore Ferragamo Men's F Free Time EDT Cologne Spray $12.99 + Free Shipping w/ Prime or on $35+",
-  "url": "https://slickdeals.net/f/18360679-3-4-oz-salvatore-ferragamo-men-s-f-free-time-edt-cologne-spray-12-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Salvatore+Ferragamo+Men%27s+F+Free+Time+EDT+Cologne+Spray",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Ferragamo sale",
@@ -29447,12 +29489,13 @@
   "source_url": "https://slickdeals.net/f/18360679-3-4-oz-salvatore-ferragamo-men-s-f-free-time-edt-cologne-spray-12-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Salvatore+Ferragamo+Men%27s+F+Free+Time+EDT+Cologne+Spray",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "40b931aa16f8457d",
   "title": "Salvatore Ferragamo Free Time Eau De Toilette Spray for Men, 3.4 Ounce $14",
-  "url": "https://slickdeals.net/f/18314524-salvatore-ferragamo-free-time-eau-de-toilette-spray-for-men-3-4-ounce-14?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Free+Time+Eau+De+Toilette+Spray+for+Men+3.4+Ounce",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Ferragamo sale",
@@ -29464,12 +29507,13 @@
   "source_url": "https://slickdeals.net/f/18314524-salvatore-ferragamo-free-time-eau-de-toilette-spray-for-men-3-4-ounce-14?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Free+Time+Eau+De+Toilette+Spray+for+Men+3.4+Ounce",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ab2e18cc48ed4b17",
   "title": "Salvatore Ferragamo Ladies' Amo Ferragamo Skin Care Gift Set w/ 1.7-Oz EDP Spray & 3.4-Oz Body Lotion $34.99 + Free S/H on $100+",
-  "url": "https://slickdeals.net/f/18301498-salvatore-ferragamo-ladies-amo-ferragamo-skin-care-gift-set-w-1-7-oz-edp-spray-3-4-oz-body-lotion-34-99-free-s-h-on-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Ladies%27+Amo+Ferragamo+Skin+Care+Gift+Set+w+1.7-Oz+EDP+Spray+",
   "why": "",
   "category": "fashion",
   "source": "Web search: Ferragamo sale",
@@ -29481,12 +29525,13 @@
   "source_url": "https://slickdeals.net/f/18301498-salvatore-ferragamo-ladies-amo-ferragamo-skin-care-gift-set-w-1-7-oz-edp-spray-3-4-oz-body-lotion-34-99-free-s-h-on-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Ladies%27+Amo+Ferragamo+Skin+Care+Gift+Set+w+1.7-Oz+EDP+Spray+",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "5796aedde7e19417",
   "title": "Ferragamo Low Sneaker With Signature In - $100000",
-  "url": "https://slickdeals.net/f/17620569-ferragamo-low-sneaker-with-signature-in-100000?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Ferragamo+Low+Sneaker+With+Signature+In+-",
   "why": "",
   "category": "fashion",
   "source": "Web search: Ferragamo sale",
@@ -29498,12 +29543,13 @@
   "source_url": "https://slickdeals.net/f/17620569-ferragamo-low-sneaker-with-signature-in-100000?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Ferragamo+Low+Sneaker+With+Signature+In+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "03b6236d102ffca5",
   "title": "3.4-Oz Salvatore Ferragamo Women's Amo Ferragamo Eau de Parfum Spray $36.20 + Free Shipping",
-  "url": "https://slickdeals.net/f/17403888-3-4-oz-salvatore-ferragamo-women-s-amo-ferragamo-eau-de-parfum-spray-36-20-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Salvatore+Ferragamo+Women%27s+Amo+Ferragamo+Eau+de+Parfum+Spray",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Ferragamo sale",
@@ -29515,7 +29561,8 @@
   "source_url": "https://slickdeals.net/f/17403888-3-4-oz-salvatore-ferragamo-women-s-amo-ferragamo-eau-de-parfum-spray-36-20-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Salvatore+Ferragamo+Women%27s+Amo+Ferragamo+Eau+de+Parfum+Spray",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c630a8039ed02361",
@@ -29538,7 +29585,7 @@
  {
   "id": "4015b0f6ea5dd6b7",
   "title": "FERRAGAMO Urban Men's Watch $247.49 with coupon \"CPFERRA10\" code + Free Shipping",
-  "url": "https://slickdeals.net/f/16698065-ferragamo-urban-men-s-watch-247-49-with-coupon-cpferra10-code-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=FERRAGAMO+Urban+Men%27s+Watch",
   "why": "",
   "category": "watches",
   "source": "Web search: Ferragamo sale",
@@ -29550,12 +29597,13 @@
   "source_url": "https://slickdeals.net/f/16698065-ferragamo-urban-men-s-watch-247-49-with-coupon-cpferra10-code-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=FERRAGAMO+Urban+Men%27s+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b87d3c52f0f27b54",
   "title": "Ferragamo FF Men's Watch - $216 (Silicone Strap) & $279 (Stainless Steel Strap) + Free S&H",
-  "url": "https://slickdeals.net/f/16668224-ferragamo-ff-men-s-watch-216-silicone-strap-279-stainless-steel-strap-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Ferragamo+FF+Men%27s+Watch+-",
   "why": "",
   "category": "watches",
   "source": "Web search: Ferragamo sale",
@@ -29567,12 +29615,13 @@
   "source_url": "https://slickdeals.net/f/16668224-ferragamo-ff-men-s-watch-216-silicone-strap-279-stainless-steel-strap-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Ferragamo+FF+Men%27s+Watch+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "65585decf7956b8a",
   "title": "FERRAGAMO Gancini Men's Watch for $219.99 with code \"LUCKY12\" + Free Shipping",
-  "url": "https://slickdeals.net/f/16650578-ferragamo-gancini-men-s-watch-for-219-99-with-code-lucky12-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=FERRAGAMO+Gancini+Men%27s+Watch+for",
   "why": "",
   "category": "watches",
   "source": "Web search: Ferragamo sale",
@@ -29584,12 +29633,13 @@
   "source_url": "https://slickdeals.net/f/16650578-ferragamo-gancini-men-s-watch-for-219-99-with-code-lucky12-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=FERRAGAMO+Gancini+Men%27s+Watch+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "3d8e5621a23b4d35",
   "title": "FERRAGAMO Racing Men's Watch extra 10% OFF with CODE LUCKY10 $319.49 + Free Shipping",
-  "url": "https://slickdeals.net/f/16648658-ferragamo-racing-men-s-watch-extra-10-off-with-code-lucky10-319-49-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=FERRAGAMO+Racing+Men%27s+Watch+extra+10+OFF+with+CODE+LUCKY10",
   "why": "",
   "category": "watches",
   "source": "Web search: Ferragamo sale",
@@ -29601,12 +29651,13 @@
   "source_url": "https://slickdeals.net/f/16648658-ferragamo-racing-men-s-watch-extra-10-off-with-code-lucky10-319-49-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=FERRAGAMO+Racing+Men%27s+Watch+extra+10+OFF+with+CODE+LUCKY10",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "a13fc15e24d5fdfc",
   "title": "Jomashop Designer Sunglasses Sale: Salavtore Ferragamo Green Square $51, Ray-Ban Clubmaster Classic $77, Oakley Plazma Prizm Grey Sport & More + Free Shipping on Orders $100+",
-  "url": "https://slickdeals.net/f/16504402-jomashop-designer-sunglasses-sale-salavtore-ferragamo-green-square-51-ray-ban-clubmaster-classic-77-oakley-plazma-prizm-grey-sport-more-free-shipping-on-orders-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+Designer+Sunglasses+Salavtore+Ferragamo+Green+Square",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Ferragamo sale",
@@ -29618,12 +29669,13 @@
   "source_url": "https://slickdeals.net/f/16504402-jomashop-designer-sunglasses-sale-salavtore-ferragamo-green-square-51-ray-ban-clubmaster-classic-77-oakley-plazma-prizm-grey-sport-more-free-shipping-on-orders-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+Designer+Sunglasses+Salavtore+Ferragamo+Green+Square",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "98d58cc9c2855cfd",
   "title": "Salvatore Ferragamo Double-Bridge Aviator - $62 - $370",
-  "url": "https://slickdeals.net/f/16454674-salvatore-ferragamo-double-bridge-aviator-62-370?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Double-Bridge+Aviator+-",
   "why": "",
   "category": "fashion",
   "source": "Web search: Ferragamo sale",
@@ -29635,12 +29687,13 @@
   "source_url": "https://slickdeals.net/f/16454674-salvatore-ferragamo-double-bridge-aviator-62-370?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Double-Bridge+Aviator+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b29da18163a0b811",
   "title": "Salvatore Ferragamo Gancini Bit Leather Driver Moccasins - $225 - $225",
-  "url": "https://slickdeals.net/f/16407949-salvatore-ferragamo-gancini-bit-leather-driver-moccasins-225-225?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Gancini+Bit+Leather+Driver+Moccasins+-",
   "why": "",
   "category": "fashion",
   "source": "Web search: Ferragamo sale",
@@ -29652,12 +29705,13 @@
   "source_url": "https://slickdeals.net/f/16407949-salvatore-ferragamo-gancini-bit-leather-driver-moccasins-225-225?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Gancini+Bit+Leather+Driver+Moccasins+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "aa0b72c9f6de0e0f",
   "title": "Salvatore Ferragamo Double-Bridge Aviator Sunglasses (Black or Tortoise) $62 + Free Shipping",
-  "url": "https://slickdeals.net/f/15039724-salvatore-ferragamo-double-bridge-aviator-sunglasses-black-or-tortoise-62-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Double-Bridge+Aviator+Sunglasses",
   "why": "",
   "category": "fashion",
   "source": "Web search: Ferragamo price drop",
@@ -29669,12 +29723,13 @@
   "source_url": "https://slickdeals.net/f/15039724-salvatore-ferragamo-double-bridge-aviator-sunglasses-black-or-tortoise-62-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Double-Bridge+Aviator+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "aae1b2e3473d0001",
   "title": "Salvatore Ferragamo Black Classic Square Sunglasses $62 + Free Shipping *Updated w/ Price Drop*",
-  "url": "https://slickdeals.net/e/11907591-salvatore-ferragamo-black-classic-square-sunglasses-62-free-shipping-updated-w-price-drop?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Black+Classic+Square+Sunglasses",
   "why": "",
   "category": "fashion",
   "source": "Web search: Ferragamo price drop",
@@ -29686,12 +29741,13 @@
   "source_url": "https://slickdeals.net/e/11907591-salvatore-ferragamo-black-classic-square-sunglasses-62-free-shipping-updated-w-price-drop?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Black+Classic+Square+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4cbe9730994df500",
   "title": "Men's Ferragamo Polarized Classic Sunglasses $60 & More + Free S&H",
-  "url": "https://slickdeals.net/e/10326844-men-s-ferragamo-polarized-classic-sunglasses-60-more-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Men%27s+Ferragamo+Polarized+Classic+Sunglasses",
   "why": "",
   "category": "fashion",
   "source": "Web search: Ferragamo price drop",
@@ -29703,7 +29759,8 @@
   "source_url": "https://slickdeals.net/e/10326844-men-s-ferragamo-polarized-classic-sunglasses-60-more-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Men%27s+Ferragamo+Polarized+Classic+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ee22113280e2cc90",
@@ -29834,7 +29891,7 @@
  {
   "id": "eb43a1b1e744f902",
   "title": "Designer Balenciaga Mallorca Slide Sandal - $250",
-  "url": "https://slickdeals.net/f/15559555-designer-balenciaga-mallorca-slide-sandal-250?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Designer+Balenciaga+Mallorca+Slide+Sandal+-",
   "why": "",
   "category": "fashion",
   "source": "Web search: Balenciaga sale",
@@ -29846,12 +29903,13 @@
   "source_url": "https://slickdeals.net/f/15559555-designer-balenciaga-mallorca-slide-sandal-250?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Designer+Balenciaga+Mallorca+Slide+Sandal+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ca326fe4b218a70e",
   "title": "Designer Footwear Sale: Take EXTRA 30% OFF on 1000+ styles - Ferragamo, Balenciaga, Burbery and MORE: Starting at $21",
-  "url": "https://slickdeals.net/f/14774890-designer-footwear-sale-take-extra-30-off-on-1000-styles-ferragamo-balenciaga-burbery-and-more-starting-at-21?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Designer+Footwear+Take+EXTRA+30+OFF+on+1000%2B+styles+-+Ferragamo+Balenciaga+Burbe",
   "why": "",
   "category": "fashion",
   "source": "Web search: Balenciaga sale",
@@ -29863,12 +29921,13 @@
   "source_url": "https://slickdeals.net/f/14774890-designer-footwear-sale-take-extra-30-off-on-1000-styles-ferragamo-balenciaga-burbery-and-more-starting-at-21?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Designer+Footwear+Take+EXTRA+30+OFF+on+1000%2B+styles+-+Ferragamo+Balenciaga+Burbe",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ba0b48d69f3de823",
   "title": "CENTURY 21: BALENCIAGA Handbags 70% Off + free s/h",
-  "url": "https://slickdeals.net/e/12584854-century-21-balenciaga-handbags-70-off-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=CENTURY+21+BALENCIAGA+Handbags+70+Off+%2B+free+s+h",
   "why": "",
   "category": "fashion",
   "source": "Web search: Balenciaga sale",
@@ -29880,12 +29939,13 @@
   "source_url": "https://slickdeals.net/e/12584854-century-21-balenciaga-handbags-70-off-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=CENTURY+21+BALENCIAGA+Handbags+70+Off+%2B+free+s+h",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "5d0e51f1527165dc",
   "title": "Balenciaga Soft lambskin large shopping bag, $1669",
-  "url": "https://slickdeals.net/e/11647859-balenciaga-soft-lambskin-large-shopping-bag-1669?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Balenciaga+Soft+lambskin+large+shopping+bag",
   "why": "",
   "category": "fashion",
   "source": "Web search: Balenciaga sale",
@@ -29897,7 +29957,8 @@
   "source_url": "https://slickdeals.net/e/11647859-balenciaga-soft-lambskin-large-shopping-bag-1669?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Balenciaga+Soft+lambskin+large+shopping+bag",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "f58f87821123eaab",
@@ -33534,11 +33595,11 @@
   "pct": null,
   "price": 54.0,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://www.dealnews.com/Ray-Ban-RB4184-Wayfarer-Sunglasses-for-54-free-shipping/22431422.html?iref=rss",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Ray-Ban+RB4184+Wayfarer+Sunglasses+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "0abc23ef7b59b57f",
@@ -33676,11 +33737,11 @@
   "pct": null,
   "price": 224.0,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20403342-tissot-carson-40mm-black-dial-men-s-automatic-watch-224?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=TISSOT+Carson+40mm+Black+Dial+Men%27s+Automatic+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "790df10c9ae4bb31",
@@ -33884,11 +33945,11 @@
   "pct": null,
   "price": null,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20432490-apple-iphones-grade-a-replaced-parts-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Apple+iPhones+Grade+A+-+Replaced+Parts",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "512c5e3fb9bbd582",
@@ -34128,11 +34189,11 @@
   "pct": null,
   "price": 459.99,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20432247-woot-nintendo-switch-2-console-459-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Woot+Nintendo+Switch+2+Console",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d1fe1cc0781e8641",
@@ -34264,11 +34325,11 @@
   "pct": null,
   "price": 38.0,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20299233-hugo-boss-sunglasses-various-styles-38-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Hugo+Boss+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "82246538b86c5448",
@@ -34332,11 +34393,11 @@
   "pct": null,
   "price": 49.99,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20140914-fragrances-49-99-or-less-mont-blanc-ck-and-more-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Fragrances",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "37d2c1cb4392ca35",
@@ -34350,11 +34411,11 @@
   "pct": null,
   "price": 347.0,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20403477-tissot-chemin-des-tourelles-39mm-silver-dial-men-s-automatic-watch-347?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=TISSOT+Chemin+des+Tourelles+39mm+Silver+Dial+Men%27s+Automatic+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "eb065b8f04f84bbb",
@@ -34368,11 +34429,11 @@
   "pct": null,
   "price": 347.0,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20403477-tissot-chemin-des-tourelles-39mm-silver-dial-men-s-automatic-watch-347?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=TISSOT+Chemin+des+Tourelles+39mm+Silver+Dial+Men%27s+Automatic+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ed3d0f6ab34c7e84",
@@ -34386,11 +34447,11 @@
   "pct": null,
   "price": 224.0,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20403342-tissot-carson-40mm-black-dial-men-s-automatic-watch-224?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=TISSOT+Carson+40mm+Black+Dial+Men%27s+Automatic+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "edd2c8d2047b6037",
@@ -34546,11 +34607,11 @@
   "pct": null,
   "price": 725.0,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20429445-google-store-pixel-11-pro-or-pro-xl-or-others-725-or-more-off-374-tax?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Google+Store+Pixel+11+Pro+or+Pro+XL+or+others+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c715ec1757f2472c",
@@ -34582,11 +34643,11 @@
   "pct": null,
   "price": 49.0,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20392482-google-pixel-11-pro-49-after-pixel-10-pro-xl-trade-in-plus-one-year-unlimited-google-fi-service?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Google+Pixel+11+Pro",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "772f41cdcd56105f",
@@ -34618,11 +34679,11 @@
   "pct": null,
   "price": 139.0,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20398530-bose-ultra-open-earbuds-2nd-gen-139-military?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+Ultra+Open+Earbuds+2nd+Gen",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "376aa447daa9886a",
@@ -34672,7 +34733,8 @@
   "dates_tried3": true,
   "source_url": "https://slickdeals.net/f/20432853-299-99-turtle-beach-velocityone-universal-flight-control-system-w-yoke-and-throttle-for-xbox-pc-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "exact": false,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20",
+  "link_tried3": true
  },
  {
   "id": "fa6e62902e678c2b",
@@ -34704,11 +34766,11 @@
   "pct": null,
   "price": 523.89,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20413920-dji-avata-360-8k-60fps-fpv-drone-with-rc-2-controller-523-89-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=DJI+Avata+360+8K+60fps+FPV+Drone+with+RC+2+Controller",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9dfb67be1dcef2c4",
@@ -34722,11 +34784,11 @@
   "pct": null,
   "price": null,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20432490-apple-iphones-grade-a-replaced-parts-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Apple+iPhones+Grade+A+-+Replaced+Parts",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "768739787a366bde",
@@ -34740,11 +34802,11 @@
   "pct": null,
   "price": null,
   "found_at": "2026-11-29T12:56:15Z",
-  "link_tried3": true,
   "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSkVHOHNtZnFnZUFVbk5uMHlueWtHSjlYa2Yxbk10Tmo3OEpCbmxFUUhtTENJU2ZWZ1ZCNDRTTjJ5R1R6QkkzS216ZGNNY3VUeDdoSERzelBBUWMxUkZLdEU3Q0QyU2llMm1XOEU3U3BabkFESFJBQTdMdUNnU1N0czRnVQ?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=The+2026+65+LG+Evo+C6+4K+OLED+TV+Drops+to+Its+Lowest+Price+Ever+for+Cyber+Monday",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "806d7ed8a36e4e21",
@@ -34797,5 +34859,126 @@
   "store_url": "https://www.amazon.com/gp/product/B0GDSC8K2H/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1",
   "exact": true,
   "similar": "https://www.samsung.com/us/search/searchMain/?searchTerm=Samsung+27+Odyssey+G6+1440p+QD-OLED+240Hz+Gaming+Monitor"
+ },
+ {
+  "id": "ed01a3c33fcc884f",
+  "title": "Apple MacBook Pro (Early 2026): 14.2\" Nano-Texture Retina, M5 Pro, 24GB RAM, 1TB SSD $2199.99",
+  "url": "https://www.apple.com/us/search/Apple%20MacBook%20Pro%2014.2%20Nano-Texture%20Retina%20M5%20Pro%2024GB%20RAM%201TB%20SSD",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals Popular",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 2199.99,
+  "found_at": "2026-11-29T13:05:04Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20433357-apple-macbook-pro-early-2026-14-2-nano-texture-retina-m5-pro-24gb-ram-1tb-ssd-2199-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+  "store": "Apple",
+  "similar": "https://www.apple.com/us/search/Apple%20MacBook%20Pro%2014.2%20Nano-Texture%20Retina%20M5%20Pro%2024GB%20RAM%201TB%20SSD",
+  "exact": false
+ },
+ {
+  "id": "f94a8090e25f1891",
+  "title": "Day 2 Apple Cyber Monday deals: AirPods Max 2 now even lower, MacBook Air $400 off, M6 $250 off, AirTag 2, more",
+  "url": "https://link.amazon/B02Ljyatd",
+  "why": "Ipad — all-time low",
+  "category": "watches",
+  "source": "9to5Toys",
+  "urgent": false,
+  "hot": true,
+  "pct": null,
+  "price": 400.0,
+  "found_at": "2026-11-29T13:05:04Z",
+  "link_tried3": true,
+  "source_url": "https://9to5toys.com/2026/11/29/day-2-apple-cyber-monday-deals-airpods-max-2-macbook/",
+  "store": "Link",
+  "similar": "https://link.amazon/B02Ljyatd",
+  "exact": false
+ },
+ {
+  "id": "aef348cd08a3f169",
+  "title": "Galaxy S26 FE Black Friday Deal: $499.99 Record Low - shattered.io",
+  "url": "https://www.google.com/search?tbm=shop&q=Galaxy+S26+FE+Black+Friday",
+  "why": "Galaxy — record low",
+  "category": "tech",
+  "source": "Google: Apple deal",
+  "urgent": false,
+  "hot": true,
+  "pct": null,
+  "price": 499.99,
+  "found_at": "2026-11-29T13:05:04Z",
+  "link_tried3": true,
+  "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3lLQzUxdzZRbUIwTmNmbkppN1lXOEUyX2ZWU0RMRjhZYjBZeTM3Vlh3N1ZDTllKVjRnU0VQTndhcHJIWDZxYm9JQ05XTndURDdmZXZmdnN3X2dtazZzR0U2YV9DLTJfTnFldmZLODlJTnFIS3BTYU03NXlXZXRtRk1lQVVxR0VzWkE3Y0MyQmJLc0k?oc=5",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Galaxy+S26+FE+Black+Friday",
+  "exact": false
+ },
+ {
+  "id": "ca6436e3a50e8ba7",
+  "title": "Hello! Apple's latest AirPods Max 2 drop to all-time low at $150 off for Cyber Monday (Even lower than Black Friday) - 9to5Toys",
+  "url": "https://www.apple.com/us/search/Hello%20Apple%27s%20latest%20AirPods%20Max%202%20drop%20to%20at",
+  "why": "Airpods — all-time low",
+  "category": "tech",
+  "source": "Google: Apple deal",
+  "urgent": false,
+  "hot": true,
+  "pct": null,
+  "price": 150.0,
+  "found_at": "2026-11-29T13:05:04Z",
+  "link_tried3": true,
+  "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQi1pVV9adGM4cTB0RmJhaGFsZnZyU3dOX2dMNHVlZ25fVU05LTE3RUNuc3VMX1llLThkeXM2NGNqY2dJUDB5Ni14ZTdYQmhjaHpkSkx1YU5qMzVqMWRHLTExb3RsQXhja3E5SHNUaDhhVzIwRGk5WXlMZHVKcFV6dHhmNXd0bFI0VVVJ?oc=5",
+  "store": "Apple",
+  "similar": "https://www.apple.com/us/search/Hello%20Apple%27s%20latest%20AirPods%20Max%202%20drop%20to%20at",
+  "exact": false
+ },
+ {
+  "id": "559ec3421d98bebf",
+  "title": "Apple’s 2026 MacBook Air with M5 Hits Its Lowest Price Ever at $300 Off - SSBCrack",
+  "url": "https://www.apple.com/us/search/Apple%20s%202026%20MacBook%20Air%20with%20M5%20Hits%20Its%20Lowest%20Price%20Ever%20at",
+  "why": "Macbook — lowest price ever",
+  "category": "tech",
+  "source": "Google: Apple deal",
+  "urgent": false,
+  "hot": true,
+  "pct": null,
+  "price": 300.0,
+  "found_at": "2026-11-29T13:05:04Z",
+  "link_tried3": true,
+  "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbVRBZ3B1YnZsaGxINDFNTS1DQm41TW1WUnl1aExhUXR5OUwtRGcyWEpRWnUwQkxIOGRQUERhbWxHb1E0MkRRYkVVWHdaclRhRm1aM2NOYVd1VUxEOEVkcFVBLXYyUTFtSElnUVJQekZvY3RSa1gxY2FRSGs2WjZYNVFoYzZTWkxhVktIREFhYVBHWHQ5b3pSNDJKYnk?oc=5",
+  "store": "Apple",
+  "similar": "https://www.apple.com/us/search/Apple%20s%202026%20MacBook%20Air%20with%20M5%20Hits%20Its%20Lowest%20Price%20Ever%20at",
+  "exact": false
+ },
+ {
+  "id": "1dcd5b0ca9284707",
+  "title": "Save Over 50% Off the SteelSeries Arctis Nova Pro PS5 Wireless Gaming Headset for Black Friday - IGN",
+  "url": "https://www.google.com/search?tbm=shop&q=Save+Over+50+Off+the+SteelSeries+Arctis+Nova+Pro+PS5+Wireless+Gaming+Headset+for",
+  "why": "Ps5 — 50% off",
+  "category": "tech",
+  "source": "Google: PS5 deal",
+  "urgent": false,
+  "hot": true,
+  "pct": 50,
+  "price": null,
+  "found_at": "2026-11-29T13:05:04Z",
+  "link_tried3": true,
+  "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV0xQMnhGSENfY252bTJDQjNpRXRqejZLcm9BOG80bWdjLWNQbGpUdjZBR3BKZEpYOTBhaGtFclkxZFlBaWhCY1F0RXNfelRfRC1xZGkzZVhqZkpYajR6N1BzWjUyU1ZvbGZxczFnVTZKX3pPb2dvS2ZRNGRfZTMwcWN3WXRnRnMxaEZQUG5pbVZ5a1ZQc0hhUnFGb19vbkpQ?oc=5",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Save+Over+50+Off+the+SteelSeries+Arctis+Nova+Pro+PS5+Wireless+Gaming+Headset+for",
+  "exact": false
+ },
+ {
+  "id": "5ff94863d1c02137",
+  "title": "$6.39 ac WOOT FS PRIME UCOMX 3 in 1 Charging Station for Multple Devices,Foldable 3 in 1 Wireless Charger for Travel,Nano Wireless Charging Station for APPLE",
+  "url": "https://slickdeals.net/f/20412318-6-39-ac-woot-fs-prime-ucomx-3-in-1-charging-station-for-multple-devices-foldable-3-in-1-wireless-charger-for-travel-nano-wireless-charging-station-for-apple?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "everything",
+  "source": "Web search: Woot Apple deal",
+  "urgent": false,
+  "hot": false,
+  "pct": 20,
+  "price": 6.39,
+  "found_at": "2026-11-29T13:08:38Z"
  }
 ]
