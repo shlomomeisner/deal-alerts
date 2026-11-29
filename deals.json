@@ -154,7 +154,8 @@
   "found_at": "2026-11-28T10:59:43Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-11-29T00:37:32Z"
  },
  {
   "id": "38ab1b516596be12",
@@ -170,7 +171,8 @@
   "found_at": "2026-11-28T10:59:43Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-11-29T00:37:34Z"
  },
  {
   "id": "d23e0eaf9ef03b93",
@@ -187,7 +189,8 @@
   "source_url": "https://slickdeals.net/f/19917957-versace-pour-homme-dylan-blue-for-men-6-7-oz-eau-de-toilette-spray-69-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Versace+Pour+Homme+Dylan+Blue+for+Men+6.7+oz+Eau+de+Toilette+Spray",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T00:37:36Z"
  },
  {
   "id": "062ef7128435712d",
@@ -205,7 +208,8 @@
   "source_url": "https://slickdeals.net/f/19901835-versace-2-pc-bright-crystal-eau-de-toilette-summer-set-with-tote-bag-108?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Macys",
   "similar": "https://www.macys.com/shop/featured/Versace%202-Pc.%20Bright%20Crystal%20Eau%20de%20Toilette%20Summer%20Set%20with%20Tote%20Bag",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T00:37:37Z"
  },
  {
   "id": "7fe6c13207a7ab33",
@@ -222,7 +226,8 @@
   "source_url": "https://slickdeals.net/f/19865808-versace-man-eau-fraiche-versace-edt-spray-blue-unboxed-3-3-oz-m-blue-bottle-47-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Versace+Man+Eau+Fraiche+Versace+EDT+Spray+Unboxed+3.3+Oz+Blue+Bottle",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T00:37:39Z"
  },
  {
   "id": "6de1ac3746296ac3",
@@ -240,7 +245,8 @@
   "source_url": "https://slickdeals.net/f/20332431-3-3-oz-cartier-declaration-men-s-refillable-edp-spray-96-65-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Amazon",
   "similar": "https://www.amazon.com/s?k=3.3-Oz+Cartier+Declaration+Men%27s+Refillable+EDP+Spray",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T00:37:41Z"
  },
  {
   "id": "5351878bcee3a949",
@@ -257,7 +263,8 @@
   "source_url": "https://slickdeals.net/f/19010416-12-days-of-luxury-beauty-advent-calendar-60-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=12+Days+Of+Luxury+Beauty+Advent+Calendar",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-11-29T00:37:43Z"
  },
  {
   "id": "a222464102e82f09",
@@ -28775,7 +28782,7 @@
  {
   "id": "9bf6bde449a62018",
   "title": "Apple MacBooks, iPads, and Much More Extra 10% off at Woot!",
-  "url": "https://www.google.com/search?q=site%3Awoot.com+Apple+MacBooks+iPads+and+Much+More+Extra+10+off",
+  "url": "https://slickdeals.net/f/20362194-apple-macbooks-ipads-and-much-more-extra-10-off-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "tech",
   "source": "Web search: Woot Apple deal",
@@ -28787,8 +28794,7 @@
   "source_url": "https://slickdeals.net/f/20362194-apple-macbooks-ipads-and-much-more-extra-10-off-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Apple+MacBooks+iPads+and+Much+More+Extra+10+off",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "7f9e3e63d0c83b65",
@@ -29271,7 +29277,7 @@
  {
   "id": "a1d1410d184ff04c",
   "title": "Women's Sunglasses: Kate Spade Polarized Grey Cat Eye Sunglasses $32.60, Ray-Ban Erika Classic Polarized Green Classic $80 + $6 Shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=Women%27s+Sunglasses+Kate+Spade+Polarized+Grey+Cat+Eye+Sunglasses",
+  "url": "https://slickdeals.net/f/17369979-women-s-sunglasses-kate-spade-polarized-grey-cat-eye-sunglasses-32-60-ray-ban-erika-classic-polarized-green-classic-80-6-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Ferragamo",
@@ -29283,8 +29289,7 @@
   "source_url": "https://slickdeals.net/f/17369979-women-s-sunglasses-kate-spade-polarized-grey-cat-eye-sunglasses-32-60-ray-ban-erika-classic-polarized-green-classic-80-6-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Women%27s+Sunglasses+Kate+Spade+Polarized+Grey+Cat+Eye+Sunglasses",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "1e8aa06c202d9b4f",
@@ -29307,7 +29312,7 @@
  {
   "id": "ffab4081c58a75f4",
   "title": "Jomashop - Oakley & RayBan Sunglasses from $51 & More + $5.99 Shipping",
-  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+-+Oakley+%26+RayBan+Sunglasses+from",
+  "url": "https://slickdeals.net/f/17248708-jomashop-oakley-rayban-sunglasses-from-51-more-5-99-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Ferragamo",
@@ -29319,13 +29324,12 @@
   "source_url": "https://slickdeals.net/f/17248708-jomashop-oakley-rayban-sunglasses-from-51-more-5-99-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+-+Oakley+%26+RayBan+Sunglasses+from",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "0694eb59fa695391",
   "title": "FERRAGAMO Urban Men's Watch $247.49 with coupon \"CPFERRA10\" code + Free Shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=FERRAGAMO+Urban+Men%27s+Watch",
+  "url": "https://slickdeals.net/f/16698065-ferragamo-urban-men-s-watch-247-49-with-coupon-cpferra10-code-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Ferragamo",
@@ -29337,13 +29341,12 @@
   "source_url": "https://slickdeals.net/f/16698065-ferragamo-urban-men-s-watch-247-49-with-coupon-cpferra10-code-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=FERRAGAMO+Urban+Men%27s+Watch",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "adeda4a2a81f63cc",
   "title": "Ferragamo FF Men's Watch - $216 (Silicone Strap) & $279 (Stainless Steel Strap) + Free S&H",
-  "url": "https://www.google.com/search?tbm=shop&q=Ferragamo+FF+Men%27s+Watch+-",
+  "url": "https://slickdeals.net/f/16668224-ferragamo-ff-men-s-watch-216-silicone-strap-279-stainless-steel-strap-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Ferragamo",
@@ -29355,13 +29358,12 @@
   "source_url": "https://slickdeals.net/f/16668224-ferragamo-ff-men-s-watch-216-silicone-strap-279-stainless-steel-strap-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Ferragamo+FF+Men%27s+Watch+-",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "78ce19b86061f7b2",
   "title": "FERRAGAMO Gancini Men's Watch for $219.99 with code \"LUCKY12\" + Free Shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=FERRAGAMO+Gancini+Men%27s+Watch+for",
+  "url": "https://slickdeals.net/f/16650578-ferragamo-gancini-men-s-watch-for-219-99-with-code-lucky12-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Ferragamo",
@@ -29373,13 +29375,12 @@
   "source_url": "https://slickdeals.net/f/16650578-ferragamo-gancini-men-s-watch-for-219-99-with-code-lucky12-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=FERRAGAMO+Gancini+Men%27s+Watch+for",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "132d82e9c11b7010",
   "title": "FERRAGAMO Racing Men's Watch extra 10% OFF with CODE LUCKY10 $319.49 + Free Shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=FERRAGAMO+Racing+Men%27s+Watch+extra+10+OFF+with+CODE+LUCKY10",
+  "url": "https://slickdeals.net/f/16648658-ferragamo-racing-men-s-watch-extra-10-off-with-code-lucky10-319-49-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Ferragamo",
@@ -29391,13 +29392,12 @@
   "source_url": "https://slickdeals.net/f/16648658-ferragamo-racing-men-s-watch-extra-10-off-with-code-lucky10-319-49-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=FERRAGAMO+Racing+Men%27s+Watch+extra+10+OFF+with+CODE+LUCKY10",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "eee3b8a8ce972fbd",
   "title": "Jomashop Designer Sunglasses Sale: Salavtore Ferragamo Green Square $51, Ray-Ban Clubmaster Classic $77, Oakley Plazma Prizm Grey Sport & More + Free Shipping on Orders $100+",
-  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+Designer+Sunglasses+Salavtore+Ferragamo+Green+Square",
+  "url": "https://slickdeals.net/f/16504402-jomashop-designer-sunglasses-sale-salavtore-ferragamo-green-square-51-ray-ban-clubmaster-classic-77-oakley-plazma-prizm-grey-sport-more-free-shipping-on-orders-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Ferragamo",
@@ -29409,13 +29409,12 @@
   "source_url": "https://slickdeals.net/f/16504402-jomashop-designer-sunglasses-sale-salavtore-ferragamo-green-square-51-ray-ban-clubmaster-classic-77-oakley-plazma-prizm-grey-sport-more-free-shipping-on-orders-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+Designer+Sunglasses+Salavtore+Ferragamo+Green+Square",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "1b343e3bd818b3e4",
   "title": "DSW: 20% off qualifying purchase with code SLICK20OFF",
-  "url": "https://www.google.com/search?tbm=shop&q=DSW+20+off+qualifying+purchase+with+code+SLICK20OFF",
+  "url": "https://slickdeals.net/f/16472683-dsw-20-off-qualifying-purchase-with-code-slick20off?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Ferragamo",
@@ -29427,13 +29426,12 @@
   "source_url": "https://slickdeals.net/f/16472683-dsw-20-off-qualifying-purchase-with-code-slick20off?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=DSW+20+off+qualifying+purchase+with+code+SLICK20OFF",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "56ad736edf2b70e1",
   "title": "Salvatore Ferragamo Double-Bridge Aviator - $62 - $370",
-  "url": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Double-Bridge+Aviator+-",
+  "url": "https://slickdeals.net/f/16454674-salvatore-ferragamo-double-bridge-aviator-62-370?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Ferragamo",
@@ -29445,13 +29443,12 @@
   "source_url": "https://slickdeals.net/f/16454674-salvatore-ferragamo-double-bridge-aviator-62-370?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Salvatore+Ferragamo+Double-Bridge+Aviator+-",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "34e03a2942d722a5",
   "title": "RayNeo GT AR/XR Glasses for $249 + free shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=RayNeo+GT+AR+XR+Glasses+for",
+  "url": "https://www.dealnews.com/products/Ray-Neo/27-11-2026-Ray-Vision-AR-Limited-Extended-Placement-8-Days-Ray-Neo-GT/565070.html?iref=rss",
   "why": "",
   "category": "amazon",
   "source": "DealNews",
@@ -29463,8 +29460,7 @@
   "source_url": "https://www.dealnews.com/products/Ray-Neo/27-11-2026-Ray-Vision-AR-Limited-Extended-Placement-8-Days-Ray-Neo-GT/565070.html?iref=rss",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=RayNeo+GT+AR+XR+Glasses+for",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "3730174347a70f9d",
@@ -29487,7 +29483,7 @@
  {
   "id": "575c24d4fb30aaeb",
   "title": "Longines Master Collection Moonphase 42mm Automatic Watch (Blue Dial/Strap) $1619 + Free Shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=Longines+Master+Collection+Moonphase+42mm+Automatic+Watch",
+  "url": "https://slickdeals.net/f/20356515-longines-master-collection-moonphase-42mm-automatic-watch-blue-dial-strap-1619-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Omega",
@@ -29499,13 +29495,12 @@
   "source_url": "https://slickdeals.net/f/20356515-longines-master-collection-moonphase-42mm-automatic-watch-blue-dial-strap-1619-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Longines+Master+Collection+Moonphase+42mm+Automatic+Watch",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "1b0950d563c90883",
   "title": "Tissot PRX, Swiss Automatic Chrono, 42mm, Blue Dial, Men's Watch $1365",
-  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Tissot+PRX+Swiss+Automatic+Chrono+42mm+Blue+Dial+Men%27s+Watch",
+  "url": "https://slickdeals.net/f/20351193-tissot-prx-swiss-automatic-chrono-42mm-blue-dial-men-s-watch-1365?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Omega",
@@ -29517,13 +29512,12 @@
   "source_url": "https://slickdeals.net/f/20351193-tissot-prx-swiss-automatic-chrono-42mm-blue-dial-men-s-watch-1365?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Tissot+PRX+Swiss+Automatic+Chrono+42mm+Blue+Dial+Men%27s+Watch",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "05589224878bb847",
   "title": "Tom Ford Ombre Leather Parfum 100ml - $150",
-  "url": "https://www.google.com/search?tbm=shop&q=Tom+Ford+Ombre+Leather+Parfum+100ml+-",
+  "url": "https://slickdeals.net/f/20429832-tom-ford-ombre-leather-parfum-100ml-150?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Tom Ford",
@@ -29535,8 +29529,7 @@
   "source_url": "https://slickdeals.net/f/20429832-tom-ford-ombre-leather-parfum-100ml-150?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Tom+Ford+Ombre+Leather+Parfum+100ml+-",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "3f61a96f680c7c0c",
@@ -29593,7 +29586,7 @@
  {
   "id": "d153020d173c4d0b",
   "title": "42mm Tag Heuer Men's Connected Calibre E4 Smartwatch $658.75 + Free Shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=42mm+Tag+Heuer+Men%27s+Connected+Calibre+E4+Smartwatch",
+  "url": "https://slickdeals.net/f/20242758-42mm-tag-heuer-men-s-connected-calibre-e4-smartwatch-658-75-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Tag Heuer",
@@ -29605,13 +29598,12 @@
   "source_url": "https://slickdeals.net/f/20242758-42mm-tag-heuer-men-s-connected-calibre-e4-smartwatch-658-75-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=42mm+Tag+Heuer+Men%27s+Connected+Calibre+E4+Smartwatch",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "0bf69e1c9d8e10b2",
   "title": "TAG Heuer Connected Calibre E4 Golf Edition $849",
-  "url": "https://www.google.com/search?tbm=shop&q=TAG+Heuer+Connected+Calibre+E4+Golf+Edition",
+  "url": "https://slickdeals.net/f/20039055-tag-heuer-connected-calibre-e4-golf-edition-849?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "watches",
   "source": "Slickdeals: Tag Heuer",
@@ -29623,13 +29615,12 @@
   "source_url": "https://slickdeals.net/f/20039055-tag-heuer-connected-calibre-e4-golf-edition-849?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=TAG+Heuer+Connected+Calibre+E4+Golf+Edition",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "d43675818439b908",
   "title": "TAG Heuer Smart Watch, Fitness Watch, Connected Calibre E4 45 mm Golf Edition $949",
-  "url": "https://www.google.com/search?tbm=shop&q=TAG+Heuer+Smart+Watch+Fitness+Watch+Connected+Calibre+E4+45+mm+Golf+Edition",
+  "url": "https://slickdeals.net/f/20039049-tag-heuer-smart-watch-fitness-watch-connected-calibre-e4-45-mm-golf-edition-949?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Tag Heuer",
@@ -29641,8 +29632,7 @@
   "source_url": "https://slickdeals.net/f/20039049-tag-heuer-smart-watch-fitness-watch-connected-calibre-e4-45-mm-golf-edition-949?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=TAG+Heuer+Smart+Watch+Fitness+Watch+Connected+Calibre+E4+45+mm+Golf+Edition",
-  "exact": false,
-  "link_tried3": true
+  "exact": false
  },
  {
   "id": "2e3cd95efaff8f4f",
@@ -29823,7 +29813,7 @@
  {
   "id": "5c21c7f637ca5612",
   "title": "Man Is Able To Score $16 Flight To New York. Then He Gets Stuck There: ‘I Have Been Living In Mexico For 3 Months Because Of This’ - BroBible",
-  "url": "https://www.google.com/travel/flights?q=Flights%20Man%20Is%20Able%20To%20Score",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZQS1rVjdnSTFpZDA0elhodFhUd3pZQ3V6R2t1Y0ZnNlNUZmRnT285aXFpdHhpdk1GcVUwVGFfM3ZXVWoxS2Q4SlY1MDd4WGhianNmeXF5dnl2MjJ1MUFCdmFDalVxZXhTcTZiS0xRSQ?oc=5",
   "why": "$16 from NEW YORK",
   "category": "flights",
   "source": "Google: airline sale",
@@ -29836,13 +29826,12 @@
   "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZQS1rVjdnSTFpZDA0elhodFhUd3pZQ3V6R2t1Y0ZnNlNUZmRnT285aXFpdHhpdk1GcVUwVGFfM3ZXVWoxS2Q4SlY1MDd4WGhianNmeXF5dnl2MjJ1MUFCdmFDalVxZXhTcTZiS0xRSQ?oc=5",
   "exact": false,
   "similar": "https://www.google.com/travel/flights?q=Flights%20Man%20Is%20Able%20To%20Score",
-  "route_fixed2": true,
-  "link_tried3": true
+  "route_fixed2": true
  },
  {
   "id": "cb18f22a7ad9f951",
   "title": "Man Is Able To Score $16 Flight To New York. Then He Gets Stuck There: ‘I Have Been Living In Mexico For 3 Months Because Of This’ - BroBible",
-  "url": "https://www.google.com/travel/flights?q=Flights%20Man%20Is%20Able%20To%20Score",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZQS1rVjdnSTFpZDA0elhodFhUd3pZQ3V6R2t1Y0ZnNlNUZmRnT285aXFpdHhpdk1GcVUwVGFfM3ZXVWoxS2Q4SlY1MDd4WGhianNmeXF5dnl2MjJ1MUFCdmFDalVxZXhTcTZiS0xRSQ?oc=5",
   "why": "$16 from NEW YORK",
   "category": "flights",
   "source": "Google: NYC Caribbean flights",
@@ -29855,13 +29844,12 @@
   "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZQS1rVjdnSTFpZDA0elhodFhUd3pZQ3V6R2t1Y0ZnNlNUZmRnT285aXFpdHhpdk1GcVUwVGFfM3ZXVWoxS2Q4SlY1MDd4WGhianNmeXF5dnl2MjJ1MUFCdmFDalVxZXhTcTZiS0xRSQ?oc=5",
   "exact": false,
   "similar": "https://www.google.com/travel/flights?q=Flights%20Man%20Is%20Able%20To%20Score",
-  "route_fixed2": true,
-  "link_tried3": true
+  "route_fixed2": true
  },
  {
   "id": "6e4295b06acdc9db",
   "title": "Shallowater cheerleaders adjust travel plans after flights from New York fill up - Hawaii News Now",
-  "url": "https://www.google.com/travel/flights?q=Flights%20Shallowater%20cheerleaders%20adjust%20travel%20plans%20after%20flights%20from%20New%20York%20fill%20up%20-%20Hawaii%20News%20Now",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ3VZeXgzSGw0UDlFb3dvdUNIZnRSMFF2aV9kQzZUaVZMdmxQTnVKME8tMW1GUEdaNXBZZEtKemtNYTE5dFRjTXNUeGp1eFF6RHNZWFlKSmk4VmFyRGpablZGbEJNNi01WmhTZDJ4RVM5cW5aSFUwUjZ0Z3FCZ0FxRHBpTG9yRkdVTm8yTElNQU9TSDZVdmxoMXVuemVweVFsdU1XUXlIMWM3UVVWdlpMNjk5QzVPam1MdGVVNnFnVS0?oc=5",
   "why": "🌴 NEW YORK → Hawaii",
   "category": "flights",
   "source": "Google: NYC tropical fares",
@@ -29874,13 +29862,12 @@
   "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ3VZeXgzSGw0UDlFb3dvdUNIZnRSMFF2aV9kQzZUaVZMdmxQTnVKME8tMW1GUEdaNXBZZEtKemtNYTE5dFRjTXNUeGp1eFF6RHNZWFlKSmk4VmFyRGpablZGbEJNNi01WmhTZDJ4RVM5cW5aSFUwUjZ0Z3FCZ0FxRHBpTG9yRkdVTm8yTElNQU9TSDZVdmxoMXVuemVweVFsdU1XUXlIMWM3UVVWdlpMNjk5QzVPam1MdGVVNnFnVS0?oc=5",
   "exact": false,
   "similar": "https://www.google.com/travel/flights?q=Flights%20Shallowater%20cheerleaders%20adjust%20travel%20plans%20after%20flights%20from%20New%20York%20fill%20up%20-%20Hawaii%20News%20Now",
-  "route_fixed2": true,
-  "link_tried3": true
+  "route_fixed2": true
  },
  {
   "id": "267639730cf3c906",
   "title": "Hawaii marching band works to keep students in New York after Macy’s Thanksgiving Day Parade was postponed - KITV",
-  "url": "https://www.google.com/travel/flights?q=Flights%20Hawaii%20marching%20band%20works%20to%20keep%20students%20in%20New%20York%20after%20Macy%E2%80%99s%20Thanksgiving%20Day%20Parade%20was%20postponed%20-%20KITV",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQemt0S3RmTlZsNmJjSTN4LW9ibldsSzBCWTlYRkR0R3F4UWlpaDdwazdIZzVFX3l0dGRtUWFMUW9LTW1ablpXbEJmdkFySXdrQXI5RVF0NDREODhMdG1Hc2R6cVZVcWdxRU0xbUt0SmwxWkswRjBleHE4OFI2dklFUXVlT1ZMV0xpU05iakVrWmZURDZnQ0N6NjBfVXlmV2liaTBqdWFSN3Bfb2NjX0JGMks0ekIyaTZyWjEydjlyYmVTcEowV0xXS1lKV2Y1dElHc2ZQbjluc3l3TkZrVVRvaS02blp4SFQ5TzZfbV94OWx5amM?oc=5",
   "why": "🌴 NEW YORK → Hawaii",
   "category": "flights",
   "source": "Google: NYC tropical fares",
@@ -29893,13 +29880,12 @@
   "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQemt0S3RmTlZsNmJjSTN4LW9ibldsSzBCWTlYRkR0R3F4UWlpaDdwazdIZzVFX3l0dGRtUWFMUW9LTW1ablpXbEJmdkFySXdrQXI5RVF0NDREODhMdG1Hc2R6cVZVcWdxRU0xbUt0SmwxWkswRjBleHE4OFI2dklFUXVlT1ZMV0xpU05iakVrWmZURDZnQ0N6NjBfVXlmV2liaTBqdWFSN3Bfb2NjX0JGMks0ekIyaTZyWjEydjlyYmVTcEowV0xXS1lKV2Y1dElHc2ZQbjluc3l3TkZrVVRvaS02blp4SFQ5TzZfbV94OWx5amM?oc=5",
   "exact": false,
   "similar": "https://www.google.com/travel/flights?q=Flights%20Hawaii%20marching%20band%20works%20to%20keep%20students%20in%20New%20York%20after%20Macy%E2%80%99s%20Thanksgiving%20Day%20Parade%20was%20postponed%20-%20KITV",
-  "route_fixed2": true,
-  "link_tried3": true
+  "route_fixed2": true
  },
  {
   "id": "2dbcd272040ca123",
   "title": "Hawaii marching band staying in New York for rescheduled Macy’s parade - Hawaii News Now",
-  "url": "https://www.google.com/travel/flights?q=Flights%20Hawaii%20marching%20band%20staying%20in%20New%20York%20for%20rescheduled%20Macy%E2%80%99s%20parade%20-%20Hawaii%20News%20Now",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDNmaWpWZzZLUC1GdHdGTGNPclZqNllEUVdnemE4azV3YXo4V2lvM3lPbXkzMXZ1WEdNOGR1NnVSdWY0TE9lU1NVcVBzU3Q4M2JLTHlJd21lRmxud2pTTzZDQm5pMl9kLURMSlJIT3lrbXlLMExobm5uSS1PZ0t3cnM3cFE1N0xfblEzQ0tmZ2FLRkxwOVVoaE9yby1XVDg2UWJWLUIzTQ?oc=5",
   "why": "🌴 NEW YORK → Hawaii",
   "category": "flights",
   "source": "Google: NYC tropical fares",
@@ -29912,13 +29898,12 @@
   "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDNmaWpWZzZLUC1GdHdGTGNPclZqNllEUVdnemE4azV3YXo4V2lvM3lPbXkzMXZ1WEdNOGR1NnVSdWY0TE9lU1NVcVBzU3Q4M2JLTHlJd21lRmxud2pTTzZDQm5pMl9kLURMSlJIT3lrbXlLMExobm5uSS1PZ0t3cnM3cFE1N0xfblEzQ0tmZ2FLRkxwOVVoaE9yby1XVDg2UWJWLUIzTQ?oc=5",
   "exact": false,
   "similar": "https://www.google.com/travel/flights?q=Flights%20Hawaii%20marching%20band%20staying%20in%20New%20York%20for%20rescheduled%20Macy%E2%80%99s%20parade%20-%20Hawaii%20News%20Now",
-  "route_fixed2": true,
-  "link_tried3": true
+  "route_fixed2": true
  },
  {
   "id": "688a8759796fc026",
   "title": "XMAS & NEW YEAR: Business Class from New York to Madrid, Spain for only $1387 roundtrip (lie-flat seats) - Secret Flying",
-  "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTJqBRIDTllDcgUSA01BRBoaEgoyMDI3LTAxLTE3agUSA01BRHIFEgNOWUNAAUgBmAEB&hl=en&gl=us&curr=USD",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmtvZU9Kc2pzMTA3emlCOU5xMEZYMVBpeHZ4M1VLZUVKRXJfWVNlX0dQd2xNU3BlV01iTjZGZUVIY0NkeUh2YU1salNVRDZRalFwTWs2YnBHUlRBaEtLLXRUbUxnQzROb0lIWkotcUZsRExocldzYk5uYjFtV2lfZjNnQXc2OXpLeFM2em5yZUZBcVdkOFlEOU83MW9jbUZlWnNjNXYzOA?oc=5",
   "why": "premium cabin from NEW YORK",
   "category": "flights",
   "source": "Google: Secret Flying NYC",
@@ -29938,8 +29923,7 @@
   ],
   "exact": true,
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20MAD&hl=en&gl=us&curr=USD",
-  "route_fixed2": true,
-  "link_tried3": true
+  "route_fixed2": true
  },
  {
   "id": "557bfa820ace778c",
@@ -33967,11 +33951,11 @@
   "pct": null,
   "price": 42.39,
   "found_at": "2026-11-29T00:20:08Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20430558-3-4-oz-versace-eros-energy-pour-homme-eau-de-parfum-42-39-f-s-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+3.4-Oz+Versace+Eros+Energy+Pour+Homme+Eau+de+Parfum",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ce1fdfb8493f76b4",
@@ -33985,11 +33969,11 @@
   "pct": null,
   "price": 300.0,
   "found_at": "2026-11-29T00:25:28Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20427582-32gb-nintendo-switch-monster-hunter-rise-del-ed-console-w-monster-hunter-rise-game-300-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=32GB+Nintendo+Switch+Monster+Hunter+Rise+Del.+Ed.+Console+w+Monster+Hunter+Rise+",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "239fa1b05cfc599d",
@@ -34287,7 +34271,8 @@
    "SIN"
   ],
   "exact": true,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20SIN&hl=en&gl=us&curr=USD"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20SIN&hl=en&gl=us&curr=USD",
+  "link_tried3": true
  },
  {
   "id": "ce310f9bd6e31531",
@@ -34305,7 +34290,8 @@
   "dates_tried3": true,
   "source_url": "https://www.fly4free.com/flight-deals/europe/flights-from-berlin-new-york-and-bermuda/",
   "exact": false,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20EXOTIC%21%202%20in%201%20trip%20from%20Berlin%20to%20New%20York%20and%20Bermuda%20%F0%9F%8C%B4%20for%20%E2%82%AC684"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20EXOTIC%21%202%20in%201%20trip%20from%20Berlin%20to%20New%20York%20and%20Bermuda%20%F0%9F%8C%B4%20for%20%E2%82%AC684",
+  "link_tried3": true
  },
  {
   "id": "78a26aa3ae70e338",
@@ -34324,7 +34310,8 @@
   "dates_tried3": true,
   "source_url": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-new-york-and-bermuda/",
   "exact": false,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20EXOTIC%21%202%20in%201%20trip%20from%20Budapest%20to%20New%20York%20and%20Bermuda%20%F0%9F%8C%B4%20for%20%E2%82%AC797"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20EXOTIC%21%202%20in%201%20trip%20from%20Budapest%20to%20New%20York%20and%20Bermuda%20%F0%9F%8C%B4%20for%20%E2%82%AC797",
+  "link_tried3": true
  },
  {
   "id": "c7839b31f87a89a0",
@@ -34343,7 +34330,8 @@
   "dates_tried3": true,
   "source_url": "https://www.fly4free.com/flight-deals/europe/around-the-world-from-europe-for-1230/",
   "exact": false,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20Round%20the%20World%20Trip%20from%20Europe%3A%20New%20York%2C%20California%2C%20Hawaii%2C%20Australia%2C%20Bali%2C%20Japan%2C%20South%20Korea%20from%20%E2%82%AC1230"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20Round%20the%20World%20Trip%20from%20Europe%3A%20New%20York%2C%20California%2C%20Hawaii%2C%20Australia%2C%20Bali%2C%20Japan%2C%20South%20Korea%20from%20%E2%82%AC1230",
+  "link_tried3": true
  },
  {
   "id": "556588aa66c4feab",
@@ -34361,6 +34349,500 @@
   "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGNIS051ZENyakJEbEJNTXFhMXlQdW1kNWdXVjBhSGR1X3A1SFVxZmZQNFoxcUFJelhPU2NhNllVbjl3NlFyYkY0bGN5TVF0Z0FqaGg2ZDFETThHeU5BSlVEMUZxcVkxQTlIOGcxZTdDVGZDRmx4NTdZWTBEYkxOQUplWmJIOHpkQTdaWmRaVmczbDZ2U0EwSFF3?oc=5",
   "exact": false,
   "similar": "https://www.google.com/travel/flights?q=Flights%20A%20Caribbean%20Escape%20From%20New%20York%20Is%20Showing%20for%20Just",
-  "route_fixed2": true
+  "route_fixed2": true,
+  "link_tried3": true
+ },
+ {
+  "id": "9f5b87e33f525b46",
+  "title": "8Bitdo Ultimate 2 Bluetooth Controller for Switch/Switch 2 & Windows PC (White) $46 + Free S&H",
+  "url": "https://www.amazon.com/s?k=8Bitdo+Ultimate+2+Bluetooth+Controller+for+Switch+Switch+2+%26+Windows+PC",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals Frontpage",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 46.0,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20393397-8bitdo-ultimate-2-bluetooth-controller-for-switch-pc-white-black-47-39-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=8Bitdo+Ultimate+2+Bluetooth+Controller+for+Switch+Switch+2+%26+Windows+PC",
+  "exact": false
+ },
+ {
+  "id": "4e121ce9c0bdedeb",
+  "title": "TCL 65\" QM7L SQD-Mini LED QLED 4K 144Hz Smart Google TV 65QM7L $797.99 - Amazon",
+  "url": "https://www.amazon.com/s?k=TCL+65+QM7L+SQD-Mini+LED+QLED+4K+144Hz+Smart+Google+TV+65QM7L",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals Popular",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 797.99,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20430435-tcl-65-qm7l-sqd-mini-led-qled-4k-144hz-smart-google-tv-65qm7l-797-99-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=TCL+65+QM7L+SQD-Mini+LED+QLED+4K+144Hz+Smart+Google+TV+65QM7L",
+  "exact": false
+ },
+ {
+  "id": "4e3508bd7d1bc9d5",
+  "title": "Macys (BLACK FRIDAY DEAL) - Issey Miyake L'Eau d'Issey Pour Homme Eau de Fragrance Gift Set - $98.00",
+  "url": "https://www.macys.com/shop/featured/Macys%20-%20Issey%20Miyake%20L%27Eau%20d%27Issey%20Pour%20Homme%20Eau%20de%20Fragrance%20Gift%20Set%20-",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: cologne",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 98.0,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20365050-macys-black-friday-deal-issey-miyake-l-eau-d-issey-pour-homme-eau-de-fragrance-gift-set-98-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Macys",
+  "similar": "https://www.macys.com/shop/featured/Macys%20-%20Issey%20Miyake%20L%27Eau%20d%27Issey%20Pour%20Homme%20Eau%20de%20Fragrance%20Gift%20Set%20-",
+  "exact": false
+ },
+ {
+  "id": "65b0081717ab329f",
+  "title": "Macys (BLACK FRIDAY DEAL) - Bvlgari 2-Piece Man Rain Essence Eau de Parfum Gift Set - $122.50",
+  "url": "https://www.macys.com/shop/featured/Macys%20-%20Bvlgari%202-Piece%20Man%20Rain%20Essence%20Eau%20de%20Parfum%20Gift%20Set%20-",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: cologne",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 122.5,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20365032-macys-black-friday-deal-bvlgari-2-piece-man-rain-essence-eau-de-parfum-gift-set-122-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Macys",
+  "similar": "https://www.macys.com/shop/featured/Macys%20-%20Bvlgari%202-Piece%20Man%20Rain%20Essence%20Eau%20de%20Parfum%20Gift%20Set%20-",
+  "exact": false
+ },
+ {
+  "id": "154f1899ad2ee31e",
+  "title": "Citizen Men's Eco-Drive Promaster Sea Aqualand Depth Meter Watch in Stainless Steel with Black Polyurethane Strap $534.64",
+  "url": "https://www.amazon.com/s?k=Citizen+Men%27s+Eco-Drive+Promaster+Sea+Aqualand+Depth+Meter+Watch+in+Stainless+St",
+  "why": "",
+  "category": "watches",
+  "source": "Slickdeals: Omega",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 534.64,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20366106-citizen-men-s-eco-drive-promaster-sea-aqualand-depth-meter-watch-in-stainless-steel-with-black-polyurethane-strap-534-64?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Citizen+Men%27s+Eco-Drive+Promaster+Sea+Aqualand+Depth+Meter+Watch+in+Stainless+St",
+  "exact": false
+ },
+ {
+  "id": "8f25c5e51f67166a",
+  "title": "Macys (BLACK FRIDAY DEAL) - Montblanc Explorer Platinum Eau de Parfum Spray, 3.3 oz. - $68.00",
+  "url": "https://www.macys.com/shop/featured/Macys%20-%20Montblanc%20Explorer%20Platinum%20Eau%20de%20Parfum%20Spray%203.3%20oz.%20-",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 68.0,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20364987-macys-black-friday-deal-montblanc-explorer-platinum-eau-de-parfum-spray-3-3-oz-68-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Macys",
+  "similar": "https://www.macys.com/shop/featured/Macys%20-%20Montblanc%20Explorer%20Platinum%20Eau%20de%20Parfum%20Spray%203.3%20oz.%20-",
+  "exact": false
+ },
+ {
+  "id": "34737b49654bbf44",
+  "title": "[SnS] $40.28 | 3.3-Oz MONTBLANC Legend Eau de Toilette - Men's Fragrance at Amazon",
+  "url": "https://slickdeals.net/f/20205600-sns-40-28-3-3-oz-montblanc-legend-eau-de-toilette-men-s-fragrance-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 40.28,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "11112aaf50c466db",
+  "title": "Montblanc Legend Red Eau De Parfum Spray, Cologne for Men, 3.3oz $30.4",
+  "url": "https://www.walmart.com/search?q=Montblanc+Legend+Red+Eau+De+Parfum+Spray+Cologne+for+Men+3.3oz",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 30.4,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20023917-montblanc-legend-red-eau-de-parfum-spray-cologne-for-men-3-3oz-30-4?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Walmart",
+  "similar": "https://www.walmart.com/search?q=Montblanc+Legend+Red+Eau+De+Parfum+Spray+Cologne+for+Men+3.3oz",
+  "exact": false
+ },
+ {
+  "id": "7b53eb1c06a710ac",
+  "title": "MONTBLANC Explorer Platinum Eau de Parfum Spray 3.3 fl oz $81.6",
+  "url": "https://www.macys.com/shop/featured/MONTBLANC%20Explorer%20Platinum%20Eau%20de%20Parfum%20Spray%203.3%20fl%20oz",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 81.6,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19929597-montblanc-explorer-platinum-eau-de-parfum-spray-3-3-fl-oz-81-6?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Macys",
+  "similar": "https://www.macys.com/shop/featured/MONTBLANC%20Explorer%20Platinum%20Eau%20de%20Parfum%20Spray%203.3%20fl%20oz",
+  "exact": false
+ },
+ {
+  "id": "8ab2fb9178b46bd9",
+  "title": "Fragrances: $49.99 or Less! at Woot!",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Fragrances",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 49.99,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19852344-fragrances-49-99-or-less-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?q=site%3Awoot.com+Fragrances",
+  "exact": false
+ },
+ {
+  "id": "fb6b38357deb992c",
+  "title": "$68 | 3.3-Oz MONTBLANC Explorer Platinum Eau de Parfum at Amazon",
+  "url": "https://slickdeals.net/f/19797849-68-3-3-oz-montblanc-explorer-platinum-eau-de-parfum-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 68.0,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "70c90d000a185583",
+  "title": "[SnS] $58.84 | 3.3-Oz MONTBLANC Legend Eau de Toilette - Men's Fragrance at Amazon",
+  "url": "https://slickdeals.net/f/19791363-sns-58-84-3-3-oz-montblanc-legend-eau-de-toilette-men-s-fragrance-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 58.84,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "9754f42a38ff2186",
+  "title": "Fragrances for $49.99 or Less! at Woot!",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Fragrances+for",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 49.99,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19739346-fragrances-for-49-99-or-less-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?q=site%3Awoot.com+Fragrances+for",
+  "exact": false
+ },
+ {
+  "id": "397d2778d3cb3e1c",
+  "title": "$30.39 | Montblanc Signature Absolue EDP Spray, 3oz at Woot!",
+  "url": "https://slickdeals.net/f/19439187-30-39-montblanc-signature-absolue-edp-spray-3oz-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fashion",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 30.39,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "1bdd6641d04eb51a",
+  "title": "Mont Blanc Explorer tester $38.97",
+  "url": "https://www.google.com/search?tbm=shop&q=Mont+Blanc+Explorer+tester",
+  "why": "",
+  "category": "fashion",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 38.97,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19372356-mont-blanc-explorer-tester-38-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Mont+Blanc+Explorer+tester",
+  "exact": false
+ },
+ {
+  "id": "b3775a117136056f",
+  "title": "Gucci Black Sunglasses $149.95 & More + Free Shipping",
+  "url": "https://www.google.com/search?tbm=shop&q=Gucci+Black+Sunglasses",
+  "why": "",
+  "category": "fashion",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 149.95,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19227940-gucci-black-sunglasses-149-95-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Gucci+Black+Sunglasses",
+  "exact": false
+ },
+ {
+  "id": "060826f912096139",
+  "title": "$58.99*:Montblanc Extreme Leather Smoked Iris/Mont Blanc EDP Spray 4.1 Oz (125 ML) (M)",
+  "url": "https://slickdeals.net/f/19066078-58-99-montblanc-extreme-leather-smoked-iris-mont-blanc-edp-spray-4-1-oz-125-ml-m?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fashion",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 58.99,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "e0101bf56760e909",
+  "title": "Montblanc Men's Explorer Ultra Blue Eau de Parfum 3.3-oz.",
+  "url": "https://www.google.com/search?tbm=shop&q=Montblanc+Men%27s+Explorer+Ultra+Blue+Eau+de+Parfum+3.3-oz.",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": null,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/18858139-montblanc-men-s-explorer-ultra-blue-eau-de-parfum-3-3-oz?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Montblanc+Men%27s+Explorer+Ultra+Blue+Eau+de+Parfum+3.3-oz.",
+  "exact": false
+ },
+ {
+  "id": "8a28829786e50eb5",
+  "title": "18-Piece Men's or Women's Fragrance Cologne Sampler Set $15 + Free Store Pickup ~ Macy's",
+  "url": "https://www.macys.com/shop/featured/18-Piece%20Men%27s%20or%20Women%27s%20Fragrance%20Cologne%20Sampler%20Set",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 15.0,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/18856939-18-piece-men-s-or-women-s-fragrance-cologne-sampler-set-15-free-store-pickup-macy-s?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Macys",
+  "similar": "https://www.macys.com/shop/featured/18-Piece%20Men%27s%20or%20Women%27s%20Fragrance%20Cologne%20Sampler%20Set",
+  "exact": false
+ },
+ {
+  "id": "fa0a04ae91e32bcd",
+  "title": "Montblanc Star Legacy 39MM Automatic Silvery White Dial Men's Watch $1245 + Free Shipping",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Montblanc+Star+Legacy+39MM+Automatic+Silvery+White+Dial+Men%27s+Watch",
+  "why": "",
+  "category": "watches",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1245.0,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/18421630-montblanc-star-legacy-39mm-automatic-silvery-white-dial-men-s-watch-1245-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Montblanc+Star+Legacy+39MM+Automatic+Silvery+White+Dial+Men%27s+Watch",
+  "exact": false
+ },
+ {
+  "id": "99787b2210b4fa4e",
+  "title": "26-Piece Men's Fragrance Cologne Sampler Set $24 + Free Store Pickup",
+  "url": "https://www.google.com/search?tbm=shop&q=26-Piece+Men%27s+Fragrance+Cologne+Sampler+Set",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 24.0,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/18319231-26-piece-men-s-fragrance-cologne-sampler-set-24-free-store-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=26-Piece+Men%27s+Fragrance+Cologne+Sampler+Set",
+  "exact": false
+ },
+ {
+  "id": "2d1ce5da6e6f8dfd",
+  "title": "Montblanc Legend Red EDP 3-Piece Set $47.99 at Woot",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Montblanc+Legend+Red+EDP+3-Piece+Set",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 47.99,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/18293875-montblanc-legend-red-edp-3-piece-set-47-99-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?q=site%3Awoot.com+Montblanc+Legend+Red+EDP+3-Piece+Set",
+  "exact": false
+ },
+ {
+  "id": "1d762a8a5404ea0f",
+  "title": "Montblanc Legend Red EDP Set with Shower Gel $45.99 @ Woot!",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Montblanc+Legend+Red+EDP+Set+with+Shower+Gel",
+  "why": "",
+  "category": "fashion",
+  "source": "Slickdeals: Montblanc",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 45.99,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/18293872-montblanc-legend-red-edp-set-with-shower-gel-45-99-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?q=site%3Awoot.com+Montblanc+Legend+Red+EDP+Set+with+Shower+Gel",
+  "exact": false
+ },
+ {
+  "id": "171606f3479ebc8a",
+  "title": "$749 | 256GB Apple iPhone Air (Refurbished - Premium) + 10% Back w/ Prime Visa Card at Amazon",
+  "url": "https://slickdeals.net/f/20430759-749-256gb-apple-iphone-air-refurbished-premium-10-back-w-prime-visa-card-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Amazon",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 749.0,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "a547dbfc1877df3f",
+  "title": "$749 | 256GB Apple iPhone Air (Refurbished - Premium) + 10% Back w/ Prime Visa Card at Amazon",
+  "url": "https://slickdeals.net/f/20430759-749-256gb-apple-iphone-air-refurbished-premium-10-back-w-prime-visa-card-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Iphone",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 749.0,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "b2d271285c69e4ac",
+  "title": "Extra 20% off on Ray-Ban, Oakley, & More! at Woot!",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Extra+20+off+on+Ray-Ban+Oakley+%26+More",
+  "why": "",
+  "category": "fashion",
+  "source": "Slickdeals: Oakley",
+  "urgent": false,
+  "hot": false,
+  "pct": 25,
+  "price": null,
+  "found_at": "2026-11-29T00:34:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19652295-extra-20-off-on-ray-ban-oakley-more-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?q=site%3Awoot.com+Extra+20+off+on+Ray-Ban+Oakley+%26+More",
+  "exact": false
+ },
+ {
+  "id": "996c13185e8d90ca",
+  "title": "UGG Women's GoldenGlow Toggle Sandals $34.99 + Free Store Pick-Up at Urban Outfitters or FS on $60+",
+  "url": "https://slickdeals.net/f/20428314-ugg-women-s-goldenglow-toggle-sandals-34-99-free-store-pick-up-at-urban-outfitters-or-fs-on-60?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fashion",
+  "source": "Web search: UGG sale",
+  "urgent": false,
+  "hot": false,
+  "pct": 50,
+  "price": 34.99,
+  "found_at": "2026-11-29T00:38:02Z"
+ },
+ {
+  "id": "313cf298cfc8719a",
+  "title": "Shear delight: UGG Black Friday deals take 50% off boots and slippers - New York Post",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mVll4LVhuLTBYa0k3TERUOEd4ZGp6UEU3WndGSGNMYkc5WmV0QVFLdzJzMnRpeEQxTHZ6TUZSMHRzMG5qNmZNYkhNRWw2d3RfTmFneFQ3eXo5eXRTRU9fby04UVN2MGJJRzd0bENVaGU?oc=5",
+  "why": "",
+  "category": "fashion",
+  "source": "Web search: UGG price drop",
+  "urgent": false,
+  "hot": false,
+  "pct": 50,
+  "price": null,
+  "found_at": "2026-11-29T00:38:03Z"
+ },
+ {
+  "id": "3a91b63794e20eb4",
+  "title": "UGG’s Black Friday sale is live with up to 50% off boots, slippers, clogs, and more - Yahoo",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYndYMGlKOWNTcElvelpaR0pIUUsydzFycHNway1YdUVpQmp1dmJfZGtac2ZLTUR4WGhNNkY1S2hMSFlIWHBkem1qOWEzd1kxTTc2UENPajJuUFhtemdUVzNhVFdSbW9MWXZtbVZueC1HQ1hVbnFpM3VPZzNNYm5jRW9Za2lwTWJBam9JWXNNVXduSWc?oc=5",
+  "why": "",
+  "category": "fashion",
+  "source": "Web search: UGG price drop",
+  "urgent": false,
+  "hot": false,
+  "pct": 50,
+  "price": null,
+  "found_at": "2026-11-29T00:38:03Z"
  }
 ]
