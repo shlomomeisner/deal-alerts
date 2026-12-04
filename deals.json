@@ -1,38 +1,5 @@
 [
  {
-  "id": "fe00ea912c4a3ccc",
-  "title": "$29.99 HyperX Cloud Stinger 3 Wired, Gaming Headset for PC, PS5, Xbox, Switch - Black",
-  "url": "https://slickdeals.net/f/20467674-29-99-hyperx-cloud-stinger-3-wired-gaming-headset-for-pc-ps5-xbox-switch-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "why": "",
-  "category": "tech",
-  "source": "Slickdeals: Ps5",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 29.99,
-  "found_at": "2026-12-03T17:27:49Z",
-  "link_tried3": true,
-  "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
- },
- {
-  "id": "068f4060792c4ea1",
-  "title": "2-Pack Hyperkin TMR Anti-Drift Joystick Replacement for PS5 DualSense & DualSense Edge Controllers $10.39 + Free Shipping w/ Prime or $6 Fee per Order",
-  "url": "https://slickdeals.net/f/20461677-2-pack-hyperkin-tmr-anti-drift-joystick-replacement-for-ps5-dualsense-dualsense-edge-controllers-10-39-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "why": "",
-  "category": "tech",
-  "source": "Slickdeals: Ps5",
-  "urgent": false,
-  "hot": false,
-  "pct": 20,
-  "price": 10.39,
-  "found_at": "2026-12-03T17:27:49Z",
-  "source_url": "https://slickdeals.net/f/20461677-2-pack-hyperkin-tmr-anti-drift-joystick-replacement-for-ps5-dualsense-dualsense-edge-controllers-10-39-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Google",
-  "similar": "https://www.google.com/search?q=site%3Awoot.com+2-Pack+Hyperkin+TMR+Anti-Drift+Joystick+Replacement+for+PS5+DualSense+%26+DualSens",
-  "exact": false
- },
- {
   "id": "821ea42610352add",
   "title": "Nintendo Switch 2 Pro Gaming Controller (International Model) - $71.99 @ Woot!",
   "url": "https://slickdeals.net/f/20465037-nintendo-switch-2-pro-gaming-controller-international-model-71-99-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -47,7 +14,8 @@
   "source_url": "https://slickdeals.net/f/20465037-nintendo-switch-2-pro-gaming-controller-international-model-71-99-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Nintendo+Switch+2+Pro+Gaming+Controller+-",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-04T18:37:41Z"
  },
  {
   "id": "dd26a4c1ac8465c3",
@@ -65,7 +33,8 @@
   "source_url": "https://slickdeals.net/f/20466450-sony-65-bravia-xr8b-oled-4k-google-tv-2025-1-098-free-s-h-1098?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Walmart",
   "similar": "https://www.walmart.com/search?q=Sony+65+BRAVIA+XR8B+OLED+4K+Google+TV",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-04T18:37:42Z"
  },
  {
   "id": "c18bfb03ef0bbe03",
@@ -81,7 +50,8 @@
   "found_at": "2026-12-03T17:27:49Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-04T18:37:43Z"
  },
  {
   "id": "9d9c01ba50fe04f5",
@@ -99,7 +69,8 @@
   "source_url": "https://slickdeals.net/f/20466195-sony-65-inch-bravia-xr8b-oled-4k-hdr-smart-google-tv-k-65xr8b-xr-processor-with-ai-technology-dolby-vision-atmos-exclusive-features-for-playstation-5-1098?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Amazon",
   "similar": "https://www.amazon.com/s?k=Sony+65+Inch+BRAVIA+XR8B+OLED+4K+HDR+Smart+Google+TV+XR+Processor+with+AI+Techno",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-04T18:37:44Z"
  },
  {
   "id": "72f25e83baec2726",
@@ -116,7 +87,8 @@
   "source_url": "https://slickdeals.net/f/20465001-lg-g6-77-inch-oled-evo-ai-4k-smart-tv-2026-s90tr-home-theater-tv-stand-2699-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+G6+77+Inch+OLED+evo+AI+4K+Smart+TV+2026+%2B+S90TR+Home+Theater+%2B+TV+Stand+-",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-04T18:37:45Z"
  },
  {
   "id": "b4cce3cd21348587",
@@ -134,7 +106,8 @@
   "source_url": "https://slickdeals.net/f/20464095-samsung-epp-77-s85h-4k-oled-smart-tv-2026-1364-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Samsung",
   "similar": "https://www.samsung.com/us/search/searchMain/?searchTerm=Samsung+EPP+77+S85H+4K+OLED+Smart+TV+-",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-04T18:37:47Z"
  },
  {
   "id": "f80b0bbf512f4afd",
@@ -152,7 +125,8 @@
   "source_url": "https://slickdeals.net/f/20463537-lg-48-inch-class-oled-evo-ai-c6-4k-smart-tv-2026-brightness-booster-perfect-black-perfect-color-a11-ai-processor-gen3-vrr-165hz-dolby-vision-atmos-filmmaker-mode-889-98?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Amazon",
   "similar": "https://www.amazon.com/s?k=LG+48+inch+Class+OLED+evo+AI+C6+4K+Smart+TV+2026+Brightness+Booster+Perfect+Blac",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-04T18:37:48Z"
  },
  {
   "id": "bf9ee04068191388",
@@ -169,7 +143,8 @@
   "source_url": "https://slickdeals.net/f/20462652-lg-77-oled-evo-c6h-4k-165hz-smart-tv-1636-9?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+77+OLED+evo+C6H+4K+165Hz+Smart+TV",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-04T18:37:49Z"
  },
  {
   "id": "39548fc5b081ac3f",
@@ -187,7 +162,8 @@
   "source_url": "https://slickdeals.net/f/20468622-refurbished-excellent-samsung-galaxy-z-fold7-512gb-unlocked-smartphone-4-colors-832-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Ebay",
   "similar": "https://www.ebay.com/sch/i.html?_nkw=Refurbished+Excellent+Samsung+Galaxy+Z+Fold7+512GB+Unlocked+Smartphone",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-04T18:37:50Z"
  },
  {
   "id": "9d69bf28ac4835da",
@@ -203,7 +179,8 @@
   "found_at": "2026-12-03T17:27:49Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-04T18:37:51Z"
  },
  {
   "id": "1a876e2836d55c70",
@@ -219,7 +196,8 @@
   "found_at": "2026-12-03T17:27:49Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-04T18:37:52Z"
  },
  {
   "id": "ad8d175204d66858",
@@ -237,7 +215,8 @@
   "source_url": "https://slickdeals.net/f/20465703-samsung-refurbished-excellent-galaxy-z-fold7-512gb-unlocked-mint-864-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Bestbuy",
   "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=Samsung+-+Refurbished+Excellent+-+Galaxy+Z+Fold7+512GB+-+Mint",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-04T18:38:01Z"
  },
  {
   "id": "5de867e5c5d7f37d",
@@ -255,7 +234,8 @@
   "source_url": "https://slickdeals.net/f/20465166-samsung-galaxy-z-fold8-unlocked-android-smartphone-512gb-1649-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Amazon",
   "similar": "https://www.amazon.com/s?k=Samsung+Galaxy+Z+Fold8+Unlocked+Android+Smartphone+512GB",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-04T18:38:03Z"
  },
  {
   "id": "4146cf6a5f025da2",
@@ -271,7 +251,8 @@
   "found_at": "2026-12-03T17:27:49Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-04T18:38:04Z"
  },
  {
   "id": "df13b3a80f0e21ce",
@@ -289,7 +270,8 @@
   "source_url": "https://slickdeals.net/f/20466777-bose-quietcomfort-true-wireless-noise-cancelling-earbuds-129-00-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Amazon",
   "similar": "https://www.amazon.com/s?k=Bose+QuietComfort+True+Wireless+Noise+Cancelling+Earbuds",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-04T18:38:06Z"
  },
  {
   "id": "d4b3fc564f51c891",
@@ -27916,7 +27898,7 @@
  {
   "id": "a89338c807017ff1",
   "title": "XX2i Polarized & Non-Polarized Sunglasses (Various Styles/Colors): 2 for $24 or 1 for $16 + Free S/H",
-  "url": "https://slickdeals.net/f/20470506-xx2i-polarized-non-polarized-sunglasses-1-for-16-or-2-for-24-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=XX2i+Polarized+%26+Non-Polarized+Sunglasses+2+for",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals Frontpage",
@@ -27928,7 +27910,8 @@
   "source_url": "https://slickdeals.net/f/20470506-xx2i-polarized-non-polarized-sunglasses-1-for-16-or-2-for-24-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=XX2i+Polarized+%26+Non-Polarized+Sunglasses+2+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "a3d9c592858ac76c",
@@ -27969,7 +27952,7 @@
  {
   "id": "0faf0ff7c64de3fe",
   "title": "Yankee Candle Sage & Citrus Scented Candle for $14 + free shipping w/ Prime",
-  "url": "https://www.dealnews.com/Yankee-Candle-Sage-Citrus-Scented-Candle-for-14-free-shipping-w-Prime/22465088.html?iref=rss",
+  "url": "https://www.google.com/search?tbm=shop&q=Yankee+Candle+Sage+%26+Citrus+Scented+Candle+for",
   "why": "",
   "category": "amazon",
   "source": "DealNews",
@@ -27981,12 +27964,13 @@
   "source_url": "https://www.dealnews.com/Yankee-Candle-Sage-Citrus-Scented-Candle-for-14-free-shipping-w-Prime/22465088.html?iref=rss",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Yankee+Candle+Sage+%26+Citrus+Scented+Candle+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c188d81f8974eb0e",
   "title": "Niimbot D110 Portable Thermal Label Maker for $7 + free shipping w/ Prime",
-  "url": "https://www.dealnews.com/products/Niimbot/NIIMBOT-D110-Portable-Thermal-Label-Maker/553463.html?iref=rss",
+  "url": "https://www.google.com/search?tbm=shop&q=Niimbot+D110+Portable+Thermal+Label+Maker+for",
   "why": "",
   "category": "amazon",
   "source": "DealNews",
@@ -27998,7 +27982,8 @@
   "source_url": "https://www.dealnews.com/products/Niimbot/NIIMBOT-D110-Portable-Thermal-Label-Maker/553463.html?iref=rss",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Niimbot+D110+Portable+Thermal+Label+Maker+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "e1e7cf1794e5fb4e",
@@ -28039,7 +28024,7 @@
  {
   "id": "14cc80cc4d9b5c3d",
   "title": "Designer Fragrances - Versace, Chloe, Marc Jacobs, Mugler, Carolina Herrera, etc... $59.99",
-  "url": "https://slickdeals.net/f/20009682-designer-fragrances-versace-chloe-marc-jacobs-mugler-carolina-herrera-etc-59-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Designer+Fragrances+-+Versace+Chloe+Marc+Jacobs+Mugler+Carolina+Herrera+etc...",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Burberry",
@@ -28051,7 +28036,8 @@
   "source_url": "https://slickdeals.net/f/20009682-designer-fragrances-versace-chloe-marc-jacobs-mugler-carolina-herrera-etc-59-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Designer+Fragrances+-+Versace+Chloe+Marc+Jacobs+Mugler+Carolina+Herrera+etc...",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "2a5475cd4085f609",
@@ -28128,7 +28114,7 @@
  {
   "id": "7cd2fdbeca0e7349",
   "title": "Burberry Touch 1.7oz EDT $22.5",
-  "url": "https://slickdeals.net/f/19786530-burberry-touch-1-7oz-edt-22-5?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Burberry+Touch+1.7oz+EDT",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Burberry",
@@ -28140,12 +28126,13 @@
   "source_url": "https://slickdeals.net/f/19786530-burberry-touch-1-7oz-edt-22-5?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Burberry+Touch+1.7oz+EDT",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "196fe7a31ae809c8",
   "title": "Burberry Touch 3.3 / 3.4 oz EDT Cologne for Men $32.84",
-  "url": "https://slickdeals.net/f/19770156-burberry-touch-3-3-3-4-oz-edt-cologne-for-men-32-84?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Burberry+Touch+3.3+3.4+oz+EDT+Cologne+for+Men",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Burberry",
@@ -28157,7 +28144,8 @@
   "source_url": "https://slickdeals.net/f/19770156-burberry-touch-3-3-3-4-oz-edt-cologne-for-men-32-84?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Burberry+Touch+3.3+3.4+oz+EDT+Cologne+for+Men",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d48a2c07c7c2a9d1",
@@ -29082,7 +29070,7 @@
  {
   "id": "72736e8b4d057346",
   "title": "Round Trip Orlando FL - San Juan Puerto Rico or Vice Versa $132 Nonstop Airfares on Frontier Airlines BE (Travel December - March 2027)",
-  "url": "https://slickdeals.net/f/20469039-round-trip-orlando-fl-san-juan-puerto-rico-or-vice-versa-132-nonstop-airfares-on-frontier-airlines-be-travel-december-march-2027?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/travel/flights?q=Flights%20Orlando%20FL%20-%20San%20Juan%20Puerto%20Rico%20or%20Vice%20Versa",
   "why": "",
   "category": "flights",
   "source": "Web search: New York to Puerto Rico flight deal",
@@ -29098,12 +29086,13 @@
   "dates_tried3": true,
   "source_url": "https://slickdeals.net/f/20469039-round-trip-orlando-fl-san-juan-puerto-rico-or-vice-versa-132-nonstop-airfares-on-frontier-airlines-be-travel-december-march-2027?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "exact": false,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20Orlando%20FL%20-%20San%20Juan%20Puerto%20Rico%20or%20Vice%20Versa"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20Orlando%20FL%20-%20San%20Juan%20Puerto%20Rico%20or%20Vice%20Versa",
+  "link_tried3": true
  },
  {
   "id": "9094281b803f148b",
   "title": "Alienware AW3425DW 34\" 1440p 240Hz QD-OLED Curved Ultrawide Gaming Monitor for $560 + free shipping",
-  "url": "https://www.dealnews.com/products/Alienware/Alienware-AW3425-DW-34-1440-p-240-Hz-QD-OLED-Curved-Ultrawide-Gaming-Monitor/568140.html?iref=rss",
+  "url": "https://www.google.com/search?tbm=shop&q=Alienware+AW3425DW+34+1440p+240Hz+QD-OLED+Curved+Ultrawide+Gaming+Monitor+for",
   "why": "",
   "category": "tech",
   "source": "DealNews",
@@ -29115,12 +29104,13 @@
   "source_url": "https://www.dealnews.com/products/Alienware/Alienware-AW3425-DW-34-1440-p-240-Hz-QD-OLED-Curved-Ultrawide-Gaming-Monitor/568140.html?iref=rss",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Alienware+AW3425DW+34+1440p+240Hz+QD-OLED+Curved+Ultrawide+Gaming+Monitor+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "67514d40474a2994",
   "title": "Yeezy Gap items still available - $120",
-  "url": "https://slickdeals.net/f/15924463-yeezy-gap-items-still-available-120?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Yeezy+Gap+items+still+available+-",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Balenciaga",
@@ -29132,12 +29122,13 @@
   "source_url": "https://slickdeals.net/f/15924463-yeezy-gap-items-still-available-120?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Yeezy+Gap+items+still+available+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "a85ae7cd8a4d083a",
   "title": "Designer Balenciaga Mallorca Slide Sandal - $250",
-  "url": "https://slickdeals.net/f/15559555-designer-balenciaga-mallorca-slide-sandal-250?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Designer+Balenciaga+Mallorca+Slide+Sandal+-",
   "why": "Balenciaga 60% off",
   "category": "fashion",
   "source": "Slickdeals: Balenciaga",
@@ -29149,7 +29140,8 @@
   "source_url": "https://slickdeals.net/f/15559555-designer-balenciaga-mallorca-slide-sandal-250?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Designer+Balenciaga+Mallorca+Slide+Sandal+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "69b97fcc3bd04511",
@@ -29172,7 +29164,7 @@
  {
   "id": "3706e48a11ad49a2",
   "title": "Designer Footwear Sale: Take EXTRA 30% OFF on 1000+ styles - Ferragamo, Balenciaga, Burbery and MORE: Starting at $21",
-  "url": "https://slickdeals.net/f/14774890-designer-footwear-sale-take-extra-30-off-on-1000-styles-ferragamo-balenciaga-burbery-and-more-starting-at-21?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Designer+Footwear+Take+EXTRA+30+OFF+on+1000%2B+styles+-+Ferragamo+Balenciaga+Burbe",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Balenciaga",
@@ -29184,7 +29176,8 @@
   "source_url": "https://slickdeals.net/f/14774890-designer-footwear-sale-take-extra-30-off-on-1000-styles-ferragamo-balenciaga-burbery-and-more-starting-at-21?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Designer+Footwear+Take+EXTRA+30+OFF+on+1000%2B+styles+-+Ferragamo+Balenciaga+Burbe",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9285b60f6bb95e7b",
@@ -29207,7 +29200,7 @@
  {
   "id": "588e924bd4c9bebb",
   "title": "CENTURY 21: BALENCIAGA Handbags 70% Off + free s/h",
-  "url": "https://slickdeals.net/e/12584854-century-21-balenciaga-handbags-70-off-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=CENTURY+21+BALENCIAGA+Handbags+70+Off+%2B+free+s+h",
   "why": "Balenciaga 70% off",
   "category": "fashion",
   "source": "Slickdeals: Balenciaga",
@@ -29219,12 +29212,13 @@
   "source_url": "https://slickdeals.net/e/12584854-century-21-balenciaga-handbags-70-off-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=CENTURY+21+BALENCIAGA+Handbags+70+Off+%2B+free+s+h",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "82577faaf61ab279",
   "title": "Balenciaga Soft lambskin large shopping bag, $1669",
-  "url": "https://slickdeals.net/e/11647859-balenciaga-soft-lambskin-large-shopping-bag-1669?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Balenciaga+Soft+lambskin+large+shopping+bag",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Balenciaga",
@@ -29236,7 +29230,8 @@
   "source_url": "https://slickdeals.net/e/11647859-balenciaga-soft-lambskin-large-shopping-bag-1669?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Balenciaga+Soft+lambskin+large+shopping+bag",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ce3f4a06658a8db5",
@@ -29311,7 +29306,7 @@
  {
   "id": "a5393e95d35d78f2",
   "title": "iPad mini A20 (YMMV PM) $589.64",
-  "url": "https://slickdeals.net/f/20473938-ipad-mini-a20-ymmv-pm-589-64?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=iPad+mini+A20",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Ipad Pro",
@@ -29323,12 +29318,13 @@
   "source_url": "https://slickdeals.net/f/20473938-ipad-mini-a20-ymmv-pm-589-64?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=iPad+mini+A20",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "a0e595625505d36c",
   "title": "Logitech G Driving Force Shifter",
-  "url": "https://slickdeals.net/f/20474346-logitech-g-driving-force-shifter?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Logitech+G+Driving+Force+Shifter",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Playstation 5",
@@ -29340,7 +29336,8 @@
   "source_url": "https://slickdeals.net/f/20474346-logitech-g-driving-force-shifter?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Logitech+G+Driving+Force+Shifter",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "cb09eeb408c88b6d",
@@ -29363,7 +29360,7 @@
  {
   "id": "008c100bf614876c",
   "title": "Garmin Isn't Stopping at Running Smartwatches, With Its Approach S12 GPS Golf Watch Now at a Record Low - Gizmodo",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUZfTWc0MVlINURkVFVyMmdSMmtNNWFCZWtDMzAwNTdWa0FnUmpPNXQ2cEpXRG5GRFNWQWVDVEkwb0o3eHRncy1DVDRXck9qSy1lUkNGY3RjTnEzWWxwcmJOdGZ1M2ExYnkxNmVYR3U0UkpCcXZoTnI3SE5lcVJteVVLNWFTdnRCYzAtSGVsRTBRVy1DcjhtN09BQ01VaGQwNWE1WElmbUNSUjNpYUw2UGxJS3cwZjU1bGFvNjRDMTBlYnRQNElJa284eU0?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=Garmin+Isn%27t+Stopping+at+Running+Smartwatches+With+Its+Approach+S12+GPS+Golf+Wat",
   "why": "Watch deal",
   "category": "tech",
   "source": "Google: Samsung deal",
@@ -29375,12 +29372,13 @@
   "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUZfTWc0MVlINURkVFVyMmdSMmtNNWFCZWtDMzAwNTdWa0FnUmpPNXQ2cEpXRG5GRFNWQWVDVEkwb0o3eHRncy1DVDRXck9qSy1lUkNGY3RjTnEzWWxwcmJOdGZ1M2ExYnkxNmVYR3U0UkpCcXZoTnI3SE5lcVJteVVLNWFTdnRCYzAtSGVsRTBRVy1DcjhtN09BQ01VaGQwNWE1WElmbUNSUjNpYUw2UGxJS3cwZjU1bGFvNjRDMTBlYnRQNElJa284eU0?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Garmin+Isn%27t+Stopping+at+Running+Smartwatches+With+Its+Approach+S12+GPS+Golf+Wat",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "f97718090d519d90",
   "title": "AirPods Max Alternative That's Over 6x Cheaper, Sony WH-CH530 Headphones Hit Their Lowest Price Ever - Gizmodo",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT1JxU19vTmVTRS1vQnJ3QVpIMHpSd0dXdXpRSnFrNWVyWmlxU05jSTgzaUZ3bFdDMkxjSVpwUWExQVNaaTRmd0hYWWpFRFI4d1c3STFKTHRsX3RYVGlrdC1sYl9WNE9aZjB6cGNSVy1CNlY3OXhsQW13TWI4MXVpT0w1ZjUtMWFKempCRmJYbDU4cUFNczBwd3NtWVRKOGx0bW1uTUhoT3ZCZmhJZWZQd1BsWDVuRUhJbllvRHliQ21QTXNwWHpwdw?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=AirPods+Max+Alternative+That%27s+Over+6x+Cheaper+Sony+WH-CH530+Headphones+Hit+Thei",
   "why": "Airpods — lowest price ever",
   "category": "tech",
   "source": "Google: Samsung deal",
@@ -29392,12 +29390,13 @@
   "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT1JxU19vTmVTRS1vQnJ3QVpIMHpSd0dXdXpRSnFrNWVyWmlxU05jSTgzaUZ3bFdDMkxjSVpwUWExQVNaaTRmd0hYWWpFRFI4d1c3STFKTHRsX3RYVGlrdC1sYl9WNE9aZjB6cGNSVy1CNlY3OXhsQW13TWI4MXVpT0w1ZjUtMWFKempCRmJYbDU4cUFNczBwd3NtWVRKOGx0bW1uTUhoT3ZCZmhJZWZQd1BsWDVuRUhJbllvRHliQ21QTXNwWHpwdw?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=AirPods+Max+Alternative+That%27s+Over+6x+Cheaper+Sony+WH-CH530+Headphones+Hit+Thei",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4e1d4a46802d7899",
   "title": "American Airlines Is Adding Spring Break Flights From New York to Turks and Caicos, Cancun and Costa Rica, Plus More Seats to Antigua - Caribbean Journal",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdGkzNTRPWWU1dUNhR0RQUXZNOW1mTHBObTdsNXk3dnJDaFlmZHJSTDhIN1M1UWxZM0E3bWNucE9jUEl2Wmlvbnk4YkpidzVTeExjc2pyMVc3Ul85VG1Od1JXeUFlc1MxV0UzNEVydnRuZ09CWTkyazR3cjUzT3FwekVvOTM?oc=5",
+  "url": "https://www.google.com/travel/flights?q=Flights%20American%20Airlines%20Is%20Adding%20Spring%20Break%20Flights%20From%20New%20York%20to%20Turks%20and%20Caicos%2C%20Cancun%20and%20Costa%20Rica%2C%20Plus%20More%20Seats%20to%20Antigua%20-%20Caribbean%20Journal",
   "why": "🌴 NEW YORK → Turks",
   "category": "flights",
   "source": "Google: airline sale",
@@ -29410,7 +29409,8 @@
   "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdGkzNTRPWWU1dUNhR0RQUXZNOW1mTHBObTdsNXk3dnJDaFlmZHJSTDhIN1M1UWxZM0E3bWNucE9jUEl2Wmlvbnk4YkpidzVTeExjc2pyMVc3Ul85VG1Od1JXeUFlc1MxV0UzNEVydnRuZ09CWTkyazR3cjUzT3FwekVvOTM?oc=5",
   "exact": false,
   "similar": "https://www.google.com/travel/flights?q=Flights%20American%20Airlines%20Is%20Adding%20Spring%20Break%20Flights%20From%20New%20York%20to%20Turks%20and%20Caicos%2C%20Cancun%20and%20Costa%20Rica%2C%20Plus%20More%20Seats%20to%20Antigua%20-%20Caribbean%20Journal",
-  "route_fixed2": true
+  "route_fixed2": true,
+  "link_tried3": true
  },
  {
   "id": "2361c436acff5a91",
@@ -29609,7 +29609,7 @@
  {
   "id": "fcc32d0d02f9757e",
   "title": "Woot! Apple iPad Magic Keyboard Cases. Extra 20% off Deals.",
-  "url": "https://slickdeals.net/f/20472702-woot-apple-ipad-magic-keyboard-cases-extra-20-off-deals?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Woot+Apple+iPad+Magic+Keyboard+Cases.+Extra+20+off+Deals.",
   "why": "",
   "category": "tech",
   "source": "Web search: Woot Apple deal",
@@ -29621,12 +29621,13 @@
   "source_url": "https://slickdeals.net/f/20472702-woot-apple-ipad-magic-keyboard-cases-extra-20-off-deals?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Woot+Apple+iPad+Magic+Keyboard+Cases.+Extra+20+off+Deals.",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "77e0fb2d6d8729d0",
   "title": "antonline Cyber Week 2026 Sale: Up to 70% off + free shipping",
-  "url": "https://www.dealnews.com/antonline-Cyber-Week-2026-Sale-Up-to-70-off-free-shipping/22465175.html?iref=rss",
+  "url": "https://www.google.com/travel/flights?q=Flights%20antonline%20Cyber%20Week%202026%20Sale%3A%20Up%20to%2070%25%20off%20%2B%20free%20shipping",
   "why": "70% off",
   "category": "flights",
   "source": "DealNews",
@@ -29639,7 +29640,8 @@
   "dates_tried3": true,
   "source_url": "https://www.dealnews.com/antonline-Cyber-Week-2026-Sale-Up-to-70-off-free-shipping/22465175.html?iref=rss",
   "exact": false,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20antonline%20Cyber%20Week%202026%20Sale%3A%20Up%20to%2070%25%20off%20%2B%20free%20shipping"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20antonline%20Cyber%20Week%202026%20Sale%3A%20Up%20to%2070%25%20off%20%2B%20free%20shipping",
+  "link_tried3": true
  },
  {
   "id": "7ff77254daccc844",
@@ -29732,7 +29734,7 @@
  {
   "id": "14e0db55cd38225e",
   "title": "Oakley Men's OO9102 Holbrook Square Sunglasses | Matte Black/Prizm Ruby, 57 mm, Everyday, lightweight,contrast enhancement, mens sunglasses, 100% UV Protection $89",
-  "url": "https://slickdeals.net/f/20457228-oakley-men-s-oo9102-holbrook-square-sunglasses-matte-black-prizm-ruby-57-mm-everyday-lightweight-contrast-enhancement-mens-sunglasses-100-uv-protection-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+OO9102+Holbrook+Square+Sunglasses+Matte+Black+Prizm+Ruby+57+mm+Ever",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Oakley",
@@ -29744,7 +29746,8 @@
   "source_url": "https://slickdeals.net/f/20457228-oakley-men-s-oo9102-holbrook-square-sunglasses-matte-black-prizm-ruby-57-mm-everyday-lightweight-contrast-enhancement-mens-sunglasses-100-uv-protection-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+OO9102+Holbrook+Square+Sunglasses+Matte+Black+Prizm+Ruby+57+mm+Ever",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d3e1cf33303e8756",
@@ -29803,7 +29806,7 @@
  {
   "id": "502be0f06b5f4684",
   "title": "Oakley Men's Actuator Low Bridge Fit Rectangular Sunglasses (Matte Grey Smoke/Prizm Tungsten) $89.00",
-  "url": "https://slickdeals.net/f/20439447-oakley-men-s-actuator-low-bridge-fit-rectangular-sunglasses-matte-grey-smoke-prizm-tungsten-89-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+Actuator+Low+Bridge+Fit+Rectangular+Sunglasses",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Oakley",
@@ -29815,7 +29818,8 @@
   "source_url": "https://slickdeals.net/f/20439447-oakley-men-s-actuator-low-bridge-fit-rectangular-sunglasses-matte-grey-smoke-prizm-tungsten-89-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+Actuator+Low+Bridge+Fit+Rectangular+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "fea46cae1b5e27f5",
@@ -29838,7 +29842,7 @@
  {
   "id": "10b2183f2276693e",
   "title": "Oakley Men's OO9417 Holbrook XL Square Sunglasses (Matte Black/Prizm Deep Water Polarized) $99.00",
-  "url": "https://slickdeals.net/f/20431425-oakley-men-s-oo9417-holbrook-xl-square-sunglasses-matte-black-prizm-deep-water-polarized-99-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+OO9417+Holbrook+XL+Square+Sunglasses",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Oakley",
@@ -29850,7 +29854,8 @@
   "source_url": "https://slickdeals.net/f/20431425-oakley-men-s-oo9417-holbrook-xl-square-sunglasses-matte-black-prizm-deep-water-polarized-99-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+OO9417+Holbrook+XL+Square+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "14b5c2addaaf287c",
@@ -29873,7 +29878,7 @@
  {
   "id": "3367eed91045481a",
   "title": "Meta: Up to 25% Off AI Glasses + Free Shipping",
-  "url": "https://slickdeals.net/f/20358804-meta-up-to-25-off-ai-glasses-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Meta+Up+to+25+Off+AI+Glasses+%2B",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Oakley",
@@ -29885,7 +29890,8 @@
   "source_url": "https://slickdeals.net/f/20358804-meta-up-to-25-off-ai-glasses-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Meta+Up+to+25+Off+AI+Glasses+%2B",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9b2e57703b2605a5",
@@ -29962,7 +29968,7 @@
  {
   "id": "8b404372d978de3c",
   "title": "Meta Adventurer AI Smart Glasses with Meta AI, Clear Lens, Black $239",
-  "url": "https://slickdeals.net/f/20319501-meta-adventurer-ai-smart-glasses-with-meta-ai-clear-lens-black-239?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Meta+Adventurer+AI+Smart+Glasses+with+Meta+AI+Clear+Lens+Black",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Oakley",
@@ -29974,12 +29980,13 @@
   "source_url": "https://slickdeals.net/f/20319501-meta-adventurer-ai-smart-glasses-with-meta-ai-clear-lens-black-239?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Meta+Adventurer+AI+Smart+Glasses+with+Meta+AI+Clear+Lens+Black",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "67dcfe6d40f2eaa1",
   "title": "Oakley Youth Inverter Gaming Collection Glasses (Various Colors) $44 + Free Shipping on $50+",
-  "url": "https://slickdeals.net/f/20307750-oakley-youth-inverter-gaming-collection-glasses-various-colors-44-free-shipping-on-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+Youth+Inverter+Gaming+Collection+Glasses",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Oakley",
@@ -29991,7 +29998,8 @@
   "source_url": "https://slickdeals.net/f/20307750-oakley-youth-inverter-gaming-collection-glasses-various-colors-44-free-shipping-on-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Youth+Inverter+Gaming+Collection+Glasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "faa07ade23aa8a99",
@@ -30012,7 +30020,7 @@
  {
   "id": "147d5f87479c653d",
   "title": "Ray-Ban, Oakley, Costa, Under Armour Sunglasses (Non & Polarized) Up to 60% Off + Free Shipping",
-  "url": "https://slickdeals.net/f/20228913-ray-ban-oakley-costa-under-armour-sunglasses-non-polarized-up-to-60-off-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Ray-Ban+Oakley+Costa+Under+Armour+Sunglasses+Up+to+60+Off+%2B",
   "why": "Ray-Ban 60% off",
   "category": "fashion",
   "source": "Slickdeals: Oakley",
@@ -30024,12 +30032,13 @@
   "source_url": "https://slickdeals.net/f/20228913-ray-ban-oakley-costa-under-armour-sunglasses-non-polarized-up-to-60-off-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Ray-Ban+Oakley+Costa+Under+Armour+Sunglasses+Up+to+60+Off+%2B",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "a95e2f9d52be0c48",
   "title": "Oakley Tincan Men's 6-Panel Cap (Large, Nile Green) $18.99 + Free Shipping w/ Prime or $6 Fee per Order",
-  "url": "https://slickdeals.net/f/20186025-oakley-tincan-men-s-6-panel-cap-large-nile-green-18-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+Tincan+Men%27s+6-Panel+Cap",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Oakley",
@@ -30041,12 +30050,13 @@
   "source_url": "https://slickdeals.net/f/20186025-oakley-tincan-men-s-6-panel-cap-large-nile-green-18-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Tincan+Men%27s+6-Panel+Cap",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "84be02714a03d73d",
   "title": "Oakley & Ray-Ban Sunglasses Deals at Zulily $56.99",
-  "url": "https://slickdeals.net/f/20184294-oakley-ray-ban-sunglasses-deals-at-zulily-56-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+%26+Ray-Ban+Sunglasses+Deals+at+Zulily",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Oakley",
@@ -30058,12 +30068,13 @@
   "source_url": "https://slickdeals.net/f/20184294-oakley-ray-ban-sunglasses-deals-at-zulily-56-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Oakley+%26+Ray-Ban+Sunglasses+Deals+at+Zulily",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "2053beb34eadd1f1",
   "title": "[Prime] Oakley Men's SI Cotton Cap (Various) LG/XL from $16 + Free Shipping $16.04",
-  "url": "https://slickdeals.net/f/20116122-prime-oakley-men-s-si-cotton-cap-various-lg-xl-from-16-free-shipping-16-04?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+SI+Cotton+Cap+LG+XL+from",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Oakley",
@@ -30075,12 +30086,13 @@
   "source_url": "https://slickdeals.net/f/20116122-prime-oakley-men-s-si-cotton-cap-various-lg-xl-from-16-free-shipping-16-04?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+SI+Cotton+Cap+LG+XL+from",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "7c8a146ea7325dec",
   "title": "Extra 20% off on Ray-Ban & Oakley Sunglasses at Woot!",
-  "url": "https://slickdeals.net/f/20068377-extra-20-off-on-ray-ban-oakley-sunglasses-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Extra+20+off+on+Ray-Ban+%26+Oakley+Sunglasses",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Oakley",
@@ -30092,12 +30104,13 @@
   "source_url": "https://slickdeals.net/f/20068377-extra-20-off-on-ray-ban-oakley-sunglasses-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Extra+20+off+on+Ray-Ban+%26+Oakley+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "f826b75d8b978dd3",
   "title": "Wild $400+ price drop hits most affordable 13-inch M5 iPad Pro (All-time low) - 9to5Toys",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS19FaEJvbzl1WnhoRGd3eVlnYnRyOGNPcndPWk12UUJwWjB0dHB1dHd4SkZRdG1UV3VubUw3aFRNZk4zN2RQTWFkVHlVU1VKOTM0TmhnVDBBS3dwcVZrS2ZjMmRYdWpxNEkxQm9CUXNQb0VYeGxzS0gzVGhzUzZJRWtHMUo1ZmFhN0JCWTdHM3JJRzg?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=Wild",
   "why": "Ipad — all-time low",
   "category": "tech",
   "source": "Google: Apple deal",
@@ -30109,7 +30122,8 @@
   "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS19FaEJvbzl1WnhoRGd3eVlnYnRyOGNPcndPWk12UUJwWjB0dHB1dHd4SkZRdG1UV3VubUw3aFRNZk4zN2RQTWFkVHlVU1VKOTM0TmhnVDBBS3dwcVZrS2ZjMmRYdWpxNEkxQm9CUXNQb0VYeGxzS0gzVGhzUzZJRWtHMUo1ZmFhN0JCWTdHM3JJRzg?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Wild",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "3ddc4a71c832c31c",
@@ -30168,7 +30182,7 @@
  {
   "id": "12c8dff7974430dc",
   "title": "New Midnight OLED iPad mini live again at $100 off (All-time low) - 9to5Toys",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vd2dydlVaY2FvSXhjVUh4VHdCbWx2SDdidExadS13ZVVJWklEOUxPd1BkZmZqVWJVR3hQUl9qcnMtZ0d0V0xzd2ZRTVp0MmlvcF9EUGl5YkxOYUU3R3FLM05pa3lWZGt4SFZkRFBRVjAxUXJJaUZlWFBXRQ?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=Midnight+OLED+iPad+mini+live+again+at",
   "why": "Ipad — all-time low",
   "category": "tech",
   "source": "Google: Apple deal",
@@ -30180,12 +30194,13 @@
   "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vd2dydlVaY2FvSXhjVUh4VHdCbWx2SDdidExadS13ZVVJWklEOUxPd1BkZmZqVWJVR3hQUl9qcnMtZ0d0V0xzd2ZRTVp0MmlvcF9EUGl5YkxOYUU3R3FLM05pa3lWZGt4SFZkRFBRVjAxUXJJaUZlWFBXRQ?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Midnight+OLED+iPad+mini+live+again+at",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "8aba92e06f9cbb6b",
   "title": "AirPods 5 Drop to $99, a New All-Time Low ($30 Off) [Deal] - iClarified",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdGh6MHhPZmxTTm90eVowTE5pRGQ0QzBTZ2VnWEd1S2RFTVliUF9ITlVTQktQVVQtcHpuWlBTSldDcnpGbEZfMEYySEpnSDcxNklHSkFNMENOY0tCSFBzMzF2Zk9TNkpodDRmWHZnbS1tZG5qVTVRX01SVkVWSXpWeGFodzBVc0U?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=AirPods+5+Drop+to",
   "why": "Airpods — all-time low",
   "category": "tech",
   "source": "Google: Apple deal",
@@ -30197,7 +30212,8 @@
   "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdGh6MHhPZmxTTm90eVowTE5pRGQ0QzBTZ2VnWEd1S2RFTVliUF9ITlVTQktQVVQtcHpuWlBTSldDcnpGbEZfMEYySEpnSDcxNklHSkFNMENOY0tCSFBzMzF2Zk9TNkpodDRmWHZnbS1tZG5qVTVRX01SVkVWSXpWeGFodzBVc0U?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=AirPods+5+Drop+to",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9cfe5ff0a31a39a0",
@@ -30220,7 +30236,7 @@
  {
   "id": "312a601ae105c5ef",
   "title": "SteelSeries’ Apex Pro TKL Gen 3 keyboard with magnetic switches, OLED, more hits a new low at $124 (Save $76) - 9to5Toys",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNG5ZcXc0TDNwUlpjVVRPV29fd2lIc3hVNlBRT0N5SnpJbGRwczBKYzNGVXN4NU8tRUdVbjUwbDNWdkFiRHFPd0NNS3lieHVydmVNWTlGWWV1SnF6Z2s3UFZHeHJoc1hJM29KTzZSSjMtdi12OXJlTDZqWTEtZS1qcERhczgxa0FuUlo3blpRQm1hTkg2X1gtQjQ2dWpYSUdVSk5DWm9uamNzX0VSbWh6LWhTRQ?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=SteelSeries+Apex+Pro+TKL+Gen+3+keyboard+with+magnetic+switches+OLED+more+hits+a+",
   "why": "Oled — new low",
   "category": "tech",
   "source": "Google: Apple deal",
@@ -30232,7 +30248,8 @@
   "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNG5ZcXc0TDNwUlpjVVRPV29fd2lIc3hVNlBRT0N5SnpJbGRwczBKYzNGVXN4NU8tRUdVbjUwbDNWdkFiRHFPd0NNS3lieHVydmVNWTlGWWV1SnF6Z2s3UFZHeHJoc1hJM29KTzZSSjMtdi12OXJlTDZqWTEtZS1qcERhczgxa0FuUlo3blpRQm1hTkg2X1gtQjQ2dWpYSUdVSk5DWm9uamNzX0VSbWh6LWhTRQ?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=SteelSeries+Apex+Pro+TKL+Gen+3+keyboard+with+magnetic+switches+OLED+more+hits+a+",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "15d6529fe4d3d096",
@@ -30246,11 +30263,11 @@
   "pct": null,
   "price": 1300.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://www.dealnews.com/products/Lenovo/Lenovo-Legion-5-a-Ryzen-7-253-15-3-Laptop-w-NVIDIA-Ge-Force-RTX-5050/568152.html?iref=rss",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Alenovo.com+Lenovo+Legion+5a+Ryzen+7+253+15.3+Laptop+w+NVIDIA+GeForce+RTX+5050+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "cd3bb8b23feea8ba",
@@ -30264,11 +30281,11 @@
   "pct": null,
   "price": 99.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://www.dealnews.com/products/Beats/Beats-Solo-4-Wireless-On-Ear-Bluetooth-Headphones/539971.html?iref=rss",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Beats+Solo+4+Wireless+On-Ear+Bluetooth+Headphones+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c21daeeb7c3bbaec",
@@ -30462,11 +30479,11 @@
   "pct": null,
   "price": 300.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20369922-bulova-marine-star-automatic-blue-dial-men-s-watch-jomashop-app-req-d-300?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+BULOVA+Marine+Star+Automatic+Blue+Dial+Men%27s+Watch+Jomashop+App+Req+d",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ceb4bbb286b73309",
@@ -30498,11 +30515,11 @@
   "pct": null,
   "price": 170.39,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20292915-bulova-men-s-misc-sport-chronograph-quartz-black-silicon-watch-43-mm-98a211-170-39?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bulova+Men%27s+Misc+Sport+Chronograph+Quartz+Black+Silicon+Watch+43+MM+98A211",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "2be91261281cf99b",
@@ -30516,11 +30533,11 @@
   "pct": null,
   "price": 349.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20269893-bulova-mens-marine-star-41-5mm-automatic-stainless-blue-model-98b466-349?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bulova+Mens+Marine+Star+41.5mm+Automatic+Stainless+Blue+Model+98B466",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "75f428bcc72634cf",
@@ -30534,11 +30551,11 @@
   "pct": null,
   "price": 296.08,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20229144-bulova-men-s-marine-star-two-tone-stainless-steel-chronograph-quartz-watch-blue-dial-style-98h37-296-08?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bulova+Men%27s+Marine+Star+Two-Tone+Stainless+Steel+Chronograph+Quartz+Watch+Blue+",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "574596136ca9f349",
@@ -30606,11 +30623,11 @@
   "pct": null,
   "price": 226.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20165517-refurbished-bulova-men-s-american-clipper-day-date-automatic-black-watch-42mm-96c130-226?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=REFURBISHED+Bulova+Men%27s+American+Clipper+Day+Date+Automatic+Black+Watch+42MM+96",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "e6f141119c894aea",
@@ -30624,11 +30641,11 @@
   "pct": null,
   "price": 265.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20165448-refurbished-bulova-men-s-a15-automatic-brown-watch-42mm-96a245-265?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=REFURBISHED+Bulova+Men%27s+A15+Automatic+Brown+Watch+42MM+96A245",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c37aa0b22f5cf942",
@@ -30642,11 +30659,11 @@
   "pct": null,
   "price": 229.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20131818-bulova-hack-automatic-ivory-dial-38mm-men-s-watch-229?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+BULOVA+Hack+Automatic+Ivory+Dial+38mm+Men%27s+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ceee8796c32144ac",
@@ -30660,11 +30677,11 @@
   "pct": null,
   "price": 486.5,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20073777-bulova-super-seville-486-5?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bulova+super+Seville",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "1cfd6322545c2a03",
@@ -30678,11 +30695,11 @@
   "pct": null,
   "price": 379.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20068209-bulova-super-seville-262-khz-sweeper-blue-dial-item-no-96b440-379-jomashop?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+BULOVA+Super+Seville+262+kHz+sweeper+Blue+Dial+Item+No.+96B440",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "60605027ecbdabf8",
@@ -30748,11 +30765,11 @@
   "pct": null,
   "price": 132.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19975944-caravelle-light-up-quartz-39mm-4-colorways-132?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Caravelle+Light+Up+Quartz+39mm+-+4+colorways",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b3e0bec325624e40",
@@ -30766,11 +30783,11 @@
   "pct": 25,
   "price": null,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19966239-bulova-labor-day-weekend-25-off?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bulova+Labor+day+weekend+25+OFF",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "471feb6f746b7172",
@@ -31550,11 +31567,11 @@
   "pct": null,
   "price": 139.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20405100-refurbished-bose-quietcomfort-around-ear-bluetooth-headphones-various-colors-139-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Around+Ear+Bluetooth+Headphones",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "991cb7aa52acb182",
@@ -31584,11 +31601,11 @@
   "pct": null,
   "price": 249.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20401575-new-bose-quietcomfort-ultra-headphones-1st-generation-249?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Ultra+Headphones",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "af65358ce86c7cae",
@@ -31636,11 +31653,11 @@
   "pct": null,
   "price": 958.4,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20409660-sony-bravia-6-65-oled-120hz-hdr10-4k-google-tv-2026-958-4?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sony+BRAVIA+6+65+OLED+120Hz+HDR10+4K+Google+TV",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "1dc7ade35a560537",
@@ -31848,11 +31865,11 @@
   "pct": null,
   "price": 118.2,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20428014-used-dji-neo-4k-mini-drone-3-battery-combo-118-2-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Used+DJI+Neo+4K+Mini+Drone+3-Battery+Combo",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6cdd6a3a85a8d042",
@@ -31870,7 +31887,8 @@
   "dates_tried3": true,
   "source_url": "https://slickdeals.net/f/20427987-refurbished-dji-mini-3-4k-hdr-drone-with-dji-rc-249-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "exact": false,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20Refurbished%20DJI%20Mini%203%204K%20HDR%20Drone%20with%20DJI%20RC"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20Refurbished%20DJI%20Mini%203%204K%20HDR%20Drone%20with%20DJI%20RC",
+  "link_tried3": true
  },
  {
   "id": "fa6e62902e678c2b",
@@ -31920,11 +31938,11 @@
   "pct": null,
   "price": 539.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20414712-dji-mini-5-pro-1-inch-cmos-4k-drone-with-225-gimbal-539-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=DJI+Mini+5+Pro+1-Inch+CMOS+4K+Drone+with+225+Gimbal",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "31c5bb86a0c7d240",
@@ -31938,11 +31956,11 @@
   "pct": null,
   "price": 523.89,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20413920-dji-avata-360-8k-60fps-fpv-drone-with-rc-2-controller-523-89-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=DJI+Avata+360+8K+60fps+FPV+Drone+with+RC+2+Controller",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "451dfc32ceaa8b3f",
@@ -31956,11 +31974,11 @@
   "pct": null,
   "price": 665.39,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20412999-refurbished-dji-mini-5-pro-fly-more-combo-plus-with-dji-rc-2-drone-with-camera-1-inch-cmos-obstacle-sensing-active-track-360-extended-battery-life-used-665-39?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Refurbished+DJI+Mini+5+Pro+Fly+More+Combo+Plus+with+DJI+RC+2+Drone+with+Camera+1",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9dfb67be1dcef2c4",
@@ -31974,11 +31992,11 @@
   "pct": null,
   "price": null,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20432490-apple-iphones-grade-a-replaced-parts-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Apple+iPhones+Grade+A+-+Replaced+Parts",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6f5b55fab8a15ea3",
@@ -32096,11 +32114,11 @@
   "pct": null,
   "price": 81.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20392638-refurb-grade-a-unit-32gb-apple-ipad-10-2-unlocked-tablet-silver-81-more-free-s-h-w-amazon-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Refurb+Grade+A+Unit+32GB+Apple+iPad+10.2+Unlocked+Tablet",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6a696ae4efcf94f8",
@@ -32354,11 +32372,11 @@
   "pct": 50,
   "price": 450.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/11/27/black-friday-deals-fold-8-echo-smart-display-pixel-watch-5/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Black+Friday+deals+Galaxy+Z+Fold+8+at+least",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "91717dc01fccb2bf",
@@ -32372,11 +32390,11 @@
   "pct": null,
   "price": null,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/11/27/best-thanksgiving-deals-pixel-galaxy-chargers/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Best+Black+Friday+deals+Google+Pixel+Watch+5+Pixel+11+Fold+8+accessories+TVs+mor",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "5d6e289d3b3901d5",
@@ -32390,11 +32408,11 @@
   "pct": null,
   "price": 692.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/11/24/black-friday-deals-pixel-11-watch-5-galaxy-buds-4-pro/",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Adell.com+Black+Friday+deals+Pixel+11",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "8d1d89a4629178f1",
@@ -32408,11 +32426,11 @@
   "pct": 60,
   "price": 130.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/11/23/black-friday-deals-android-alexa-tablets-echo-anker/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Black+Friday+deals+Android+Alexa+Tablets+from",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "e05ddb3613def0b1",
@@ -32444,11 +32462,11 @@
   "pct": null,
   "price": 400.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/11/19/black-friday-week-pixel-11-watch-5-android-auto-1000x/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Deals+Black+Friday+Week+now+live+Pixel+11",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "661471fbe8ecde97",
@@ -32480,11 +32498,11 @@
   "pct": 50,
   "price": 100.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/11/18/deals-pixel-watch-5-galaxy-watch-9-galaxy-tabs/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+Watch+5+hits+Black+Friday+price+at",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9a06cebfa743ddda",
@@ -32534,11 +32552,11 @@
   "pct": null,
   "price": 300.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/11/09/deals-z-fold-8-with-free-galaxy-buds-google-fitbit-edge/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Deals+Z+Fold+8",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "0f8c0d9b89577334",
@@ -32570,11 +32588,11 @@
   "pct": null,
   "price": 120.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/11/05/deals-nest-thermostat-pixelsnap-hue-bridge-pro-galaxy-book/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Deals+Latest+Nest+Learning+Thermostat+up+to",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "f4525f7668dd7b86",
@@ -32588,11 +32606,11 @@
   "pct": null,
   "price": 200.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/11/04/deals-pixel-watch-5-galaxy-z-fold-8-moto-tag-2-anker/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+Watch+5+up+to",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c590e7248a3ba660",
@@ -32606,11 +32624,11 @@
   "pct": 58,
   "price": 580.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/11/03/deals-pixel-11-580-off-google-home-speaker-dell-xps-13/",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Adell.com+Deals+Pixel+11+up+to",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6da6bc814e0f60dd",
@@ -32642,11 +32660,11 @@
   "pct": 25,
   "price": 350.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/10/30/deals-black-friday-doorbusters-pixel-11-pixel-watch-5/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Deals+Week+1+early+Black+Friday+Doorbusters+Pixel+11+series+up+to",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ecf9686a375f71aa",
@@ -32660,11 +32678,11 @@
   "pct": null,
   "price": 473.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/10/29/deals-galaxy-s26-ultra-ear-3a-lenovo-android-tablets/",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Galaxy+S26+Ultra",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "1242bb5e9589d09c",
@@ -32678,11 +32696,11 @@
   "pct": null,
   "price": 570.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/10/27/deals-galaxy-z-fold-8-buds-4-pro-cmf-watch-3-pro/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+Ultra+up+to",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "0f51d815491d1a4a",
@@ -32696,11 +32714,11 @@
   "pct": 55,
   "price": 150.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/10/23/deals-pixel-watch-5-lenovo-tab-plus-gen-2-ring-doorbell/",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Pixel+Watch+5+up+to",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9860226c4f9edf23",
@@ -32714,11 +32732,11 @@
   "pct": null,
   "price": 419.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/10/22/deals-pixel-11-pro-fold-s26-ultra-hp-oled-copilot-pc/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+11+Pro+Fold+up+to",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "fd5e455c70a68264",
@@ -32750,11 +32768,11 @@
   "pct": 35,
   "price": 455.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/10/20/deals-galaxy-s26-ultra-tcl-android-tab-magnetic-chargers/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+S26+Ultra",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "0745a5a7f4c274c5",
@@ -32768,11 +32786,11 @@
   "pct": null,
   "price": 570.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/10/19/deals-galaxy-z-fold-8-galaxy-tab-s12-1000xm6-buds/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+up+to",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "1f7cadfbb99814a7",
@@ -32804,11 +32822,11 @@
   "pct": null,
   "price": 108.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/10/14/deals-pixel-watch-5-tcl-nxtpaper-anker-display-hub/",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+Watch+5+up+to",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "e6ab3dae48f0dc06",
@@ -32822,11 +32840,11 @@
   "pct": 40,
   "price": 280.0,
   "found_at": "2026-12-04T18:26:20Z",
-  "link_tried3": true,
   "source_url": "https://9to5google.com/2026/10/13/deals-nothing-phone-3-headphone-a-pixel-11-idea-tab/",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Nothing+Phone",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b4430ac6f90e6b18",
@@ -32849,7 +32867,7 @@
  {
   "id": "6eb88430e1a0600f",
   "title": "Deals: Galaxy S26/Ultra up to $510 off, Lenovo IdeaPad 2K touchscreen laptop $250 off, Anker chargers, more",
-  "url": "https://9to5google.com/2026/10/09/deals-galaxy-s26-ultra-lenovo-ideapad-2k-pc-anker/",
+  "url": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Galaxy+S26+Ultra+up+to",
   "why": "",
   "category": "tech",
   "source": "9to5Google deals",
@@ -32859,12 +32877,15 @@
   "price": 510.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Galaxy+S26+Ultra+up+to"
+  "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Galaxy+S26+Ultra+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/10/09/deals-galaxy-s26-ultra-lenovo-ideapad-2k-pc-anker/",
+  "store": "Google"
  },
  {
   "id": "75a99058f79b7d48",
   "title": "Deals: Galaxy Z Fold 8 up to $628 off, Pixel 11 Pro up to nearly $400 off, Nothing Headphone (a) 35% off, more",
-  "url": "https://9to5google.com/2026/10/08/deals-galaxy-z-fold-8-pixel-11-pro-nothing-headphone-a/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+up+to",
   "why": "Ipad — 35% off",
   "category": "tech",
   "source": "9to5Google deals",
@@ -32874,12 +32895,15 @@
   "price": 628.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+up+to"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/10/08/deals-galaxy-z-fold-8-pixel-11-pro-nothing-headphone-a/",
+  "store": "Google"
  },
  {
   "id": "4b67aa7f3a2bd641",
   "title": "Prime Day 2 deals – Last chance: Galaxy Tab S12 up to $650 off w/ trade, S11 $355 off, Galaxy Z Fold 8 all-time low, more",
-  "url": "https://9to5google.com/2026/10/07/samsung-galaxy-tab-s12ultra-launch-deals-now-live-up-to-650-off/",
+  "url": "https://www.google.com/search?tbm=shop&q=Prime+Day+2+deals+Last+chance+Galaxy+Tab+S12+up+to",
   "why": "Watch deal",
   "category": "watches",
   "source": "9to5Google deals",
@@ -32889,12 +32913,15 @@
   "price": 650.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Prime+Day+2+deals+Last+chance+Galaxy+Tab+S12+up+to"
+  "similar": "https://www.google.com/search?tbm=shop&q=Prime+Day+2+deals+Last+chance+Galaxy+Tab+S12+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/10/07/samsung-galaxy-tab-s12ultra-launch-deals-now-live-up-to-650-off/",
+  "store": "Google"
  },
  {
   "id": "c14bc31bde6015f2",
   "title": "Prime Day 1 deals: Z Fold 8/Ultra $400 off, Pixel 11 series $300 off, Pixel Watch 5 from $335, Surface Laptops, more",
-  "url": "https://9to5google.com/2026/10/06/prime-day-1-deals-galaxy-z-fold-8-pixel-11-pixel-watch-5/",
+  "url": "https://www.google.com/search?tbm=shop&q=Prime+Day+1+deals+Z+Fold+8+Ultra",
   "why": "Watch deal",
   "category": "tech",
   "source": "9to5Google deals",
@@ -32904,12 +32931,15 @@
   "price": 400.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Prime+Day+1+deals+Z+Fold+8+Ultra"
+  "similar": "https://www.google.com/search?tbm=shop&q=Prime+Day+1+deals+Z+Fold+8+Ultra",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/10/06/prime-day-1-deals-galaxy-z-fold-8-pixel-11-pixel-watch-5/",
+  "store": "Google"
  },
  {
   "id": "763d7dd298e5c1c7",
   "title": "All of the best fall Prime Day deals: Pixel 11, Galaxy Z Fold 8, chargers, smart home, TVs, more",
-  "url": "https://9to5google.com/2026/10/06/best-fall-prime-day-deals-pixel-galaxy/",
+  "url": "https://www.google.com/search?tbm=shop&q=All+of+the+best+fall+Prime+Day+deals+Pixel+11+Galaxy+Z+Fold+8+chargers+smart+hom",
   "why": "Galaxy — all-time low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -32919,12 +32949,15 @@
   "price": null,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=All+of+the+best+fall+Prime+Day+deals+Pixel+11+Galaxy+Z+Fold+8+chargers+smart+hom"
+  "similar": "https://www.google.com/search?tbm=shop&q=All+of+the+best+fall+Prime+Day+deals+Pixel+11+Galaxy+Z+Fold+8+chargers+smart+hom",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/10/06/best-fall-prime-day-deals-pixel-galaxy/",
+  "store": "Google"
  },
  {
   "id": "0f74265d5f7068ca",
   "title": "Deals: Galaxy Z Fold 8 up to $546 off, Belkin magnetic charging stations from $43, up to $1,100 off TVs, more",
-  "url": "https://9to5google.com/2026/10/01/deals-galaxy-z-fold-8-belkin-magnetic-charging-stations/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+up+to",
   "why": "Galaxy — all-time low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -32934,12 +32967,15 @@
   "price": 546.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+up+to"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/10/01/deals-galaxy-z-fold-8-belkin-magnetic-charging-stations/",
+  "store": "Google"
  },
  {
   "id": "90a06632e253238a",
   "title": "Deals: All-new Fire TV Stick 4K 50% off, Galaxy S26 Ultra $335 off, NXTPAPER Android tabs, MotoTag 2, more",
-  "url": "https://9to5google.com/2026/09/30/deals-new-fire-tv-stick-4k-50-off-galaxy-s26-ultra/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+All-+Fire+TV+Stick+4K+50+off+Galaxy+S26+Ultra",
   "why": "Watch 50% off",
   "category": "watches",
   "source": "9to5Google deals",
@@ -32949,12 +32985,15 @@
   "price": 335.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+All-+Fire+TV+Stick+4K+50+off+Galaxy+S26+Ultra"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+All-+Fire+TV+Stick+4K+50+off+Galaxy+S26+Ultra",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/30/deals-new-fire-tv-stick-4k-50-off-galaxy-s26-ultra/",
+  "store": "Google"
  },
  {
   "id": "b227593def969e25",
   "title": "Deals: Galaxy Z Fold 8 up to $530 off, Lenovo Tab Plus Gen 2 $270 off, Echo speakers/displays 50% off, more",
-  "url": "https://9to5google.com/2026/09/28/deals-galaxy-fold-8-lenovo-tab-plus-gen-2-echo-displays/",
+  "url": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Galaxy+Z+Fold+8+up+to",
   "why": "Galaxy — all-time low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -32964,12 +33003,15 @@
   "price": 530.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Galaxy+Z+Fold+8+up+to"
+  "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Galaxy+Z+Fold+8+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/28/deals-galaxy-fold-8-lenovo-tab-plus-gen-2-echo-displays/",
+  "store": "Google"
  },
  {
   "id": "2ab1a155ccf9ffcd",
   "title": "Deals: Pixel 11 from under $750, TCL NXTPAPER phones from $180, up to $1,100 off Copilot+ PCs and laptops, more",
-  "url": "https://9to5google.com/2026/09/24/score-unlocked-pixel-11-at-under-750-via-best-buy-today/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+11+from+under",
   "why": "",
   "category": "tech",
   "source": "9to5Google deals",
@@ -32979,12 +33021,15 @@
   "price": 750.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+11+from+under"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+11+from+under",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/24/score-unlocked-pixel-11-at-under-750-via-best-buy-today/",
+  "store": "Google"
  },
  {
   "id": "f443e6760f67035b",
   "title": "Deals: Nothing CMF Buds Neo $21 all-time low, Galaxy Z Fold 8 $380 off, huge laptop discounts up to $1,050 off, more",
-  "url": "https://9to5google.com/2026/09/23/deals-galaxy-fold-8-nothing-buds-neo-ring-doorbell-4k/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Nothing+CMF+Buds+Neo",
   "why": "Galaxy — all-time low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -32994,12 +33039,15 @@
   "price": 21.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Nothing+CMF+Buds+Neo"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Nothing+CMF+Buds+Neo",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/23/deals-galaxy-fold-8-nothing-buds-neo-ring-doorbell-4k/",
+  "store": "Google"
  },
  {
   "id": "6b3c5a2e5ea5d76a",
   "title": "Deals: Galaxy Z Fold 8 Ultra up to $577 off, Fold 8 $250+ off, Copilot+ PC sale up to $650 off, more",
-  "url": "https://9to5google.com/2026/09/18/deals-galaxy-z-fold-8-ultra-copilot-pc-sale-lenovo/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+Ultra+up+to",
   "why": "",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33009,12 +33057,15 @@
   "price": 577.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+Ultra+up+to"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+Ultra+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/18/deals-galaxy-z-fold-8-ultra-copilot-pc-sale-lenovo/",
+  "store": "Google"
  },
  {
   "id": "c0a30bc4f2e9d7d4",
   "title": "Deals: Pixel Watch 5 LTE $100 off, Pixel 11 $120 off, Lenovo Yoga Mini PC $320 off, Bose flash sale, more",
-  "url": "https://9to5google.com/2026/09/17/deals-pixel-watch-5-pixel-11-lenovo-yoga-mini-pc-bose/",
+  "url": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Pixel+Watch+5+LTE",
   "why": "Watch deal",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33024,12 +33075,15 @@
   "price": 100.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Pixel+Watch+5+LTE"
+  "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Pixel+Watch+5+LTE",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/17/deals-pixel-watch-5-pixel-11-lenovo-yoga-mini-pc-bose/",
+  "store": "Google"
  },
  {
   "id": "991d5d381bb5ca8f",
   "title": "Deals: New Olive Pixel Buds Pro 2 Amazon low, Galaxy A57 $100 off, TCL Android tabs $150, more",
-  "url": "https://9to5google.com/2026/09/15/deals-olive-pixel-buds-pro-2-galaxy-a57-tcl-android-tabs/",
+  "url": "https://www.amazon.com/s?k=Deals+Olive+Pixel+Buds+Pro+2+Amazon+low+Galaxy+A57",
   "why": "Galaxy — all-time low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33039,12 +33093,15 @@
   "price": 100.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.amazon.com/s?k=Deals+Olive+Pixel+Buds+Pro+2+Amazon+low+Galaxy+A57"
+  "similar": "https://www.amazon.com/s?k=Deals+Olive+Pixel+Buds+Pro+2+Amazon+low+Galaxy+A57",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/15/deals-olive-pixel-buds-pro-2-galaxy-a57-tcl-android-tabs/",
+  "store": "Amazon"
  },
  {
   "id": "e9a2592e573ab3fb",
   "title": "Deals: Pixel 11 Amazon price drops, Pixelsnap cases, Galaxy Watch 9 from $300, Anker chargers, more",
-  "url": "https://9to5google.com/2026/09/14/pixel-11-amazon-deals-pixelsnap-cases-galaxy-watch-9/",
+  "url": "https://www.amazon.com/s?k=Deals+Pixel+11+Amazon+price+drops+Pixelsnap+cases+Galaxy+Watch+9+from",
   "why": "Watch 30% off",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33054,12 +33111,15 @@
   "price": 300.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.amazon.com/s?k=Deals+Pixel+11+Amazon+price+drops+Pixelsnap+cases+Galaxy+Watch+9+from"
+  "similar": "https://www.amazon.com/s?k=Deals+Pixel+11+Amazon+price+drops+Pixelsnap+cases+Galaxy+Watch+9+from",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/14/pixel-11-amazon-deals-pixelsnap-cases-galaxy-watch-9/",
+  "store": "Amazon"
  },
  {
   "id": "944a3eb58ee13576",
   "title": "Deals: Galaxy Z Fold 8 + Galaxy Watch 8/Ultra 2 up to $520 off, Pixel 11 models up to $322 off, more",
-  "url": "https://9to5google.com/2026/09/10/deals-galaxy-z-fold-8-galaxy-watch-8-ultra-2-pixel-11/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+%2B+Galaxy+Watch+8+Ultra+2+up+to",
   "why": "Watch deal",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33069,12 +33129,15 @@
   "price": 520.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+%2B+Galaxy+Watch+8+Ultra+2+up+to"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Z+Fold+8+%2B+Galaxy+Watch+8+Ultra+2+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/10/deals-galaxy-z-fold-8-galaxy-watch-8-ultra-2-pixel-11/",
+  "store": "Google"
  },
  {
   "id": "28965c7b41204eb8",
   "title": "Deals: Galaxy Z Fold 8 lowest price ever at $250 off, Lenovo Pro Gen 2 Android tab $315, Nothing Ear (3a) $80, more",
-  "url": "https://9to5google.com/2026/09/08/deals-galaxy-z-fold-8-lowest-price-lenovo-tab-pro-gen-2/",
+  "url": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Galaxy+Z+Fold+8+lowest+price+ever+at",
   "why": "Galaxy — all-time low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33084,12 +33147,15 @@
   "price": 250.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Galaxy+Z+Fold+8+lowest+price+ever+at"
+  "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Galaxy+Z+Fold+8+lowest+price+ever+at",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/08/deals-galaxy-z-fold-8-lowest-price-lenovo-tab-pro-gen-2/",
+  "store": "Google"
  },
  {
   "id": "130b3bd57183a26a",
   "title": "All of the best Labor Day deals: Galaxy Z Fold 8 $250 off, Pixel 11, Anker chargers, TVs, much more",
-  "url": "https://9to5google.com/2026/09/07/all-best-labor-day-deals/",
+  "url": "https://www.google.com/search?tbm=shop&q=All+of+the+best+Labor+Day+deals+Galaxy+Z+Fold+8",
   "why": "Galaxy — all-time low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33099,12 +33165,15 @@
   "price": 250.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=All+of+the+best+Labor+Day+deals+Galaxy+Z+Fold+8"
+  "similar": "https://www.google.com/search?tbm=shop&q=All+of+the+best+Labor+Day+deals+Galaxy+Z+Fold+8",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/07/all-best-labor-day-deals/",
+  "store": "Google"
  },
  {
   "id": "211d55fec2cce644",
   "title": "Deals: Galaxy S26 FE + FREE $200 Amazon gift card, Fold 8 Ultra up to $600 off, LG 65-inch OLED TV $800 off, more",
-  "url": "https://9to5google.com/2026/09/04/deals-galaxy-s26-fe-amazon-gift-card-fold-8-ultra/",
+  "url": "https://www.amazon.com/s?k=Deals+Galaxy+S26+FE+%2B+FREE",
   "why": "Galaxy — all-time low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33114,12 +33183,15 @@
   "price": 200.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.amazon.com/s?k=Deals+Galaxy+S26+FE+%2B+FREE"
+  "similar": "https://www.amazon.com/s?k=Deals+Galaxy+S26+FE+%2B+FREE",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/04/deals-galaxy-s26-fe-amazon-gift-card-fold-8-ultra/",
+  "store": "Amazon"
  },
  {
   "id": "686e65776560924d",
   "title": "Deals: Pixel 11 Pro up to $242 off, Moto Tag 2 trackers from $17.50 each, Lenovo’s new 3.5K Android tablet at $332, more",
-  "url": "https://9to5google.com/2026/09/03/deals-pixel-11-pro-moto-tag-2-new-lenovo-android-tablet/",
+  "url": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Pixel+11+Pro+up+to",
   "why": "Pixel — all-time low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33129,12 +33201,15 @@
   "price": 242.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Pixel+11+Pro+up+to"
+  "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Pixel+11+Pro+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/03/deals-pixel-11-pro-moto-tag-2-new-lenovo-android-tablet/",
+  "store": "Google"
  },
  {
   "id": "7f534aeae3de1494",
   "title": "Deals: Nothing Ear (3a) from $67, Galaxy Flip 8 $320 off, 2026 IdeaPad $620 off, Sony Google Gemini TV $800 off, more",
-  "url": "https://9to5google.com/2026/09/02/deals-nothing-ear-3a-galaxy-flip-8-2026-ideapad/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Nothing+Ear+from",
   "why": "",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33144,12 +33219,15 @@
   "price": 67.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Nothing+Ear+from"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Nothing+Ear+from",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/02/deals-nothing-ear-3a-galaxy-flip-8-2026-ideapad/",
+  "store": "Google"
  },
  {
   "id": "6804175b469197f6",
   "title": "Deals: Best Buy Labor Day sale, Pixel 11 series up to $320 off, Z Fold 8 Ultra up to $600 off, more",
-  "url": "https://9to5google.com/2026/09/01/deals-best-buy-labor-day-sale-pixel-11-fold-8-ultra/",
+  "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Deals+Best+Buy+Labor+Day+Pixel+11+series+up+to",
   "why": "",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33159,12 +33237,15 @@
   "price": 320.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=Deals+Best+Buy+Labor+Day+Pixel+11+series+up+to"
+  "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=Deals+Best+Buy+Labor+Day+Pixel+11+series+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/09/01/deals-best-buy-labor-day-sale-pixel-11-fold-8-ultra/",
+  "store": "Bestbuy"
  },
  {
   "id": "ba73858f40d7fa87",
   "title": "Deals: Nothing Ear (3a) hits $79 all-time low, CMF Clip Pro $79, Galaxy Z Fold 8 Ultra $300+ off, more",
-  "url": "https://9to5google.com/2026/08/31/deals-nothing-ear-3a-best-price-cmf-clip-pro/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Nothing+Ear+hits",
   "why": "Galaxy — all-time low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33174,12 +33255,15 @@
   "price": 79.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Nothing+Ear+hits"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Nothing+Ear+hits",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/08/31/deals-nothing-ear-3a-best-price-cmf-clip-pro/",
+  "store": "Google"
  },
  {
   "id": "5e8c9c9cc87badbb",
   "title": "Deals: Galaxy S26 Ultra bundles $370 off, Moto Tag 2 from $17.50 each, TCL 2026 Google AI TVs up to $800 off, more",
-  "url": "https://9to5google.com/2026/08/25/deals-galaxy-s26-ultra-moto-tag-2-tcl-google-ai-tv/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+S26+Ultra+bundles",
   "why": "Watch deal",
   "category": "watches",
   "source": "9to5Google deals",
@@ -33189,12 +33273,15 @@
   "price": 370.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+S26+Ultra+bundles"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+S26+Ultra+bundles",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/08/25/deals-galaxy-s26-ultra-moto-tag-2-tcl-google-ai-tv/",
+  "store": "Google"
  },
  {
   "id": "31ec4dfcd46b7232",
   "title": "Deals: TCL Android tablets from $150, Chipolo Google Find Hub wallet CARD $33, LG C6 OLED $1,000 off + $50 credit, more",
-  "url": "https://9to5google.com/2026/08/24/deals-tcl-android-tablet-chipolo-find-card-lg-c6-oled/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+TCL+Android+tablets+from",
   "why": "Oled — all-time low",
   "category": "fashion",
   "source": "9to5Google deals",
@@ -33204,12 +33291,15 @@
   "price": 150.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+TCL+Android+tablets+from"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+TCL+Android+tablets+from",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/08/24/deals-tcl-android-tablet-chipolo-find-card-lg-c6-oled/",
+  "store": "Google"
  },
  {
   "id": "5e272cf66f60ae7f",
   "title": "Deals: NXTPAPER Android tabs and phones from $160, 1-day LG sale – TVs from $330 and gram laptops up to $1,500 off, more",
-  "url": "https://9to5google.com/2026/08/20/deals-nxtpaper-android-tabs-lg-sale-tvs-laptops/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+NXTPAPER+Android+tabs+and+phones+from",
   "why": "",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33219,12 +33309,15 @@
   "price": 160.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+NXTPAPER+Android+tabs+and+phones+from"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+NXTPAPER+Android+tabs+and+phones+from",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/08/20/deals-nxtpaper-android-tabs-lg-sale-tvs-laptops/",
+  "store": "Google"
  },
  {
   "id": "ef3cd2b52d529f21",
   "title": "Deals: 1-day Galaxy sale – Tabs from $215, S26 cases 60% off, Olive Pixel Buds Pro 2, Galaxy Book $750 off, more",
-  "url": "https://9to5google.com/2026/08/18/deals-galaxy-tabs-s26-accessories-olive-pixel-buds-pro-2/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+1-day+Galaxy+Tabs+from",
   "why": "Galaxy — 60% off",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33234,12 +33327,15 @@
   "price": 215.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+1-day+Galaxy+Tabs+from"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+1-day+Galaxy+Tabs+from",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/08/18/deals-galaxy-tabs-s26-accessories-olive-pixel-buds-pro-2/",
+  "store": "Google"
  },
  {
   "id": "7472267ad054ab15",
   "title": "Deals: Best Buy 60th Anniversary Sale, Pixelsnap cases 20% off, Copilot+ PCs up to $1,350 off, Nothing Headphone (a), more",
-  "url": "https://9to5google.com/2026/08/17/deals-best-buy-anniversary-sale-nothing-headphone-a/",
+  "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Deals+Best+Buy+60th+Anniversary+Pixelsnap+cases+20+off+Copilot%2B+PCs+up+to",
   "why": "Pixel — all-time low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33249,12 +33345,15 @@
   "price": 1350.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=Deals+Best+Buy+60th+Anniversary+Pixelsnap+cases+20+off+Copilot%2B+PCs+up+to"
+  "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=Deals+Best+Buy+60th+Anniversary+Pixelsnap+cases+20+off+Copilot%2B+PCs+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/08/17/deals-best-buy-anniversary-sale-nothing-headphone-a/",
+  "store": "Bestbuy"
  },
  {
   "id": "2b58b0b5b35b09ee",
   "title": "Deals: Pixel 11 Pro XL extra $150 off + $200 credit, FREE Google Home Speaker offer, Legion Tab all-time low, more",
-  "url": "https://9to5google.com/2026/08/14/deals-pixel-11-free-google-home-speaker-legion-tab/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+11+Pro+XL+extra",
   "why": "Pixel — all-time low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33264,12 +33363,15 @@
   "price": 150.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+11+Pro+XL+extra"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+11+Pro+XL+extra",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/08/14/deals-pixel-11-free-google-home-speaker-legion-tab/",
+  "store": "Google"
  },
  {
   "id": "c6931020e79db048",
   "title": "Deals: Pixel 11/Pro pre-orders live at up to $600 off, FREE $200 credits, 50% off new Pixel Watch 5, more",
-  "url": "https://9to5google.com/2026/08/12/best-pixel-11-preorder-deals/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+11+Pro+pre-orders+live+at+up+to",
   "why": "Watch 50% off",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33279,12 +33381,15 @@
   "price": 600.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+11+Pro+pre-orders+live+at+up+to"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Pixel+11+Pro+pre-orders+live+at+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/08/12/best-pixel-11-preorder-deals/",
+  "store": "Google"
  },
  {
   "id": "0809663e50f3b7b5",
   "title": "Deals: Z Fold 8 re-stock, Pixel 10a nearly $120 off, Nothing Headphone (a) $159, Anker back to school sale, more",
-  "url": "https://9to5google.com/2026/08/10/deals-fold-8-pixel-10a-nothing-headphone-a-anker/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Z+Fold+8+re-stock+Pixel+10a+nearly",
   "why": "",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33294,12 +33399,15 @@
   "price": 120.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Z+Fold+8+re-stock+Pixel+10a+nearly"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Z+Fold+8+re-stock+Pixel+10a+nearly",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/08/10/deals-fold-8-pixel-10a-nothing-headphone-a-anker/",
+  "store": "Google"
  },
  {
   "id": "0876520732bc4ba7",
   "title": "Deals: Even better Galaxy Fold 8/Buds 4 Pro bundle deal, Pixel 10a from $385, Lenovo Android tablet $150, more",
-  "url": "https://9to5google.com/2026/08/03/deals-fold-8-buds-4-pro-bundle-pixel-10a-lenovo-tablet/",
+  "url": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Even+better+Galaxy+Fold+8+Buds+4+Pro+bundle+Pixel+10a+from",
   "why": "",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33309,12 +33417,15 @@
   "price": 385.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Even+better+Galaxy+Fold+8+Buds+4+Pro+bundle+Pixel+10a+from"
+  "similar": "https://www.google.com/search?q=site%3Alenovo.com+Deals+Even+better+Galaxy+Fold+8+Buds+4+Pro+bundle+Pixel+10a+from",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/08/03/deals-fold-8-buds-4-pro-bundle-pixel-10a-lenovo-tablet/",
+  "store": "Google"
  },
  {
   "id": "d5504f42c1b32beb",
   "title": "Deals: Fold 8/Ultra, 2-in-1 Copilot+ PCs and Surface Pro up to $500 off, LG TVs from $330, new transparent metal power bank, more",
-  "url": "https://9to5google.com/2026/07/31/deals-fold-8-ultra-surface-pro-lg-tv/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Fold+8+Ultra+2-in-1+Copilot%2B+PCs+and+Surface+Pro+up+to",
   "why": "",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33324,12 +33435,15 @@
   "price": 500.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Fold+8+Ultra+2-in-1+Copilot%2B+PCs+and+Surface+Pro+up+to"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Fold+8+Ultra+2-in-1+Copilot%2B+PCs+and+Surface+Pro+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/07/31/deals-fold-8-ultra-surface-pro-lg-tv/",
+  "store": "Google"
  },
  {
   "id": "1a8efa2f375f580d",
   "title": "Deals: Galaxy Tab S11 Ultra up to $515 off, FREE buds, official Fold 8/Ultra cases 30% off, OmniBook X Copilot+ PC $550 off, more",
-  "url": "https://9to5google.com/2026/07/29/deals-galaxy-tab-s11-ultra-fold-8-cases-omnibook-x-pc/",
+  "url": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Tab+S11+Ultra+up+to",
   "why": "Galaxy — new low",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33339,12 +33453,15 @@
   "price": 515.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Tab+S11+Ultra+up+to"
+  "similar": "https://www.google.com/search?tbm=shop&q=Deals+Galaxy+Tab+S11+Ultra+up+to",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/07/29/deals-galaxy-tab-s11-ultra-fold-8-cases-omnibook-x-pc/",
+  "store": "Google"
  },
  {
   "id": "08e14bcb22443dcd",
   "title": "Deals: Fold 8/Galaxy Watch, Galaxy A57 at $425 low, NXTPAPER 11 tab $160, Best Buy back to school sale, more",
-  "url": "https://9to5google.com/2026/07/27/deals-fold-8-galaxy-watch-galaxy-a57-nxtpaper-11/",
+  "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Deals+Fold+8+Galaxy+Watch+Galaxy+A57+at",
   "why": "Watch deal",
   "category": "tech",
   "source": "9to5Google deals",
@@ -33354,6 +33471,712 @@
   "price": 425.0,
   "found_at": "2026-12-04T18:26:20Z",
   "exact": false,
-  "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=Deals+Fold+8+Galaxy+Watch+Galaxy+A57+at"
+  "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=Deals+Fold+8+Galaxy+Watch+Galaxy+A57+at",
+  "link_tried3": true,
+  "source_url": "https://9to5google.com/2026/07/27/deals-fold-8-galaxy-watch-galaxy-a57-nxtpaper-11/",
+  "store": "Bestbuy"
+ },
+ {
+  "id": "4f88e850fa125bbe",
+  "title": "dbrand Ghost Case with MagSafe for iPhone 17 Pro Max $17.99 + $5.49 Shipping or Free Store Pickup @ Best Buy",
+  "url": "https://www.bestbuy.com/site/searchpage.jsp?st=dbrand+Ghost+Case+with+MagSafe+for+iPhone+17+Pro+Max",
+  "why": "Iphone — 60% off",
+  "category": "tech",
+  "source": "Slickdeals Popular",
+  "urgent": false,
+  "hot": true,
+  "pct": 60,
+  "price": 17.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20470938-dbrand-ghost-case-with-magsafe-for-iphone-17-pro-max-17-99-5-49-shipping-or-free-store-pickup-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+  "store": "Bestbuy",
+  "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=dbrand+Ghost+Case+with+MagSafe+for+iPhone+17+Pro+Max",
+  "exact": false
+ },
+ {
+  "id": "31157e2dee25d4ae",
+  "title": "Beats Studio Buds + True Wireless Bluetooth Noise Cancelling Earbuds - Black/Gold $89.99",
+  "url": "https://www.target.com/s?searchTerm=Beats+Studio+Buds+%2B+True+Wireless+Bluetooth+Noise+Cancelling+Earbuds+-+Black+Gol",
+  "why": "",
+  "category": "everything",
+  "source": "Slickdeals Popular",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 89.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20470608-beats-studio-buds-true-wireless-bluetooth-noise-cancelling-earbuds-black-gold-89-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+  "store": "Target",
+  "similar": "https://www.target.com/s?searchTerm=Beats+Studio+Buds+%2B+True+Wireless+Bluetooth+Noise+Cancelling+Earbuds+-+Black+Gol",
+  "exact": false
+ },
+ {
+  "id": "3dc93320e5ebeb09",
+  "title": "4-Pack 5-mL Dolce & Gabbana Women's Mini Perfume Sampler Gift Set $35 + Free Shipping",
+  "url": "https://www.kohls.com/search.jsp?search=4-Pack+5-mL+Dolce+%26+Gabbana+Women%27s+Mini+Perfume+Sampler+Gift+Set",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: cologne",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 35.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20437581-4-pack-5-ml-dolce-gabbana-women-s-mini-perfume-sampler-gift-set-35-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Kohls",
+  "similar": "https://www.kohls.com/search.jsp?search=4-Pack+5-mL+Dolce+%26+Gabbana+Women%27s+Mini+Perfume+Sampler+Gift+Set",
+  "exact": false
+ },
+ {
+  "id": "7a18413154529005",
+  "title": "Sam's Club Members: 3.3-Oz Marc Jacobs Daisy Love Eau So Sweet Eau de Toilette $44.98 + Free S/H On orders $50+",
+  "url": "https://www.samsclub.com/s/Sam%27s%20Club%20Members%203.3-Oz%20Marc%20Jacobs%20Daisy%20Love%20Eau%20So%20Sweet%20Eau%20de%20Toilette",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: cologne",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 44.98,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20436558-sam-s-club-members-3-3-oz-marc-jacobs-daisy-love-eau-so-sweet-eau-de-toilette-44-98-free-s-h-on-orders-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Samsclub",
+  "similar": "https://www.samsclub.com/s/Sam%27s%20Club%20Members%203.3-Oz%20Marc%20Jacobs%20Daisy%20Love%20Eau%20So%20Sweet%20Eau%20de%20Toilette",
+  "exact": false
+ },
+ {
+  "id": "f7b73b7eb4a689bc",
+  "title": "2-Oz philosophy radiant grace intense eau de parfum $17.98 at Nordstrom Rack w/ Free Store Picukp",
+  "url": "https://www.nordstromrack.com/sr?keyword=2-Oz+philosophy+radiant+grace+intense+eau+de+parfum",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: cologne",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 17.98,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20429091-2-oz-philosophy-radiant-grace-intense-eau-de-parfum-17-98-at-nordstrom-rack-w-free-store-picukp?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Nordstromrack",
+  "similar": "https://www.nordstromrack.com/sr?keyword=2-Oz+philosophy+radiant+grace+intense+eau+de+parfum",
+  "exact": false
+ },
+ {
+  "id": "6add7f5a5d666275",
+  "title": "$12.26: Nautica Voyage Cologne for Men, 3.4 fl oz",
+  "url": "https://slickdeals.net/f/20419386-12-26-nautica-voyage-cologne-for-men-3-4-fl-oz?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: cologne",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 12.26,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "ab3a9914de14829b",
+  "title": "$43 FS Walmart by Abit: Hugo Boss HUGO Eau De Toilette, Cologne for Men, 6.7 Oz",
+  "url": "https://slickdeals.net/f/20381490-43-fs-walmart-by-abit-hugo-boss-hugo-eau-de-toilette-cologne-for-men-6-7-oz?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Slickdeals: cologne",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 43.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "cafc39eb386843a6",
+  "title": "Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone, Apple Watch & AirPods (Black) $10.99 + Free Shipping w/ Prime or on $35+",
+  "url": "https://www.amazon.com/s?k=Ouotoo+3-in-1+MagSafe+Wireless+Charging+Station+for+iPhone+Apple+Watch+%26+AirPods",
+  "why": "Apple Watch 50% off",
+  "category": "tech",
+  "source": "Slickdeals: watch",
+  "urgent": false,
+  "hot": true,
+  "pct": 50,
+  "price": 10.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20468241-ouotoo-3-in-1-magsafe-wireless-charging-station-for-iphone-apple-watch-airpods-black-10-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Ouotoo+3-in-1+MagSafe+Wireless+Charging+Station+for+iPhone+Apple+Watch+%26+AirPods",
+  "exact": false
+ },
+ {
+  "id": "558b35c0f16dc002",
+  "title": "Winter Running Gloves w/ Watch Window & Touchscreen $6.99 w/ Promo Code + Free Shipping w/ Prime or on $35+",
+  "url": "https://www.amazon.com/s?k=Winter+Running+Gloves+w+Watch+Window+%26+Touchscreen",
+  "why": "",
+  "category": "watches",
+  "source": "Slickdeals: watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 6.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20467392-winter-running-gloves-w-watch-window-touchscreen-6-99-w-promo-code-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Winter+Running+Gloves+w+Watch+Window+%26+Touchscreen",
+  "exact": false
+ },
+ {
+  "id": "327ef803da9001fd",
+  "title": "$795* | Tissot T-Touch Connect Solar, Swiss Solar Quartz, 47.50mm, Men’s Watch at Amazon",
+  "url": "https://slickdeals.net/f/20466852-795-tissot-t-touch-connect-solar-swiss-solar-quartz-47-50mm-men-s-watch-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "watches",
+  "source": "Slickdeals: watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 795.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "231d4e566c79c790",
+  "title": "$14.77 | Apple Watch Band - Sport Band - 40mm - Clementine - M/L at Amazon",
+  "url": "https://slickdeals.net/f/20466069-14-77-apple-watch-band-sport-band-40mm-clementine-m-l-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 14.77,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "cefc91b143f2796e",
+  "title": "$695* | Tissot 43mm T-Touch Connect Sport Swiss Quartz Solar Tactile Watch at Amazon",
+  "url": "https://slickdeals.net/f/20465940-695-tissot-43mm-t-touch-connect-sport-swiss-quartz-solar-tactile-watch-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "watches",
+  "source": "Slickdeals: watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 695.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "c3bbdc38fd311c08",
+  "title": "Refurbished- Citizen Eco-Drive Men's Carson Chronograph GMT Date Silver Watch 43MM CA4540-54E $164.99",
+  "url": "https://www.ebay.com/sch/i.html?_nkw=Refurbished-+Citizen+Eco-Drive+Men%27s+Carson+Chronograph+GMT+Date+Silver+Watch+43",
+  "why": "",
+  "category": "watches",
+  "source": "Slickdeals: watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 164.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20465580-refurbished-citizen-eco-drive-men-s-carson-chronograph-gmt-date-silver-watch-43mm-ca4540-54e-164-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Ebay",
+  "similar": "https://www.ebay.com/sch/i.html?_nkw=Refurbished-+Citizen+Eco-Drive+Men%27s+Carson+Chronograph+GMT+Date+Silver+Watch+43",
+  "exact": false
+ },
+ {
+  "id": "ab593804f02639b0",
+  "title": "Google Pixel Watch 5 (45mm) LTE $329.99",
+  "url": "https://www.walmart.com/search?q=Google+Pixel+Watch+5+LTE",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 329.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20464431-google-pixel-watch-5-45mm-lte-329-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Walmart",
+  "similar": "https://www.walmart.com/search?q=Google+Pixel+Watch+5+LTE",
+  "exact": false
+ },
+ {
+  "id": "9011cc92d69c51ab",
+  "title": "$299.99* | Google Pixel Watch 5 (41mm) - Android Smartwatch - Canyon - Wi-Fi at Amazon",
+  "url": "https://slickdeals.net/f/20463618-299-99-google-pixel-watch-5-41mm-android-smartwatch-canyon-wi-fi-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 299.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "4d527bdb8427cba8",
+  "title": "Bottega Veneta Leather Sneaker",
+  "url": "https://www.google.com/search?tbm=shop&q=Bottega+Veneta+Leather+Sneaker",
+  "why": "",
+  "category": "fashion",
+  "source": "Slickdeals: Bottega Veneta",
+  "urgent": false,
+  "hot": false,
+  "pct": 10,
+  "price": null,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/16772837-bottega-veneta-leather-sneaker?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Bottega+Veneta+Leather+Sneaker",
+  "exact": false
+ },
+ {
+  "id": "d3532d55cb1f6c6b",
+  "title": "Bottega Veneta Men's Mix Of Stripes Shirt $6900",
+  "url": "https://www.google.com/search?tbm=shop&q=Bottega+Veneta+Men%27s+Mix+Of+Stripes+Shirt",
+  "why": "",
+  "category": "fashion",
+  "source": "Slickdeals: Bottega Veneta",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 6900.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/16720601-bottega-veneta-men-s-mix-of-stripes-shirt-6900?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Bottega+Veneta+Men%27s+Mix+Of+Stripes+Shirt",
+  "exact": false
+ },
+ {
+  "id": "d9d72dd78b532785",
+  "title": "DSW: 20% off qualifying purchase with code SLICK20OFF",
+  "url": "https://www.google.com/search?tbm=shop&q=DSW+20+off+qualifying+purchase+with+code+SLICK20OFF",
+  "why": "",
+  "category": "fashion",
+  "source": "Slickdeals: Bottega Veneta",
+  "urgent": false,
+  "hot": false,
+  "pct": 20,
+  "price": null,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/16472683-dsw-20-off-qualifying-purchase-with-code-slick20off?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=DSW+20+off+qualifying+purchase+with+code+SLICK20OFF",
+  "exact": false
+ },
+ {
+  "id": "101515f02b41b8c5",
+  "title": "Jomashop.com: BOTTEGA VENETA intrecciato Weave 3.5 CM Belt - $299 + FS",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop.com+BOTTEGA+VENETA+intrecciato+Weave+3.5+CM+Belt+-",
+  "why": "",
+  "category": "fashion",
+  "source": "Slickdeals: Bottega Veneta",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 299.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/14804311-jomashop-com-bottega-veneta-intrecciato-weave-3-5-cm-belt-299-fs?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop.com+BOTTEGA+VENETA+intrecciato+Weave+3.5+CM+Belt+-",
+  "exact": false
+ },
+ {
+  "id": "cc38b77dbbc520dd",
+  "title": "TISSOT SEASTAR T-Sport Automatic Blue Dial 40mm Watch Item No. T1208073704100 $484",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+TISSOT+SEASTAR+T-Sport+Automatic+Blue+Dial+40mm+Watch+Item+No.+T1208073704100",
+  "why": "",
+  "category": "watches",
+  "source": "Slickdeals: Breitling",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 484.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20440989-tissot-seastar-t-sport-automatic-blue-dial-40mm-watch-item-no-t1208073704100-484?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?q=site%3Ajomashop.com+TISSOT+SEASTAR+T-Sport+Automatic+Blue+Dial+40mm+Watch+Item+No.+T1208073704100",
+  "exact": false
+ },
+ {
+  "id": "fc40d5dcc4ee9ca6",
+  "title": "Pre-Owned Hermes Birkin Handbag Grey Togo with Palladium Hardware 35 at Nordstrom, Size Medium",
+  "url": "https://www.nordstrom.com/sr?keyword=Pre-Owned+Hermes+Birkin+Handbag+Grey+Togo+with+Palladium+Hardware+35",
+  "why": "",
+  "category": "fashion",
+  "source": "Slickdeals: Nordstrom Designer",
+  "urgent": false,
+  "hot": false,
+  "pct": 20,
+  "price": null,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20199510-pre-owned-hermes-birkin-handbag-grey-togo-with-palladium-hardware-35-at-nordstrom-size-medium?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Nordstrom",
+  "similar": "https://www.nordstrom.com/sr?keyword=Pre-Owned+Hermes+Birkin+Handbag+Grey+Togo+with+Palladium+Hardware+35",
+  "exact": false
+ },
+ {
+  "id": "22b45aec7e508d0e",
+  "title": "Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone, Apple Watch & AirPods (Black) $10.99 + Free Shipping w/ Prime or on $35+",
+  "url": "https://www.amazon.com/s?k=Ouotoo+3-in-1+MagSafe+Wireless+Charging+Station+for+iPhone+Apple+Watch+%26+AirPods",
+  "why": "Apple Watch 50% off",
+  "category": "tech",
+  "source": "Slickdeals: Amazon watch",
+  "urgent": false,
+  "hot": true,
+  "pct": 50,
+  "price": 10.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20468241-ouotoo-3-in-1-magsafe-wireless-charging-station-for-iphone-apple-watch-airpods-black-10-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Ouotoo+3-in-1+MagSafe+Wireless+Charging+Station+for+iPhone+Apple+Watch+%26+AirPods",
+  "exact": false
+ },
+ {
+  "id": "95e2c060b9668f13",
+  "title": "Winter Running Gloves w/ Watch Window & Touchscreen $6.99 w/ Promo Code + Free Shipping w/ Prime or on $35+",
+  "url": "https://www.amazon.com/s?k=Winter+Running+Gloves+w+Watch+Window+%26+Touchscreen",
+  "why": "",
+  "category": "watches",
+  "source": "Slickdeals: Amazon watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 6.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20467392-winter-running-gloves-w-watch-window-touchscreen-6-99-w-promo-code-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Winter+Running+Gloves+w+Watch+Window+%26+Touchscreen",
+  "exact": false
+ },
+ {
+  "id": "2ce2f268a4af447e",
+  "title": "$795* | Tissot T-Touch Connect Solar, Swiss Solar Quartz, 47.50mm, Men’s Watch at Amazon",
+  "url": "https://slickdeals.net/f/20466852-795-tissot-t-touch-connect-solar-swiss-solar-quartz-47-50mm-men-s-watch-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "watches",
+  "source": "Slickdeals: Amazon watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 795.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "5af26ba138aa930b",
+  "title": "Sony 65\" BRAVIA XR8B OLED 4K Google TV (2025) $1,098 + Free S&H $1098",
+  "url": "https://www.walmart.com/search?q=Sony+65+BRAVIA+XR8B+OLED+4K+Google+TV",
+  "why": "",
+  "category": "watches",
+  "source": "Slickdeals: Amazon watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1098.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20466450-sony-65-bravia-xr8b-oled-4k-google-tv-2025-1-098-free-s-h-1098?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Walmart",
+  "similar": "https://www.walmart.com/search?q=Sony+65+BRAVIA+XR8B+OLED+4K+Google+TV",
+  "exact": false
+ },
+ {
+  "id": "ab2c513b7e687c04",
+  "title": "$14.77 | Apple Watch Band - Sport Band - 40mm - Clementine - M/L at Amazon",
+  "url": "https://slickdeals.net/f/20466069-14-77-apple-watch-band-sport-band-40mm-clementine-m-l-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Amazon watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 14.77,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "674dc8628c62f496",
+  "title": "$695* | Tissot 43mm T-Touch Connect Sport Swiss Quartz Solar Tactile Watch at Amazon",
+  "url": "https://slickdeals.net/f/20465940-695-tissot-43mm-t-touch-connect-sport-swiss-quartz-solar-tactile-watch-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "watches",
+  "source": "Slickdeals: Amazon watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 695.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "03590b9ead87bfc5",
+  "title": "$299.99* | Google Pixel Watch 5 (41mm) - Android Smartwatch - Canyon - Wi-Fi at Amazon",
+  "url": "https://slickdeals.net/f/20463618-299-99-google-pixel-watch-5-41mm-android-smartwatch-canyon-wi-fi-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Amazon watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 299.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "8f4c81e1dd4fdaff",
+  "title": "LG Partner Store: 55\" G6 OLED evo 4K TV + S55TR Soundbar + Installation + Free Stand + $200 Rinse Credit $1259.99",
+  "url": "https://www.google.com/search?tbm=shop&q=LG+Partner+Store+55+G6+OLED+evo+4K+TV+%2B+S55TR+Soundbar+%2B+Installation+%2B+Free+Sta",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Oled Tv",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 200.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20461545-lg-partner-store-55-g6-oled-evo-4k-tv-s55tr-soundbar-installation-free-stand-200-rinse-credit-1259-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=LG+Partner+Store+55+G6+OLED+evo+4K+TV+%2B+S55TR+Soundbar+%2B+Installation+%2B+Free+Sta",
+  "exact": false
+ },
+ {
+  "id": "64e18419ad6c6289",
+  "title": "11\" Samsung Galaxy Tab A11+ Wi-Fi Tablet (Graphite): 256GB $280, 128GB $200 + Free S&H",
+  "url": "https://www.bestbuy.com/site/searchpage.jsp?st=11+Samsung+Galaxy+Tab+A11%2B+Wi-Fi+Tablet+256GB",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Samsung Galaxy",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 280.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20461563-11-samsung-galaxy-tab-a11-wi-fi-tablet-graphite-256gb-280-128gb-200-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Bestbuy",
+  "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=11+Samsung+Galaxy+Tab+A11%2B+Wi-Fi+Tablet+256GB",
+  "exact": false
+ },
+ {
+  "id": "4df5dea5fec9f3d7",
+  "title": "Dyson Purifier Hot+Cool Formaldehyde HP09 (White/Gold) - Refurbished $249.98 + Free Shipping",
+  "url": "https://www.google.com/search?tbm=shop&q=Dyson+Purifier+Hot%2BCool+Formaldehyde+HP09+-+Refurbished",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Dyson",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 249.98,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20405829-dyson-purifier-hot-cool-formaldehyde-hp09-white-gold-refurbished-249-98-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Dyson+Purifier+Hot%2BCool+Formaldehyde+HP09+-+Refurbished",
+  "exact": false
+ },
+ {
+  "id": "504d5b08842e48d8",
+  "title": "Sealegend Dryer Vent Cleaner Kit Compatible with Dyson $7.64 + Free Shipping w/ Prime or on $35+",
+  "url": "https://www.amazon.com/s?k=Sealegend+Dryer+Vent+Cleaner+Kit+Compatible+with+Dyson",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Dyson",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 7.64,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20396550-sealegend-dryer-vent-cleaner-kit-compatible-with-dyson-7-64-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Sealegend+Dryer+Vent+Cleaner+Kit+Compatible+with+Dyson",
+  "exact": false
+ },
+ {
+  "id": "7560117020bf6957",
+  "title": "Dyson Purifier Cool Formaldehyde TP09 HEPA Air Purifier & Fan (White/Gold) $494.99 + Free Shipping",
+  "url": "https://www.amazon.com/s?k=Dyson+Purifier+Cool+Formaldehyde+TP09+HEPA+Air+Purifier+%26+Fan",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Dyson",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 494.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20391243-dyson-purifier-cool-formaldehyde-tp09-hepa-air-purifier-fan-white-gold-494-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Dyson+Purifier+Cool+Formaldehyde+TP09+HEPA+Air+Purifier+%26+Fan",
+  "exact": false
+ },
+ {
+  "id": "cefdefc23d6d6eba",
+  "title": "$249.99* | 45mm Garmin Instinct 3 Outdoor GPS Smartwatch (Black) at Amazon",
+  "url": "https://slickdeals.net/f/20407302-249-99-45mm-garmin-instinct-3-outdoor-gps-smartwatch-black-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Garmin",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 249.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "435deee479c1b373",
+  "title": "(refurb) Garmin tactix 7 Pro Ballistics Edition TAC GPS Watch $649 + Free S/H",
+  "url": "https://www.google.com/search?tbm=shop&q=Garmin+tactix+7+Pro+Ballistics+Edition+TAC+GPS+Watch",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Garmin",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 649.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20395857-refurb-garmin-tactix-7-pro-ballistics-edition-tac-gps-watch-649-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Garmin+tactix+7+Pro+Ballistics+Edition+TAC+GPS+Watch",
+  "exact": false
+ },
+ {
+  "id": "5afed0923bee31a8",
+  "title": "(refurb) Garmin Instinct 2S Camo Edition Multi-GNSS GPS Smartwatch $149 + Free S/H",
+  "url": "https://www.google.com/search?tbm=shop&q=Garmin+Instinct+2S+Camo+Edition+Multi-GNSS+GPS+Smartwatch",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Garmin",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 149.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20395722-refurb-garmin-instinct-2s-camo-edition-multi-gnss-gps-smartwatch-149-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Garmin+Instinct+2S+Camo+Edition+Multi-GNSS+GPS+Smartwatch",
+  "exact": false
+ },
+ {
+  "id": "d5caedb25ea69f56",
+  "title": "[NEW] $39.99 | Garmin Speed Sensor 2, Bike Sensor to Monitor Speed, Black at Amazon",
+  "url": "https://slickdeals.net/f/20393505-new-39-99-garmin-speed-sensor-2-bike-sensor-to-monitor-speed-black-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Garmin",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 39.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "179493184efe2971",
+  "title": "42mm Garmin Vivoactive 5 GPS Smartwatch (Ivory) $167.99 & More + Free Shipping",
+  "url": "https://www.amazon.com/s?k=42mm+Garmin+Vivoactive+5+GPS+Smartwatch",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Garmin",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 167.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20392233-42mm-garmin-vivoactive-5-gps-smartwatch-ivory-167-99-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=42mm+Garmin+Vivoactive+5+GPS+Smartwatch",
+  "exact": false
+ },
+ {
+  "id": "d62de8a19f8d13f6",
+  "title": "Garmin Approach R10, Portable Golf Launch Monitor, Take Your Game Home, Indoors or to The Driving Range, Up to 10 Hours Battery Life - 010-02356-00 $399.99",
+  "url": "https://www.amazon.com/s?k=Garmin+Approach+R10+Portable+Golf+Launch+Monitor+Take+Your+Game+Home+Indoors+or+",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Garmin",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 399.99,
+  "found_at": "2026-12-04T18:35:22Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20381856-garmin-approach-r10-portable-golf-launch-monitor-take-your-game-home-indoors-or-to-the-driving-range-up-to-10-hours-battery-life-010-02356-00-399-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Garmin+Approach+R10+Portable+Golf+Launch+Monitor+Take+Your+Game+Home+Indoors+or+",
+  "exact": false
+ },
+ {
+  "id": "98160426d59d1875",
+  "title": "All Nippon Airways: New York – Singapore. $770. Roundtrip, including all Taxes - The Flight Deal",
+  "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjFqBRIDTllDcgUSA1NJThoaEgoyMDI3LTAxLTI4agUSA1NJTnIFEgNOWUNAAUgBmAEB&hl=en&gl=us&curr=USD",
+  "why": "",
+  "category": "flights",
+  "source": "Google: Flight Deal NYC",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 770.0,
+  "found_at": "2026-12-04T18:35:22Z",
+  "dates_tried3": true,
+  "depart": "2027-01-21",
+  "return": "2027-01-28",
+  "window": "January 21st – 28th, 2027",
+  "route_fixed2": true,
+  "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXBHclhuYkY5OHU1OEpGdUNvX2pQc1dKWTJlMWJFXzMxMGcwZjVtLVE5QklETUVaS01aR3NBNDNQdktOZUpKNE5iSWxZeEhiaDg1bDFjM3ZLcTFYbFY1d2ZsMWVmM1R1aHVCYlBmZzBJQWl5bnVzTENwb2ZWWEIzcExFeXREVXY4TlpWWnp1TlYxTXhuUHo1cVE2cWxDNXA2ZkVIYkVMUjJkQldLNDUwclNxWQ?oc=5",
+  "fcode": [
+   "NYC",
+   "SIN"
+  ],
+  "exact": true,
+  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20SIN&hl=en&gl=us&curr=USD"
  }
 ]
