@@ -601,7 +601,8 @@
   "source_url": "https://slickdeals.net/f/20477964-google-pixel-watch-5-41mm-obsidian-wi-fi-284-99-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Amazon",
   "similar": "https://www.amazon.com/s?k=Google+Pixel+Watch+5+41mm",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:35:35Z"
  },
  {
   "id": "1f836ff8c6e10cf6",
@@ -619,7 +620,8 @@
   "source_url": "https://9to5toys.com/2026/12/04/apple-beautiful-pearl-white-watch-series-12-ceramic-deal/",
   "store": "Link",
   "similar": "https://link.amazon/B0cTlo9tc",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:35:36Z"
  },
  {
   "id": "ed76fe669a3bf4df",
@@ -637,7 +639,8 @@
   "source_url": "https://9to5toys.com/2026/12/04/this-week-best-appl-deals-airpods-silver-red/",
   "store": "Link",
   "similar": "https://link.amazon/B06pU2yBJ",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:35:36Z"
  },
  {
   "id": "ff769514bfc44ae6",
@@ -662,7 +665,8 @@
    "MBJ"
   ],
   "exact": true,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20MBJ&hl=en&gl=us&curr=USD"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20MBJ&hl=en&gl=us&curr=USD",
+  "checked_at": "2026-12-06T04:35:36Z"
  },
  {
   "id": "a46844b81c9c2b42",
@@ -680,7 +684,8 @@
   "source_url": "https://slickdeals.net/f/20476341-speck-candyshell-icon-magsafe-case-for-iphone-18-pro-black-23-49-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Amazon",
   "similar": "https://www.amazon.com/s?k=Speck+CandyShell+Icon+MagSafe+Case+for+iPhone+18+Pro",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:35:38Z"
  },
  {
   "id": "7b0d99ccc40d919a",
@@ -698,7 +703,8 @@
   "source_url": "https://slickdeals.net/f/20476320-tracfone-apple-iphone-16e-128-gb-249-135-3-months-plan-384?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Apple",
   "similar": "https://www.apple.com/us/search/Tracfone%20Apple%20iPhone%2016e%20128%20GB",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:35:39Z"
  },
  {
   "id": "89b3c7ac34c338f0",
@@ -716,7 +722,8 @@
   "source_url": "https://slickdeals.net/f/20475612-apple-airpods-5-wireless-earbuds-w-active-noise-cancellation-99-99-target?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Target",
   "similar": "https://www.target.com/s?searchTerm=Apple+AirPods+5+Wireless+Earbuds+w+Active+Noise+Cancellation",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:35:40Z"
  },
  {
   "id": "aee0398223895341",
@@ -732,7 +739,8 @@
   "found_at": "2026-12-05T00:38:27Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-06T04:35:41Z"
  },
  {
   "id": "b94c088ecd7c8b42",
@@ -750,7 +758,8 @@
   "source_url": "https://slickdeals.net/f/20477175-apple-macbook-pro-laptop-m6-chip-14-liquid-retina-24gb-ram-1tb-ssd-2026-1929-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Amazon",
   "similar": "https://www.amazon.com/s?k=Apple+MacBook+Pro+Laptop+M6+Chip+14+Liquid+Retina+24GB+RAM+1TB+SSD",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:35:42Z"
  },
  {
   "id": "7c1d534509e6f396",
@@ -768,7 +777,8 @@
   "source_url": "https://slickdeals.net/f/20476356-apple-16-inch-macbook-pro-proled-xdr-display-m5-max-chip-18c-cpu-32c-gpu-36gb-2tb-ssd-mj2x4ll-a-3799?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Walmart",
   "similar": "https://www.walmart.com/search?q=Apple+16-inch+MacBook+Pro+PROLED+XDR+Display+M5+Max+chip+18C+CPU+-+32C+GPU+36GB+",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:35:43Z"
  },
  {
   "id": "1d0c268e37e8977a",
@@ -786,7 +796,8 @@
   "source_url": "https://slickdeals.net/f/20476242-2026-13-inch-ipad-air-m4-built-for-apple-intelligence-wi-fi-256gb-starlight-space-gray-949?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Walmart",
   "similar": "https://www.walmart.com/search?q=2026+13-inch+iPad+Air+M4+Built+for+Apple+Intelligence+Wi-Fi+256GB+-+Starlight+Sp",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:35:44Z"
  },
  {
   "id": "49f9d56abb95595b",
@@ -804,7 +815,8 @@
   "source_url": "https://slickdeals.net/f/20475612-apple-airpods-5-wireless-earbuds-w-active-noise-cancellation-99-99-target?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Target",
   "similar": "https://www.target.com/s?searchTerm=Apple+AirPods+5+Wireless+Earbuds+w+Active+Noise+Cancellation",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:35:45Z"
  },
  {
   "id": "b7f4b17a00c09a20",
@@ -821,7 +833,8 @@
   "source_url": "https://slickdeals.net/f/20474316-logitech-g29-driving-force-racing-wheel-pedals-and-shifters?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Logitech+G29+Driving+Force+Racing+Wheel+Pedals+and+shifters",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:35:46Z"
  },
  {
   "id": "ce0ed2b9e367fb9b",
@@ -26374,7 +26387,7 @@
  {
   "id": "3c9b9f5bf1a13d2d",
   "title": "Sonos Arc Ultra Certified Refurbished $749",
-  "url": "https://slickdeals.net/f/20455113-sonos-arc-ultra-certified-refurbished-749?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Sonos+Arc+Ultra+Certified+Refurbished",
   "why": "",
   "category": "tech",
   "source": "Web search: Sonos deal",
@@ -26386,7 +26399,8 @@
   "source_url": "https://slickdeals.net/f/20455113-sonos-arc-ultra-certified-refurbished-749?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sonos+Arc+Ultra+Certified+Refurbished",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6a3f0c5cc01ce6cc",
@@ -26439,7 +26453,7 @@
  {
   "id": "d8f2e39259337b42",
   "title": "Sonos: Arc Ultra Soundbar + Sub 4 + 2x Era 300 BT Speakers (Black or White) $1999 + Free S&H",
-  "url": "https://slickdeals.net/f/20431098-sonos-arc-ultra-soundbar-sub-4-2x-era-300-bt-speakers-black-or-white-1999-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Sonos+Arc+Ultra+Soundbar+%2B+Sub+4+%2B+2x+Era+300+BT+Speakers",
   "why": "",
   "category": "tech",
   "source": "Web search: Sonos deal",
@@ -26451,12 +26465,13 @@
   "source_url": "https://slickdeals.net/f/20431098-sonos-arc-ultra-soundbar-sub-4-2x-era-300-bt-speakers-black-or-white-1999-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sonos+Arc+Ultra+Soundbar+%2B+Sub+4+%2B+2x+Era+300+BT+Speakers",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "1cb550ab4a7008ff",
   "title": "Sonos Symfonisk Smart WiFi speaker, IKEA Brooklyn $99",
-  "url": "https://slickdeals.net/f/20428911-sonos-symfonisk-smart-wifi-speaker-ikea-brooklyn-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Sonos+Symfonisk+Smart+WiFi+speaker+IKEA+Brooklyn",
   "why": "",
   "category": "tech",
   "source": "Web search: Sonos deal",
@@ -26468,12 +26483,13 @@
   "source_url": "https://slickdeals.net/f/20428911-sonos-symfonisk-smart-wifi-speaker-ikea-brooklyn-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sonos+Symfonisk+Smart+WiFi+speaker+IKEA+Brooklyn",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "3d4a62219be1b14d",
   "title": "Sonos Beam Gen 2 - Whiteor Black - Soundbar with Dolby Atmos $339",
-  "url": "https://slickdeals.net/f/20427015-sonos-beam-gen-2-whiteor-black-soundbar-with-dolby-atmos-339?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Sonos+Beam+Gen+2+-+Whiteor+Black+-+Soundbar+with+Dolby+Atmos",
   "why": "",
   "category": "tech",
   "source": "Web search: Sonos deal",
@@ -26485,7 +26501,8 @@
   "source_url": "https://slickdeals.net/f/20427015-sonos-beam-gen-2-whiteor-black-soundbar-with-dolby-atmos-339?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sonos+Beam+Gen+2+-+Whiteor+Black+-+Soundbar+with+Dolby+Atmos",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "fcb1d3a3b9198ab3",
@@ -26665,7 +26682,7 @@
  {
   "id": "d9ee908f184da0d8",
   "title": "Sonos Play 1: $114, Play 3: $204, Play 5: $454 @ The Exchange (Military and Veterans Only)",
-  "url": "https://slickdeals.net/e/11408171-sonos-play-1-114-play-3-204-play-5-454-the-exchange-military-and-veterans-only?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Sonos+Play+1",
   "why": "",
   "category": "tech",
   "source": "Web search: Sonos record low",
@@ -26677,12 +26694,13 @@
   "source_url": "https://slickdeals.net/e/11408171-sonos-play-1-114-play-3-204-play-5-454-the-exchange-military-and-veterans-only?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sonos+Play+1",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "68ab3d0e3d57a040",
   "title": "Sonos Play 1 Wireless Speaker $109; Play 3 $209; Play 5 $459.95 @ The Exchange (Military and Veterans Only)",
-  "url": "https://slickdeals.net/e/11009487-sonos-play-1-wireless-speaker-109-play-3-209-play-5-459-95-the-exchange-military-and-veterans-only?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Sonos+Play+1+Wireless+Speaker",
   "why": "",
   "category": "tech",
   "source": "Web search: Sonos record low",
@@ -26694,12 +26712,13 @@
   "source_url": "https://slickdeals.net/e/11009487-sonos-play-1-wireless-speaker-109-play-3-209-play-5-459-95-the-exchange-military-and-veterans-only?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sonos+Play+1+Wireless+Speaker",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6f8796c7fa7c79a7",
   "title": "The Sonos Arc Ultra Soundbar Is $250 Off Ahead of Cyber Monday - Lifehacker",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZS1kYkI1YW9UNjVYc0EzVGRjcXRlY1M2cmJreGZJWVE0a2IxQ2xSZXlUS2otN3FxTEFiZXdIazQ3WWJXbFBkLXRCUGFSd3gxc0sxTWh0cUZyYU1TMUV1Q0JOUjlwRmFWdXlPM29MS2g2SVhjazZSVU9ORzc1eEFNSWUxUi12SUZq?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=The+Sonos+Arc+Ultra+Soundbar+Is",
   "why": "",
   "category": "tech",
   "source": "Web search: Sonos record low",
@@ -26711,12 +26730,13 @@
   "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZS1kYkI1YW9UNjVYc0EzVGRjcXRlY1M2cmJreGZJWVE0a2IxQ2xSZXlUS2otN3FxTEFiZXdIazQ3WWJXbFBkLXRCUGFSd3gxc0sxTWh0cUZyYU1TMUV1Q0JOUjlwRmFWdXlPM29MS2g2SVhjazZSVU9ORzc1eEFNSWUxUi12SUZq?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=The+Sonos+Arc+Ultra+Soundbar+Is",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c3c43bb5e7785674",
   "title": "Binge-watch in peace: Sonos Ace are 34% off - SoundGuys",
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpemdSVkY3RTlGeWJUV2cxWWptbEdtTEJUVTNCaElKb0YwNS16MVpjQVRwMTc5MFRVeUx0dXpjS0U3STdTWW14eHJiSjN1Nlo2blRKVTdSUHhuSVVfeVFv?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=Binge-watch+in+peace+Sonos+Ace+are+34+off+-+SoundGuys",
   "why": "",
   "category": "watches",
   "source": "Web search: Sonos record low",
@@ -26728,12 +26748,13 @@
   "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpemdSVkY3RTlGeWJUV2cxWWptbEdtTEJUVTNCaElKb0YwNS16MVpjQVRwMTc5MFRVeUx0dXpjS0U3STdTWW14eHJiSjN1Nlo2blRKVTdSUHhuSVVfeVFv?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Binge-watch+in+peace+Sonos+Ace+are+34+off+-+SoundGuys",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "2f092b691166d2fb",
   "title": "Save $350 Off the Sonos Arc Ultra Soundbar During the Sonos Recertified Sale - IGN",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5td3Q3TEdocW92dmN6elZOOWRsMUxzWkNXRlExdUlfTkxUSGRYWThLcVVuRDcxeEc2MjF2NmlnbkF6bFdweVQtNTk5TWY0VVZwa0h1ek1sMFRpMFJHM1p3V25jcVZ6RXNTcE81czl0czljd3lZcDhyRlBGSXg?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=Save",
   "why": "",
   "category": "tech",
   "source": "Web search: Sonos record low",
@@ -26745,7 +26766,8 @@
   "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5td3Q3TEdocW92dmN6elZOOWRsMUxzWkNXRlExdUlfTkxUSGRYWThLcVVuRDcxeEc2MjF2NmlnbkF6bFdweVQtNTk5TWY0VVZwa0h1ek1sMFRpMFJHM1p3V25jcVZ6RXNTcE81czl0czljd3lZcDhyRlBGSXg?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Save",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b34e38f2dd6d40f0",
@@ -34950,11 +34972,11 @@
   "pct": null,
   "price": 13.99,
   "found_at": "2026-12-06T04:23:40Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20416815-104-piece-lego-bluey-playground-fun-with-bluey-and-chloe-building-set-11201-13-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=104-Piece+LEGO+Bluey+Playground+Fun+with+Bluey+and+Chloe+Building+Set",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "31a9f10560a3ea85",
@@ -35052,11 +35074,11 @@
   "pct": null,
   "price": 59.99,
   "found_at": "2026-12-06T04:23:40Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20009682-designer-fragrances-versace-chloe-marc-jacobs-mugler-carolina-herrera-etc-59-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Designer+Fragrances+-+Versace+Chloe+Marc+Jacobs+Mugler+Carolina+Herrera+etc...",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "f0e01407173fb806",
@@ -35070,10 +35092,54 @@
   "pct": null,
   "price": 53.0,
   "found_at": "2026-12-06T04:23:40Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19865529-fragrance-sale-unboxed-testers-gift-sets-1-7-oz-chloe-love-story-edp-53-more-free-s-h-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Fragrance+1.7-Oz+Chloe+Love+Story+EDP",
+  "exact": false,
+  "link_tried3": true
+ },
+ {
+  "id": "097cbe38aa715249",
+  "title": "CITIZEN Men's Eco-Drive Captain America 41mm Stainless Steel CA7046-46W $332.49",
+  "url": "https://www.amazon.com/s?k=CITIZEN+Men%27s+Eco-Drive+Captain+America+41mm+Stainless+Steel+CA7046-46W",
+  "why": "",
+  "category": "watches",
+  "source": "Slickdeals: Citizen Eco-Drive",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 332.49,
+  "found_at": "2026-12-06T04:32:25Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20483790-citizen-men-s-eco-drive-captain-america-41mm-stainless-steel-ca7046-46w-332-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=CITIZEN+Men%27s+Eco-Drive+Captain+America+41mm+Stainless+Steel+CA7046-46W",
   "exact": false
+ },
+ {
+  "id": "9d29df012c413c83",
+  "title": "The UGG Cyber Monday sale is on – up to 50% off boots and slippers, plus an extra 10% off with a code",
+  "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14e6273a0347c58152a2f970bbb957&url=https%3a%2f%2fwww.msn.com%2fen-gb%2flifestyle%2fother%2fthe-ugg-cyber-monday-sale-is-on-up-to-50-off-boots-and-slippers-plus-an-extra-10-off-with-a-code%2far-AA2iyaBC&c=2862917312815676350&mkt=en-us",
+  "why": "",
+  "category": "fashion",
+  "source": "Web search: UGG price drop",
+  "urgent": false,
+  "hot": false,
+  "pct": 50,
+  "price": null,
+  "found_at": "2026-12-06T04:35:51Z"
+ },
+ {
+  "id": "a18d203181090e0b",
+  "title": "Extra 20% Off Buy 2: HOKA Holiday Sale",
+  "url": "https://slickdeals.net/f/20483805-extra-20-off-buy-2-hoka-holiday-sale?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fashion",
+  "source": "Web search: Hoka sale",
+  "urgent": false,
+  "hot": false,
+  "pct": 20,
+  "price": null,
+  "found_at": "2026-12-06T04:36:02Z"
  }
 ]
