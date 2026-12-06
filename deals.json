@@ -281,7 +281,8 @@
   "price": 128.0,
   "found_at": "2026-12-05T00:46:33Z",
   "exact": true,
-  "similar": "https://www.ebay.com/sch/i.html?_nkw=Citizen+Eco-Drive+Men%27s+Chronograph+Calendar+Watch"
+  "similar": "https://www.ebay.com/sch/i.html?_nkw=Citizen+Eco-Drive+Men%27s+Chronograph+Calendar+Watch",
+  "checked_at": "2026-12-06T04:53:14Z"
  },
  {
   "id": "ffd955a6ba3d1abc",
@@ -296,7 +297,8 @@
   "price": 59.0,
   "found_at": "2026-12-05T00:46:33Z",
   "exact": true,
-  "similar": "https://www.amazon.com/s?k=Bose+SoundLink+Micro+Portable+Bluetooth+Speaker"
+  "similar": "https://www.amazon.com/s?k=Bose+SoundLink+Micro+Portable+Bluetooth+Speaker",
+  "checked_at": "2026-12-06T04:53:14Z"
  },
  {
   "id": "71be47fc10ed991c",
@@ -312,7 +314,8 @@
   "found_at": "2026-12-05T00:46:33Z",
   "store_url": "http://goto.walmart.com/c/10531/566719/9383?u=https%3A%2F%2Fwww.walmart.com%2Fplus%3Fpovid%3Dwpl_pov_gm_TopNav",
   "exact": true,
-  "similar": "https://www.walmart.com/search?q=Conair+x+Tamera+Mowry+Housley+Curl+Definition+Hair+Brush"
+  "similar": "https://www.walmart.com/search?q=Conair+x+Tamera+Mowry+Housley+Curl+Definition+Hair+Brush",
+  "checked_at": "2026-12-06T04:53:14Z"
  },
  {
   "id": "6ee9553535531a03",
@@ -327,7 +330,8 @@
   "price": 109.0,
   "found_at": "2026-12-05T00:46:33Z",
   "exact": true,
-  "similar": "https://www.amazon.com/s?k=Bose+QuietComfort+Wireless+Noise-Canceling+Earbuds"
+  "similar": "https://www.amazon.com/s?k=Bose+QuietComfort+Wireless+Noise-Canceling+Earbuds",
+  "checked_at": "2026-12-06T04:53:14Z"
  },
  {
   "id": "f3835ccffa6e3146",
@@ -342,7 +346,8 @@
   "price": 1929.0,
   "found_at": "2026-12-05T00:46:33Z",
   "exact": true,
-  "similar": "https://www.amazon.com/s?k=Apple+M6+24GB+RAM+1TB+SSD+14+MacBook+Pro+Laptop"
+  "similar": "https://www.amazon.com/s?k=Apple+M6+24GB+RAM+1TB+SSD+14+MacBook+Pro+Laptop",
+  "checked_at": "2026-12-06T04:53:14Z"
  },
  {
   "id": "c4cd1ea6c1bef850",
@@ -359,7 +364,8 @@
   "source_url": "https://slickdeals.net/f/20477601-gku-c600-2-5k-front-1080p-rear-dual-dash-cam-w-4g-lte-wifi-6-cloud-storage-gps-64gb-microsd-card-hardware-kit-75-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=GKU+C600+2.5K+Front+%2B+1080P+Rear+Dual+Dash+Cam+w+4G+LTE+WiFi+6+Cloud+Storage+%26+G",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:53:15Z"
  },
  {
   "id": "49dc4815de2251f1",
@@ -377,7 +383,8 @@
   "source_url": "https://slickdeals.net/f/20472291-adidas-women-s-advantage-sneakers-cloud-white-cloud-white-copper-metal-20-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Adidas",
   "similar": "https://www.adidas.com/us/search?q=adidas+Women%27s+Advantage+Sneakers",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:53:17Z"
  },
  {
   "id": "fadfdae7c568a2e5",
@@ -395,7 +402,8 @@
   "source_url": "https://slickdeals.net/f/20472168-adidas-women-s-grand-court-2-0-shoes-core-black-cloud-white-gold-metallic-18-50-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Adidas",
   "similar": "https://www.adidas.com/us/search?q=adidas+Women%27s+Grand+Court+2.0+Shoes",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:53:18Z"
  },
  {
   "id": "2eb23afedee38dce",
@@ -413,7 +421,8 @@
   "source_url": "https://slickdeals.net/f/20471862-adidas-men-s-advantage-shoes-cloud-white-cloud-white-metal-grey-26?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Adidas",
   "similar": "https://www.adidas.com/us/search?q=adidas+Men%27s+Advantage+Shoes",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:53:19Z"
  },
  {
   "id": "2412937a9e91d624",
@@ -431,7 +440,8 @@
   "source_url": "https://slickdeals.net/f/20471766-adidas-men-s-runfalcon-5-wide-running-shoes-core-black-core-black-cloud-white-18-5?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Adidas",
   "similar": "https://www.adidas.com/us/search?q=adidas+Men%27s+Runfalcon+5+WIDE+Running+Shoes",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:53:20Z"
  },
  {
   "id": "752459bca56951b8",
@@ -449,7 +459,8 @@
   "source_url": "https://slickdeals.net/f/20471523-men-s-adidas-ultraboost-5x-running-shoes-core-black-cloud-white-carbon-48-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Adidas",
   "similar": "https://www.adidas.com/us/search?q=Men%27s+adidas+Ultraboost+5X+Running+Shoes",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:53:21Z"
  },
  {
   "id": "99e32bb22fbf44be",
@@ -467,7 +478,8 @@
   "source_url": "https://slickdeals.net/f/20477316-hoka-women-s-bondi-9-shoes-stardust-silver-size-8-medium-139-95-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Amazon",
   "similar": "https://www.amazon.com/s?k=Hoka+Women%27s+Bondi+9+Shoes+Stardust+Silver+Size+8+Medium",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:53:23Z"
  },
  {
   "id": "42e052ee42888df8",
@@ -484,7 +496,8 @@
   "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWG1SV3ZXNFdfRlFzcUtWX1VORGp1cnl1OWhEdXJlS2NKTURIYmJOQTh0U1Jqdm45RDhPWll2TDZqTmhESlIxRXB4WGNnVVZRQzQ2QVU3MzJXcVhxS05MTWhqaGZydW9NWk1vaDNYZGJ0RkFyclE3amRQMlp4dkR4R3FB?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Run+don+t+walk+Hoka+s+Black+Friday+is+extended.+Shop+shoes+for+up+to+42+off+-+CN",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:53:23Z"
  },
  {
   "id": "1ca96672f00e49e6",
@@ -501,7 +514,8 @@
   "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRkxPOVBqVk9WM2U0ZW5qaGV4STk1UDJLWHZtUjBPVVVEeUNlTnVYTDRGdlA4WWM4WF9QU1UycGdvX09tMHNJWW91clRZVDQ2UWM1OEozVXlmMUV5UnRpSy1OWXVXTUtuZ21UTzJIRGYyekhwVl9jRlNnckJJeEhVWQ?oc=5",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Run+don+t+walk+to+Hoka+s+Cyber+Monday+.+Shop+shoes+for+up+to+42+off+CNN+Undersco",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:53:23Z"
  },
  {
   "id": "46d71ce08f9a00e3",
@@ -519,7 +533,8 @@
   "source_url": "https://slickdeals.net/f/20473572-oakley-contender-belt-blackout-17-23?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Amazon",
   "similar": "https://www.amazon.com/s?k=Oakley+Contender+Belt",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-06T04:53:24Z"
  },
  {
   "id": "34a3132a7988e4d4",
@@ -26048,7 +26063,7 @@
  {
   "id": "1d762a8a5404ea0f",
   "title": "Montblanc Legend Red EDP Set with Shower Gel $45.99 @ Woot!",
-  "url": "https://slickdeals.net/f/18293872-montblanc-legend-red-edp-set-with-shower-gel-45-99-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Montblanc+Legend+Red+EDP+Set+with+Shower+Gel",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Montblanc",
@@ -26060,7 +26075,8 @@
   "source_url": "https://slickdeals.net/f/18293872-montblanc-legend-red-edp-set-with-shower-gel-45-99-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Montblanc+Legend+Red+EDP+Set+with+Shower+Gel",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9d08ea6834465c52",
@@ -26119,7 +26135,7 @@
  {
   "id": "41f620934929544d",
   "title": "Refurbished Grade A: Apple iPhone 14 Pro Max (Various Colors/Storage) from $399.99 + Free Shipping w/ Prime",
-  "url": "https://slickdeals.net/f/20472270-refurbished-grade-a-apple-iphone-14-pro-max-various-colors-storage-from-399-99-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Refurbished+Grade+A+Apple+iPhone+14+Pro+Max+from",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Iphone",
@@ -26131,7 +26147,8 @@
   "source_url": "https://slickdeals.net/f/20472270-refurbished-grade-a-apple-iphone-14-pro-max-various-colors-storage-from-399-99-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Refurbished+Grade+A+Apple+iPhone+14+Pro+Max+from",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "efbaa24e5d87a22a",
@@ -26204,7 +26221,7 @@
  {
   "id": "9e6abcf208b1ced2",
   "title": "AirPods 5 True Wireless Active Noise Cancelling Earbuds $99",
-  "url": "https://slickdeals.net/f/20472399-airpods-5-true-wireless-active-noise-cancelling-earbuds-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=AirPods+5+True+Wireless+Active+Noise+Cancelling+Earbuds",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Airpods",
@@ -26216,7 +26233,8 @@
   "source_url": "https://slickdeals.net/f/20472399-airpods-5-true-wireless-active-noise-cancelling-earbuds-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=AirPods+5+True+Wireless+Active+Noise+Cancelling+Earbuds",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "519ebbeb634d4c48",
@@ -26453,7 +26471,7 @@
  {
   "id": "a6332bb9fca74023",
   "title": "LG 77\" C6H OLED TV + TV wall mount & professional mounting service + 27 Inch Gaming Monitor $1620",
-  "url": "https://slickdeals.net/f/20471088-lg-77-c6h-oled-tv-tv-wall-mount-professional-mounting-service-27-inch-gaming-monitor-1620?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=LG+77+C6H+OLED+TV+%2B+TV+wall+mount+%26+professional+mounting+service+%2B+27+Inch+Gami",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Oled Tv",
@@ -26465,7 +26483,8 @@
   "source_url": "https://slickdeals.net/f/20471088-lg-77-c6h-oled-tv-tv-wall-mount-professional-mounting-service-27-inch-gaming-monitor-1620?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+77+C6H+OLED+TV+%2B+TV+wall+mount+%26+professional+mounting+service+%2B+27+Inch+Gami",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9261c62545282c50",
@@ -26488,7 +26507,7 @@
  {
   "id": "e56a08539d7a2773",
   "title": "83 Inch Class LG OLED AI B6 4K Smart TV 2026 1699.00",
-  "url": "https://slickdeals.net/f/20460276-83-inch-class-lg-oled-ai-b6-4k-smart-tv-2026-1699-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=83+Inch+Class+LG+OLED+AI+B6+4K+Smart+TV+2026+1699.00",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Oled Tv",
@@ -26500,7 +26519,8 @@
   "source_url": "https://slickdeals.net/f/20460276-83-inch-class-lg-oled-ai-b6-4k-smart-tv-2026-1699-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=83+Inch+Class+LG+OLED+AI+B6+4K+Smart+TV+2026+1699.00",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "06c0d5e6b3b46c8a",
@@ -26575,7 +26595,7 @@
  {
   "id": "8a4fcc43afce58df",
   "title": "Bose QuietComfort Headphones, Bluetooth Over Ear Noise Cancelling Headphones, Black",
-  "url": "https://slickdeals.net/f/20469780-bose-quietcomfort-headphones-bluetooth-over-ear-noise-cancelling-headphones-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Headphones+Bluetooth+Over+Ear+Noise+Cancelling+Headphones+Blac",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Bose",
@@ -26587,7 +26607,8 @@
   "source_url": "https://slickdeals.net/f/20469780-bose-quietcomfort-headphones-bluetooth-over-ear-noise-cancelling-headphones-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Headphones+Bluetooth+Over+Ear+Noise+Cancelling+Headphones+Blac",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "73f497c748624b20",
@@ -26626,7 +26647,7 @@
  {
   "id": "4c15a9ecad158c24",
   "title": "Bose Cyber Monday Deal Buy One Get One Free $279 Refurbished Bose QuietComfort Headphones ( Black, White Smoke or Sandstone)",
-  "url": "https://slickdeals.net/f/20450214-bose-cyber-monday-deal-buy-one-get-one-free-279-refurbished-bose-quietcomfort-headphones-black-white-smoke-or-sandstone?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Bose+Cyber+Monday+Buy+One+Get+One+Free",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Bose",
@@ -26638,12 +26659,13 @@
   "source_url": "https://slickdeals.net/f/20450214-bose-cyber-monday-deal-buy-one-get-one-free-279-refurbished-bose-quietcomfort-headphones-black-white-smoke-or-sandstone?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+Cyber+Monday+Buy+One+Get+One+Free",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "70bb22bfa28783a3",
   "title": "Bose QuietComfort Headphones, Bluetooth Over Ear Noise Cancelling Headphones for $124.88",
-  "url": "https://slickdeals.net/f/20448534-bose-quietcomfort-headphones-bluetooth-over-ear-noise-cancelling-headphones-for-124-88?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Headphones+Bluetooth+Over+Ear+Noise+Cancelling+Headphones+for",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Bose",
@@ -26655,7 +26677,8 @@
   "source_url": "https://slickdeals.net/f/20448534-bose-quietcomfort-headphones-bluetooth-over-ear-noise-cancelling-headphones-for-124-88?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Headphones+Bluetooth+Over+Ear+Noise+Cancelling+Headphones+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "456244030a66ebc2",
@@ -26714,7 +26737,7 @@
  {
   "id": "4e26e6002555cf8d",
   "title": "EXTREME YMMV Open-Box: Bose - QuietComfort Ultra Wireless Noise Cancelling Over-the-Ear Headphones - Lunar Blue - $44.99",
-  "url": "https://slickdeals.net/f/20443494-extreme-ymmv-open-box-bose-quietcomfort-ultra-wireless-noise-cancelling-over-the-ear-headphones-lunar-blue-44-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=EXTREME+Open-Box+Bose+-+QuietComfort+Ultra+Wireless+Noise+Cancelling+Over-the-Ea",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Bose",
@@ -26726,7 +26749,8 @@
   "source_url": "https://slickdeals.net/f/20443494-extreme-ymmv-open-box-bose-quietcomfort-ultra-wireless-noise-cancelling-over-the-ear-headphones-lunar-blue-44-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=EXTREME+Open-Box+Bose+-+QuietComfort+Ultra+Wireless+Noise+Cancelling+Over-the-Ea",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4e0d846f5c810362",
@@ -26749,7 +26773,7 @@
  {
   "id": "4f59046245440407",
   "title": "Certified Refurbished: Bose QuietComfort Ultra Noise Cancelling Headphones (White Smoke) - $199.20 + FS",
-  "url": "https://slickdeals.net/f/20443398-certified-refurbished-bose-quietcomfort-ultra-noise-cancelling-headphones-white-smoke-199-20-fs?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Certified+Refurbished+Bose+QuietComfort+Ultra+Noise+Cancelling+Headphones+-",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Bose",
@@ -26761,12 +26785,13 @@
   "source_url": "https://slickdeals.net/f/20443398-certified-refurbished-bose-quietcomfort-ultra-noise-cancelling-headphones-white-smoke-199-20-fs?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Certified+Refurbished+Bose+QuietComfort+Ultra+Noise+Cancelling+Headphones+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "410a868f4cd8de65",
   "title": "Bose QuietComfort Ultra Headphones (Black or Sandstone) $269 + Free Shipping",
-  "url": "https://slickdeals.net/f/20443341-bose-quietcomfort-ultra-headphones-black-or-sandstone-269-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Ultra+Headphones",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Bose",
@@ -26778,12 +26803,13 @@
   "source_url": "https://slickdeals.net/f/20443341-bose-quietcomfort-ultra-headphones-black-or-sandstone-269-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+QuietComfort+Ultra+Headphones",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c1fc135ed9734905",
   "title": "Certified Refurbished: Bose QuietComfort Ultra Noise Cancelling Earbuds - $128.88 + FS",
-  "url": "https://slickdeals.net/f/20443296-certified-refurbished-bose-quietcomfort-ultra-noise-cancelling-earbuds-128-88-fs?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Certified+Refurbished+Bose+QuietComfort+Ultra+Noise+Cancelling+Earbuds+-",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Bose",
@@ -26795,7 +26821,8 @@
   "source_url": "https://slickdeals.net/f/20443296-certified-refurbished-bose-quietcomfort-ultra-noise-cancelling-earbuds-128-88-fs?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Certified+Refurbished+Bose+QuietComfort+Ultra+Noise+Cancelling+Earbuds+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "f06525899c12d30f",
@@ -26888,7 +26915,7 @@
  {
   "id": "f3064b062935c50e",
   "title": "Dyson Airwrap Co-anda2x™ Multi-Styler and Dryer Curly+Coily (refurbished) $447.99",
-  "url": "https://slickdeals.net/f/20412660-dyson-airwrap-co-anda2x-multi-styler-and-dryer-curly-coily-refurbished-447-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Dyson+Airwrap+Co-anda2x+Multi-Styler+and+Dryer+Curly%2BCoily",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Dyson",
@@ -26900,7 +26927,8 @@
   "source_url": "https://slickdeals.net/f/20412660-dyson-airwrap-co-anda2x-multi-styler-and-dryer-curly-coily-refurbished-447-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Dyson+Airwrap+Co-anda2x+Multi-Styler+and+Dryer+Curly%2BCoily",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "7a081b9f8db05f21",
@@ -26921,7 +26949,7 @@
  {
   "id": "ffae9556964f4cbb",
   "title": "Casdon Little Helper Dyson Ball Vacuum Cleaner or Dyson Cordless Vacuum Toy Replica $17.49",
-  "url": "https://slickdeals.net/f/20403066-casdon-little-helper-dyson-ball-vacuum-cleaner-or-dyson-cordless-vacuum-toy-replica-17-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Casdon+Little+Helper+Dyson+Ball+Vacuum+Cleaner+or+Dyson+Cordless+Vacuum+Toy+Repl",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Dyson",
@@ -26933,12 +26961,13 @@
   "source_url": "https://slickdeals.net/f/20403066-casdon-little-helper-dyson-ball-vacuum-cleaner-or-dyson-cordless-vacuum-toy-replica-17-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Casdon+Little+Helper+Dyson+Ball+Vacuum+Cleaner+or+Dyson+Cordless+Vacuum+Toy+Repl",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d6b3b4a72b45e4b2",
   "title": "Bundle of Dyson 360 Vis Nav Robot Vacuum + Dyson Car+Boat Handheld Vacuum Cleaner $509.94",
-  "url": "https://slickdeals.net/f/20399184-bundle-of-dyson-360-vis-nav-robot-vacuum-dyson-car-boat-handheld-vacuum-cleaner-509-94?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Bundle+of+Dyson+360+Vis+Nav+Robot+Vacuum+%2B+Dyson+Car%2BBoat+Handheld+Vacuum+Cleane",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Dyson",
@@ -26950,7 +26979,8 @@
   "source_url": "https://slickdeals.net/f/20399184-bundle-of-dyson-360-vis-nav-robot-vacuum-dyson-car-boat-handheld-vacuum-cleaner-509-94?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bundle+of+Dyson+360+Vis+Nav+Robot+Vacuum+%2B+Dyson+Car%2BBoat+Handheld+Vacuum+Cleane",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "aca7cb8e5f06a4a6",
@@ -26987,7 +27017,7 @@
  {
   "id": "f3e77eac79aa9711",
   "title": "Garmin Venu 3S or 3 GPS Smartwatches (Various, Certified Refurbished): Venu 3S (41mm, 2 colors) $195.20 & More + Free Shipping",
-  "url": "https://slickdeals.net/f/20447748-garmin-venu-3s-or-3-gps-smartwatches-various-certified-refurbished-venu-3s-41mm-2-colors-195-20-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Garmin+Venu+3S+or+3+GPS+Smartwatches+Venu+3S",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Garmin",
@@ -26999,7 +27029,8 @@
   "source_url": "https://slickdeals.net/f/20447748-garmin-venu-3s-or-3-gps-smartwatches-various-certified-refurbished-venu-3s-41mm-2-colors-195-20-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Garmin+Venu+3S+or+3+GPS+Smartwatches+Venu+3S",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c84b2b445e5e4974",
@@ -27072,7 +27103,7 @@
  {
   "id": "882c21aaa0d967de",
   "title": "XX2i Polarized & Non-Polarized Sunglasses: 1 for $16 or 2 for $24 + Free Shipping",
-  "url": "https://slickdeals.net/f/20470506-xx2i-polarized-non-polarized-sunglasses-1-for-16-or-2-for-24-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=XX2i+Polarized+%26+Non-Polarized+Sunglasses+1+for",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Sunglasses",
@@ -27084,7 +27115,8 @@
   "source_url": "https://slickdeals.net/f/20470506-xx2i-polarized-non-polarized-sunglasses-1-for-16-or-2-for-24-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=XX2i+Polarized+%26+Non-Polarized+Sunglasses+1+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d58b933776ff6722",
@@ -27125,7 +27157,7 @@
  {
   "id": "f9c863337658d8a2",
   "title": "Oakley Men's OO9102 Holbrook Square Sunglasses | Matte Black/Prizm Ruby, 57 mm, Everyday, lightweight,contrast enhancement, mens sunglasses, 100% UV Protection $89",
-  "url": "https://slickdeals.net/f/20457228-oakley-men-s-oo9102-holbrook-square-sunglasses-matte-black-prizm-ruby-57-mm-everyday-lightweight-contrast-enhancement-mens-sunglasses-100-uv-protection-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+OO9102+Holbrook+Square+Sunglasses+Matte+Black+Prizm+Ruby+57+mm+Ever",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Sunglasses",
@@ -27137,7 +27169,8 @@
   "source_url": "https://slickdeals.net/f/20457228-oakley-men-s-oo9102-holbrook-square-sunglasses-matte-black-prizm-ruby-57-mm-everyday-lightweight-contrast-enhancement-mens-sunglasses-100-uv-protection-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+OO9102+Holbrook+Square+Sunglasses+Matte+Black+Prizm+Ruby+57+mm+Ever",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "bd42216e5d2298a5",
@@ -27160,7 +27193,7 @@
  {
   "id": "d40873a5e37a0e39",
   "title": "Panama Jack Men's Polarized Wrap Sunglasses (Dark Gray Crystal) $5.40",
-  "url": "https://slickdeals.net/f/20449983-panama-jack-men-s-polarized-wrap-sunglasses-dark-gray-crystal-5-40?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Panama+Jack+Men%27s+Polarized+Wrap+Sunglasses",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Sunglasses",
@@ -27172,7 +27205,8 @@
   "source_url": "https://slickdeals.net/f/20449983-panama-jack-men-s-polarized-wrap-sunglasses-dark-gray-crystal-5-40?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Panama+Jack+Men%27s+Polarized+Wrap+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "0f1cf3f6282faaaf",
@@ -34116,11 +34150,11 @@
   "pct": 20,
   "price": null,
   "found_at": "2026-12-06T04:36:02Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20483805-extra-20-off-buy-2-hoka-holiday-sale?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Extra+20+Off+Buy+2+HOKA+Holiday",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "cc38b77dbbc520dd",
@@ -34134,11 +34168,11 @@
   "pct": null,
   "price": 484.0,
   "found_at": "2026-12-06T04:41:28Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20440989-tissot-seastar-t-sport-automatic-blue-dial-40mm-watch-item-no-t1208073704100-484?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+TISSOT+SEASTAR+T-Sport+Automatic+Blue+Dial+40mm+Watch+Item+No.+T1208073704100",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "fc40d5dcc4ee9ca6",
@@ -34310,11 +34344,11 @@
   "pct": null,
   "price": 200.0,
   "found_at": "2026-12-06T04:41:28Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20461545-lg-partner-store-55-g6-oled-evo-4k-tv-s55tr-soundbar-installation-free-stand-200-rinse-credit-1259-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+Partner+Store+55+G6+OLED+evo+4K+TV+%2B+S55TR+Soundbar+%2B+Installation+%2B+Free+Sta",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4df5dea5fec9f3d7",
@@ -34328,11 +34362,11 @@
   "pct": null,
   "price": 249.98,
   "found_at": "2026-12-06T04:41:28Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20405829-dyson-purifier-hot-cool-formaldehyde-hp09-white-gold-refurbished-249-98-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Dyson+Purifier+Hot%2BCool+Formaldehyde+HP09+-+Refurbished",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "504d5b08842e48d8",
@@ -34380,11 +34414,11 @@
   "pct": null,
   "price": 649.0,
   "found_at": "2026-12-06T04:41:28Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20395857-refurb-garmin-tactix-7-pro-ballistics-edition-tac-gps-watch-649-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Garmin+tactix+7+Pro+Ballistics+Edition+TAC+GPS+Watch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "5afed0923bee31a8",
@@ -34398,11 +34432,11 @@
   "pct": null,
   "price": 149.0,
   "found_at": "2026-12-06T04:41:28Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20395722-refurb-garmin-instinct-2s-camo-edition-multi-gnss-gps-smartwatch-149-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Garmin+Instinct+2S+Camo+Edition+Multi-GNSS+GPS+Smartwatch",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d5caedb25ea69f56",
@@ -34450,11 +34484,11 @@
   "pct": null,
   "price": 69.99,
   "found_at": "2026-12-06T04:41:28Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20387925-beats-pill-gen-3-portable-bluetooth-speaker-light-gray-69-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Beats+Pill+Gen+3+Portable+Bluetooth+Speaker",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "08eabe199badcf23",
@@ -34574,11 +34608,11 @@
   "pct": null,
   "price": null,
   "found_at": "2026-12-06T04:41:28Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20478258-macbook-air-laptop-15-inch-with-m5-chip?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=MacBook+Air+Laptop+with+M5+chip",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "3956f36d6e246e56",
@@ -34737,5 +34771,337 @@
   "store": "Amazon",
   "similar": "https://www.amazon.com/s?k=Sealegend+Dryer+Vent+Cleaner+Kit+Compatible+with+Dyson",
   "exact": false
+ },
+ {
+  "id": "2d715ed83e56636f",
+  "title": "Apple AirPods 4 $89",
+  "url": "https://www.walmart.com/search?q=Apple+AirPods+4",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Airpods",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 89.0,
+  "found_at": "2026-12-06T04:50:04Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20468652-apple-airpods-4-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Walmart",
+  "similar": "https://www.walmart.com/search?q=Apple+AirPods+4",
+  "exact": false
+ },
+ {
+  "id": "1d40f2fd3bfb1945",
+  "title": "Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone, Apple Watch & AirPods (Black) $10.99 + Free Shipping w/ Prime or on $35+",
+  "url": "https://www.amazon.com/s?k=Ouotoo+3-in-1+MagSafe+Wireless+Charging+Station+for+iPhone+Apple+Watch+%26+AirPods",
+  "why": "Apple Watch 50% off",
+  "category": "tech",
+  "source": "Slickdeals: Airpods",
+  "urgent": false,
+  "hot": true,
+  "pct": 50,
+  "price": 10.99,
+  "found_at": "2026-12-06T04:50:04Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20468241-ouotoo-3-in-1-magsafe-wireless-charging-station-for-iphone-apple-watch-airpods-black-10-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Ouotoo+3-in-1+MagSafe+Wireless+Charging+Station+for+iPhone+Apple+Watch+%26+AirPods",
+  "exact": false
+ },
+ {
+  "id": "50ebc6cb4de284c4",
+  "title": "Refurb: Apple AirPods 4 w Active Noise Cancellation & True Wireless White MXP93LL/A 2024 $67.49",
+  "url": "https://www.ebay.com/sch/i.html?_nkw=Refurb+Apple+AirPods+4+w+Active+Noise+Cancellation+%26+True+Wireless+White+MXP93LL",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Airpods",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 67.49,
+  "found_at": "2026-12-06T04:50:04Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20467848-refurb-apple-airpods-4-w-active-noise-cancellation-true-wireless-white-mxp93ll-a-2024-67-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Ebay",
+  "similar": "https://www.ebay.com/sch/i.html?_nkw=Refurb+Apple+AirPods+4+w+Active+Noise+Cancellation+%26+True+Wireless+White+MXP93LL",
+  "exact": false
+ },
+ {
+  "id": "d2e7c4940ab3a294",
+  "title": "Lightcurve Internet + AirPods 5",
+  "url": "https://www.google.com/search?tbm=shop&q=Lightcurve+Internet+%2B+AirPods+5",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Airpods",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": null,
+  "found_at": "2026-12-06T04:50:04Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20463477-lightcurve-internet-airpods-5?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Lightcurve+Internet+%2B+AirPods+5",
+  "exact": false
+ },
+ {
+  "id": "b19a35ff299a54db",
+  "title": "Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone, Apple Watch & AirPods (Black) $10.99 + Free Shipping w/ Prime or on $35+",
+  "url": "https://www.amazon.com/s?k=Ouotoo+3-in-1+MagSafe+Wireless+Charging+Station+for+iPhone+Apple+Watch+%26+AirPods",
+  "why": "Apple Watch 50% off",
+  "category": "tech",
+  "source": "Slickdeals: Apple Watch",
+  "urgent": false,
+  "hot": true,
+  "pct": 50,
+  "price": 10.99,
+  "found_at": "2026-12-06T04:50:04Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20468241-ouotoo-3-in-1-magsafe-wireless-charging-station-for-iphone-apple-watch-airpods-black-10-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Ouotoo+3-in-1+MagSafe+Wireless+Charging+Station+for+iPhone+Apple+Watch+%26+AirPods",
+  "exact": false
+ },
+ {
+  "id": "3ad29b2c5dfdf7dc",
+  "title": "$14.77 | Apple Watch Band - Sport Band - 40mm - Clementine - M/L at Amazon",
+  "url": "https://slickdeals.net/f/20466069-14-77-apple-watch-band-sport-band-40mm-clementine-m-l-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Apple Watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 14.77,
+  "found_at": "2026-12-06T04:50:04Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
+ },
+ {
+  "id": "e5d39702ee4c54a7",
+  "title": "Apple Watch 41mm Pink Pomelo/Tan Sport Loop $15 & More + Free S&H",
+  "url": "https://www.ebay.com/sch/i.html?_nkw=Apple+Watch+41mm+Pink+Pomelo+Tan+Sport+Loop",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals: Apple Watch",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 15.0,
+  "found_at": "2026-12-06T04:50:04Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20464581-apple-watch-41mm-pink-pomelo-tan-sport-loop-15-more-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Ebay",
+  "similar": "https://www.ebay.com/sch/i.html?_nkw=Apple+Watch+41mm+Pink+Pomelo+Tan+Sport+Loop",
+  "exact": false
+ },
+ {
+  "id": "b7f9ef3176b59230",
+  "title": "$15 Walmart Assassin's Creed Mirage - PlayStation 5",
+  "url": "https://slickdeals.net/f/20438793-15-walmart-assassin-s-creed-mirage-playstation-5?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 15.0,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "71da2ca70a4942c7",
+  "title": "Assassin's Creed Black Flag Resynced (Ubisoft Connect PC Game) $34.64",
+  "url": "https://slickdeals.net/f/20418819-assassin-s-creed-black-flag-resynced-ubisoft-connect-pc-game-34-64?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 34.64,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "42f0c3c57e962a6b",
+  "title": "Assassin's Creed Black Flag Resynced (Xbox Series X) - $30 @ Amazon",
+  "url": "https://slickdeals.net/f/20410743-assassin-s-creed-black-flag-resynced-xbox-series-x-30-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 30.0,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "6b7505de7e5afb79",
+  "title": "$30: Assassin's Creed Black Flag Resynced - Xbox Series X Game at Walmart.com",
+  "url": "https://slickdeals.net/f/20403531-30-assassin-s-creed-black-flag-resynced-xbox-series-x-game-at-walmart-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 30.0,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "33a3c963d292e559",
+  "title": "$15* | Assassin’s Creed Shadows (Switch 2, Game-Key Card) at Amazon",
+  "url": "https://slickdeals.net/f/20397537-15-assassin-s-creed-shadows-switch-2-game-key-card-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 15.0,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "8e430dc4e8915ecc",
+  "title": "Assassin's Creed Black Flag Resynced (PS5) $30 + Free Shipping w/ Prime or on $35+",
+  "url": "https://slickdeals.net/f/20382828-assassin-s-creed-black-flag-resynced-ps5-30-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 30.0,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "19a5d7e03278483b",
+  "title": "Assassin’s Creed Shadows (Nintendo Switch 2) $15 + Free Shipping w/ Prime or on orders over $35",
+  "url": "https://slickdeals.net/f/20375874-assassin-s-creed-shadows-nintendo-switch-2-15-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 15.0,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "9c6cc0a725cb8ec6",
+  "title": "$15: Assassin's Creed Shadows Standard Edition for Playstation 5 at Amazon",
+  "url": "https://slickdeals.net/f/20375502-15-assassin-s-creed-shadows-standard-edition-for-playstation-5-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 15.0,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "d361f6c8ce5d3e52",
+  "title": "Assassin's Creed: Shadows (PS5) $15 + Free Pickup",
+  "url": "https://slickdeals.net/f/20374314-assassin-s-creed-shadows-ps5-15-free-pickup?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 15.0,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "ec8afe72d28c8b5b",
+  "title": "$15 | Assassins Creed Shadows (Game-Key Card) (Nintendo Switch 2) at Walmart",
+  "url": "https://slickdeals.net/f/20373825-15-assassins-creed-shadows-game-key-card-nintendo-switch-2-at-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": 57,
+  "price": 15.0,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "42c8b5b011bcc23e",
+  "title": "$14.97 Assassin's Creed The Ezio Collection, Nintendo Switch",
+  "url": "https://slickdeals.net/f/20356005-14-97-assassin-s-creed-the-ezio-collection-nintendo-switch?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 14.97,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "dcf859b781249c4a",
+  "title": "Assassin's Creed Shadows Standard Edition - Key Card - Nintendo Switch 2 $8.99",
+  "url": "https://slickdeals.net/f/20352807-assassin-s-creed-shadows-standard-edition-key-card-nintendo-switch-2-8-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 8.99,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "344dfb25e27615ff",
+  "title": "Assassin’s Creed Shadows - Standard Edition, Nintendo Switch 2 $20.8",
+  "url": "https://slickdeals.net/f/20346498-assassin-s-creed-shadows-standard-edition-nintendo-switch-2-20-8?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed sale",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 20.8,
+  "found_at": "2026-12-06T04:53:27Z"
+ },
+ {
+  "id": "54c78884a6741a29",
+  "title": "Assassin's creed mirage - standard edition, playstation 5 (preorder) $49.99",
+  "url": "https://slickdeals.net/f/16321510-assassin-s-creed-mirage-standard-edition-playstation-5-preorder-49-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed price drop",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 49.99,
+  "found_at": "2026-12-06T04:53:29Z"
+ },
+ {
+  "id": "4316bff61d09c558",
+  "title": "PlayerUnknowns Battlegrounds (XBOX ONLINE CODE) PUBG $15.49 PRICE DROP + FREE ASSASSINS CREED UNITY",
+  "url": "https://slickdeals.net/e/11951687-playerunknowns-battlegrounds-xbox-online-code-pubg-15-49-price-drop-free-assassins-creed-unity?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed price drop",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 15.49,
+  "found_at": "2026-12-06T04:53:29Z"
+ },
+ {
+  "id": "1f06372a91916be1",
+  "title": "Ubisoft buries $500,000 in the Caribbean for an Assassin's Creed Black Flag Resynced treasure hunt",
+  "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14ea480e85495cbf12d1c8198722c4&url=https%3a%2f%2fgamingtrend.com%2fnews%2fubisoft-buries-500-000-in-the-caribbean-for-an-assassins-creed-black-flag-resynced-treasure-hunt%2f&c=6091271740814166133&mkt=en-us",
+  "why": "",
+  "category": "fragrance",
+  "source": "Web search: Creed price drop",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 500000.0,
+  "found_at": "2026-12-06T04:53:29Z"
  }
 ]
