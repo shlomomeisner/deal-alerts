@@ -408,7 +408,8 @@
    "MBJ"
   ],
   "exact": true,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20MBJ&hl=en&gl=us&curr=USD"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20MBJ&hl=en&gl=us&curr=USD",
+  "checked_at": "2026-12-09T08:50:19Z"
  },
  {
   "id": "608f6e9e30b58710",
@@ -433,7 +434,8 @@
    "MBJ"
   ],
   "exact": true,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20MBJ&hl=en&gl=us&curr=USD"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20MBJ&hl=en&gl=us&curr=USD",
+  "checked_at": "2026-12-09T08:50:20Z"
  },
  {
   "id": "f14fd0b9a8f9c1db",
@@ -458,7 +460,8 @@
    "KIN"
   ],
   "exact": true,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20KIN&hl=en&gl=us&curr=USD"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20KIN&hl=en&gl=us&curr=USD",
+  "checked_at": "2026-12-09T08:50:21Z"
  },
  {
   "id": "10c0aac5031db827",
@@ -483,7 +486,8 @@
    "MBJ"
   ],
   "exact": true,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20MBJ&hl=en&gl=us&curr=USD"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20MBJ&hl=en&gl=us&curr=USD",
+  "checked_at": "2026-12-09T08:50:22Z"
  },
  {
   "id": "a33c81c48277fe20",
@@ -504,7 +508,8 @@
   "dates_tried3": true,
   "source_url": "https://slickdeals.net/f/15175531-houston-to-montego-bay-jamaica-297-rt-airfares-on-delta-airlines-be-travel-january-may-2022?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "exact": false,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20Houston%20to%20Montego%20Bay%20Jamaica"
+  "similar": "https://www.google.com/travel/flights?q=Flights%20Houston%20to%20Montego%20Bay%20Jamaica",
+  "checked_at": "2026-12-09T08:50:24Z"
  },
  {
   "id": "354863f024a2e8a9",
@@ -521,7 +526,8 @@
   "source_url": "https://slickdeals.net/f/20492772-garmin-fenix-8-amoled-w-bass-pro-cc-539-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Garmin+Fenix+8+AMOLED+w+Bass+Pro+CC",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-09T08:50:25Z"
  },
  {
   "id": "ab55d63c687e3b37",
@@ -538,7 +544,8 @@
   "source_url": "https://www.dealnews.com/Woot-Customer-Favorites-Home-Edition-Up-to-76-off-free-shipping-w-Prime/22477167.html?iref=rss",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Woot+Customer+Favorites+Home+Edition+Up+to+76+off+%2B+w+Prime",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-09T08:50:25Z"
  },
  {
   "id": "7f1b6b55796c5168",
@@ -556,7 +563,8 @@
   "source_url": "https://www.dealnews.com/products/Samsung/Samsung-S84-H-Series-QN65-S84-HAEXZA-65-4-K-HDR-120-Hz-OLED-UHD-Smart-TV/569592.html?iref=rss",
   "store": "Samsung",
   "similar": "https://www.samsung.com/us/search/searchMain/?searchTerm=Samsung+S84H+Series+QN65S84HAEXZA+65+4K+HDR+120Hz+OLED+UHD+Smart+TV+for",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-09T08:50:25Z"
  },
  {
   "id": "c92c866999715ec3",
@@ -574,7 +582,8 @@
   "source_url": "https://slickdeals.net/f/20328639-macys-black-friday-deal-tom-ford-black-lacquer-eau-de-parfum-fragrance-1-0-oz-185-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Macys",
   "similar": "https://www.macys.com/shop/featured/Macys%20-%20Tom%20Ford%20Black%20Lacquer%20Eau%20De%20Parfum%20Fragrance%201.0%20oz.%20-%20185.50",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-09T08:50:26Z"
  },
  {
   "id": "b1b0e89d7a659e1b",
@@ -591,7 +600,8 @@
   "source_url": "https://slickdeals.net/f/20246877-ombre-leather-eau-de-parfum-spray-3-4-oz?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Ombre+Leather+Eau+de+Parfum+Spray+3.4+oz",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-09T08:50:27Z"
  },
  {
   "id": "7295333c0a81b9f9",
@@ -608,7 +618,8 @@
   "source_url": "https://slickdeals.net/f/19766439-tom-ford-55mm-rectangular-sunglasses-169-97-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Tom+Ford+55mm+Rectangular+Sunglasses",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-09T08:50:29Z"
  },
  {
   "id": "edcc968bf4f30a0c",
@@ -626,7 +637,8 @@
   "source_url": "https://slickdeals.net/f/19558260-3-4oz-tom-ford-ombre-leather-eau-de-parfum-119-99-costco?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Costco",
   "similar": "https://www.costco.com/CatalogSearch?keyword=3.4oz+Tom+Ford+Ombre+Leather+Eau+de+Parfum",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-09T08:50:30Z"
  },
  {
   "id": "7994a6d098d2f1af",
@@ -643,7 +655,8 @@
   "source_url": "https://slickdeals.net/f/19552665-marc-jacobs-daisy-wild-eau-de-parfum-3-pc-set-spring-fy26-119?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Marc+Jacobs+Daisy+Wild+Eau+de+Parfum+3-pc+Set",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-09T08:50:32Z"
  },
  {
   "id": "1cb93830d67d71b3",
@@ -660,7 +673,8 @@
   "source_url": "https://slickdeals.net/f/19512639-tom-ford-noir-extreme-men-eau-de-parfum-spray-5-0-ounce-150ml-208-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Tom+Ford+Noir+Extreme+Men+Eau+De+Parfum+Spray+5.0+Ounce+150ml",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-09T08:50:34Z"
  },
  {
   "id": "6fafb743bfa9a1d6",
@@ -676,7 +690,8 @@
   "found_at": "2026-12-08T12:34:06Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-09T08:50:35Z"
  },
  {
   "id": "b2557d982da30f08",
@@ -26219,7 +26234,7 @@
  {
   "id": "7f1904306c7ff005",
   "title": "PlayStation DualSense Wireless Controller (Various Colors) from $43.20 (or less) + Free S&H w/ Prime",
-  "url": "https://slickdeals.net/f/20468853-playstation-dualsense-wireless-controller-various-colors-from-43-20-or-less-free-s-h-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Adirect.playstation.com+PlayStation+DualSense+Wireless+Controller+from",
   "why": "",
   "category": "tech",
   "source": "Web search: DualSense deal",
@@ -26231,12 +26246,13 @@
   "source_url": "https://slickdeals.net/f/20468853-playstation-dualsense-wireless-controller-various-colors-from-43-20-or-less-free-s-h-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Adirect.playstation.com+PlayStation+DualSense+Wireless+Controller+from",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "e42607c4fa209bcf",
   "title": "PlayStation DualSense® Wireless Controller – Midnight Black + USB Cable for PC - $54",
-  "url": "https://slickdeals.net/f/20461935-playstation-dualsense-wireless-controller-midnight-black-usb-cable-for-pc-54?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Adirect.playstation.com+PlayStation+DualSense+Wireless+Controller+Midnight+Black+%2B+USB+Cable+for+PC+-",
   "why": "",
   "category": "tech",
   "source": "Web search: DualSense deal",
@@ -26248,12 +26264,13 @@
   "source_url": "https://slickdeals.net/f/20461935-playstation-dualsense-wireless-controller-midnight-black-usb-cable-for-pc-54?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Adirect.playstation.com+PlayStation+DualSense+Wireless+Controller+Midnight+Black+%2B+USB+Cable+for+PC+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "714f1b024e9e4c9a",
   "title": "2-Pack Hyperkin TMR Anti-Drift Joystick Replacement for PS5 DualSense & DualSense Edge Controllers $10.39 + Free Shipping w/ Prime or $6 Fee per Order",
-  "url": "https://slickdeals.net/f/20461677-2-pack-hyperkin-tmr-anti-drift-joystick-replacement-for-ps5-dualsense-dualsense-edge-controllers-10-39-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=2-Pack+Hyperkin+TMR+Anti-Drift+Joystick+Replacement+for+PS5+DualSense+%26+DualSens",
   "why": "",
   "category": "tech",
   "source": "Web search: DualSense deal",
@@ -26265,7 +26282,8 @@
   "source_url": "https://slickdeals.net/f/20461677-2-pack-hyperkin-tmr-anti-drift-joystick-replacement-for-ps5-dualsense-dualsense-edge-controllers-10-39-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=2-Pack+Hyperkin+TMR+Anti-Drift+Joystick+Replacement+for+PS5+DualSense+%26+DualSens",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "17896a4f84b3bc65",
@@ -26445,7 +26463,7 @@
  {
   "id": "7bad8b8dc609f602",
   "title": "LG 65 Inch OLED evo AI C6 4K Smart TV 2026 OLED65C6PUA $1399.99",
-  "url": "https://slickdeals.net/f/20502234-lg-65-inch-oled-evo-ai-c6-4k-smart-tv-2026-oled65c6pua-1399-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=LG+65+Inch+OLED+evo+AI+C6+4K+Smart+TV+2026+OLED65C6PUA",
   "why": "",
   "category": "tech",
   "source": "Web search: LG OLED deal",
@@ -26457,12 +26475,13 @@
   "source_url": "https://slickdeals.net/f/20502234-lg-65-inch-oled-evo-ai-c6-4k-smart-tv-2026-oled65c6pua-1399-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+65+Inch+OLED+evo+AI+C6+4K+Smart+TV+2026+OLED65C6PUA",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "055f81ff35f8896a",
   "title": "LG Partner: 77 Inch Class LG OLED evo AI G6 4K Smart TV 2026 + 65 Inch Class LG Gallery TV with Frame LX7B Mini LED 4K Smart TV $2519.99",
-  "url": "https://slickdeals.net/f/20500536-lg-partner-77-inch-class-lg-oled-evo-ai-g6-4k-smart-tv-2026-65-inch-class-lg-gallery-tv-with-frame-lx7b-mini-led-4k-smart-tv-2519-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=LG+Partner+77+Inch+Class+LG+OLED+evo+AI+G6+4K+Smart+TV+2026+%2B+65+Inch+Class+LG+G",
   "why": "",
   "category": "tech",
   "source": "Web search: LG OLED deal",
@@ -26474,12 +26493,13 @@
   "source_url": "https://slickdeals.net/f/20500536-lg-partner-77-inch-class-lg-oled-evo-ai-g6-4k-smart-tv-2026-65-inch-class-lg-gallery-tv-with-frame-lx7b-mini-led-4k-smart-tv-2519-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+Partner+77+Inch+Class+LG+OLED+evo+AI+G6+4K+Smart+TV+2026+%2B+65+Inch+Class+LG+G",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "a4faa03b22a1efbd",
   "title": "LG 65\" C5 OLED evo 4K Smart TV, 144Hz VRR, Dolby Vision & Atmos (2025) $1098",
-  "url": "https://slickdeals.net/f/20499972-lg-65-c5-oled-evo-4k-smart-tv-144hz-vrr-dolby-vision-atmos-2025-1098?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=LG+65+C5+OLED+evo+4K+Smart+TV+144Hz+VRR+Dolby+Vision+%26+Atmos",
   "why": "",
   "category": "tech",
   "source": "Web search: LG OLED deal",
@@ -26491,7 +26511,8 @@
   "source_url": "https://slickdeals.net/f/20499972-lg-65-c5-oled-evo-4k-smart-tv-144hz-vrr-dolby-vision-atmos-2025-1098?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+65+C5+OLED+evo+4K+Smart+TV+144Hz+VRR+Dolby+Vision+%26+Atmos",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "591c858b6dc969cc",
@@ -26550,7 +26571,7 @@
  {
   "id": "564b429fe3cdc5f5",
   "title": "LG - 83\" Class B6 OLED AI 4K Smart webOS TV with Perfect Black, Vivid Color and Magic Remote (2026) $2999.99",
-  "url": "https://slickdeals.net/f/20479488-lg-83-class-b6-oled-ai-4k-smart-webos-tv-with-perfect-black-vivid-color-and-magic-remote-2026-2999-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=LG+-+83+Class+B6+OLED+AI+4K+Smart+webOS+TV+with+Perfect+Black+Vivid+Color+and+Ma",
   "why": "",
   "category": "tech",
   "source": "Web search: LG OLED deal",
@@ -26562,12 +26583,13 @@
   "source_url": "https://slickdeals.net/f/20479488-lg-83-class-b6-oled-ai-4k-smart-webos-tv-with-perfect-black-vivid-color-and-magic-remote-2026-2999-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+-+83+Class+B6+OLED+AI+4K+Smart+webOS+TV+with+Perfect+Black+Vivid+Color+and+Ma",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "989eff726ea7a44c",
   "title": "LG - 77\" Class B6 OLED AI 4K Smart webOS TV with Perfect Black, Vivid Color and Magic Remote (2026) $1999.99",
-  "url": "https://slickdeals.net/f/20479476-lg-77-class-b6-oled-ai-4k-smart-webos-tv-with-perfect-black-vivid-color-and-magic-remote-2026-1999-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=LG+-+77+Class+B6+OLED+AI+4K+Smart+webOS+TV+with+Perfect+Black+Vivid+Color+and+Ma",
   "why": "",
   "category": "tech",
   "source": "Web search: LG OLED deal",
@@ -26579,7 +26601,8 @@
   "source_url": "https://slickdeals.net/f/20479476-lg-77-class-b6-oled-ai-4k-smart-webos-tv-with-perfect-black-vivid-color-and-magic-remote-2026-1999-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+-+77+Class+B6+OLED+AI+4K+Smart+webOS+TV+with+Perfect+Black+Vivid+Color+and+Ma",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "ad5bfa1f44daf46b",
@@ -26710,7 +26733,7 @@
  {
   "id": "b354eabc6c1c62fe",
   "title": "LG 65\" Class G6 OLED evo AI 4K Smart webOS TV with Reflection-Free Premium and Flush Fit Gallery Design (2026 Model, OLED65G6WUA) $2299.99 + Free S&H",
-  "url": "https://slickdeals.net/f/20479428-lg-65-class-g6-oled-evo-ai-4k-smart-webos-tv-with-reflection-free-premium-and-flush-fit-gallery-design-2026-model-oled65g6wua-2299-99-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=LG+65+Class+G6+OLED+evo+AI+4K+Smart+webOS+TV+with+Reflection-Free+Premium+and+Fl",
   "why": "",
   "category": "tech",
   "source": "Web search: LG OLED deal",
@@ -26722,12 +26745,13 @@
   "source_url": "https://slickdeals.net/f/20479428-lg-65-class-g6-oled-evo-ai-4k-smart-webos-tv-with-reflection-free-premium-and-flush-fit-gallery-design-2026-model-oled65g6wua-2299-99-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+65+Class+G6+OLED+evo+AI+4K+Smart+webOS+TV+with+Reflection-Free+Premium+and+Fl",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c5353ba5319f9847",
   "title": "LG 77\" C6H OLED TV + TV wall mount & professional mounting service + 27 Inch Gaming Monitor $1620",
-  "url": "https://slickdeals.net/f/20471088-lg-77-c6h-oled-tv-tv-wall-mount-professional-mounting-service-27-inch-gaming-monitor-1620?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=LG+77+C6H+OLED+TV+%2B+TV+wall+mount+%26+professional+mounting+service+%2B+27+Inch+Gami",
   "why": "",
   "category": "tech",
   "source": "Web search: LG OLED deal",
@@ -26739,7 +26763,8 @@
   "source_url": "https://slickdeals.net/f/20471088-lg-77-c6h-oled-tv-tv-wall-mount-professional-mounting-service-27-inch-gaming-monitor-1620?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+77+C6H+OLED+TV+%2B+TV+wall+mount+%26+professional+mounting+service+%2B+27+Inch+Gami",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4a8fc6a3b6fc371d",
@@ -26760,7 +26785,7 @@
  {
   "id": "72c563ee533cf5e1",
   "title": "55\" Sony BRAVIA XR8B OLED 4K UHD 120Hz Google Smart TV (2025) $798 + Free S&H",
-  "url": "https://slickdeals.net/f/20468877-55-sony-bravia-xr8b-oled-4k-uhd-120hz-google-smart-tv-2025-798-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=55+Sony+BRAVIA+XR8B+OLED+4K+UHD+120Hz+Google+Smart+TV",
   "why": "",
   "category": "tech",
   "source": "Web search: Sony Bravia OLED deal",
@@ -26772,12 +26797,13 @@
   "source_url": "https://slickdeals.net/f/20468877-55-sony-bravia-xr8b-oled-4k-uhd-120hz-google-smart-tv-2025-798-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=55+Sony+BRAVIA+XR8B+OLED+4K+UHD+120Hz+Google+Smart+TV",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9b5f0bce5d6cadc1",
   "title": "77\" Sony BRAVIA XR8B OLED 4K UHD 120Hz Google Smart TV (2025) $1498 + Free Delivery",
-  "url": "https://slickdeals.net/f/20468841-77-sony-bravia-xr8b-oled-4k-uhd-120hz-google-smart-tv-2025-1498-free-delivery?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=77+Sony+BRAVIA+XR8B+OLED+4K+UHD+120Hz+Google+Smart+TV",
   "why": "",
   "category": "tech",
   "source": "Web search: Sony Bravia OLED deal",
@@ -26789,12 +26815,13 @@
   "source_url": "https://slickdeals.net/f/20468841-77-sony-bravia-xr8b-oled-4k-uhd-120hz-google-smart-tv-2025-1498-free-delivery?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=77+Sony+BRAVIA+XR8B+OLED+4K+UHD+120Hz+Google+Smart+TV",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "dd41a5a5807f6391",
   "title": "Sony 65\" BRAVIA XR8B OLED 4K Google TV (2025) $1,098 + Free S&H $1098",
-  "url": "https://slickdeals.net/f/20466450-sony-65-bravia-xr8b-oled-4k-google-tv-2025-1-098-free-s-h-1098?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Sony+65+BRAVIA+XR8B+OLED+4K+Google+TV",
   "why": "",
   "category": "watches",
   "source": "Web search: Sony Bravia OLED deal",
@@ -26806,12 +26833,13 @@
   "source_url": "https://slickdeals.net/f/20466450-sony-65-bravia-xr8b-oled-4k-google-tv-2025-1-098-free-s-h-1098?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sony+65+BRAVIA+XR8B+OLED+4K+Google+TV",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "21f5a449f3703384",
   "title": "65\" Sony OLED 4K Ultra HD TV BRAVIA XR8B Smart Google TV (2025) $1098 + Free S&H",
-  "url": "https://slickdeals.net/f/20466195-65-sony-oled-4k-ultra-hd-tv-bravia-xr8b-smart-google-tv-2025-1098-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=65+Sony+OLED+4K+Ultra+HD+TV+BRAVIA+XR8B+Smart+Google+TV",
   "why": "",
   "category": "tech",
   "source": "Web search: Sony Bravia OLED deal",
@@ -26823,7 +26851,8 @@
   "source_url": "https://slickdeals.net/f/20466195-65-sony-oled-4k-ultra-hd-tv-bravia-xr8b-smart-google-tv-2025-1098-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=65+Sony+OLED+4K+Ultra+HD+TV+BRAVIA+XR8B+Smart+Google+TV",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "246ad0f01fdba140",
@@ -26846,7 +26875,7 @@
  {
   "id": "fc2d55d660f72443",
   "title": "Sony BRAVIA 6 65\" OLED 120Hz HDR10 4K Google TV (2026) $958.4",
-  "url": "https://slickdeals.net/f/20409660-sony-bravia-6-65-oled-120hz-hdr10-4k-google-tv-2026-958-4?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Sony+BRAVIA+6+65+OLED+120Hz+HDR10+4K+Google+TV",
   "why": "",
   "category": "tech",
   "source": "Web search: Sony Bravia OLED deal",
@@ -26858,7 +26887,8 @@
   "source_url": "https://slickdeals.net/f/20409660-sony-bravia-6-65-oled-120hz-hdr10-4k-google-tv-2026-958-4?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sony+BRAVIA+6+65+OLED+120Hz+HDR10+4K+Google+TV",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b937efd0b6dc9157",
@@ -26915,7 +26945,7 @@
  {
   "id": "5c7fe7dc186a7943",
   "title": "Sony 55 Inch BRAVIA XR8B OLED 4K HDR Smart Google TV (K-55XR8B) | XR Processor with AI Technology, Dolby Vision/Atmos, Exclusive Features for PlayStation®5 $1049.99",
-  "url": "https://slickdeals.net/f/20273358-sony-55-inch-bravia-xr8b-oled-4k-hdr-smart-google-tv-k-55xr8b-xr-processor-with-ai-technology-dolby-vision-atmos-exclusive-features-for-playstation-5-1049-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Adirect.playstation.com+Sony+55+Inch+BRAVIA+XR8B+OLED+4K+HDR+Smart+Google+TV+XR+Processor+with+AI+Techno",
   "why": "",
   "category": "tech",
   "source": "Web search: Sony Bravia OLED deal",
@@ -26927,7 +26957,8 @@
   "source_url": "https://slickdeals.net/f/20273358-sony-55-inch-bravia-xr8b-oled-4k-hdr-smart-google-tv-k-55xr8b-xr-processor-with-ai-technology-dolby-vision-atmos-exclusive-features-for-playstation-5-1049-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Adirect.playstation.com+Sony+55+Inch+BRAVIA+XR8B+OLED+4K+HDR+Smart+Google+TV+XR+Processor+with+AI+Techno",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "994eadc6f7b3873b",
@@ -26948,7 +26979,7 @@
  {
   "id": "9c087f0fb71b6a03",
   "title": "Sony 77” Class BRAVIA XR A95L QD-OLED 4K HDR Smart TV with Google TV XR77A95L -2023 Model $2450",
-  "url": "https://slickdeals.net/f/20269659-sony-77-class-bravia-xr-a95l-qd-oled-4k-hdr-smart-tv-with-google-tv-xr77a95l-2023-model-2450?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Sony+77+Class+BRAVIA+XR+A95L+QD-OLED+4K+HDR+Smart+TV+with+Google+TV+XR77A95L+-20",
   "why": "",
   "category": "tech",
   "source": "Web search: Sony Bravia OLED deal",
@@ -26960,7 +26991,8 @@
   "source_url": "https://slickdeals.net/f/20269659-sony-77-class-bravia-xr-a95l-qd-oled-4k-hdr-smart-tv-with-google-tv-xr77a95l-2023-model-2450?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sony+77+Class+BRAVIA+XR+A95L+QD-OLED+4K+HDR+Smart+TV+with+Google+TV+XR77A95L+-20",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "04ddae8832ee2baf",
@@ -26997,7 +27029,7 @@
  {
   "id": "3d383724f6d5451d",
   "title": "Open Box: Sony 77\" BRAVIA XR A95L OLED 4K UHD Smart Google TV (2023) as low as $1,124.99 - YMMV",
-  "url": "https://slickdeals.net/f/20179578-open-box-sony-77-bravia-xr-a95l-oled-4k-uhd-smart-google-tv-2023-as-low-as-1-124-99-ymmv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Open+Box+Sony+77+BRAVIA+XR+A95L+OLED+4K+UHD+Smart+Google+TV+as+low+as",
   "why": "",
   "category": "tech",
   "source": "Web search: Sony Bravia OLED deal",
@@ -27009,12 +27041,13 @@
   "source_url": "https://slickdeals.net/f/20179578-open-box-sony-77-bravia-xr-a95l-oled-4k-uhd-smart-google-tv-2023-as-low-as-1-124-99-ymmv?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Open+Box+Sony+77+BRAVIA+XR+A95L+OLED+4K+UHD+Smart+Google+TV+as+low+as",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b0b164573c4e2ff2",
   "title": "Sony 65 Inch BRAVIA XR8B OLED 4K HDR Smart Google TV (K-65XR8B) | XR Processor with AI Technology, Dolby Vision/Atmos, Exclusive Features for PlayStation®5 $1414.8",
-  "url": "https://slickdeals.net/f/20177262-sony-65-inch-bravia-xr8b-oled-4k-hdr-smart-google-tv-k-65xr8b-xr-processor-with-ai-technology-dolby-vision-atmos-exclusive-features-for-playstation-5-1414-8?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Adirect.playstation.com+Sony+65+Inch+BRAVIA+XR8B+OLED+4K+HDR+Smart+Google+TV+XR+Processor+with+AI+Techno",
   "why": "",
   "category": "tech",
   "source": "Web search: Sony Bravia OLED deal",
@@ -27026,12 +27059,13 @@
   "source_url": "https://slickdeals.net/f/20177262-sony-65-inch-bravia-xr8b-oled-4k-hdr-smart-google-tv-k-65xr8b-xr-processor-with-ai-technology-dolby-vision-atmos-exclusive-features-for-playstation-5-1414-8?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Adirect.playstation.com+Sony+65+Inch+BRAVIA+XR8B+OLED+4K+HDR+Smart+Google+TV+XR+Processor+with+AI+Techno",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "3d831726e69f3d48",
   "title": "Sony - 65\" Class BRAVIA 8 II OLED 4K UHD Smart Google TV with Gemini (2025) $2149",
-  "url": "https://slickdeals.net/f/20136663-sony-65-class-bravia-8-ii-oled-4k-uhd-smart-google-tv-with-gemini-2025-2149?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Sony+-+65+Class+BRAVIA+8+II+OLED+4K+UHD+Smart+Google+TV+with+Gemini",
   "why": "",
   "category": "tech",
   "source": "Web search: Sony Bravia OLED deal",
@@ -27043,12 +27077,13 @@
   "source_url": "https://slickdeals.net/f/20136663-sony-65-class-bravia-8-ii-oled-4k-uhd-smart-google-tv-with-gemini-2025-2149?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sony+-+65+Class+BRAVIA+8+II+OLED+4K+UHD+Smart+Google+TV+with+Gemini",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d2911f627bcfabe3",
   "title": "77\" Sony BRAVIA XR8B OLED 4K UHD 120Hz Google Smart TV (2025) $1600 + Free S&H + 10% back w/ Prime Visa",
-  "url": "https://slickdeals.net/f/20119263-77-sony-bravia-xr8b-oled-4k-uhd-120hz-google-smart-tv-2025-1600-free-s-h-10-back-w-prime-visa?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=77+Sony+BRAVIA+XR8B+OLED+4K+UHD+120Hz+Google+Smart+TV",
   "why": "",
   "category": "tech",
   "source": "Web search: Sony Bravia OLED deal",
@@ -27060,12 +27095,13 @@
   "source_url": "https://slickdeals.net/f/20119263-77-sony-bravia-xr8b-oled-4k-uhd-120hz-google-smart-tv-2025-1600-free-s-h-10-back-w-prime-visa?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=77+Sony+BRAVIA+XR8B+OLED+4K+UHD+120Hz+Google+Smart+TV",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "12ad4a084322c62a",
   "title": "Sony 77 Inch BRAVIA XR8C OLED 4K HDR Smart Google TV (K-77XR8C) for $1598",
-  "url": "https://slickdeals.net/f/20110677-sony-77-inch-bravia-xr8c-oled-4k-hdr-smart-google-tv-k-77xr8c-for-1598?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Sony+77+Inch+BRAVIA+XR8C+OLED+4K+HDR+Smart+Google+TV+for",
   "why": "",
   "category": "tech",
   "source": "Web search: Sony Bravia OLED deal",
@@ -27077,7 +27113,8 @@
   "source_url": "https://slickdeals.net/f/20110677-sony-77-inch-bravia-xr8c-oled-4k-hdr-smart-google-tv-k-77xr8c-for-1598?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sony+77+Inch+BRAVIA+XR8C+OLED+4K+HDR+Smart+Google+TV+for",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d8c5f7c32512365d",
@@ -27222,7 +27259,7 @@
  {
   "id": "73f8e16775bf4823",
   "title": "Fragrances Cleanout on Woot 🐒📦 $225 (original price)",
-  "url": "https://slickdeals.net/f/18370711-fragrances-cleanout-on-woot-225-original-price?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Fragrances+Cleanout+on+Woot",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Coach Leather",
@@ -27234,12 +27271,13 @@
   "source_url": "https://slickdeals.net/f/18370711-fragrances-cleanout-on-woot-225-original-price?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Fragrances+Cleanout+on+Woot",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "e2e3e8d649e538a7",
   "title": "(Backordered) Polo Ralph Lauren Men's Classic Fit Soft Cotton Polo $39.99 + Free Shipping!",
-  "url": "https://slickdeals.net/f/20484948-backordered-polo-ralph-lauren-men-s-classic-fit-soft-cotton-polo-39-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Polo+Ralph+Lauren+Men%27s+Classic+Fit+Soft+Cotton+Polo",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Polo Ralph Lauren",
@@ -27251,12 +27289,13 @@
   "source_url": "https://slickdeals.net/f/20484948-backordered-polo-ralph-lauren-men-s-classic-fit-soft-cotton-polo-39-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Polo+Ralph+Lauren+Men%27s+Classic+Fit+Soft+Cotton+Polo",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9b9c25c7f7a6e29c",
   "title": "Lauren Ralph Lauren Rosalind Sandal (Black, 7) $12.34",
-  "url": "https://slickdeals.net/f/20470617-lauren-ralph-lauren-rosalind-sandal-black-7-12-34?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Lauren+Ralph+Lauren+Rosalind+Sandal",
   "why": "",
   "category": "fashion",
   "source": "Slickdeals: Polo Ralph Lauren",
@@ -27268,12 +27307,13 @@
   "source_url": "https://slickdeals.net/f/20470617-lauren-ralph-lauren-rosalind-sandal-black-7-12-34?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Lauren+Ralph+Lauren+Rosalind+Sandal",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "33a40abed89e764b",
   "title": "Walgreens live 12/1 $51.19ac FS, get $10 on 1, $25 on 2 Wags Cash Mens Designer Colognes: Versace, Polo, Club, Burberry, Gucci",
-  "url": "https://slickdeals.net/f/20450919-walgreens-live-12-1-51-19ac-fs-get-10-on-1-25-on-2-wags-cash-mens-designer-colognes-versace-polo-club-burberry-gucci?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Walgreens+live+12+1",
   "why": "",
   "category": "fragrance",
   "source": "Slickdeals: Polo Ralph Lauren",
@@ -27285,7 +27325,8 @@
   "source_url": "https://slickdeals.net/f/20450919-walgreens-live-12-1-51-19ac-fs-get-10-on-1-25-on-2-wags-cash-mens-designer-colognes-versace-polo-club-burberry-gucci?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Walgreens+live+12+1",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "fc94bb60199015e5",
@@ -27398,7 +27439,7 @@
  {
   "id": "c9e60b3f014e3ecc",
   "title": "[Brand New] 825GB PlayStation 5 Digital Edition Console - $599 @ PlayStation Store",
-  "url": "https://slickdeals.net/f/20492724-brand-new-825gb-playstation-5-digital-edition-console-599-playstation-store?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Adirect.playstation.com+825GB+PlayStation+5+Digital+Edition+Console+-",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Ps5 Pro",
@@ -27410,7 +27451,8 @@
   "source_url": "https://slickdeals.net/f/20492724-brand-new-825gb-playstation-5-digital-edition-console-599-playstation-store?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Adirect.playstation.com+825GB+PlayStation+5+Digital+Edition+Console+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "10db7438e74d8471",
@@ -27433,7 +27475,7 @@
  {
   "id": "b7b21dcdafa121dd",
   "title": "LG 65 Inch OLED evo AI C6 4K Smart TV 2026 OLED65C6PUA $1399.99",
-  "url": "https://slickdeals.net/f/20502234-lg-65-inch-oled-evo-ai-c6-4k-smart-tv-2026-oled65c6pua-1399-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=LG+65+Inch+OLED+evo+AI+C6+4K+Smart+TV+2026+OLED65C6PUA",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Lg Oled",
@@ -27445,12 +27487,13 @@
   "source_url": "https://slickdeals.net/f/20502234-lg-65-inch-oled-evo-ai-c6-4k-smart-tv-2026-oled65c6pua-1399-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=LG+65+Inch+OLED+evo+AI+C6+4K+Smart+TV+2026+OLED65C6PUA",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c5b57a2664226244",
   "title": "Beats Studio Pro Wireless Noise Cancelling Over-the-Ear Headphones (Duotone Gray, MKFG4LL/A) $199.99 + Free S&H",
-  "url": "https://slickdeals.net/f/20502468-beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-duotone-gray-mkfg4ll-a-199-99-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Beats+Studio+Pro+Wireless+Noise+Cancelling+Over-the-Ear+Headphones",
   "why": "",
   "category": "tech",
   "source": "Slickdeals: Best Buy Apple",
@@ -27462,7 +27505,8 @@
   "source_url": "https://slickdeals.net/f/20502468-beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-duotone-gray-mkfg4ll-a-199-99-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Beats+Studio+Pro+Wireless+Noise+Cancelling+Over-the-Ear+Headphones",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "38fde490581cbddb",
@@ -32961,9 +33005,9 @@
   "found_at": "2026-12-09T08:21:09Z",
   "exact": false,
   "similar": "https://www.google.com/search?tbm=shop&q=Humble+Choice+Bundle+December+2026+-",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20455650-humble-choice-bundle-december-2026-14-95-includes-doom-the-dark-ages?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Google"
+  "store": "Google",
+  "link_tried3": true
  },
  {
   "id": "a4fe33f3ab62da15",
@@ -32997,9 +33041,9 @@
   "found_at": "2026-12-09T08:21:09Z",
   "exact": false,
   "similar": "https://www.google.com/search?tbm=shop&q=Dyson+Airwrap+Co-anda2x+Multi-Styler+and+Dryer+Curly%2BCoily",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20412660-dyson-airwrap-co-anda2x-multi-styler-and-dryer-curly-coily-refurbished-447-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Google"
+  "store": "Google",
+  "link_tried3": true
  },
  {
   "id": "456f9c3fca7c63ba",
@@ -33121,9 +33165,9 @@
   "found_at": "2026-12-09T08:21:09Z",
   "exact": false,
   "similar": "https://www.google.com/search?tbm=shop&q=Insta360+Luna+Ultra+Standard+Bundle+-",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20427834-insta360-luna-ultra-standard-bundle-729-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Google"
+  "store": "Google",
+  "link_tried3": true
  },
  {
   "id": "d6e7ace8fe6780af",
@@ -33157,9 +33201,9 @@
   "found_at": "2026-12-09T08:21:09Z",
   "exact": false,
   "similar": "https://www.google.com/search?tbm=shop&q=Insta360+Luna+Ultra+8K+Vlog+Camera+w+Dual+Leica+Lens",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20413338-insta360-luna-ultra-8k-vlog-camera-w-dual-leica-lens-482-43-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Google"
+  "store": "Google",
+  "link_tried3": true
  },
  {
   "id": "ca90a38daf50639a",
@@ -33247,9 +33291,9 @@
   "found_at": "2026-12-09T08:21:09Z",
   "exact": false,
   "similar": "https://www.google.com/search?tbm=shop&q=Insta360+Luna+Ultra+8K+Vlog+Camera+Dual+Leica+Lens+1+Sensor",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20249844-insta360-luna-ultra-8k-vlog-camera-dual-leica-lens-1-sensor-533-13-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Google"
+  "store": "Google",
+  "link_tried3": true
  },
  {
   "id": "729b0b3abe15f3b9",
@@ -33265,9 +33309,9 @@
   "found_at": "2026-12-09T08:21:09Z",
   "exact": false,
   "similar": "https://www.google.com/search?tbm=shop&q=Insta360+Luna+Ultra+8K+Pocket+Gimbal+Camera+w+Dual+Leica+Lenses+1+Sensor+%26+2+Tou",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20238489-insta360-luna-ultra-8k-pocket-gimbal-camera-w-dual-leica-lenses-1-sensor-2-touchscreen-black-533-61-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Google"
+  "store": "Google",
+  "link_tried3": true
  },
  {
   "id": "e021af9362f4211e",
@@ -33283,9 +33327,9 @@
   "found_at": "2026-12-09T08:21:09Z",
   "exact": false,
   "similar": "https://www.google.com/search?tbm=shop&q=Leica+SL2+47MP+Mirrorless+Full-Frame+Camera",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20125635-leica-sl2-47mp-mirrorless-full-frame-camera-body-only-3660-47?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Google"
+  "store": "Google",
+  "link_tried3": true
  },
  {
   "id": "b9c1e33b3208ba80",
@@ -33373,9 +33417,9 @@
   "found_at": "2026-12-09T08:21:09Z",
   "exact": false,
   "similar": "https://www.google.com/search?tbm=shop&q=MacBook+Air+Laptop+with+M5+chip",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20478258-macbook-air-laptop-15-inch-with-m5-chip?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Google"
+  "store": "Google",
+  "link_tried3": true
  },
  {
   "id": "6f31e861b9734861",
@@ -33623,9 +33667,9 @@
   "found_at": "2026-12-09T08:21:09Z",
   "exact": false,
   "similar": "https://www.google.com/search?tbm=shop&q=MacBook+Air+13.6+M5+16GB+RAM+1TB+SSD+%26+More",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20401905-macbook-air-13-6-m5-16gb-ram-1tb-ssd-more-1199-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Google"
+  "store": "Google",
+  "link_tried3": true
  },
  {
   "id": "05617b110ee070ff",
@@ -34523,7 +34567,8 @@
   ],
   "exact": true,
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20NAS&hl=en&gl=us&curr=USD",
-  "route_fixed2": true
+  "route_fixed2": true,
+  "link_tried3": true
  },
  {
   "id": "7e26c01b4ca7ed8b",
@@ -34548,7 +34593,8 @@
   ],
   "exact": true,
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20SXM&hl=en&gl=us&curr=USD",
-  "route_fixed2": true
+  "route_fixed2": true,
+  "link_tried3": true
  },
  {
   "id": "163d28fe643d4c96",
@@ -34573,7 +34619,8 @@
   ],
   "exact": true,
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20MBJ&hl=en&gl=us&curr=USD",
-  "route_fixed2": true
+  "route_fixed2": true,
+  "link_tried3": true
  },
  {
   "id": "1c56fb0541d90e33",
@@ -34598,7 +34645,8 @@
   ],
   "exact": true,
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20NBO&hl=en&gl=us&curr=USD",
-  "route_fixed2": true
+  "route_fixed2": true,
+  "link_tried3": true
  },
  {
   "id": "b3b86b77a1243430",
@@ -34623,7 +34671,8 @@
   ],
   "exact": true,
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20DXB&hl=en&gl=us&curr=USD",
-  "route_fixed2": true
+  "route_fixed2": true,
+  "link_tried3": true
  },
  {
   "id": "9badfdece685f1a8",
@@ -34636,12 +34685,14 @@
   "hot": false,
   "pct": null,
   "price": 12000.0,
-  "found_at": "2026-12-09T08:42:15Z"
+  "found_at": "2026-12-09T08:42:15Z",
+  "similar": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b191466ff514ca7bed0c7e771cb7134&url=https%3a%2f%2fsports.ndtv.com%2fus%2fnfl%2ftaylor-swift-wears-12-000-cartier-earrings-with-special-connection-to-travis-kelce-s-july-wedding-12437105&c=8205422629351929375&mkt=en-us",
+  "exact": false
  },
  {
   "id": "92060b8ac8594215",
   "title": "Nordstrom Rack - Valentino Uomo Born in Roma Intense gift set $99.97",
-  "url": "https://slickdeals.net/f/20488737-nordstrom-rack-valentino-uomo-born-in-roma-intense-gift-set-99-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.nordstromrack.com/sr?keyword=Nordstrom+Rack+-+Valentino+Uomo+Born+in+Roma+Intense+gift+set",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Valentino sale",
@@ -34649,12 +34700,17 @@
   "hot": false,
   "pct": null,
   "price": 99.97,
-  "found_at": "2026-12-09T08:42:21Z"
+  "found_at": "2026-12-09T08:42:21Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20488737-nordstrom-rack-valentino-uomo-born-in-roma-intense-gift-set-99-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Nordstromrack",
+  "similar": "https://www.nordstromrack.com/sr?keyword=Nordstrom+Rack+-+Valentino+Uomo+Born+in+Roma+Intense+gift+set",
+  "exact": false
  },
  {
   "id": "b4de59dd39cf484b",
   "title": "Taylor Swift Rocks $5K Pink Valentino Mini Dress With Rhinestone Choker, Elevated Ponytail at THR’s Event - Us Weekly",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa3RGU3ducm5WdWw2YVZTSThIZFVVU19jSzF2NW9vNW9TNmVrMU03dkZyR1VLeF9DYjByaVdTSGtobXIxRWJXUVhSenppVmN5WlFDNHc0U0FsMU8yTHJrdkVSTFNPXzUtdHZIR3JST1d0cnp4MUw0bVBRYlpwMGRtbWhnM1VDVTN5QUp5MXYwZk5sMFlZWW5uS2l1eVJ5dw?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=Taylor+Swift+Rocks",
   "why": "",
   "category": "fashion",
   "source": "Web search: Valentino price drop",
@@ -34662,6 +34718,29 @@
   "hot": false,
   "pct": null,
   "price": 5.0,
-  "found_at": "2026-12-09T08:42:22Z"
+  "found_at": "2026-12-09T08:42:22Z",
+  "link_tried3": true,
+  "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa3RGU3ducm5WdWw2YVZTSThIZFVVU19jSzF2NW9vNW9TNmVrMU03dkZyR1VLeF9DYjByaVdTSGtobXIxRWJXUVhSenppVmN5WlFDNHc0U0FsMU8yTHJrdkVSTFNPXzUtdHZIR3JST1d0cnp4MUw0bVBRYlpwMGRtbWhnM1VDVTN5QUp5MXYwZk5sMFlZWW5uS2l1eVJ5dw?oc=5",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Taylor+Swift+Rocks",
+  "exact": false
+ },
+ {
+  "id": "58db177d3b959466",
+  "title": "BestBuy YMMV PowerA - Advantage Wired Controller for Xbox Series X|S with Lumectra - Black open box excellent $12.99",
+  "url": "https://www.bestbuy.com/site/searchpage.jsp?st=BestBuy+PowerA+-+Advantage+Wired+Controller+for+Xbox+Series+X+S+with+Lumectra+-+",
+  "why": "",
+  "category": "tech",
+  "source": "Slickdeals Popular",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 12.99,
+  "found_at": "2026-12-09T08:47:30Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20501901-bestbuy-ymmv-powera-advantage-wired-controller-for-xbox-series-x-s-with-lumectra-black-open-box-excellent-12-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+  "store": "Bestbuy",
+  "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=BestBuy+PowerA+-+Advantage+Wired+Controller+for+Xbox+Series+X+S+with+Lumectra+-+",
+  "exact": false
  }
 ]
