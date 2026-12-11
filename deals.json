@@ -1,39 +1,5 @@
 [
  {
-  "id": "f92b51f3086ce136",
-  "title": "Canon EOS R5 45MP Full-Frame 8K/60fps Camera Body $2399.00",
-  "url": "https://www.amazon.com/gp/product/B08C68F2DX/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
-  "why": "",
-  "category": "tech",
-  "source": "TechBargains",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 2399.0,
-  "found_at": "2026-12-09T08:12:20Z",
-  "store_url": "https://www.amazon.com/gp/product/B08C68F2DX/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
-  "exact": true,
-  "similar": "https://www.google.com/search?tbm=shop&q=Canon+EOS+R5+45MP+Full-Frame+8K+60fps+Camera+Body",
-  "checked_at": "2026-12-11T04:37:27Z"
- },
- {
-  "id": "a5c5a181052d4e07",
-  "title": "Toyouths Unisex Silicone Apple Watch Band $5.99",
-  "url": "https://www.amazon.com/gp/product/B0DFMC8H8B/ref=ox_sc_act_image_1?smid=A36XF2M6MF6NE4&th=1&psc=1",
-  "why": "",
-  "category": "tech",
-  "source": "TechBargains",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 5.99,
-  "found_at": "2026-12-09T08:12:20Z",
-  "store_url": "https://www.amazon.com/gp/product/B0DFMC8H8B/ref=ox_sc_act_image_1?smid=A36XF2M6MF6NE4&th=1&psc=1",
-  "exact": true,
-  "similar": "https://www.apple.com/us/search/Toyouths%20Unisex%20Silicone%20Apple%20Watch%20Band",
-  "checked_at": "2026-12-11T04:37:28Z"
- },
- {
   "id": "4a283b61196a794c",
   "title": "PXN P5 Wireless Gaming Controller (PC, Steam Deck, Switch, Android & iOS) $15.99",
   "url": "https://www.amazon.com/gp/product/B0FN7JM57G/ref=ox_sc_act_image_1?smid=A3MNNMOP58ZWER&psc=1",
@@ -260,7 +226,8 @@
   "source_url": "https://slickdeals.net/f/20482689-nike-women-s-air-jordan-3-retro-basketball-sneaker-obsidian-track-red-102-50-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
   "store": "Nike",
   "similar": "https://www.nike.com/w?q=Nike+Women%27s+Air+Jordan+3+Retro+Basketball+Sneaker",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-11T04:44:46Z"
  },
  {
   "id": "80715eff2597b0e6",
@@ -278,7 +245,8 @@
   "source_url": "https://slickdeals.net/f/20487189-alplug-6-pack-solid-cologne-with-cedar-wood-bergamot-sandalwood-clary-sage-vetiver-ocean-perfume-4-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Amazon",
   "similar": "https://www.amazon.com/s?k=ALPLUG+6+Pack+Solid+Cologne+with+Cedar+Wood+Bergamot+Sandalwood+Clary+Sage+Vetiv",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-11T04:44:47Z"
  },
  {
   "id": "f89456044edaffb1",
@@ -295,7 +263,8 @@
   "source_url": "https://slickdeals.net/f/20098365-3-4-oz-versace-eros-for-men-parfum-spray-69-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=3.4+oz+Versace+Eros+for+Men+Parfum+Spray",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-11T04:44:49Z"
  },
  {
   "id": "f87f64256bfc7a01",
@@ -312,7 +281,8 @@
   "source_url": "https://slickdeals.net/f/20045001-versace-pour-homme-dylan-blue-for-men-6-7-oz-eau-de-toilette-spray-74-93?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Versace+Pour+Homme+Dylan+Blue+for+Men+6.7+oz+Eau+de+Toilette+Spray",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-11T04:44:50Z"
  },
  {
   "id": "78ad0eb583f44be6",
@@ -329,7 +299,8 @@
   "source_url": "https://slickdeals.net/f/20016222-3-4-oz-versace-pour-homme-dylan-blue-eau-de-toilette-spray-47-36-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=3.4-Oz+Versace+Pour+Homme+Dylan+Blue+Eau+de+Toilette+Spray",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-11T04:44:50Z"
  },
  {
   "id": "3e0146970f45744a",
@@ -345,7 +316,8 @@
   "found_at": "2026-12-09T08:21:09Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-11T04:44:52Z"
  },
  {
   "id": "f9622b11b360a6b0",
@@ -362,7 +334,8 @@
   "source_url": "https://slickdeals.net/f/20009682-designer-fragrances-versace-chloe-marc-jacobs-mugler-carolina-herrera-etc-59-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Designer+Fragrances+-+Versace+Chloe+Marc+Jacobs+Mugler+Carolina+Herrera+etc...",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-11T04:44:52Z"
  },
  {
   "id": "5997ad6df2ceff4a",
@@ -378,7 +351,8 @@
   "found_at": "2026-12-09T08:21:09Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-11T04:44:53Z"
  },
  {
   "id": "a41cd0cdfb502f02",
@@ -394,7 +368,8 @@
   "found_at": "2026-12-09T08:21:09Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-11T04:44:54Z"
  },
  {
   "id": "2adfc600e706565b",
@@ -410,7 +385,8 @@
   "found_at": "2026-12-09T08:21:09Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-11T04:44:55Z"
  },
  {
   "id": "38ab1b516596be12",
@@ -426,7 +402,8 @@
   "found_at": "2026-12-09T08:21:09Z",
   "link_tried3": true,
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-11T04:44:56Z"
  },
  {
   "id": "238a769bb9dd1bd1",
@@ -443,7 +420,8 @@
   "source_url": "https://slickdeals.net/f/20403411-hamilton-khaki-aviation-36mm-blue-dial-men-s-manual-wind-watch-407?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=HAMILTON+Khaki+Aviation+36mm+Blue+Dial+Men%27s+Manual-Wind+Watch",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-11T04:44:57Z"
  },
  {
   "id": "c7cf354cee0fb8ff",
@@ -460,7 +438,8 @@
   "source_url": "https://slickdeals.net/f/20403342-tissot-carson-40mm-black-dial-men-s-automatic-watch-224?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=TISSOT+Carson+40mm+Black+Dial+Men%27s+Automatic+Watch",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-11T04:44:57Z"
  },
  {
   "id": "1f347c102ba28a3d",
@@ -478,7 +457,8 @@
   "source_url": "https://slickdeals.net/f/20365059-breitling-top-time-b01-chevrolet-corvette-41mm-red-dial-men-s-watch-ab01761a1k1a-6456?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Ebay",
   "similar": "https://www.ebay.com/sch/i.html?_nkw=Breitling+Top+Time+B01+Chevrolet+Corvette+41mm+Red+Dial+Men%27s+Watch+AB01761A1K1A",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-11T04:44:58Z"
  },
  {
   "id": "695b05896eeda52c",
@@ -495,7 +475,8 @@
   "source_url": "https://slickdeals.net/f/20271972-citizen-promaster-navihawk-chronograph-khaki-green-dial-men-s-watch-304?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+CITIZEN+Promaster+Navihawk+Chronograph+Khaki+Green+Dial+Men%27s+Watch",
-  "exact": false
+  "exact": false,
+  "checked_at": "2026-12-11T04:44:59Z"
  },
  {
   "id": "6e15b3c1c41e1ec5",
@@ -29246,7 +29227,7 @@
  {
   "id": "4a2913d06c2e59a2",
   "title": "HOKA Clifton 10 Men's and Women's Sneakers (Various - Includes Wide) - from $79.86 + free shipping",
-  "url": "https://slickdeals.net/f/19967913-hoka-clifton-10-men-s-and-women-s-sneakers-various-includes-wide-from-79-86-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=HOKA+Clifton+10+Men%27s+and+Women%27s+Sneakers+-+from",
   "why": "",
   "category": "fashion",
   "source": "Web search: Hoka price drop",
@@ -29256,12 +29237,15 @@
   "price": 79.86,
   "found_at": "2026-12-11T04:22:10Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=HOKA+Clifton+10+Men%27s+and+Women%27s+Sneakers+-+from"
+  "similar": "https://www.google.com/search?tbm=shop&q=HOKA+Clifton+10+Men%27s+and+Women%27s+Sneakers+-+from",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19967913-hoka-clifton-10-men-s-and-women-s-sneakers-various-includes-wide-from-79-86-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "1d76973b88b0d431",
   "title": "HOKA Women's Bondi 9 Running Shoes (White/Light Grey) $93.02 + Free Shipping",
-  "url": "https://slickdeals.net/f/19853214-hoka-women-s-bondi-9-running-shoes-white-light-grey-93-02-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=HOKA+Women%27s+Bondi+9+Running+Shoes",
   "why": "",
   "category": "fashion",
   "source": "Web search: Hoka price drop",
@@ -29271,12 +29255,15 @@
   "price": 93.02,
   "found_at": "2026-12-11T04:22:10Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=HOKA+Women%27s+Bondi+9+Running+Shoes"
+  "similar": "https://www.google.com/search?tbm=shop&q=HOKA+Women%27s+Bondi+9+Running+Shoes",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19853214-hoka-women-s-bondi-9-running-shoes-white-light-grey-93-02-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "227324f1cdc23e64",
   "title": "HOKA Men's & Women's Clifton 10 Running Shoes (All Colors/Sizes) $105 + Free Shipping @ JD Sports",
-  "url": "https://slickdeals.net/f/19659207-hoka-men-s-women-s-clifton-10-running-shoes-all-colors-sizes-105-free-shipping-jd-sports?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=HOKA+Men%27s+%26+Women%27s+Clifton+10+Running+Shoes",
   "why": "",
   "category": "fashion",
   "source": "Web search: Hoka price drop",
@@ -29286,12 +29273,15 @@
   "price": 105.0,
   "found_at": "2026-12-11T04:22:10Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=HOKA+Men%27s+%26+Women%27s+Clifton+10+Running+Shoes"
+  "similar": "https://www.google.com/search?tbm=shop&q=HOKA+Men%27s+%26+Women%27s+Clifton+10+Running+Shoes",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19659207-hoka-men-s-women-s-clifton-10-running-shoes-all-colors-sizes-105-free-shipping-jd-sports?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "baaa995c2bd8094c",
   "title": "Hoka Women's Bondi 8 Shoes (Harbor Mist/Lunar Rock, Limited Sizes) $100.80 + Free Shipping",
-  "url": "https://slickdeals.net/f/18031665-hoka-women-s-bondi-8-shoes-harbor-mist-lunar-rock-limited-sizes-100-80-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Hoka+Women%27s+Bondi+8+Shoes",
   "why": "",
   "category": "fashion",
   "source": "Web search: Hoka price drop",
@@ -29301,12 +29291,15 @@
   "price": 100.8,
   "found_at": "2026-12-11T04:22:10Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Hoka+Women%27s+Bondi+8+Shoes"
+  "similar": "https://www.google.com/search?tbm=shop&q=Hoka+Women%27s+Bondi+8+Shoes",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/18031665-hoka-women-s-bondi-8-shoes-harbor-mist-lunar-rock-limited-sizes-100-80-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "4819a4fe84afd9a7",
   "title": "Hoka Men and Women's Clifton 9 $95.99, On Running Men's Roger Centre Court $99.99 & More + Free Shipping w/ Prime",
-  "url": "https://slickdeals.net/f/17938059-hoka-men-and-women-s-clifton-9-95-99-on-running-men-s-roger-centre-court-99-99-more-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Hoka+Men+and+Women%27s+Clifton+9",
   "why": "",
   "category": "fashion",
   "source": "Web search: Hoka price drop",
@@ -29316,12 +29309,15 @@
   "price": 95.99,
   "found_at": "2026-12-11T04:22:10Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Hoka+Men+and+Women%27s+Clifton+9"
+  "similar": "https://www.google.com/search?tbm=shop&q=Hoka+Men+and+Women%27s+Clifton+9",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/17938059-hoka-men-and-women-s-clifton-9-95-99-on-running-men-s-roger-centre-court-99-99-more-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "2489f5490038f3fc",
   "title": "Hoka Men's & Women's Running Shoes: Women's Hoka Speedgoat 5 Running Shoes $100 & More + Free Shipping w/ Prime",
-  "url": "https://slickdeals.net/f/17620104-hoka-men-s-women-s-running-shoes-women-s-hoka-speedgoat-5-running-shoes-100-more-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Hoka+Men%27s+%26+Women%27s+Running+Shoes+Women%27s+Hoka+Speedgoat+5+Running+Shoes",
   "why": "",
   "category": "fashion",
   "source": "Web search: Hoka price drop",
@@ -29331,12 +29327,15 @@
   "price": 100.0,
   "found_at": "2026-12-11T04:22:10Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Hoka+Men%27s+%26+Women%27s+Running+Shoes+Women%27s+Hoka+Speedgoat+5+Running+Shoes"
+  "similar": "https://www.google.com/search?tbm=shop&q=Hoka+Men%27s+%26+Women%27s+Running+Shoes+Women%27s+Hoka+Speedgoat+5+Running+Shoes",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/17620104-hoka-men-s-women-s-running-shoes-women-s-hoka-speedgoat-5-running-shoes-100-more-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "27bdf079d6bae139",
   "title": "Men's/Women's Hoka Mach 5 Everyday Training Shoes (various colors/sizes) $112 + Free S/H",
-  "url": "https://slickdeals.net/f/17292562-men-s-women-s-hoka-mach-5-everyday-training-shoes-various-colors-sizes-112-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Men%27s+Women%27s+Hoka+Mach+5+Everyday+Training+Shoes",
   "why": "",
   "category": "fashion",
   "source": "Web search: Hoka price drop",
@@ -29346,12 +29345,15 @@
   "price": 112.0,
   "found_at": "2026-12-11T04:22:10Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Men%27s+Women%27s+Hoka+Mach+5+Everyday+Training+Shoes"
+  "similar": "https://www.google.com/search?tbm=shop&q=Men%27s+Women%27s+Hoka+Mach+5+Everyday+Training+Shoes",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/17292562-men-s-women-s-hoka-mach-5-everyday-training-shoes-various-colors-sizes-112-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "191863365cef9d1c",
   "title": "HOKA Anacapa Men's Mid GTX Hiking Boots (Real Teal/Outer Space) $91.85 + Free Shipping",
-  "url": "https://slickdeals.net/f/16482631-hoka-anacapa-men-s-mid-gtx-hiking-boots-real-teal-outer-space-91-85-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=HOKA+Anacapa+Men%27s+Mid+GTX+Hiking+Boots",
   "why": "",
   "category": "fashion",
   "source": "Web search: Hoka price drop",
@@ -29361,12 +29363,15 @@
   "price": 91.85,
   "found_at": "2026-12-11T04:22:10Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=HOKA+Anacapa+Men%27s+Mid+GTX+Hiking+Boots"
+  "similar": "https://www.google.com/search?tbm=shop&q=HOKA+Anacapa+Men%27s+Mid+GTX+Hiking+Boots",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/16482631-hoka-anacapa-men-s-mid-gtx-hiking-boots-real-teal-outer-space-91-85-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "77c1ffced5901f1b",
   "title": "HOKA Clifton 8 Running Shoes - $111.95",
-  "url": "https://slickdeals.net/f/16340587-hoka-clifton-8-running-shoes-111-95?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=HOKA+Clifton+8+Running+Shoes+-",
   "why": "",
   "category": "fashion",
   "source": "Web search: Hoka price drop",
@@ -29376,12 +29381,15 @@
   "price": 111.95,
   "found_at": "2026-12-11T04:22:10Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=HOKA+Clifton+8+Running+Shoes+-"
+  "similar": "https://www.google.com/search?tbm=shop&q=HOKA+Clifton+8+Running+Shoes+-",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/16340587-hoka-clifton-8-running-shoes-111-95?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "4a146ad3cc85c832",
   "title": "HOKA ONE ONE Men's Arahi 5 Road-Running Shoes (Size 10, 12, or 12.5) $89.85 + Free Shipping",
-  "url": "https://slickdeals.net/f/15819712-hoka-one-one-men-s-arahi-5-road-running-shoes-size-10-12-or-12-5-89-85-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=HOKA+ONE+ONE+Men%27s+Arahi+5+Road-Running+Shoes",
   "why": "",
   "category": "fashion",
   "source": "Web search: Hoka price drop",
@@ -29391,7 +29399,10 @@
   "price": 89.85,
   "found_at": "2026-12-11T04:22:10Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=HOKA+ONE+ONE+Men%27s+Arahi+5+Road-Running+Shoes"
+  "similar": "https://www.google.com/search?tbm=shop&q=HOKA+ONE+ONE+Men%27s+Arahi+5+Road-Running+Shoes",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/15819712-hoka-one-one-men-s-arahi-5-road-running-shoes-size-10-12-or-12-5-89-85-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "4fb80a26fae47cfd",
@@ -29507,7 +29518,7 @@
  {
   "id": "46d71ce08f9a00e3",
   "title": "Oakley Contender Belt (Blackout) $17.23",
-  "url": "https://slickdeals.net/f/20473572-oakley-contender-belt-blackout-17-23?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+Contender+Belt",
   "why": "",
   "category": "fashion",
   "source": "Web search: Oakley sale",
@@ -29519,7 +29530,8 @@
   "source_url": "https://slickdeals.net/f/20473572-oakley-contender-belt-blackout-17-23?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Contender+Belt",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "34a3132a7988e4d4",
@@ -29542,7 +29554,7 @@
  {
   "id": "01fc66258d4b17ab",
   "title": "Oakley Men's OO9102 Holbrook Square Sunglasses | Matte Black/Prizm Ruby, 57 mm, Everyday, lightweight,contrast enhancement, mens sunglasses, 100% UV Protection $89",
-  "url": "https://slickdeals.net/f/20457228-oakley-men-s-oo9102-holbrook-square-sunglasses-matte-black-prizm-ruby-57-mm-everyday-lightweight-contrast-enhancement-mens-sunglasses-100-uv-protection-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+OO9102+Holbrook+Square+Sunglasses+Matte+Black+Prizm+Ruby+57+mm+Ever",
   "why": "",
   "category": "fashion",
   "source": "Web search: Oakley sale",
@@ -29554,7 +29566,8 @@
   "source_url": "https://slickdeals.net/f/20457228-oakley-men-s-oo9102-holbrook-square-sunglasses-matte-black-prizm-ruby-57-mm-everyday-lightweight-contrast-enhancement-mens-sunglasses-100-uv-protection-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+OO9102+Holbrook+Square+Sunglasses+Matte+Black+Prizm+Ruby+57+mm+Ever",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "36eac0b6fbd519ae",
@@ -29613,7 +29626,7 @@
  {
   "id": "6c644530ba4fd3bc",
   "title": "Oakley Men's Actuator Low Bridge Fit Rectangular Sunglasses (Matte Grey Smoke/Prizm Tungsten) $89.00",
-  "url": "https://slickdeals.net/f/20439447-oakley-men-s-actuator-low-bridge-fit-rectangular-sunglasses-matte-grey-smoke-prizm-tungsten-89-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+Actuator+Low+Bridge+Fit+Rectangular+Sunglasses",
   "why": "",
   "category": "fashion",
   "source": "Web search: Oakley sale",
@@ -29625,7 +29638,8 @@
   "source_url": "https://slickdeals.net/f/20439447-oakley-men-s-actuator-low-bridge-fit-rectangular-sunglasses-matte-grey-smoke-prizm-tungsten-89-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+Actuator+Low+Bridge+Fit+Rectangular+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "bedf28c4ba126ef4",
@@ -29648,7 +29662,7 @@
  {
   "id": "26de95a3732cae51",
   "title": "Oakley Men's OO9417 Holbrook XL Square Sunglasses (Matte Black/Prizm Deep Water Polarized) $99.00",
-  "url": "https://slickdeals.net/f/20431425-oakley-men-s-oo9417-holbrook-xl-square-sunglasses-matte-black-prizm-deep-water-polarized-99-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+OO9417+Holbrook+XL+Square+Sunglasses",
   "why": "",
   "category": "fashion",
   "source": "Web search: Oakley sale",
@@ -29658,12 +29672,15 @@
   "price": 99.0,
   "found_at": "2026-12-11T04:22:14Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+OO9417+Holbrook+XL+Square+Sunglasses"
+  "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+OO9417+Holbrook+XL+Square+Sunglasses",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20431425-oakley-men-s-oo9417-holbrook-xl-square-sunglasses-matte-black-prizm-deep-water-polarized-99-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "e4192b3bb461623d",
   "title": "Open-Box: Oakley Meta HSTN AI Glasses (Warm Grey/Prizm Ruby, Standard) $269.33 + Free Shipping",
-  "url": "https://slickdeals.net/f/20388645-open-box-oakley-meta-hstn-ai-glasses-warm-grey-prizm-ruby-standard-269-33-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.ebay.com/sch/i.html?_nkw=Open-Box+Oakley+Meta+HSTN+AI+Glasses",
   "why": "",
   "category": "fashion",
   "source": "Web search: Oakley sale",
@@ -29673,12 +29690,15 @@
   "price": 269.33,
   "found_at": "2026-12-11T04:22:14Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Open-Box+Oakley+Meta+HSTN+AI+Glasses"
+  "similar": "https://www.google.com/search?tbm=shop&q=Open-Box+Oakley+Meta+HSTN+AI+Glasses",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20388645-open-box-oakley-meta-hstn-ai-glasses-warm-grey-prizm-ruby-standard-269-33-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Ebay"
  },
  {
   "id": "4ab8bc5b1d3a759a",
   "title": "Oakley Radarlock Path Low Bridge Fit Sunglasses - Various Colors $128.50",
-  "url": "https://slickdeals.net/f/20356527-oakley-radarlock-path-low-bridge-fit-sunglasses-various-colors-128-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.amazon.com/s?k=Oakley+Radarlock+Path+Low+Bridge+Fit+Sunglasses+-+Various+Colors",
   "why": "",
   "category": "fashion",
   "source": "Web search: Oakley sale",
@@ -29688,12 +29708,15 @@
   "price": 128.5,
   "found_at": "2026-12-11T04:22:14Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Radarlock+Path+Low+Bridge+Fit+Sunglasses+-+Various+Colors"
+  "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Radarlock+Path+Low+Bridge+Fit+Sunglasses+-+Various+Colors",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20356527-oakley-radarlock-path-low-bridge-fit-sunglasses-various-colors-128-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon"
  },
  {
   "id": "1954733a5889d0b3",
   "title": "Oakley Meta HSTN Smart Glasses w/ Meta AI, Audio, Camera (Various Colors) from $299 + Free Shipping",
-  "url": "https://slickdeals.net/f/20355009-oakley-meta-hstn-smart-glasses-w-meta-ai-audio-camera-various-colors-from-299-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Oakley+Meta+HSTN+Smart+Glasses+w+Meta+AI+Audio+Camera+from",
   "why": "",
   "category": "fashion",
   "source": "Web search: Oakley sale",
@@ -29703,12 +29726,15 @@
   "price": 299.0,
   "found_at": "2026-12-11T04:22:14Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Meta+HSTN+Smart+Glasses+w+Meta+AI+Audio+Camera+from"
+  "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Meta+HSTN+Smart+Glasses+w+Meta+AI+Audio+Camera+from",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20355009-oakley-meta-hstn-smart-glasses-w-meta-ai-audio-camera-various-colors-from-299-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Bestbuy"
  },
  {
   "id": "793e078a394bc15d",
   "title": "Oakley Men's Icon TN Protect RC Polo (New Jade, S, L, XL) - $18.16",
-  "url": "https://slickdeals.net/f/20351667-oakley-men-s-icon-tn-protect-rc-polo-new-jade-s-l-xl-18-16?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.amazon.com/s?k=Oakley+Men%27s+Icon+TN+Protect+RC+Polo+-",
   "why": "",
   "category": "fashion",
   "source": "Web search: Oakley sale",
@@ -29718,12 +29744,15 @@
   "price": 18.16,
   "found_at": "2026-12-11T04:22:14Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+Icon+TN+Protect+RC+Polo+-"
+  "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Men%27s+Icon+TN+Protect+RC+Polo+-",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20351667-oakley-men-s-icon-tn-protect-rc-polo-new-jade-s-l-xl-18-16?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon"
  },
  {
   "id": "107d9833191abed0",
   "title": "Oakley TNP TBT Insulated Jacket $109.69 w/ Coupon - Blackout Medium",
-  "url": "https://slickdeals.net/f/20335941-oakley-tnp-tbt-insulated-jacket-109-69-w-coupon-blackout-medium?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.amazon.com/s?k=Oakley+TNP+TBT+Insulated+Jacket",
   "why": "",
   "category": "fashion",
   "source": "Web search: Oakley sale",
@@ -29733,12 +29762,15 @@
   "price": 109.69,
   "found_at": "2026-12-11T04:22:14Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Oakley+TNP+TBT+Insulated+Jacket"
+  "similar": "https://www.google.com/search?tbm=shop&q=Oakley+TNP+TBT+Insulated+Jacket",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20335941-oakley-tnp-tbt-insulated-jacket-109-69-w-coupon-blackout-medium?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon"
  },
  {
   "id": "0b34166e13877b93",
   "title": "Oakley Youth Inverter Gaming Collection Glasses (Various Colors) $44 + Free Shipping on $50+",
-  "url": "https://slickdeals.net/f/20307750-oakley-youth-inverter-gaming-collection-glasses-various-colors-44-free-shipping-on-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Oakley+Youth+Inverter+Gaming+Collection+Glasses",
   "why": "",
   "category": "fashion",
   "source": "Web search: Oakley sale",
@@ -29748,7 +29780,10 @@
   "price": 44.0,
   "found_at": "2026-12-11T04:22:14Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Youth+Inverter+Gaming+Collection+Glasses"
+  "similar": "https://www.google.com/search?tbm=shop&q=Oakley+Youth+Inverter+Gaming+Collection+Glasses",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20307750-oakley-youth-inverter-gaming-collection-glasses-various-colors-44-free-shipping-on-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "d2a6eea1afef4b9a",
@@ -29763,12 +29798,13 @@
   "price": 132.01,
   "found_at": "2026-12-11T04:22:14Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q="
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "link_tried3": true
  },
  {
   "id": "b519b30a71576703",
   "title": "Ray-Ban, Oakley, Costa, Under Armour Sunglasses (Non & Polarized) Up to 60% Off + Free Shipping",
-  "url": "https://slickdeals.net/f/20228913-ray-ban-oakley-costa-under-armour-sunglasses-non-polarized-up-to-60-off-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Ray-Ban+Oakley+Costa+Under+Armour+Sunglasses+Up+to+60+Off+%2B",
   "why": "",
   "category": "fashion",
   "source": "Web search: Oakley sale",
@@ -29778,7 +29814,10 @@
   "price": null,
   "found_at": "2026-12-11T04:22:14Z",
   "exact": false,
-  "similar": "https://www.google.com/search?tbm=shop&q=Ray-Ban+Oakley+Costa+Under+Armour+Sunglasses+Up+to+60+Off+%2B"
+  "similar": "https://www.google.com/search?tbm=shop&q=Ray-Ban+Oakley+Costa+Under+Armour+Sunglasses+Up+to+60+Off+%2B",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20228913-ray-ban-oakley-costa-under-armour-sunglasses-non-polarized-up-to-60-off-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google"
  },
  {
   "id": "6e8a1cbf1cc18807",
@@ -32333,11 +32372,11 @@
   "pct": null,
   "price": 235.0,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/18828877-persol-steve-mcqueen-folding-sunglasses-235?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Persol+Steve+McQueen+Folding+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "1bf5f539c44ecaa9",
@@ -32369,11 +32408,11 @@
   "pct": null,
   "price": 84.0,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/16028041-persol-sunglasses-caffe-handmade-flat-top-square-w-glass-lens-84-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Persol+Sunglasses+Caffe+Handmade+Flat+Top+Square+w+Glass+Lens",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "e402c3b0e2277302",
@@ -32387,11 +32426,11 @@
   "pct": null,
   "price": 99.0,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/15954541-persol-sunglasses-polarized-and-non-polarized-from-99-free-ship?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Persol+Sunglasses+from",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6f0d8ae9c919312b",
@@ -32405,11 +32444,11 @@
   "pct": 25,
   "price": null,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/14971931-persol-eyewear-sitewide-promotion-of-25-off-with-free-delivery?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Persol+Eyewear+Sitewide+Promotion+of+25+Off+with+Free+Delivery",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6476511a69932c2a",
@@ -32423,11 +32462,11 @@
   "pct": null,
   "price": 89.0,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/14787991-polarized-glass-persol-sunglasses-89-free-shipping-no-tax?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Polarized+Glass+Persol+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6b72440d92bb3a74",
@@ -32441,11 +32480,11 @@
   "pct": null,
   "price": 84.0,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/14507618-men-s-persol-polarized-grey-prince-of-wales-aviator-w-glass-lens-84-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Men%27s+Persol+Polarized+Grey+Prince+of+Wales+Aviator+w+Glass+Lens",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "f1d224de671c05bd",
@@ -32459,11 +32498,11 @@
   "pct": null,
   "price": 76.0,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/14006003-persol-men-s-modified-pilot-sunglasses-w-tempered-glass-lens-76-more-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Persol+Men%27s+Modified+Pilot+Sunglasses+w+Tempered+Glass+Lens",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "01347e007c18420b",
@@ -32477,11 +32516,11 @@
   "pct": null,
   "price": 78.0,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/13911527-persol-sunglasses-polarized-and-non-polarized-from-78-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Persol+Sunglasses+from",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "06a8c4452d05a815",
@@ -32495,11 +32534,11 @@
   "pct": null,
   "price": 79.0,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/13869749-persol-pilot-sunglasses-polarized-and-non-polarized-from-79-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Persol+Pilot+Sunglasses+from",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "5f0bcb9c9f58aa44",
@@ -32513,11 +32552,11 @@
   "pct": null,
   "price": 75.0,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/13714370-persol-men-s-polarized-non-polarized-sunglasses-various-styles-75-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Persol+Men%27s+Polarized+%26+Non-Polarized+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "430cac3d4fc3549b",
@@ -32531,11 +32570,11 @@
   "pct": null,
   "price": 80.0,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/12992425-persol-po3059s-sunglasses-80-or-less-w-10-off-for-new-users-2-75-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Persol+PO3059S+Sunglasses+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "5e1cd3136ac8635b",
@@ -32549,11 +32588,11 @@
   "pct": null,
   "price": 100.0,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/11842499-persol-polarized-aviator-sunglasses-jomashop-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Persol+Polarized+Aviator+Sunglasses+-+Jomashop",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b73ec195be552eeb",
@@ -32567,11 +32606,11 @@
   "pct": null,
   "price": 94.99,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/11654491-prada-persol-premium-brand-sunglasses-94-99-fs?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Prada+Persol+premium+brand+sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "68e4551811157e22",
@@ -32585,11 +32624,11 @@
   "pct": null,
   "price": 99.97,
   "found_at": "2026-12-11T04:29:49Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/11644355-persol-men-s-icona-evolution-53mm-sunglasses-99-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Persol+Men%27s+Icona+Evolution+53mm+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "be54cc6d3531146f",
@@ -32603,11 +32642,11 @@
   "pct": null,
   "price": 12.0,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20462838-maui-jim-sunglass-or-glasses-from-12-6-s-h-free-s-h-from-18?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Sunglass+or+Glasses+-+from",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "33a28c333cf2acab",
@@ -32639,11 +32678,11 @@
   "pct": null,
   "price": 90.0,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20286294-maui-jim-men-s-lighthouse-polarized-sunglasses-90-more-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Men%27s+Lighthouse+Polarized+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "55bcb67d9526f04a",
@@ -32657,11 +32696,11 @@
   "pct": null,
   "price": 99.0,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20224803-maui-jim-polarized-sunglasses-various-styles-colors-from-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Polarized+Sunglasses+from",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "cef6a0d70716fb09",
@@ -32675,11 +32714,11 @@
   "pct": null,
   "price": 99.99,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20136123-maui-jim-men-s-polarized-sunglasses-various-99-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Men%27s+Polarized+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "daa912ae8f546b92",
@@ -32693,11 +32732,11 @@
   "pct": null,
   "price": 90.0,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19965573-maui-jim-lighthouse-men-s-polarized-black-sunglasses-and-others-90-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Lighthouse+Men%27s+Polarized+Black+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "635b7bbfe4c8517a",
@@ -32711,11 +32750,11 @@
   "pct": null,
   "price": 109.0,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19919715-maui-jim-polarized-sunglasses-various-styles-colors-from-109-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Polarized+Sunglasses+from",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "a22f42fdb9949c89",
@@ -32729,11 +32768,11 @@
   "pct": null,
   "price": 149.0,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19855038-maui-jim-makaha-polarized-sunglasses-unisex-black-grey-149-10-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Makaha+Polarized+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "74f48906b179bc4f",
@@ -32747,11 +32786,11 @@
   "pct": null,
   "price": 94.5,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19822806-maui-jim-lighthouse-men-s-polarized-black-sunglasses-94-50-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Lighthouse+Men%27s+Polarized+Black+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6e54c604aec6b6d3",
@@ -32765,11 +32804,11 @@
   "pct": null,
   "price": 50.0,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19805703-maui-jim-50-off?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c93e00fbf76c03ca",
@@ -32783,11 +32822,11 @@
   "pct": null,
   "price": 109.0,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19619520-maui-jim-akau-polarized-rimless-rectangle-sport-sunglasses-109-more-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+%27Akau+Polarized+Rimless+Rectangle+Sport+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "faf424dcd77d78ef",
@@ -32801,11 +32840,11 @@
   "pct": null,
   "price": 105.0,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19526013-maui-jim-men-s-hookipa-polarized-sunglasses-blue-105?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Men%27s+Hookipa+Polarized+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "54bcf5ec7b153ba5",
@@ -32819,11 +32858,11 @@
   "pct": null,
   "price": 105.0,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19503774-maui-jim-men-s-polarized-sunglasses-2-styles-105-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Men%27s+Polarized+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "cef793549f2c7d12",
@@ -32837,11 +32876,11 @@
   "pct": null,
   "price": 109.0,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19441032-maui-jim-polarized-sunglasses-various-styles-colors-from-109-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Polarized+Sunglasses+from",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "70df22d35c7230d4",
@@ -32855,11 +32894,11 @@
   "pct": null,
   "price": 239.85,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19364214-maui-jim-women-s-blossom-polarized-cat-eye-sunglasses-havana-w-peach-hcl-bronze-polarized-medium-fit-239-85?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Women%27s+Blossom+Polarized+Cat+Eye+Sunglasses+Havana+Peach+Hcl+Bronze+Po",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "bc6b87ac3698179e",
@@ -32873,11 +32912,11 @@
   "pct": null,
   "price": 109.0,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19253737-maui-jim-polarized-sunglasses-various-styles-colors-from-109-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Polarized+Sunglasses+from",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "7094f473631d83ae",
@@ -32891,11 +32930,11 @@
   "pct": null,
   "price": 92.4,
   "found_at": "2026-12-11T04:29:53Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19201549-maui-jim-sugar-beach-polarized-sunglasses-92-4?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Maui+Jim+Sugar+Beach+Polarized+Sunglasses",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "3dc8057250695896",
@@ -33305,11 +33344,11 @@
   "pct": null,
   "price": 31.99,
   "found_at": "2026-12-11T04:29:57Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/16954603-lululemon-everywhere-1l-belt-bag-at-woot-com-31-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Lululemon+Everywhere+1L+Belt+bag",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d81662ef23922513",
@@ -33377,11 +33416,11 @@
   "pct": 60,
   "price": null,
   "found_at": "2026-12-11T04:29:58Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20409297-30-off-sitewide-up-to-60-off-alo-yoga-black-friday-sale?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=30+Off+Sitewide+Up+to+60+Off+Alo+Yoga+Black+Friday",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "1c73348a45f1ff5d",
@@ -33395,11 +33434,11 @@
   "pct": 30,
   "price": null,
   "found_at": "2026-12-11T04:29:58Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19490487-alo-yoga-30-off-women-or-men-s-apparel-accessories-and-shoes-various-styles-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Alo+Yoga+30+Off+Women+or+Men%27s+Apparel+Accessories+and+Shoes+%2B",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "c8c0ad146153a32a",
@@ -33413,11 +33452,11 @@
   "pct": 30,
   "price": null,
   "found_at": "2026-12-11T04:29:58Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/18277849-alo-yoga-30-off-sitewide?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=ALO+Yoga+30+off+sitewide",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "29f8c874fb2085e1",
@@ -33431,11 +33470,11 @@
   "pct": 30,
   "price": null,
   "found_at": "2026-12-11T04:29:58Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/17457774-alo-yoga-30-off-site-wide?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Alo+Yoga+30+off+site+wide",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "0661c29ce271a6ef",
@@ -33449,11 +33488,11 @@
   "pct": null,
   "price": 20.43,
   "found_at": "2026-12-11T04:29:58Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/17456769-alo-moves-annual-yoga-fitness-membership-gift-box-w-gift-card-20-43-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Alo+Moves+Annual+Yoga+%26+Fitness+Membership+Gift+Box+w+Gift+Card",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4e6ca8bee12fa3de",
@@ -33467,11 +33506,11 @@
   "pct": 70,
   "price": null,
   "found_at": "2026-12-11T04:29:58Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/16166182-alo-yoga-30-70-off?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=ALO+Yoga+30-70+off",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "bfef756a0198fb29",
@@ -33485,11 +33524,11 @@
   "pct": 70,
   "price": null,
   "found_at": "2026-12-11T04:29:58Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/16165705-alo-yoga-30-off-sitewide-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Alo+Yoga+30+off+sitewide+%2B",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "dc2245c6af781ece",
@@ -33503,11 +33542,11 @@
   "pct": 70,
   "price": null,
   "found_at": "2026-12-11T04:29:58Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/14617033-alo-yoga-up-to-70-off-select-items-20-off-sitewide-fs?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Alo+Yoga+Up+to+70+Off+Select+Items+%26+20+Off+Sitewide+%2B+FS",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "aa446990dda4df20",
@@ -33521,11 +33560,11 @@
   "pct": 70,
   "price": null,
   "found_at": "2026-12-11T04:29:58Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/14587333-alo-yoga-black-friday-presale-up-to-70-off-sitewide?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Alo+Yoga+Black+Friday+Presale+-+Up+to+70+Off+Sitewide",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "a235061fa95f8723",
@@ -33539,11 +33578,11 @@
   "pct": null,
   "price": 20.8,
   "found_at": "2026-12-11T04:29:58Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/11494523-alo-yoga-acme-open-back-performance-tank-20-8?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Alo+Yoga+Acme+Open-Back+Performance+Tank",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "34641b75fd523a44",
@@ -33557,11 +33596,11 @@
   "pct": null,
   "price": 48.97,
   "found_at": "2026-12-11T04:29:58Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/11494499-alo-yoga-goddess-ribbed-leggings-48-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Alo+Yoga+Goddess+Ribbed+Leggings",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "b5787b8d7c302a00",
@@ -33609,11 +33648,11 @@
   "pct": null,
   "price": 409.99,
   "found_at": "2026-12-11T04:30:05Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/17914617-intel-core-ultra-7-265k-gigabyte-z890m-motherboard-assassin-s-creed-shadows-bundle-microcenter-409-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Intel+Core+Ultra+7+265K+%2B+Gigabyte+Z890M+Motherboard+%2B+Assassin%27s+Creed+Shadows+",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "2bcdce61b2663e27",
@@ -33627,11 +33666,11 @@
   "pct": null,
   "price": 205.0,
   "found_at": "2026-12-11T04:30:05Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/17713470-creed-aventus-eau-de-parfum-3-3-fl-oz-205-tax?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Creed+Aventus+Eau+de+Parfum+3.3+fl+oz",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "58f6cb50121af85a",
@@ -33645,11 +33684,11 @@
   "pct": null,
   "price": 27.8,
   "found_at": "2026-12-11T04:30:05Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/15506641-assassins-creed-mythology-pack-with-code-hello22-price-even-drops-27-80?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Assassins+Creed+mythology+pack+with+code+HELLO22+price+even+drops+-",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "4ab022973715e070",
@@ -33663,11 +33702,11 @@
   "pct": null,
   "price": 51.19,
   "found_at": "2026-12-11T04:35:27Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20450919-walgreens-live-12-1-51-19ac-fs-get-10-on-1-25-on-2-wags-cash-mens-designer-colognes-versace-polo-club-burberry-gucci?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Walgreens+live+12+1",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "3dc93320e5ebeb09",
@@ -33753,11 +33792,11 @@
   "pct": null,
   "price": 89.0,
   "found_at": "2026-12-11T04:35:27Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/19356153-ray-ban-rb4395f-kiliane-low-bridge-fit-rectangular-sunglasses-57mm-havana-dark-green-89-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Ray-Ban+RB4395F+Kiliane+Low+Bridge+Fit+Rectangular+Sunglasses+57mm",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "83f84f071882c044",
@@ -33879,11 +33918,11 @@
   "pct": 10,
   "price": 168.0,
   "found_at": "2026-12-11T04:35:27Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/14686895-kilian-fragrance-as-low-as-168-at-cos-bar-plus-an-extra-10-off-for-new-customers?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Kilian+Fragrance+as+low+as",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "a4aacb68e5e6af0c",
@@ -33897,11 +33936,11 @@
   "pct": null,
   "price": 13.99,
   "found_at": "2026-12-11T04:35:27Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/13773533-alpine-swiss-kilian-unisex-mesh-sneakers-starting-at-13-99-w-code-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Alpine+Swiss+Kilian+Unisex+Mesh+Sneakers+Starting+at",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "e94a9b2e3feecc91",
@@ -33915,11 +33954,11 @@
   "pct": null,
   "price": 15.0,
   "found_at": "2026-12-11T04:35:27Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/13356262-alpine-swiss-kilian-mesh-sneakers-casual-shoes-mens-womens-lightweight-trainer-free-shipping-15?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Alpine+swiss+kilian+mesh+sneakers+casual+shoes+mens+%26+womens+lightweight+trainer",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "d661716a31f9d2a3",
@@ -33933,11 +33972,11 @@
   "pct": null,
   "price": null,
   "found_at": "2026-12-11T04:35:27Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/e/12176656-free-scented-tattoo-from-kilian?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Free+scented+tattoo+from+Kilian",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "6f72d65dc67d8cc2",
@@ -33987,11 +34026,11 @@
   "pct": null,
   "price": 6.23,
   "found_at": "2026-12-11T04:35:27Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20501694-google-pixel-watch-active-band-for-41mm-gen-1-4-lemongrass-large-6-23?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Google+Pixel+Watch+Active+Band+for+41mm+Gen+1-4",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "9332dcfa366edc3a",
@@ -34185,11 +34224,11 @@
   "pct": null,
   "price": 139.99,
   "found_at": "2026-12-11T04:35:27Z",
-  "link_tried3": true,
   "source_url": "https://slickdeals.net/f/20501271-garmin-varia-rtl515-radar-with-tail-light-139-99-and-free-ship?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Garmin+Varia+RTL515+Radar+With+Tail+Light",
-  "exact": false
+  "exact": false,
+  "link_tried3": true
  },
  {
   "id": "312a07480fc7d4fe",
@@ -34230,7 +34269,8 @@
   ],
   "exact": true,
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20EWR%20to%20AUS&hl=en&gl=us&curr=USD",
-  "route_fixed2": true
+  "route_fixed2": true,
+  "link_tried3": true
  },
  {
   "id": "b4bb894f3c4a04ae",
@@ -34243,7 +34283,10 @@
   "hot": false,
   "pct": null,
   "price": 250.0,
-  "found_at": "2026-12-11T04:37:36Z"
+  "found_at": "2026-12-11T04:37:36Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
  },
  {
   "id": "b6fb506f7094ad2d",
@@ -34256,7 +34299,10 @@
   "hot": false,
   "pct": null,
   "price": 265.0,
-  "found_at": "2026-12-11T04:37:36Z"
+  "found_at": "2026-12-11T04:37:36Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
  },
  {
   "id": "be5951546fc0a91a",
@@ -34269,7 +34315,10 @@
   "hot": false,
   "pct": null,
   "price": 230.0,
-  "found_at": "2026-12-11T04:37:36Z"
+  "found_at": "2026-12-11T04:37:36Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
  },
  {
   "id": "475b4efaa279a11b",
@@ -34282,12 +34331,15 @@
   "hot": false,
   "pct": null,
   "price": 270.0,
-  "found_at": "2026-12-11T04:37:36Z"
+  "found_at": "2026-12-11T04:37:36Z",
+  "link_tried3": true,
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q="
  },
  {
   "id": "2b12174fc6143b8b",
   "title": "Parfums de Marly Layton Eau de Parfum – Parfum for Men – 4.2 Fl $290",
-  "url": "https://slickdeals.net/f/20088618-parfums-de-marly-layton-eau-de-parfum-parfum-for-men-4-2-fl-290?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.amazon.com/s?k=Parfums+de+Marly+Layton+Eau+de+Parfum+Parfum+for+Men+4.2+Fl",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Parfums de Marly sale",
@@ -34295,12 +34347,17 @@
   "hot": false,
   "pct": null,
   "price": 290.0,
-  "found_at": "2026-12-11T04:37:36Z"
+  "found_at": "2026-12-11T04:37:36Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20088618-parfums-de-marly-layton-eau-de-parfum-parfum-for-men-4-2-fl-290?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "similar": "https://www.amazon.com/s?k=Parfums+de+Marly+Layton+Eau+de+Parfum+Parfum+for+Men+4.2+Fl",
+  "exact": false
  },
  {
   "id": "6fd6a227b92a7fda",
   "title": "Parfums de Marly Godolphin Eau De Parfum 4.2 oz $189.99 Woot!",
-  "url": "https://slickdeals.net/f/17444514-parfums-de-marly-godolphin-eau-de-parfum-4-2-oz-189-99-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+Parfums+de+Marly+Godolphin+Eau+De+Parfum+4.2+oz",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Parfums de Marly sale",
@@ -34308,12 +34365,17 @@
   "hot": false,
   "pct": 48,
   "price": 189.99,
-  "found_at": "2026-12-11T04:37:36Z"
+  "found_at": "2026-12-11T04:37:36Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/17444514-parfums-de-marly-godolphin-eau-de-parfum-4-2-oz-189-99-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?q=site%3Awoot.com+Parfums+de+Marly+Godolphin+Eau+De+Parfum+4.2+oz",
+  "exact": false
  },
  {
   "id": "8a28945e8e93c6ea",
   "title": "Jomashop: 2.5 oz (75 ml) PARFUMS DE MARLY Ladies Delina EDP Spray $195 & More + Free Shipping",
-  "url": "https://slickdeals.net/f/17104441-jomashop-2-5-oz-75-ml-parfums-de-marly-ladies-delina-edp-spray-195-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+2.5+oz+PARFUMS+DE+MARLY+Ladies+Delina+EDP+Spray",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Parfums de Marly sale",
@@ -34321,12 +34383,17 @@
   "hot": false,
   "pct": null,
   "price": 195.0,
-  "found_at": "2026-12-11T04:37:36Z"
+  "found_at": "2026-12-11T04:37:36Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/17104441-jomashop-2-5-oz-75-ml-parfums-de-marly-ladies-delina-edp-spray-195-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+2.5+oz+PARFUMS+DE+MARLY+Ladies+Delina+EDP+Spray",
+  "exact": false
  },
  {
   "id": "5b5076bddab70557",
   "title": "2 day Sale: Parfums De Marly Fragrances Sale Event from $96.99+Free Shipping",
-  "url": "https://slickdeals.net/f/16120693-2-day-sale-parfums-de-marly-fragrances-sale-event-from-96-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=2+day+Parfums+De+Marly+Fragrances+Event+from",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Parfums de Marly sale",
@@ -34334,12 +34401,17 @@
   "hot": false,
   "pct": 44,
   "price": 96.99,
-  "found_at": "2026-12-11T04:37:36Z"
+  "found_at": "2026-12-11T04:37:36Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/16120693-2-day-sale-parfums-de-marly-fragrances-sale-event-from-96-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=2+day+Parfums+De+Marly+Fragrances+Event+from",
+  "exact": false
  },
  {
   "id": "a12196eb329ae631",
   "title": "Costco has Byredo's Gypsy water and Rose of No Man's land on sale $158.99+taxes- Costco",
-  "url": "https://slickdeals.net/f/18945709-costco-has-byredo-s-gypsy-water-and-rose-of-no-man-s-land-on-sale-158-99-taxes-costco?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.costco.com/CatalogSearch?keyword=Costco+has+Byredo%27s+Gypsy+water+and+Rose+of+No+Man%27s+land+on",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Byredo sale",
@@ -34347,12 +34419,17 @@
   "hot": false,
   "pct": null,
   "price": 158.99,
-  "found_at": "2026-12-11T04:37:41Z"
+  "found_at": "2026-12-11T04:37:41Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/18945709-costco-has-byredo-s-gypsy-water-and-rose-of-no-man-s-land-on-sale-158-99-taxes-costco?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Costco",
+  "similar": "https://www.costco.com/CatalogSearch?keyword=Costco+has+Byredo%27s+Gypsy+water+and+Rose+of+No+Man%27s+land+on",
+  "exact": false
  },
  {
   "id": "1bc4519eb1d64d87",
   "title": "Various Byredo Fragrances Eau de Parfum (Mojave Ghost, Blanche etc.) - Sam's Club or Costco $154.99",
-  "url": "https://slickdeals.net/f/18223054-various-byredo-fragrances-eau-de-parfum-mojave-ghost-blanche-etc-sam-s-club-or-costco-154-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.samsclub.com/s/Various%20Byredo%20Fragrances%20Eau%20de%20Parfum%20-%20Sam%27s%20Club%20or%20Costco",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Byredo sale",
@@ -34360,12 +34437,17 @@
   "hot": false,
   "pct": null,
   "price": 154.99,
-  "found_at": "2026-12-11T04:37:41Z"
+  "found_at": "2026-12-11T04:37:41Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/18223054-various-byredo-fragrances-eau-de-parfum-mojave-ghost-blanche-etc-sam-s-club-or-costco-154-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Samsclub",
+  "similar": "https://www.samsclub.com/s/Various%20Byredo%20Fragrances%20Eau%20de%20Parfum%20-%20Sam%27s%20Club%20or%20Costco",
+  "exact": false
  },
  {
   "id": "1b7b53e147d4117d",
   "title": "12 Beauty Advent Calendars For Christmas 2026 With Picks Under $500 Ft. M·A·C, Lancôme, BYREDO &More - GirlStyle 女生日常",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ2RzR0hhX1pMX2k1cm5kc1FJRmM1ck95NEVNbG4yYWhRenZoVmtSWVZVb1R1aUlTblJHUnVKOVc1R0p6cGViRzNJNW9TMXVVM0otS1kwaVhudlFCQ05zZXV4M0ZZOS05VzRNYmdjOS1TQzdpWTR2alR3NzRlR3FtZWUxVWdTVDhNOTJ0ZEQwQ3JCWmRnTFpFdnNDZVl4QndlRTRVcUZPdnZIcWhhQVZBVVNka0UzbzJHWVJyVW9FcXJ6b1VrUUExMVZuX2g2b0Y0MTVOSnNBT0FqOVFGU3c?oc=5",
+  "url": "https://www.google.com/search?tbm=shop&q=12+Beauty+Advent+Calendars+For+Christmas+2026+With+Picks+Under",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Byredo sale",
@@ -34373,12 +34455,17 @@
   "hot": false,
   "pct": null,
   "price": 500.0,
-  "found_at": "2026-12-11T04:37:41Z"
+  "found_at": "2026-12-11T04:37:41Z",
+  "link_tried3": true,
+  "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ2RzR0hhX1pMX2k1cm5kc1FJRmM1ck95NEVNbG4yYWhRenZoVmtSWVZVb1R1aUlTblJHUnVKOVc1R0p6cGViRzNJNW9TMXVVM0otS1kwaVhudlFCQ05zZXV4M0ZZOS05VzRNYmdjOS1TQzdpWTR2alR3NzRlR3FtZWUxVWdTVDhNOTJ0ZEQwQ3JCWmRnTFpFdnNDZVl4QndlRTRVcUZPdnZIcWhhQVZBVVNka0UzbzJHWVJyVW9FcXJ6b1VrUUExMVZuX2g2b0Y0MTVOSnNBT0FqOVFGU3c?oc=5",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=12+Beauty+Advent+Calendars+For+Christmas+2026+With+Picks+Under",
+  "exact": false
  },
  {
   "id": "aeaa9865d75ca01a",
   "title": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait – 3×10ml Travel Sprays (30ml Total) Buy 2 Get 1 Free $149.90 + Free Shipping",
-  "url": "https://slickdeals.net/f/19988589-maison-francis-kurkdjian-baccarat-rouge-540-extrait-3-10ml-travel-sprays-30ml-total-buy-2-get-1-free-149-90-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Maison+Francis+Kurkdjian+Baccarat+Rouge+540+Extrait+3+10ml+Travel+Sprays+Buy+2+G",
   "why": "",
   "category": "everything",
   "source": "Web search: Maison Francis Kurkdjian sale",
@@ -34386,12 +34473,17 @@
   "hot": false,
   "pct": null,
   "price": 149.9,
-  "found_at": "2026-12-11T04:37:43Z"
+  "found_at": "2026-12-11T04:37:43Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19988589-maison-francis-kurkdjian-baccarat-rouge-540-extrait-3-10ml-travel-sprays-30ml-total-buy-2-get-1-free-149-90-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Maison+Francis+Kurkdjian+Baccarat+Rouge+540+Extrait+3+10ml+Travel+Sprays+Buy+2+G",
+  "exact": false
  },
  {
   "id": "750cc90bfe3dec66",
   "title": "Maison Francis Kurkdjian Baccarat Rouge 540 Eau de Parfum at Nordstrom, Size 6.8 Oz $607.75",
-  "url": "https://slickdeals.net/f/19496601-maison-francis-kurkdjian-baccarat-rouge-540-eau-de-parfum-at-nordstrom-size-6-8-oz-607-75?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.nordstrom.com/sr?keyword=Maison+Francis+Kurkdjian+Baccarat+Rouge+540+Eau+de+Parfum",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Maison Francis Kurkdjian sale",
@@ -34399,12 +34491,17 @@
   "hot": false,
   "pct": 15,
   "price": 607.75,
-  "found_at": "2026-12-11T04:37:43Z"
+  "found_at": "2026-12-11T04:37:43Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19496601-maison-francis-kurkdjian-baccarat-rouge-540-eau-de-parfum-at-nordstrom-size-6-8-oz-607-75?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Nordstrom",
+  "similar": "https://www.nordstrom.com/sr?keyword=Maison+Francis+Kurkdjian+Baccarat+Rouge+540+Eau+de+Parfum",
+  "exact": false
  },
  {
   "id": "6be62e53abb8237e",
   "title": "1.2-Oz Maison Francis Kurkdjian Baccarat Rouge 540 Eau de Parfum $178.50 + Free S/H",
-  "url": "https://slickdeals.net/f/17876880-1-2-oz-maison-francis-kurkdjian-baccarat-rouge-540-eau-de-parfum-178-50-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=1.2-Oz+Maison+Francis+Kurkdjian+Baccarat+Rouge+540+Eau+de+Parfum",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Maison Francis Kurkdjian sale",
@@ -34412,12 +34509,17 @@
   "hot": false,
   "pct": null,
   "price": 178.5,
-  "found_at": "2026-12-11T04:37:43Z"
+  "found_at": "2026-12-11T04:37:43Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/17876880-1-2-oz-maison-francis-kurkdjian-baccarat-rouge-540-eau-de-parfum-178-50-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=1.2-Oz+Maison+Francis+Kurkdjian+Baccarat+Rouge+540+Eau+de+Parfum",
+  "exact": false
  },
  {
   "id": "742dfbbde77d8490",
   "title": "Xerjoff Accento Eau de Parfum, 3.4 fl oz $149.99 free Shipping Costco.com",
-  "url": "https://slickdeals.net/f/20496015-xerjoff-accento-eau-de-parfum-3-4-fl-oz-149-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.costco.com/CatalogSearch?keyword=Xerjoff+Accento+Eau+de+Parfum+3.4+fl+oz",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Xerjoff sale",
@@ -34425,12 +34527,17 @@
   "hot": false,
   "pct": null,
   "price": 149.99,
-  "found_at": "2026-12-11T04:37:45Z"
+  "found_at": "2026-12-11T04:37:45Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20496015-xerjoff-accento-eau-de-parfum-3-4-fl-oz-149-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Costco",
+  "similar": "https://www.costco.com/CatalogSearch?keyword=Xerjoff+Accento+Eau+de+Parfum+3.4+fl+oz",
+  "exact": false
  },
  {
   "id": "3db18c57470b5a71",
   "title": "Xerjoff Erba Pura Eau de Parfum, 3.4 fl oz $149.99 Free Shipping Costco.com",
-  "url": "https://slickdeals.net/f/20126556-xerjoff-erba-pura-eau-de-parfum-3-4-fl-oz-149-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.costco.com/CatalogSearch?keyword=Xerjoff+Erba+Pura+Eau+de+Parfum+3.4+fl+oz",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Xerjoff sale",
@@ -34438,12 +34545,17 @@
   "hot": false,
   "pct": null,
   "price": 149.99,
-  "found_at": "2026-12-11T04:37:45Z"
+  "found_at": "2026-12-11T04:37:45Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20126556-xerjoff-erba-pura-eau-de-parfum-3-4-fl-oz-149-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Costco",
+  "similar": "https://www.costco.com/CatalogSearch?keyword=Xerjoff+Erba+Pura+Eau+de+Parfum+3.4+fl+oz",
+  "exact": false
  },
  {
   "id": "8749e35f4fff8509",
   "title": "Xerjoff Naxos Eau de Parfum, 3.4 fl oz $149.99 Free shipping Costco.com",
-  "url": "https://slickdeals.net/f/20125818-xerjoff-naxos-eau-de-parfum-3-4-fl-oz-149-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.costco.com/CatalogSearch?keyword=Xerjoff+Naxos+Eau+de+Parfum+3.4+fl+oz",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Xerjoff sale",
@@ -34451,12 +34563,17 @@
   "hot": false,
   "pct": null,
   "price": 149.99,
-  "found_at": "2026-12-11T04:37:45Z"
+  "found_at": "2026-12-11T04:37:45Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20125818-xerjoff-naxos-eau-de-parfum-3-4-fl-oz-149-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Costco",
+  "similar": "https://www.costco.com/CatalogSearch?keyword=Xerjoff+Naxos+Eau+de+Parfum+3.4+fl+oz",
+  "exact": false
  },
  {
   "id": "7a53c4eea560b249",
   "title": "Xerjoff Alexandria II Eau de Parfum, 3.4 fl oz $279.99",
-  "url": "https://slickdeals.net/f/20024484-xerjoff-alexandria-ii-eau-de-parfum-3-4-fl-oz-279-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Xerjoff+Alexandria+II+Eau+de+Parfum+3.4+fl+oz",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Xerjoff sale",
@@ -34464,12 +34581,17 @@
   "hot": false,
   "pct": null,
   "price": 279.99,
-  "found_at": "2026-12-11T04:37:45Z"
+  "found_at": "2026-12-11T04:37:45Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20024484-xerjoff-alexandria-ii-eau-de-parfum-3-4-fl-oz-279-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Xerjoff+Alexandria+II+Eau+de+Parfum+3.4+fl+oz",
+  "exact": false
  },
  {
   "id": "95e698da7238afdd",
   "title": "Xerjoff Erba Pura Eau de Parfum, 3.4 fl oz $149.99",
-  "url": "https://slickdeals.net/f/20024466-xerjoff-erba-pura-eau-de-parfum-3-4-fl-oz-149-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Xerjoff+Erba+Pura+Eau+de+Parfum+3.4+fl+oz",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Xerjoff sale",
@@ -34477,12 +34599,17 @@
   "hot": false,
   "pct": null,
   "price": 149.99,
-  "found_at": "2026-12-11T04:37:45Z"
+  "found_at": "2026-12-11T04:37:45Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20024466-xerjoff-erba-pura-eau-de-parfum-3-4-fl-oz-149-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Xerjoff+Erba+Pura+Eau+de+Parfum+3.4+fl+oz",
+  "exact": false
  },
  {
   "id": "1139f9be57521db8",
   "title": "Xerjoff Naxos Eau de Parfum, 3.4 fl oz $149.99",
-  "url": "https://slickdeals.net/f/20024451-xerjoff-naxos-eau-de-parfum-3-4-fl-oz-149-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Xerjoff+Naxos+Eau+de+Parfum+3.4+fl+oz",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Xerjoff sale",
@@ -34490,12 +34617,17 @@
   "hot": false,
   "pct": null,
   "price": 149.99,
-  "found_at": "2026-12-11T04:37:45Z"
+  "found_at": "2026-12-11T04:37:45Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/20024451-xerjoff-naxos-eau-de-parfum-3-4-fl-oz-149-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Xerjoff+Naxos+Eau+de+Parfum+3.4+fl+oz",
+  "exact": false
  },
  {
   "id": "5f3e8781a926f85f",
   "title": "Xerjoff Naxos 3.4oz EDP $175",
-  "url": "https://slickdeals.net/f/19461735-xerjoff-naxos-3-4oz-edp-175?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Xerjoff+Naxos+3.4oz+EDP",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Xerjoff sale",
@@ -34503,12 +34635,17 @@
   "hot": false,
   "pct": null,
   "price": 175.0,
-  "found_at": "2026-12-11T04:37:45Z"
+  "found_at": "2026-12-11T04:37:45Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19461735-xerjoff-naxos-3-4oz-edp-175?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Xerjoff+Naxos+3.4oz+EDP",
+  "exact": false
  },
  {
   "id": "4586f8bb9c99fe40",
   "title": "Ray-Ban RB4395F Kiliane Low Bridge Fit Rectangular Sunglasses 57mm (Havana/Dark Green) $89 & More + Free Shipping",
-  "url": "https://slickdeals.net/f/19356153-ray-ban-rb4395f-kiliane-low-bridge-fit-rectangular-sunglasses-57mm-havana-dark-green-89-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Ray-Ban+RB4395F+Kiliane+Low+Bridge+Fit+Rectangular+Sunglasses+57mm",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Kilian sale",
@@ -34516,12 +34653,17 @@
   "hot": false,
   "pct": null,
   "price": 89.0,
-  "found_at": "2026-12-11T04:37:47Z"
+  "found_at": "2026-12-11T04:37:47Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/19356153-ray-ban-rb4395f-kiliane-low-bridge-fit-rectangular-sunglasses-57mm-havana-dark-green-89-more-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Ray-Ban+RB4395F+Kiliane+Low+Bridge+Fit+Rectangular+Sunglasses+57mm",
+  "exact": false
  },
  {
   "id": "75a686965319211e",
   "title": "Costco: Kilian parfum $100",
-  "url": "https://slickdeals.net/f/17136523-costco-kilian-parfum-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.costco.com/CatalogSearch?keyword=Costco+Kilian+parfum",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Kilian sale",
@@ -34529,12 +34671,17 @@
   "hot": false,
   "pct": null,
   "price": 100.0,
-  "found_at": "2026-12-11T04:37:47Z"
+  "found_at": "2026-12-11T04:37:47Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/17136523-costco-kilian-parfum-100?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Costco",
+  "similar": "https://www.costco.com/CatalogSearch?keyword=Costco+Kilian+parfum",
+  "exact": false
  },
  {
   "id": "7dd7e6d2443d3c91",
   "title": "CostCo Fragrances Sale (Tom Ford, Kilian, Frederic Malle, More) $129.99",
-  "url": "https://slickdeals.net/f/16776560-costco-fragrances-sale-tom-ford-kilian-frederic-malle-more-129-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.costco.com/CatalogSearch?keyword=CostCo+Fragrances",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Kilian sale",
@@ -34542,12 +34689,17 @@
   "hot": false,
   "pct": null,
   "price": 129.99,
-  "found_at": "2026-12-11T04:37:47Z"
+  "found_at": "2026-12-11T04:37:47Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/16776560-costco-fragrances-sale-tom-ford-kilian-frederic-malle-more-129-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Costco",
+  "similar": "https://www.costco.com/CatalogSearch?keyword=CostCo+Fragrances",
+  "exact": false
  },
  {
   "id": "e7e9d0aff6fbc2ce",
   "title": "Costco Fragrance Sale: Kilian from $99, Replica's from $79, Tom Ford, Buy More/Save More",
-  "url": "https://slickdeals.net/f/16732907-costco-fragrance-sale-kilian-from-99-replica-s-from-79-tom-ford-buy-more-save-more?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.costco.com/CatalogSearch?keyword=Costco+Fragrance+Kilian+from",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Kilian sale",
@@ -34555,12 +34707,17 @@
   "hot": false,
   "pct": null,
   "price": 99.0,
-  "found_at": "2026-12-11T04:37:47Z"
+  "found_at": "2026-12-11T04:37:47Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/f/16732907-costco-fragrance-sale-kilian-from-99-replica-s-from-79-tom-ford-buy-more-save-more?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Costco",
+  "similar": "https://www.costco.com/CatalogSearch?keyword=Costco+Fragrance+Kilian+from",
+  "exact": false
  },
  {
   "id": "ed00c7110378627a",
   "title": "Kilian Fragrance as low as $168 at Cos Bar Plus an Extra 10% off for New Customers",
-  "url": "https://slickdeals.net/e/14686895-kilian-fragrance-as-low-as-168-at-cos-bar-plus-an-extra-10-off-for-new-customers?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Kilian+Fragrance+as+low+as",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Kilian sale",
@@ -34568,12 +34725,17 @@
   "hot": false,
   "pct": 10,
   "price": 168.0,
-  "found_at": "2026-12-11T04:37:47Z"
+  "found_at": "2026-12-11T04:37:47Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/e/14686895-kilian-fragrance-as-low-as-168-at-cos-bar-plus-an-extra-10-off-for-new-customers?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Kilian+Fragrance+as+low+as",
+  "exact": false
  },
  {
   "id": "23d13c99797bfa67",
   "title": "Alpine Swiss: Kilian Unisex Mesh Sneakers Starting at $13.99 w/ Code + Free Shipping",
-  "url": "https://slickdeals.net/e/13773533-alpine-swiss-kilian-unisex-mesh-sneakers-starting-at-13-99-w-code-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Alpine+Swiss+Kilian+Unisex+Mesh+Sneakers+Starting+at",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Kilian sale",
@@ -34581,12 +34743,17 @@
   "hot": false,
   "pct": null,
   "price": 13.99,
-  "found_at": "2026-12-11T04:37:47Z"
+  "found_at": "2026-12-11T04:37:47Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/e/13773533-alpine-swiss-kilian-unisex-mesh-sneakers-starting-at-13-99-w-code-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Alpine+Swiss+Kilian+Unisex+Mesh+Sneakers+Starting+at",
+  "exact": false
  },
  {
   "id": "9f1a353038fb5f4c",
   "title": "Alpine swiss kilian mesh sneakers casual shoes mens & womens lightweight trainer free shipping $15",
-  "url": "https://slickdeals.net/e/13356262-alpine-swiss-kilian-mesh-sneakers-casual-shoes-mens-womens-lightweight-trainer-free-shipping-15?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.google.com/search?tbm=shop&q=Alpine+swiss+kilian+mesh+sneakers+casual+shoes+mens+%26+womens+lightweight+trainer",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Kilian sale",
@@ -34594,12 +34761,17 @@
   "hot": false,
   "pct": null,
   "price": 15.0,
-  "found_at": "2026-12-11T04:37:47Z"
+  "found_at": "2026-12-11T04:37:47Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/e/13356262-alpine-swiss-kilian-mesh-sneakers-casual-shoes-mens-womens-lightweight-trainer-free-shipping-15?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Alpine+swiss+kilian+mesh+sneakers+casual+shoes+mens+%26+womens+lightweight+trainer",
+  "exact": false
  },
  {
   "id": "df277e8c35c36e4e",
   "title": "eBay: Alpine Swiss Kilian Mesh Sneakers (Various Colors) - $14.99 Plus Free Shipping",
-  "url": "https://slickdeals.net/e/11402675-ebay-alpine-swiss-kilian-mesh-sneakers-various-colors-14-99-plus-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "url": "https://www.ebay.com/sch/i.html?_nkw=eBay+Alpine+Swiss+Kilian+Mesh+Sneakers+-",
   "why": "",
   "category": "fragrance",
   "source": "Web search: Kilian sale",
@@ -34607,6 +34779,401 @@
   "hot": false,
   "pct": null,
   "price": 14.99,
-  "found_at": "2026-12-11T04:37:47Z"
+  "found_at": "2026-12-11T04:37:47Z",
+  "link_tried3": true,
+  "source_url": "https://slickdeals.net/e/11402675-ebay-alpine-swiss-kilian-mesh-sneakers-various-colors-14-99-plus-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Ebay",
+  "similar": "https://www.ebay.com/sch/i.html?_nkw=eBay+Alpine+Swiss+Kilian+Mesh+Sneakers+-",
+  "exact": false
+ },
+ {
+  "id": "2bb98b84d085be29",
+  "title": "MagSafe 25W Wireless Charger for Apple Magnetic Fast Charging Pad | Compatible for iPhone Duo 18 17 17e 16 16e 15 14 13 12 Pro Max - AirPods-Slim Portable 2 Pack $8.36",
+  "url": "https://slickdeals.net/f/20507619-magsafe-25w-wireless-charger-for-apple-magnetic-fast-charging-pad-compatible-for-iphone-duo-18-17-17e-16-16e-15-14-13-12-pro-max-airpods-slim-portable-2-pack-8-36?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: AirPods Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 8.36,
+  "found_at": "2026-12-11T04:45:01Z"
+ },
+ {
+  "id": "2ee1c3da37cf3ba9",
+  "title": "Apple AirPods Max Wireless Over-Ear Headphones, Pro-Level Active Noise Cancellation, Transparency Mode, Personalized Spatial Audio - Midnight with AppleCare+ (2 Years) $468.95",
+  "url": "https://slickdeals.net/f/20500947-apple-airpods-max-wireless-over-ear-headphones-pro-level-active-noise-cancellation-transparency-mode-personalized-spatial-audio-midnight-with-applecare-2-years-468-95?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: AirPods Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 468.95,
+  "found_at": "2026-12-11T04:45:01Z"
+ },
+ {
+  "id": "bb8abbec3aff8a34",
+  "title": "Ends Today: Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation - $149.99 at Target",
+  "url": "https://slickdeals.net/f/20500194-ends-today-apple-airpods-pro-3-wireless-earbuds-with-active-noise-cancellation-149-99-at-target?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: AirPods Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 149.99,
+  "found_at": "2026-12-11T04:45:01Z"
+ },
+ {
+  "id": "8ff7422963851543",
+  "title": "Apple AirPods Pro 3 Wireless Earbuds w/ Active Noise Cancellation $149.00 + Free Shipping",
+  "url": "https://slickdeals.net/f/20487657-apple-airpods-pro-3-wireless-earbuds-w-active-noise-cancellation-149-00-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: AirPods Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 149.0,
+  "found_at": "2026-12-11T04:45:01Z"
+ },
+ {
+  "id": "26928e1cfe6ec498",
+  "title": "Apple AirPods Pro 3 Wireless Earbuds (Target eGift Card Purchse Req.) $135 + Free S&H",
+  "url": "https://slickdeals.net/f/20487285-apple-airpods-pro-3-wireless-earbuds-target-egift-card-purchse-req-135-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: AirPods Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 135.0,
+  "found_at": "2026-12-11T04:45:01Z"
+ },
+ {
+  "id": "1c0fb7774bf97901",
+  "title": "New/Select Walmart Accounts - Apple AirPods Pro 3 + Filler - $139",
+  "url": "https://slickdeals.net/f/20486790-new-select-walmart-accounts-apple-airpods-pro-3-filler-139?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: AirPods Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 139.0,
+  "found_at": "2026-12-11T04:45:01Z"
+ },
+ {
+  "id": "ae3d5f54aa3cb04f",
+  "title": "Apple AirPods Pro 3 Wireless Earbuds w/ Active Noise Cancellation $149 @Amazon",
+  "url": "https://slickdeals.net/f/20485518-apple-airpods-pro-3-wireless-earbuds-w-active-noise-cancellation-149-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: AirPods Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 149.0,
+  "found_at": "2026-12-11T04:45:01Z"
+ },
+ {
+  "id": "e194bd277a5f9b7a",
+  "title": "YMMV AirPods Max 2 - Blue $399 at Walmart",
+  "url": "https://slickdeals.net/f/20479578-ymmv-airpods-max-2-blue-399-at-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: AirPods Max deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 399.0,
+  "found_at": "2026-12-11T04:45:04Z"
+ },
+ {
+  "id": "46190cc5262d8d02",
+  "title": "$449 | Apple AirPods Max 2 Wireless Over-Ear Headphones – Silver (RED) at Amazon",
+  "url": "https://slickdeals.net/f/20473950-449-apple-airpods-max-2-wireless-over-ear-headphones-silver-red-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: AirPods Max deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 449.0,
+  "found_at": "2026-12-11T04:45:04Z"
+ },
+ {
+  "id": "8ee718135d9dedb5",
+  "title": "AuroiCCY iPhone 16 Pro Max Christmas Case (Various Colors) $3.99",
+  "url": "https://slickdeals.net/f/20508861-auroiccy-iphone-16-pro-max-christmas-case-various-colors-3-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: iPhone deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 3.99,
+  "found_at": "2026-12-11T04:45:09Z"
+ },
+ {
+  "id": "1195505fef10b113",
+  "title": "Ulanzi MT86 60\" 4 Legs Phone Tripod, for iPhone Android Selfie Stick Stand Auto-Open Anti-Slip Base Aluminum Stand with Cold Shoe Bluetooth Controller $11.99",
+  "url": "https://slickdeals.net/f/20505750-ulanzi-mt86-60-4-legs-phone-tripod-for-iphone-android-selfie-stick-stand-auto-open-anti-slip-base-aluminum-stand-with-cold-shoe-bluetooth-controller-11-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: iPhone deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 11.99,
+  "found_at": "2026-12-11T04:45:09Z"
+ },
+ {
+  "id": "46a718490149751e",
+  "title": "LAMTTO Wireless CarPlay Adapter for iPhone w/ Google Play, Gemini AI, 4GB RAM & 32GB Storage $61.19 + Free Shipping",
+  "url": "https://slickdeals.net/f/20504901-lamtto-wireless-carplay-adapter-for-iphone-w-google-play-gemini-ai-4gb-ram-32gb-storage-61-19-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: iPhone deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 61.19,
+  "found_at": "2026-12-11T04:45:09Z"
+ },
+ {
+  "id": "0be51116d92c4969",
+  "title": "Razer Kishi V2 Mobile Gaming Controller for iPhone (Lightning) $39 + Free Shipping",
+  "url": "https://slickdeals.net/f/20381004-razer-kishi-v2-mobile-gaming-controller-for-iphone-lightning-39-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: iPhone record low",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 39.0,
+  "found_at": "2026-12-11T04:45:10Z"
+ },
+ {
+  "id": "874a751cf4b1a2cb",
+  "title": "Razer Kishi V3 USB-C Mobile Gaming Controller for iPhone & Android (Black) $59.99 + Free Shipping",
+  "url": "https://slickdeals.net/f/20340987-razer-kishi-v3-usb-c-mobile-gaming-controller-for-iphone-android-black-59-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: iPhone record low",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 59.99,
+  "found_at": "2026-12-11T04:45:10Z"
+ },
+ {
+  "id": "35ab3fd4243b73e3",
+  "title": "[Prime] $53.19 | Razer Kishi V3 Gaming Controller for iPhone & Android, Phantom White at Amazon",
+  "url": "https://slickdeals.net/f/20125191-prime-53-19-razer-kishi-v3-gaming-controller-for-iphone-android-phantom-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: iPhone record low",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 53.19,
+  "found_at": "2026-12-11T04:45:10Z"
+ },
+ {
+  "id": "d776c93d2647c74a",
+  "title": "Topdon Thermal Imaging Camera TC002C for Android/Iphone (USB type C) $199",
+  "url": "https://slickdeals.net/f/19055371-topdon-thermal-imaging-camera-tc002c-for-android-iphone-usb-type-c-199?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: iPhone record low",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 199.0,
+  "found_at": "2026-12-11T04:45:10Z"
+ },
+ {
+  "id": "90ccb5cca43dc042",
+  "title": "128GB Apple iPhone 12 5G Smartphone (Metro by T-Mobile) Metro Flex Plus Plan $75 w. port in",
+  "url": "https://slickdeals.net/f/18045924-128gb-apple-iphone-12-5g-smartphone-metro-by-t-mobile-metro-flex-plus-plan-75-w-port-in?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: iPhone record low",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 75.0,
+  "found_at": "2026-12-11T04:45:10Z"
+ },
+ {
+  "id": "628b1d8964696bf5",
+  "title": "Straight Talk Apple iPhone 12 64GB Black- Prepaid Smartphone [Locked to Straight Talk] $299.99",
+  "url": "https://slickdeals.net/f/17085991-straight-talk-apple-iphone-12-64gb-black-prepaid-smartphone-locked-to-straight-talk-299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: iPhone record low",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 299.99,
+  "found_at": "2026-12-11T04:45:10Z"
+ },
+ {
+  "id": "01ed71d5f69d49ec",
+  "title": "(Restored: Like New) Apple MacBook Air: M1, 13\", 16GB RAM, 256GB SSD, Space Gray $444.85",
+  "url": "https://slickdeals.net/f/20510178-restored-like-new-apple-macbook-air-m1-13-16gb-ram-256gb-ssd-space-gray-444-85?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: MacBook Air deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 444.85,
+  "found_at": "2026-12-11T04:45:15Z"
+ },
+ {
+  "id": "ecc6a5565304d766",
+  "title": "13.6\" Apple MacBook Air Laptop (2026): M5 10-Core Chip, 16GB RAM, 512GB SSD $998 + Free Shipping",
+  "url": "https://slickdeals.net/f/20501100-13-6-apple-macbook-air-laptop-2026-m5-10-core-chip-16gb-ram-512gb-ssd-998-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: MacBook Air deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 998.0,
+  "found_at": "2026-12-11T04:45:15Z"
+ },
+ {
+  "id": "58bc3d528575586f",
+  "title": "Apple MacBook Air Laptop w/ M5 Chip (2026): 13.6\", 16GB RAM, 512GB SSD $999 & More + Free S&H",
+  "url": "https://slickdeals.net/f/20499417-apple-macbook-air-laptop-w-m5-chip-2026-13-6-16gb-ram-512gb-ssd-999-more-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: MacBook Air deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 999.0,
+  "found_at": "2026-12-11T04:45:15Z"
+ },
+ {
+  "id": "ed1cd28055ba60de",
+  "title": "13.6\" Apple MacBook Air Laptop (2026): M5 10-Core Chip, 16GB RAM, 512GB SSD $1000 + Free S&H",
+  "url": "https://slickdeals.net/f/20495358-13-6-apple-macbook-air-laptop-2026-m5-10-core-chip-16gb-ram-512gb-ssd-1000-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: MacBook Air deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1000.0,
+  "found_at": "2026-12-11T04:45:15Z"
+ },
+ {
+  "id": "9dcaa7887c4a1c05",
+  "title": "Apple MacBook Pro: 14\", M5, 16GB RAM, 1TB SSD $1649",
+  "url": "https://slickdeals.net/f/20508258-apple-macbook-pro-14-m5-16gb-ram-1tb-ssd-1649?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: MacBook Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1649.0,
+  "found_at": "2026-12-11T04:45:19Z"
+ },
+ {
+  "id": "09e6ed68f9731543",
+  "title": "Apple MacBook Pro: 14\", M5 Pro, 24GB RAM, 1TB SSD $2149.99",
+  "url": "https://slickdeals.net/f/20497692-apple-macbook-pro-14-m5-pro-24gb-ram-1tb-ssd-2149-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: MacBook Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 2149.99,
+  "found_at": "2026-12-11T04:45:19Z"
+ },
+ {
+  "id": "3a16d7b9e12bd12d",
+  "title": "Apple Macbook Pro M5 Pro $2189",
+  "url": "https://slickdeals.net/f/20488785-apple-macbook-pro-m5-pro-2189?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: MacBook Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 2189.0,
+  "found_at": "2026-12-11T04:45:19Z"
+ },
+ {
+  "id": "513ca2e608a2db5a",
+  "title": "Apple MacBook Pro with PROLED XDR Display 16\" MMFA4LL/A (Late 2026) 16.3\" Laptop Computer - Space Black $3499",
+  "url": "https://slickdeals.net/f/20488632-apple-macbook-pro-with-proled-xdr-display-16-mmfa4ll-a-late-2026-16-3-laptop-computer-space-black-3499?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: MacBook Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 3499.0,
+  "found_at": "2026-12-11T04:45:19Z"
+ },
+ {
+  "id": "6d0ca1a43bdd4dd4",
+  "title": "14.2\" Apple MacBook Pro Laptop: M4 Pro 12-Core, 24GB RAM, 512GB SSD (Space Black) $1559.20 + Free S&H w/ Prime",
+  "url": "https://slickdeals.net/f/20488362-14-2-apple-macbook-pro-laptop-m4-pro-12-core-24gb-ram-512gb-ssd-space-black-1559-20-free-s-h-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: MacBook Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": 20,
+  "price": 1559.2,
+  "found_at": "2026-12-11T04:45:19Z"
+ },
+ {
+  "id": "d0075a2574758604",
+  "title": "Apple MacBook Pro 16\" Laptop (M4 Pro / 24GB / 512GB) $1781.99",
+  "url": "https://slickdeals.net/f/20487639-apple-macbook-pro-16-laptop-m4-pro-24gb-512gb-1781-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: MacBook Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1781.99,
+  "found_at": "2026-12-11T04:45:19Z"
+ },
+ {
+  "id": "8862dfc70b6f1764",
+  "title": "Apple MacBook Neo (A18 Pro, 2026) Laptop - 256GB $599.99 at Target",
+  "url": "https://slickdeals.net/f/20481618-apple-macbook-neo-a18-pro-2026-laptop-256gb-599-99-at-target?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: MacBook Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": 10,
+  "price": 599.99,
+  "found_at": "2026-12-11T04:45:19Z"
+ },
+ {
+  "id": "df5712add40f886a",
+  "title": "Apple MacBook Pro: 14\", M6, 16GB RAM, 1TB SSD, w/ 96W Power Adapter $1799",
+  "url": "https://slickdeals.net/f/20481420-apple-macbook-pro-14-m6-16gb-ram-1tb-ssd-w-96w-power-adapter-1799?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "source": "Web search: MacBook Pro deal",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1799.0,
+  "found_at": "2026-12-11T04:45:19Z"
  }
 ]
