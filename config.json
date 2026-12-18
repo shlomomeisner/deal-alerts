@@ -3738,6 +3738,78 @@
       "url": "https://slickdeals.net/newsearch.php?q=roborock&searcharea=deals&searchin=first&rss=1",
       "tier": "rotate",
       "save": "all"
+    },
+    {
+      "name": "Slickdeals: Dell",
+      "category": "tech",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=dell&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Dell XPS",
+      "category": "tech",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=dell+xps&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Dell laptop",
+      "category": "tech",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=dell+laptop&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Dell monitor",
+      "category": "tech",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=dell+monitor&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Alienware",
+      "category": "tech",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=alienware&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Lenovo",
+      "category": "tech",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=lenovo&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Lenovo ThinkPad",
+      "category": "tech",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=thinkpad&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Lenovo Legion",
+      "category": "tech",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=lenovo+legion&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Lenovo Yoga",
+      "category": "tech",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=lenovo+yoga&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
     }
   ],
   "home_airports": [
