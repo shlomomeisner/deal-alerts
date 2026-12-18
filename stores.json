@@ -145,8 +145,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T18:33:08Z",
-   "last_ok": "2026-12-18T18:33:08Z",
+   "read_at": "2026-12-18T19:06:55Z",
+   "last_ok": "2026-12-18T19:06:55Z",
    "items": 99,
    "sale_items": 98,
    "seeded": true
@@ -283,8 +283,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T18:33:10Z",
-   "last_ok": "2026-12-18T18:33:10Z",
+   "read_at": "2026-12-18T19:06:57Z",
+   "last_ok": "2026-12-18T19:06:57Z",
    "items": 129,
    "sale_items": 69,
    "seeded": true
@@ -362,8 +362,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T18:40:09Z",
-   "last_ok": "2026-12-18T18:40:09Z",
+   "read_at": "2026-12-18T19:06:58Z",
+   "last_ok": "2026-12-18T19:06:58Z",
    "items": 8,
    "sale_items": 8,
    "seeded": true
@@ -372,8 +372,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T18:40:11Z",
-   "last_ok": "2026-12-18T18:40:11Z",
+   "read_at": "2026-12-18T19:07:00Z",
+   "last_ok": "2026-12-18T19:07:00Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -462,20 +462,20 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T18:32:59Z",
-   "last_ok": "2026-12-18T18:32:59Z",
-   "items": 65,
-   "sale_items": 59,
+   "read_at": "2026-12-18T19:06:45Z",
+   "last_ok": "2026-12-18T19:06:45Z",
+   "items": 63,
+   "sale_items": 57,
    "seeded": true
   },
   "Nordstrom Rack: Cole Haan": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T18:33:01Z",
-   "last_ok": "2026-12-18T18:33:01Z",
-   "items": 48,
-   "sale_items": 48,
+   "read_at": "2026-12-18T19:06:47Z",
+   "last_ok": "2026-12-18T19:06:47Z",
+   "items": 47,
+   "sale_items": 47,
    "seeded": true
   },
   "Nordstrom Rack: MacKenzie-Childs": {
@@ -502,8 +502,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T18:40:10Z",
-   "last_ok": "2026-12-18T18:40:10Z",
+   "read_at": "2026-12-18T19:06:59Z",
+   "last_ok": "2026-12-18T19:06:59Z",
    "items": 1,
    "sale_items": 1,
    "seeded": true
@@ -522,8 +522,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T18:33:02Z",
-   "last_ok": "2026-12-18T18:33:02Z",
+   "read_at": "2026-12-18T19:06:47Z",
+   "last_ok": "2026-12-18T19:06:47Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -532,8 +532,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T18:32:57Z",
-   "last_ok": "2026-12-18T18:32:57Z",
+   "read_at": "2026-12-18T19:06:42Z",
+   "last_ok": "2026-12-18T19:06:42Z",
    "items": 4,
    "sale_items": 4,
    "seeded": true
@@ -686,10 +686,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T18:33:06Z",
-   "last_ok": "2026-12-18T18:33:06Z",
+   "read_at": "2026-12-18T19:06:53Z",
+   "last_ok": "2026-12-18T19:06:53Z",
    "items": 82,
-   "sale_items": 15,
+   "sale_items": 5,
    "seeded": true
   },
   "Touch of Modern: your brands": {
@@ -738,5 +738,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-18T18:55:29Z"
+ "updated": "2026-12-18T19:07:09Z"
 }

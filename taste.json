@@ -79,6 +79,14 @@
    "c": "watches",
    "p": 237.6,
    "at": "2026-12-18T17:44:12Z"
+  },
+  "5ea7f207a772fd1a": {
+   "v": 1,
+   "t": "Ferragamo Women's Classic Logo 56mm Sunglasses",
+   "s": "Touch of Modern: your brands",
+   "c": "fashion",
+   "p": 76.4,
+   "at": "2026-12-18T19:09:47Z"
   }
  },
  "model": {
@@ -160,7 +168,16 @@
    "w:khaki": -0.693,
    "w:navy": -0.693,
    "w:carson": -0.693,
-   "w:t0854071105100": -0.693
+   "w:t0854071105100": -0.693,
+   "brand:ferragamo": 0.693,
+   "store:touch of modern: your brands": 0.693,
+   "cat:fashion": 0.693,
+   "price:50-150": 0.693,
+   "w:classic": 0.693,
+   "w:ferragamo": 0.693,
+   "w:logo": 0.693,
+   "w:sunglasses": 0.693,
+   "w:women's": 0.693
   },
   "counts": {
    "cat:alcohol": [
@@ -474,6 +491,42 @@
    "w:t0854071105100": [
     0,
     1
+   ],
+   "brand:ferragamo": [
+    1,
+    0
+   ],
+   "store:touch of modern: your brands": [
+    1,
+    0
+   ],
+   "cat:fashion": [
+    1,
+    0
+   ],
+   "price:50-150": [
+    1,
+    0
+   ],
+   "w:classic": [
+    1,
+    0
+   ],
+   "w:ferragamo": [
+    1,
+    0
+   ],
+   "w:logo": [
+    1,
+    0
+   ],
+   "w:sunglasses": [
+    1,
+    0
+   ],
+   "w:women's": [
+    1,
+    0
    ]
   },
   "hidden_keys": [
@@ -487,9 +540,9 @@
    "tissot carson 40mm black dial automatic t0854071105100",
    "tissot t sport sideral 41mm black dial automatic t1454079705"
   ],
-  "votes": 10,
-  "keeps": 0
+  "votes": 11,
+  "keeps": 1
  },
- "updated": "2026-12-18T18:57:47Z",
- "inbox_since": 1797619724291
+ "updated": "2026-12-18T19:09:47Z",
+ "inbox_since": 1797620809192
 }
