@@ -9,6 +9,7 @@ API='https://api.travelpayouts.com/aviasales/v3/prices_for_dates'
 REFRESH_HOURS=2
 MAX_CALLS=90
 DEADLINE=time.time()+180
+HOLIDAYS={'lagbaomer':{'codes':['TLV'],'months':['2027-05','2027-06'],'arrive_from':'2027-05-10','day':'2027-05-24'}}
 DESTS={'miami':['MIA'],'cancun':['CUN'],'panama':['PTY'],'costarica':['SJO','LIR'],'israel':['TLV'],'bahamas':['NAS']}
 calls=0
 def ask(origin,dest,month):
@@ -86,42 +87,51 @@ def route(d):
 def stale(stamp):A=stamp;return not A or A<time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-REFRESH_HOURS*3600))
 def main():
 	if not TOKEN:print('tp: no TRAVELPAYOUTS_TOKEN secret yet, skipping');return
-	F={}
-	for E in FILES:
-		try:F[E]=json.load(open(E,encoding='utf-8'))
-		except(FileNotFoundError,json.JSONDecodeError):F[E]=[]
-	G=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime());R,L=False,0;S=[A for B in F.values()for A in B if A.get('category')=='flights'and stale((A.get('tp')or{}).get('checked'))];S.sort(key=lambda d:d.get('found_at',''),reverse=True)
-	for M in S:
-		H=route(M)
-		if not H:continue
-		A=best_trips(H[0],H[1],months_for(M))
+	I={}
+	for F in FILES:
+		try:I[F]=json.load(open(F,encoding='utf-8'))
+		except(FileNotFoundError,json.JSONDecodeError):I[F]=[]
+	G=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime());T,N=False,0;U=[A for B in I.values()for A in B if A.get('category')=='flights'and stale((A.get('tp')or{}).get('checked'))];U.sort(key=lambda d:d.get('found_at',''),reverse=True)
+	for O in U:
+		J=route(O)
+		if not J:continue
+		A=best_trips(J[0],J[1],months_for(O))
 		if A is None:break
-		M['tp']={'checked':G,'route':list(H),'trips':A};R,L=True,L+1
-	if R:
-		for(E,W)in F.items():json.dump(W,open(E,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
+		O['tp']={'checked':G,'route':list(J),'trips':A};T,N=True,N+1
+	if T:
+		for(F,X)in I.items():json.dump(X,open(F,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
 	try:C=json.load(open(OUT,encoding='utf-8'))
 	except(FileNotFoundError,json.JSONDecodeError):C={}
-	T=time.gmtime();N=[];I,J=T.tm_year,T.tm_mon
-	for Z in range(3):N.append(f"{I:04d}-{J:02d}");I,J=(I+1,1)if J==12 else(I,J+1)
-	for(D,X)in DESTS.items():
+	V=time.gmtime();P=[];K,L=V.tm_year,V.tm_mon
+	for a in range(3):P.append(f"{K:04d}-{L:02d}");K,L=(K+1,1)if L==12 else(K,L+1)
+	for(D,Y)in DESTS.items():
 		if not stale((C.get(D)or{}).get('checked')):continue
 		A=[]
-		for B in X:
-			U=best_trips('NYC',B,N,n=10)
-			if U is None:A=None;break
-			A+=[dict(A,to=B)for A in U]
+		for B in Y:
+			H=best_trips('NYC',B,P,n=10)
+			if H is None:A=None;break
+			A+=[dict(A,to=B)for A in H]
 		if A is None:break
 		A.sort(key=lambda t:t['price']);C[D]={'checked':G,'trips':A[:10]};json.dump(C,open(OUT,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
-	try:V=json.load(open(os.path.join(ROOT,'watches.json'),encoding='utf-8')).get('searches',[])
-	except(FileNotFoundError,json.JSONDecodeError,AttributeError):V=[]
-	O=C.setdefault('search',{});Y=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-604800))
-	for P in sorted(V,key=lambda s:s.get('last')or s.get('at')or'',reverse=True)[:30]:
-		Q=(P.get('q')or'').strip();D=Q.lower()
-		if not Q or(P.get('last')or P.get('at')or'')<Y or not stale((O.get(D)or{}).get('checked')):continue
-		K=re.sub('(?i)\\b(cheap|cheapest|flights?|tickets?|airfare|fares?|from (nyc|new york)|to|trip|round ?trip)\\b',' ',Q);K=re.sub('\\s+',' ',K).strip(' ,.-');B=city_code(K)
-		if not B:O[D]={'checked':G,'place':None};continue
-		A=best_trips('NYC',B,N,n=8)
+	for(D,E)in HOLIDAYS.items():
+		if time.strftime('%Y-%m-%d')>E['day']or not stale((C.get(D)or{}).get('checked')):continue
+		A=[]
+		for B in E['codes']:
+			H=best_trips('NYC',B,E['months'],n=60)
+			if H is None:A=None;break
+			A+=[dict(A,to=B)for A in H if E['arrive_from']<=A['depart']<E['day']and A['return']>E['day']]
 		if A is None:break
-		O[D]={'checked':G,'place':K,'code':B,'trips':[dict(A,to=B)for A in A]}
-	json.dump(C,open(OUT,'w',encoding='utf-8'),ensure_ascii=False,indent=1);print(f"tp: priced {L} flight deals, {calls} lookups")
+		A.sort(key=lambda t:t['price']);C[D]={'checked':G,'trips':A[:10]};json.dump(C,open(OUT,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
+	try:W=json.load(open(os.path.join(ROOT,'watches.json'),encoding='utf-8')).get('searches',[])
+	except(FileNotFoundError,json.JSONDecodeError,AttributeError):W=[]
+	Q=C.setdefault('search',{});Z=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-604800))
+	for R in sorted(W,key=lambda s:s.get('last')or s.get('at')or'',reverse=True)[:30]:
+		S=(R.get('q')or'').strip();D=S.lower()
+		if not S or(R.get('last')or R.get('at')or'')<Z or not stale((Q.get(D)or{}).get('checked')):continue
+		M=re.sub('(?i)\\b(cheap|cheapest|flights?|tickets?|airfare|fares?|from (nyc|new york)|to|trip|round ?trip)\\b',' ',S);M=re.sub('\\s+',' ',M).strip(' ,.-');B=city_code(M)
+		if not B:Q[D]={'checked':G,'place':None};continue
+		A=best_trips('NYC',B,P,n=8)
+		if A is None:break
+		Q[D]={'checked':G,'place':M,'code':B,'trips':[dict(A,to=B)for A in A]}
+	json.dump(C,open(OUT,'w',encoding='utf-8'),ensure_ascii=False,indent=1);print(f"tp: priced {N} flight deals, {calls} lookups")
 if __name__=='__main__':main()
