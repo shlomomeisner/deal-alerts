@@ -638,8 +638,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:21:03Z",
-   "last_ok": "2026-12-18T22:21:03Z",
+   "read_at": "2026-12-18T22:44:11Z",
+   "last_ok": "2026-12-18T22:44:11Z",
    "items": 329,
    "sale_items": 299,
    "seeded": true
@@ -680,6 +680,123 @@
    "last_ok": "2026-12-18T22:27:41Z",
    "items": 289,
    "sale_items": 89,
+   "seeded": true
+  },
+  "KOIO": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-18T22:43:49Z",
+   "last_ok": "2026-12-18T22:43:49Z",
+   "items": 90,
+   "sale_items": 12,
+   "seeded": true
+  },
+  "Velasca": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-18T22:43:51Z",
+   "last_ok": "2026-12-18T22:43:51Z",
+   "items": 235,
+   "sale_items": 235,
+   "seeded": true
+  },
+  "Cole Haan": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-18T22:43:54Z",
+   "last_ok": "2026-12-18T22:43:54Z",
+   "items": 445,
+   "sale_items": 257,
+   "seeded": true
+  },
+  "Rothy's": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-18T22:43:56Z",
+   "last_ok": "2026-12-18T22:43:56Z",
+   "items": 173,
+   "sale_items": 57,
+   "seeded": true
+  },
+  "Steve Madden": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-18T22:44:00Z",
+   "last_ok": "2026-12-18T22:44:00Z",
+   "items": 53,
+   "sale_items": 24,
+   "seeded": true
+  },
+  "Naadam": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-18T22:44:03Z",
+   "last_ok": "2026-12-18T22:44:03Z",
+   "items": 43,
+   "sale_items": 30,
+   "seeded": true
+  },
+  "Sunspel": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-18T22:44:05Z",
+   "last_ok": "2026-12-18T22:44:05Z",
+   "items": 291,
+   "sale_items": 235,
+   "seeded": true
+  },
+  "UNTUCKit": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-18T22:44:07Z",
+   "last_ok": "2026-12-18T22:44:07Z",
+   "items": 112,
+   "sale_items": 53,
+   "seeded": true
+  },
+  "Glossier": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-18T22:44:09Z",
+   "last_ok": "2026-12-18T22:44:09Z",
+   "items": 21,
+   "sale_items": 5,
    "seeded": true
   },
   "Touch of Modern: designer ties": {
@@ -738,5 +855,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-18T22:38:27Z"
+ "updated": "2026-12-18T22:44:19Z"
 }
