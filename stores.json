@@ -76,8 +76,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T19:38:40Z",
-   "last_ok": "2026-12-18T19:38:40Z",
+   "read_at": "2026-12-18T20:20:05Z",
+   "last_ok": "2026-12-18T20:20:05Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -145,8 +145,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T19:43:51Z",
-   "last_ok": "2026-12-18T19:43:51Z",
+   "read_at": "2026-12-18T20:20:19Z",
+   "last_ok": "2026-12-18T20:20:19Z",
    "items": 99,
    "sale_items": 98,
    "seeded": true
@@ -382,8 +382,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T19:38:41Z",
-   "last_ok": "2026-12-18T19:38:41Z",
+   "read_at": "2026-12-18T20:20:06Z",
+   "last_ok": "2026-12-18T20:20:06Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -402,10 +402,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T19:38:50Z",
-   "last_ok": "2026-12-18T19:38:50Z",
-   "items": 221,
-   "sale_items": 117,
+   "read_at": "2026-12-18T20:20:07Z",
+   "last_ok": "2026-12-18T20:20:07Z",
+   "items": 222,
+   "sale_items": 118,
    "seeded": true
   },
   "Shopbop": {
@@ -462,8 +462,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T19:38:53Z",
-   "last_ok": "2026-12-18T19:38:53Z",
+   "read_at": "2026-12-18T20:20:10Z",
+   "last_ok": "2026-12-18T20:20:10Z",
    "items": 64,
    "sale_items": 58,
    "seeded": true
@@ -472,8 +472,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T19:38:54Z",
-   "last_ok": "2026-12-18T19:38:54Z",
+   "read_at": "2026-12-18T20:20:11Z",
+   "last_ok": "2026-12-18T20:20:11Z",
    "items": 47,
    "sale_items": 47,
    "seeded": true
@@ -512,8 +512,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T19:38:50Z",
-   "last_ok": "2026-12-18T19:38:50Z",
+   "read_at": "2026-12-18T20:20:07Z",
+   "last_ok": "2026-12-18T20:20:07Z",
    "items": 5,
    "sale_items": 5,
    "seeded": true
@@ -522,8 +522,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T19:43:44Z",
-   "last_ok": "2026-12-18T19:43:44Z",
+   "read_at": "2026-12-18T20:20:12Z",
+   "last_ok": "2026-12-18T20:20:12Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -532,8 +532,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T19:38:51Z",
-   "last_ok": "2026-12-18T19:38:51Z",
+   "read_at": "2026-12-18T20:20:08Z",
+   "last_ok": "2026-12-18T20:20:08Z",
    "items": 4,
    "sale_items": 4,
    "seeded": true
@@ -686,8 +686,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T19:43:49Z",
-   "last_ok": "2026-12-18T19:43:49Z",
+   "read_at": "2026-12-18T20:20:17Z",
+   "last_ok": "2026-12-18T20:20:17Z",
    "items": 82,
    "sale_items": 5,
    "seeded": true
@@ -738,5 +738,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-18T20:11:05Z"
+ "updated": "2026-12-18T20:20:29Z"
 }

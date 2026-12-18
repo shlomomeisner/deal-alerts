@@ -35,7 +35,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-18T18:07:07Z",
-   "last": "2026-12-18T19:51:52Z"
+   "last": "2026-12-18T20:20:49Z"
   },
   {
    "q": "Ferag",
@@ -60,7 +60,7 @@
     }
    ],
    "news_at": "2026-12-18T18:12:37Z",
-   "last": "2026-12-18T19:51:41Z"
+   "last": "2026-12-18T20:20:39Z"
   },
   {
    "q": "AirPods",
@@ -106,7 +106,7 @@
     }
    ],
    "news_at": "2026-12-18T18:50:44Z",
-   "last": "2026-12-18T19:51:49Z"
+   "last": "2026-12-18T20:20:46Z"
   },
   {
    "q": "Flight from. Lga to m",
@@ -128,7 +128,7 @@
     }
    ],
    "news_at": "2026-12-18T19:51:45Z",
-   "last": "2026-12-18T19:51:45Z"
+   "last": "2026-12-18T20:20:42Z"
   },
   {
    "q": "Place to stay in Miami Jan 19-26",
@@ -174,7 +174,7 @@
     }
    ],
    "news_at": "2026-12-18T19:51:47Z",
-   "last": "2026-12-18T19:51:47Z"
+   "last": "2026-12-18T20:20:44Z"
   },
   {
    "q": "Place to stay in Miami Jan 1",
@@ -220,7 +220,7 @@
     }
    ],
    "news_at": "2026-12-18T19:51:39Z",
-   "last": "2026-12-18T19:51:39Z"
+   "last": "2026-12-18T20:20:37Z"
   },
   {
    "q": "Flights",
@@ -355,7 +355,7 @@
     }
    ],
    "news_at": "2026-12-18T18:33:28Z",
-   "last": "2026-12-18T19:51:51Z"
+   "last": "2026-12-18T20:20:48Z"
   },
   {
    "q": "Food",
@@ -620,8 +620,42 @@
    "news": [],
    "news_at": "2026-12-18T20:11:35Z",
    "last": "2026-12-18T20:11:35Z"
+  },
+  {
+   "q": "Suit supply",
+   "at": "2026-12-18T20:20:31Z",
+   "done": 0,
+   "watch": true,
+   "news": [
+    {
+     "title": "Epic Drops Company From Privacy Suit Over Patient Data Sale (1)",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTmRtRkVRRXdIMGxld0xjS0hnWkFzREVQUjQ0R0gxcS1UZWI1cDVTbGZPd1BFWFV5S2xER3lSeUNFUlRYUm5wV3FfM2laNzB4WHZ6SUdTcjRUVVM0c1VTTXZXcW1FcXFQdS1kWlJxZ0lWYmNZU292SU43aDhKMmZBZmZjeHNDY1RZaDZLbDloQXdqaVJxNmxMd3daMUJKRE0tQWloRVFn?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Fairfield Williamsburg can add 527 defendants to co-owner suit that must end before $16.3 million resort sale closes",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSWpNeVBROXJBZVBidnQwUWNLNWZwSTRhMlk0ZGJPcjhyc1RKZ05pWXF2T1ExdTFOVDJXM3IzTHBzalE2N213M2tVaHdQZnhIbHZjVGY4NzBEWlZmZUVWaU1xWHU2NTFxM3FHMVg1VlVJbkwtTVNUZXFwN0pPb3paeEIzbUdXRU44a2htUW11cw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Girl in Skyline Suit (1974) by Joseph Szabo - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XTlVJaWhwSUpwalpKd181QllfWjRubHJQREEzWDJwazlfbF9TMHM1V1p3c3FfdERHLU5JZVV2UXktMWlBaDlvcDNjU3JEYVFvc0tVQXljR044NjItaGRuTExWMVVSYTladkQ0emJlZDJ5MFE?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "‘Genuine friendships made over the sale of a suit’: 155-year-old Dundalk store to close",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWTdYa0ZfSDg5TVhOMmZvVTB4V2dXX0RwNzNFNEF6YWJlZVZQYVZuUFlBd0JNaC0zSlp1eENUYkt0dU9WTkxpSy1vZ0syOVVGWUQyb3E3V204ZHdubTZlQ1JkaFRhV1diZlFsa3RmYjdmUzk3ZFFQNU5SZ3FMdVJCbHBSTHcycTUtd0ZtTUFCMXp5OWpqMmVvT3l4Y2kya0lCb0doT2VXS3lZeUVoMUJJN3lqVkp6NWhuaHYyQnVwVzJrMmxxdHZFMDU0SQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-18T20:20:35Z",
+   "last": "2026-12-18T20:20:35Z"
   }
  ],
- "auto_i": 156,
- "inbox_since": 1797624627645
+ "auto_i": 168,
+ "inbox_since": 1797625144771
 }
