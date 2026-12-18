@@ -707,11 +707,11 @@
    "place": null
   },
   "flights": {
-   "checked": "2026-12-18T19:41:22Z",
+   "checked": "2026-12-18T21:43:28Z",
    "place": null
   },
   "aruba": {
-   "checked": "2026-12-18T19:41:22Z",
+   "checked": "2026-12-18T21:43:28Z",
    "place": "Aruba",
    "code": "AUA",
    "trips": [
@@ -721,6 +721,7 @@
      "price": 204,
      "airline": "UA",
      "stops": 0,
+     "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC1702AUA21021?t=UA18028470001802867400000280EWRAUA18032220001803306180001463AUAORDLGA_75ca34bcaff7eb89f1207730c5128c9a_16951&search_date=14122026&expected_price_uuid=01a27669-7d0b-8040-2c43-70becf2b4607&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lqz4QXSAcGjkiaUA1lUdlg&expected_price_source=share&expected_price_currency=usd&expected_price=204&marker=824481",
      "to": "AUA"
     },
@@ -730,6 +731,7 @@
      "price": 302,
      "airline": "AA",
      "stops": 1,
+     "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC1601AUA22011?t=AA18000846001800118740000509JFKMIAAUA18006407401800665940000480AUAMIAJFK_cdf20924713a3ace3ac9caee884fb85e_25103&search_date=15122026&expected_price_uuid=01a27a61-20f0-8030-2194-d31ac1b8a46e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q_iIKPylVuRMhBVNEvcoQQ&expected_price_source=share&expected_price_currency=usd&expected_price=302&marker=824481",
      "to": "AUA"
     },
@@ -739,6 +741,7 @@
      "price": 305,
      "airline": "AA",
      "stops": 1,
+     "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC0501AUA12011?t=AA17991288001799162100000495LGAMIAAUA17997739801799797440000451AUACLTLGA_32226c5f54d45b8057232f043593094d_25347&search_date=15122026&expected_price_uuid=01a27a0b-6bb8-8040-62d1-790a924bb5ca&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=g1z8rJJV0wo3oX8BbN7X4Q&expected_price_source=share&expected_price_currency=usd&expected_price=305&marker=824481",
      "to": "AUA"
     },
@@ -748,6 +751,7 @@
      "price": 332,
      "airline": "B6",
      "stops": 0,
+     "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC1802AUA21021?t=UA18029301001802950200000275JFKAUA18032220001803291360001216AUAORDLGA_b931cb7430a8c3e6f775d857d70c60df_27846&search_date=16122026&expected_price_uuid=01a28102-9c01-8040-6eb7-e35a860a6d91&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=m8FFA9i5WSmMFE9A_lTqmg&expected_price_source=share&expected_price_currency=usd&expected_price=332&marker=824481",
      "to": "AUA"
     },
@@ -757,27 +761,29 @@
      "price": 346,
      "airline": "B6",
      "stops": 0,
+     "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC0501AUA08011?t=AC17991418201799162700000288JFKAUA17994219001799487900001160AUAYULEWR_772488bfd2303a426dfcf836214d999c_28739&search_date=14122026&expected_price_uuid=01a272c0-33b2-8040-ac3c-09e86542f292&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lEHg-K191TMXQRcVsXPIgw&expected_price_source=share&expected_price_currency=usd&expected_price=346&marker=824481",
      "to": "AUA"
     }
    ]
   },
   "mia": {
-   "checked": "2026-12-18T19:41:22Z",
+   "checked": "2026-12-18T21:43:28Z",
    "place": null
   },
   "miami": {
-   "checked": "2026-12-18T19:41:22Z",
+   "checked": "2026-12-18T21:43:28Z",
    "place": "Miami",
    "code": "MIA",
    "trips": [
     {
      "depart": "2027-02-17",
      "return": "2027-02-24",
-     "price": 88,
+     "price": 89,
      "airline": "F9",
      "stops": 0,
-     "url": "https://www.aviasales.com/search/NYC1702MIA24021?t=F918028977001802909640000199LGAMIA18034881001803499200000185MIALGA_4dc386e5aa697b476286745c385c9c4a_7304&search_date=18122026&expected_price_uuid=01a28a70-2f07-8040-22f1-dc5ef16c8bc7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEBFu1y1vu0MpUoGvgr4sg&expected_price_source=share&expected_price_currency=usd&expected_price=88&marker=824481",
+     "stops_back": 0,
+     "url": "https://www.aviasales.com/search/NYC1702MIA24021?t=F918028979401802909640000195LGAMIA18034881001803499200000185MIALGA_90ae130e645ae1bbe80a839c72bd03ad_7387&search_date=18122026&expected_price_uuid=01a28ade-c2a4-8040-672b-b5ffda6b8c3d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=n5j1FGDIYa9RMu_p1WOLQg&expected_price_source=share&expected_price_currency=usd&expected_price=89&marker=824481",
      "to": "MIA"
     },
     {
@@ -786,16 +792,18 @@
      "price": 110,
      "airline": "G4",
      "stops": 0,
+     "stops_back": 1,
      "url": "https://www.aviasales.com/search/SWF3101FLL03021?t=G418013983001801411320000217SWFFLL18016545001801683780000488MIAATLLGA_200dec775ba9daeeeac1bd319de2b793_9208&search_date=18122026&expected_price_uuid=01a287f8-529a-8040-6615-26fba02c4093&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CAtDrw2Yy1n7d1lCVBxaAg&expected_price_source=share&expected_price_currency=usd&expected_price=110&marker=824481",
      "to": "MIA"
     },
     {
      "depart": "2027-01-20",
      "return": "2027-01-27",
-     "price": 118,
+     "price": 114,
      "airline": "F9",
      "stops": 1,
-     "url": "https://www.aviasales.com/search/NYC2001MIA27011?t=F918004249201800448860000399EWRATLMIA18010708801801094520000394MIAATLEWR_734a0e1dce424fa0db46dc43cfb66a5c_9794&search_date=18122026&expected_price_uuid=01a289d2-2229-8040-61e8-651359aafca3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GZ9eIHz2gm-d2ClGmQdPXA&expected_price_source=share&expected_price_currency=usd&expected_price=118&marker=824481",
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC2001MIA27011?t=F918004249201800448860000399EWRATLMIA18010708801801094520000394MIAATLEWR_734a0e1dce424fa0db46dc43cfb66a5c_9463&search_date=18122026&expected_price_uuid=01a28ace-1e4c-8040-2af8-25eae9b29999&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GZ9eIHz2gm-d2ClGmQdPXA&expected_price_source=share&expected_price_currency=usd&expected_price=114&marker=824481",
      "to": "MIA"
     },
     {
@@ -804,6 +812,7 @@
      "price": 122,
      "airline": "F9",
      "stops": 1,
+     "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC0902MIA16021?t=F918021529201802180700000463EWRATLMIA18028138201802853000000653MIAATLLGA_ef1ff317ef66687f56235a7d45467233_10123&search_date=12122026&expected_price_uuid=01a26ba3-83f8-8040-a2cb-c57a51b75c82&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PSFbGkHsoasCbo64Ap_2DQ&expected_price_source=share&expected_price_currency=usd&expected_price=122&marker=824481",
      "to": "MIA"
     },
@@ -813,6 +822,7 @@
      "price": 123,
      "airline": "F9",
      "stops": 1,
+     "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC2601MIA02021?t=F918009433201800971100000463EWRATLMIA18015560401801597380000689MIAATLLGA_6366a8dfa0d7152386c69f18bba1eb87_10255&search_date=17122026&expected_price_uuid=01a285e2-cc69-8040-6263-4fe0b871d51e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1TSQy9h-wIwqpJsh8bFi9Q&expected_price_source=share&expected_price_currency=usd&expected_price=123&marker=824481",
      "to": "MIA"
     },
@@ -822,6 +832,7 @@
      "price": 124,
      "airline": "F9",
      "stops": 1,
+     "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC0202MIA09021?t=F918015481201801575900000463EWRATLMIA18021608401802202180000689MIAATLLGA_e3fd196fcdef4acc6a3e0904554d386b_10291&search_date=15122026&expected_price_uuid=01a27bec-499f-8040-6eba-d352dd501724&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1TSQy9h-wIwqpJsh8bFi9Q&expected_price_source=share&expected_price_currency=usd&expected_price=124&marker=824481",
      "to": "MIA"
     },
@@ -831,6 +842,7 @@
      "price": 131,
      "airline": "F9",
      "stops": 1,
+     "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC1901MIA26011?t=F918003590401800393600000576EWRATLMIA18009512401800992580000689MIAATLLGA_d8edcc9cd137be4fecadc0fb69075153_10939&search_date=18122026&expected_price_uuid=01a28696-b122-8040-67d6-291e66b6d956&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DAGzYvr1Jizn-i6Fgrl4cw&expected_price_source=share&expected_price_currency=usd&expected_price=131&marker=824481",
      "to": "MIA"
     },
@@ -840,17 +852,18 @@
      "price": 137,
      "airline": "F9",
      "stops": 0,
+     "stops_back": 0,
      "url": "https://www.aviasales.com/search/NYC2502MIA03031?t=F918035889001803600840000199LGAMIA18040929001804104000000185MIALGA_4680e746f83446328633286eabe8a9ce_11432&search_date=18122026&expected_price_uuid=01a289a2-4e83-8040-a81d-d033660f5851&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VTGvaRGd18T4oJqQoGygjg&expected_price_source=share&expected_price_currency=usd&expected_price=137&marker=824481",
      "to": "MIA"
     }
    ]
   },
   "flo": {
-   "checked": "2026-12-18T19:41:22Z",
+   "checked": "2026-12-18T21:43:28Z",
    "place": null
   },
   "iphone duo": {
-   "checked": "2026-12-18T19:41:22Z",
+   "checked": "2026-12-18T21:43:28Z",
    "place": null
   },
   "flight": {
