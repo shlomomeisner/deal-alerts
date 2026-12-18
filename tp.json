@@ -354,11 +354,11 @@
    "place": null
   },
   "flights": {
-   "checked": "2026-12-18T17:34:45Z",
+   "checked": "2026-12-18T19:41:22Z",
    "place": null
   },
   "aruba": {
-   "checked": "2026-12-18T17:34:45Z",
+   "checked": "2026-12-18T19:41:22Z",
    "place": "Aruba",
    "code": "AUA",
    "trips": [
@@ -410,21 +410,21 @@
    ]
   },
   "mia": {
-   "checked": "2026-12-18T17:34:45Z",
+   "checked": "2026-12-18T19:41:22Z",
    "place": null
   },
   "miami": {
-   "checked": "2026-12-18T17:34:45Z",
+   "checked": "2026-12-18T19:41:22Z",
    "place": "Miami",
    "code": "MIA",
    "trips": [
     {
      "depart": "2027-02-17",
      "return": "2027-02-24",
-     "price": 78,
+     "price": 88,
      "airline": "F9",
      "stops": 0,
-     "url": "https://www.aviasales.com/search/NYC1702MIA24021?t=F918028977001802909640000199LGAMIA18034881001803499200000185MIALGA_4dc386e5aa697b476286745c385c9c4a_6474&search_date=18122026&expected_price_uuid=01a289fe-5536-8040-6e9a-1f8a9cffe82a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEBFu1y1vu0MpUoGvgr4sg&expected_price_source=share&expected_price_currency=usd&expected_price=78&marker=824481",
+     "url": "https://www.aviasales.com/search/NYC1702MIA24021?t=F918028977001802909640000199LGAMIA18034881001803499200000185MIALGA_4dc386e5aa697b476286745c385c9c4a_7304&search_date=18122026&expected_price_uuid=01a28a70-2f07-8040-22f1-dc5ef16c8bc7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEBFu1y1vu0MpUoGvgr4sg&expected_price_source=share&expected_price_currency=usd&expected_price=88&marker=824481",
      "to": "MIA"
     },
     {
@@ -493,11 +493,11 @@
    ]
   },
   "flo": {
-   "checked": "2026-12-18T17:34:45Z",
+   "checked": "2026-12-18T19:41:22Z",
    "place": null
   },
   "iphone duo": {
-   "checked": "2026-12-18T17:34:45Z",
+   "checked": "2026-12-18T19:41:22Z",
    "place": null
   },
   "flight": {
@@ -714,5 +714,9 @@
     "to": "NAS"
    }
   ]
+ },
+ "lagbaomer": {
+  "checked": "2026-12-18T19:41:22Z",
+  "trips": []
  }
 }
