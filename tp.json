@@ -13,16 +13,6 @@
     "to": "MIA"
    },
    {
-    "depart": "2027-01-31",
-    "return": "2027-02-03",
-    "price": 110,
-    "airline": "G4",
-    "stops": 0,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/SWF3101FLL03021?t=G418013983001801411320000217SWFFLL18016545001801683780000488MIAATLLGA_200dec775ba9daeeeac1bd319de2b793_9208&search_date=18122026&expected_price_uuid=01a287f8-529a-8040-6615-26fba02c4093&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CAtDrw2Yy1n7d1lCVBxaAg&expected_price_source=share&expected_price_currency=usd&expected_price=110&marker=824481",
-    "to": "MIA"
-   },
-   {
     "depart": "2027-01-20",
     "return": "2027-01-27",
     "price": 114,
@@ -83,16 +73,6 @@
     "to": "MIA"
    },
    {
-    "depart": "2027-01-28",
-    "return": "2027-02-01",
-    "price": 138,
-    "airline": "G4",
-    "stops": 0,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/SWF2801FLL01021?t=G418011391001801152120000217SWFFLL18014697001801557000001455MIAATLLGA_fc98ab44e90b6d71cf24299ca886ba6d_11471&search_date=13122026&expected_price_uuid=01a26d83-7f7c-8040-29ec-a41b59ccbbf1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KWP-wIPSj6ju1a8Vr2WAeQ&expected_price_source=share&expected_price_currency=usd&expected_price=138&marker=824481",
-    "to": "MIA"
-   },
-   {
     "depart": "2027-02-17",
     "return": "2027-02-28",
     "price": 138,
@@ -110,16 +90,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC0202MIA06021?t=F918015481201801575900000463EWRATLMIA18018993001801942980000728MIAATLLGA_f894871184a0fa9c0ecc908850ac5680_11634&search_date=14122026&expected_price_uuid=01a2754d-7384-8031-6b42-e5353b3a50d6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xhlUhEnKxBn9ujdcnmAXHQ&expected_price_source=share&expected_price_currency=usd&expected_price=140&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-01-10",
-    "return": "2027-01-24",
-    "price": 141,
-    "airline": "G4",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/SWF1001FLL24011?t=G417996112601799624280000217SWFFLL18007794001800790500000185FLLSWF_9e2196301f879bde17486a9a00995168_11816&search_date=16122026&expected_price_uuid=01a28080-ae61-8040-a8d4-f8ba95f448a3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=f2ZIPiXmKgF3P7-W3VRl9Q&expected_price_source=share&expected_price_currency=usd&expected_price=141&marker=824481",
     "to": "MIA"
    },
    {
