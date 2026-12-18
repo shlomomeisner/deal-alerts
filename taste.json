@@ -1,0 +1,495 @@
+{
+ "votes": {
+  "45c2da494185469a": {
+   "v": -1,
+   "t": "Gofuch 3-in-1 Electric Vacuum Sealer Kit (Mason Jar, Wine Bottle, Vacuum Bags) $15.99",
+   "s": "",
+   "c": "alcohol",
+   "p": 15.99,
+   "at": "2026-12-18T16:20:42Z"
+  },
+  "7f575d90f8a31135": {
+   "v": -1,
+   "t": "Korean Air: New York – Chiang Mai, Thailand. $845. Roundtrip, including all Taxes - The Flight Deal",
+   "s": "",
+   "c": "flights",
+   "p": 845,
+   "at": "2026-12-18T17:34:50Z"
+  },
+  "20b3269e2ac9e842": {
+   "v": -1,
+   "t": "Round Trip New York to Bangkok Thailand $701 Airfares on ANA All Nippon Airways with 1 Free Checked Bag (Travel August - October 2027)",
+   "s": "Macys",
+   "c": "flights",
+   "p": 701,
+   "at": "2026-12-18T17:34:50Z"
+  },
+  "29c1cf7aab54bd42": {
+   "v": -1,
+   "t": "Alaska Air: New York – Maui, Hawaii (and vice versa). $573 (Basic Economy) / $713 (Regular Economy). Roundtrip, including all Taxes – The Flight Deal - The Flig",
+   "s": "",
+   "c": "flights",
+   "p": 573,
+   "at": "2026-12-18T17:34:50Z"
+  },
+  "29cca9c8d723a9b3": {
+   "v": -1,
+   "t": "American: Newark – Honolulu, Hawaii (and vice versa). $368 (Basic Economy) / $548 (Regular Economy). Roundtrip, including all Taxes – The Flight Deal - The Flig",
+   "s": "",
+   "c": "flights",
+   "p": 368,
+   "at": "2026-12-18T17:34:50Z"
+  },
+  "cafc69415e5c5f38": {
+   "v": -1,
+   "t": "Alaska Air: New York – Maui, Hawaii (and vice versa). $420 (Basic Economy) / $518 (Regular Economy). Roundtrip, including all Taxes – The Flight Deal - The Flig",
+   "s": "",
+   "c": "flights",
+   "p": 420,
+   "at": "2026-12-18T17:34:50Z"
+  },
+  "9141181a05cb95a7": {
+   "v": -1,
+   "t": "Round Trip New York - San Juan Puerto Rico or Vice Versa $191-$198 Nonstop Airfares on Delta or JetBlue BE (Travel January - March 2027)",
+   "s": "",
+   "c": "flights",
+   "p": 191,
+   "at": "2026-12-18T17:34:50Z"
+  },
+  "202610290201-tissot-sideral-t1454079705700-ashford": {
+   "v": -1,
+   "t": "Tissot T-Sport Sideral 41mm Black Dial Automatic T1454079705700",
+   "s": "Ashford",
+   "c": "watches",
+   "p": 395.12,
+   "at": "2026-12-18T17:44:12Z"
+  },
+  "202610290201-hamilton-frogman-h77455360-ashford": {
+   "v": -1,
+   "t": "Hamilton Khaki Navy Frogman 41mm Green Dial Automatic H77455360",
+   "s": "Ashford",
+   "c": "watches",
+   "p": 641.52,
+   "at": "2026-12-18T17:44:12Z"
+  },
+  "202610290201-tissot-carson-t0854071105100-ashford": {
+   "v": -1,
+   "t": "Tissot Carson 40mm Black Dial Automatic T0854071105100",
+   "s": "Ashford",
+   "c": "watches",
+   "p": 237.6,
+   "at": "2026-12-18T17:44:12Z"
+  }
+ },
+ "model": {
+  "weights": {
+   "cat:alcohol": -0.693,
+   "price:<50": -0.693,
+   "w:bags": -0.693,
+   "w:bottle": -0.693,
+   "w:electric": -0.693,
+   "w:gofuch": -0.693,
+   "w:in-1": -0.693,
+   "w:jar": -0.693,
+   "w:kit": -0.693,
+   "w:mason": -0.693,
+   "w:sealer": -0.693,
+   "w:vacuum": -0.693,
+   "w:wine": -0.693,
+   "cat:flights": -1.946,
+   "price:500-1500": -1.609,
+   "w:air": -1.386,
+   "w:chiang": -0.693,
+   "w:flight": -1.609,
+   "w:including": -1.609,
+   "w:korean": -0.693,
+   "w:mai": -0.693,
+   "w:roundtrip": -1.609,
+   "w:taxes": -1.609,
+   "w:thailand": -1.099,
+   "w:york": -1.792,
+   "store:macys": -0.693,
+   "w:airfares": -1.099,
+   "w:airways": -0.693,
+   "w:ana": -0.693,
+   "w:august": -0.693,
+   "w:bag": -0.693,
+   "w:bangkok": -0.693,
+   "w:checked": -0.693,
+   "w:nippon": -0.693,
+   "w:october": -0.693,
+   "w:round": -1.099,
+   "w:travel": -1.099,
+   "w:trip": -1.099,
+   "w:alaska": -1.099,
+   "w:basic": -1.386,
+   "w:economy": -1.386,
+   "w:flig": -1.386,
+   "w:hawaii": -1.386,
+   "w:maui": -1.099,
+   "w:regular": -1.386,
+   "w:versa": -1.609,
+   "w:vice": -1.609,
+   "price:150-500": -1.792,
+   "w:american": -0.693,
+   "w:honolulu": -0.693,
+   "w:newark": -0.693,
+   "w:delta": -0.693,
+   "w:january": -0.693,
+   "w:jetblue": -0.693,
+   "w:juan": -0.693,
+   "w:march": -0.693,
+   "w:nonstop": -0.693,
+   "w:puerto": -0.693,
+   "w:rico": -0.693,
+   "w:san": -0.693,
+   "brand:tissot": -1.099,
+   "store:ashford": -1.386,
+   "cat:watches": -1.386,
+   "w:automatic": -1.386,
+   "w:dial": -1.386,
+   "w:sideral": -0.693,
+   "w:t-sport": -0.693,
+   "w:t1454079705700": -0.693,
+   "w:tissot": -1.099,
+   "brand:hamilton": -0.693,
+   "w:frogman": -0.693,
+   "w:green": -0.693,
+   "w:h77455360": -0.693,
+   "w:hamilton": -0.693,
+   "w:khaki": -0.693,
+   "w:navy": -0.693,
+   "w:carson": -0.693,
+   "w:t0854071105100": -0.693
+  },
+  "counts": {
+   "cat:alcohol": [
+    0,
+    1
+   ],
+   "price:<50": [
+    0,
+    1
+   ],
+   "w:bags": [
+    0,
+    1
+   ],
+   "w:bottle": [
+    0,
+    1
+   ],
+   "w:electric": [
+    0,
+    1
+   ],
+   "w:gofuch": [
+    0,
+    1
+   ],
+   "w:in-1": [
+    0,
+    1
+   ],
+   "w:jar": [
+    0,
+    1
+   ],
+   "w:kit": [
+    0,
+    1
+   ],
+   "w:mason": [
+    0,
+    1
+   ],
+   "w:sealer": [
+    0,
+    1
+   ],
+   "w:vacuum": [
+    0,
+    1
+   ],
+   "w:wine": [
+    0,
+    1
+   ],
+   "cat:flights": [
+    0,
+    6
+   ],
+   "price:500-1500": [
+    0,
+    4
+   ],
+   "w:air": [
+    0,
+    3
+   ],
+   "w:chiang": [
+    0,
+    1
+   ],
+   "w:flight": [
+    0,
+    4
+   ],
+   "w:including": [
+    0,
+    4
+   ],
+   "w:korean": [
+    0,
+    1
+   ],
+   "w:mai": [
+    0,
+    1
+   ],
+   "w:roundtrip": [
+    0,
+    4
+   ],
+   "w:taxes": [
+    0,
+    4
+   ],
+   "w:thailand": [
+    0,
+    2
+   ],
+   "w:york": [
+    0,
+    5
+   ],
+   "store:macys": [
+    0,
+    1
+   ],
+   "w:airfares": [
+    0,
+    2
+   ],
+   "w:airways": [
+    0,
+    1
+   ],
+   "w:ana": [
+    0,
+    1
+   ],
+   "w:august": [
+    0,
+    1
+   ],
+   "w:bag": [
+    0,
+    1
+   ],
+   "w:bangkok": [
+    0,
+    1
+   ],
+   "w:checked": [
+    0,
+    1
+   ],
+   "w:nippon": [
+    0,
+    1
+   ],
+   "w:october": [
+    0,
+    1
+   ],
+   "w:round": [
+    0,
+    2
+   ],
+   "w:travel": [
+    0,
+    2
+   ],
+   "w:trip": [
+    0,
+    2
+   ],
+   "w:alaska": [
+    0,
+    2
+   ],
+   "w:basic": [
+    0,
+    3
+   ],
+   "w:economy": [
+    0,
+    3
+   ],
+   "w:flig": [
+    0,
+    3
+   ],
+   "w:hawaii": [
+    0,
+    3
+   ],
+   "w:maui": [
+    0,
+    2
+   ],
+   "w:regular": [
+    0,
+    3
+   ],
+   "w:versa": [
+    0,
+    4
+   ],
+   "w:vice": [
+    0,
+    4
+   ],
+   "price:150-500": [
+    0,
+    5
+   ],
+   "w:american": [
+    0,
+    1
+   ],
+   "w:honolulu": [
+    0,
+    1
+   ],
+   "w:newark": [
+    0,
+    1
+   ],
+   "w:delta": [
+    0,
+    1
+   ],
+   "w:january": [
+    0,
+    1
+   ],
+   "w:jetblue": [
+    0,
+    1
+   ],
+   "w:juan": [
+    0,
+    1
+   ],
+   "w:march": [
+    0,
+    1
+   ],
+   "w:nonstop": [
+    0,
+    1
+   ],
+   "w:puerto": [
+    0,
+    1
+   ],
+   "w:rico": [
+    0,
+    1
+   ],
+   "w:san": [
+    0,
+    1
+   ],
+   "brand:tissot": [
+    0,
+    2
+   ],
+   "store:ashford": [
+    0,
+    3
+   ],
+   "cat:watches": [
+    0,
+    3
+   ],
+   "w:automatic": [
+    0,
+    3
+   ],
+   "w:dial": [
+    0,
+    3
+   ],
+   "w:sideral": [
+    0,
+    1
+   ],
+   "w:t-sport": [
+    0,
+    1
+   ],
+   "w:t1454079705700": [
+    0,
+    1
+   ],
+   "w:tissot": [
+    0,
+    2
+   ],
+   "brand:hamilton": [
+    0,
+    1
+   ],
+   "w:frogman": [
+    0,
+    1
+   ],
+   "w:green": [
+    0,
+    1
+   ],
+   "w:h77455360": [
+    0,
+    1
+   ],
+   "w:hamilton": [
+    0,
+    1
+   ],
+   "w:khaki": [
+    0,
+    1
+   ],
+   "w:navy": [
+    0,
+    1
+   ],
+   "w:carson": [
+    0,
+    1
+   ],
+   "w:t0854071105100": [
+    0,
+    1
+   ]
+  },
+  "hidden_keys": [
+   "alaska air new york maui hawaii and vice versa",
+   "american newark honolulu hawaii and vice versa",
+   "gofuch 3 in 1 electric vacuum sealer kit mason jar wine bott",
+   "hamilton khaki navy frogman 41mm green dial automatic h77455",
+   "korean air new york chiang mai thailand",
+   "round trip new york san juan puerto rico or vice versa",
+   "round trip new york to bangkok thailand",
+   "tissot carson 40mm black dial automatic t0854071105100",
+   "tissot t sport sideral 41mm black dial automatic t1454079705"
+  ],
+  "votes": 10,
+  "keeps": 0
+ },
+ "updated": "2026-12-18T18:57:47Z",
+ "inbox_since": 1797619724291
+}
