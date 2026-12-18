@@ -21,7 +21,7 @@
  {
   "id": "202610290500-beats-studio-buds-plus-refurb-woot",
   "category": "tech",
-  "checked_at": "2026-12-18T12:11:47Z",
+  "checked_at": "2026-12-18T23:25:55Z",
   "found_at": "2026-10-29T05:00:00Z",
   "hot": false,
   "pct": 59,
@@ -72,7 +72,11 @@
   "why": "Gucci 75% off",
   "exact": false,
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+Pre-Holiday+Up+to+75+off+%2B+w",
-  "roundup": true
+  "roundup": true,
+  "tried_at": "2026-12-18T22:55:59Z",
+  "link_tried4": true,
+  "source_url": "https://www.dealnews.com/Jomashop-Pre-Holiday-Sale-Up-to-75-off-free-shipping-w-100/22322565.html?iref=rss",
+  "pic_tried": true
  },
  {
   "category": "fashion",
@@ -88,7 +92,7 @@
   "was": 450,
   "why": "About half off Gucci sunglasses ($226.80 vs $450 regular), ships in 1-3 days.",
   "id": "202610290045-gucci-gg1534s-sunglasses-tom",
-  "checked_at": "2026-12-18T12:19:10Z",
+  "checked_at": "2026-12-18T23:25:56Z",
   "exact": true,
   "similar": "https://www.google.com/search?tbm=shop&q=Gucci+GG1534S+Sunglasses",
   "taste": 0.84

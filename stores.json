@@ -5,20 +5,20 @@
    "fails": 0,
    "checks": [
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0
    ],
-   "read_at": "2026-12-18T22:24:20Z",
-   "last_ok": "2026-12-18T22:24:20Z",
+   "read_at": "2026-12-18T23:19:01Z",
+   "last_ok": "2026-12-18T23:19:01Z",
    "items": 51,
    "sale_items": 32,
    "seeded": true
@@ -40,9 +40,9 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:38:12Z",
-   "last_ok": "2026-12-18T22:38:12Z",
-   "items": 1134,
+   "read_at": "2026-12-18T23:32:59Z",
+   "last_ok": "2026-12-18T23:32:59Z",
+   "items": 1136,
    "sale_items": 841,
    "seeded": true
   },
@@ -63,10 +63,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:24:19Z",
-   "last_ok": "2026-12-18T22:24:19Z",
-   "items": 148,
-   "sale_items": 148,
+   "read_at": "2026-12-18T23:18:58Z",
+   "last_ok": "2026-12-18T23:18:58Z",
+   "items": 147,
+   "sale_items": 147,
    "seeded": true
   },
   "Represent": {
@@ -76,8 +76,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:24:24Z",
-   "last_ok": "2026-12-18T22:24:24Z",
+   "read_at": "2026-12-18T23:19:06Z",
+   "last_ok": "2026-12-18T23:19:06Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -99,8 +99,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:21:04Z",
-   "last_ok": "2026-12-18T22:21:04Z",
+   "read_at": "2026-12-18T23:13:56Z",
+   "last_ok": "2026-12-18T23:13:56Z",
    "items": 206,
    "sale_items": 189,
    "seeded": true
@@ -122,10 +122,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:27:47Z",
-   "last_ok": "2026-12-18T22:27:47Z",
-   "items": 301,
-   "sale_items": 241,
+   "read_at": "2026-12-18T23:23:58Z",
+   "last_ok": "2026-12-18T23:23:58Z",
+   "items": 302,
+   "sale_items": 119,
    "seeded": true
   },
   "Frame": {
@@ -145,8 +145,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:32:46Z",
-   "last_ok": "2026-12-18T22:32:46Z",
+   "read_at": "2026-12-18T23:29:09Z",
+   "last_ok": "2026-12-18T23:29:09Z",
    "items": 99,
    "sale_items": 98,
    "seeded": true
@@ -168,8 +168,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:27:48Z",
-   "last_ok": "2026-12-18T22:27:48Z",
+   "read_at": "2026-12-18T23:23:59Z",
+   "last_ok": "2026-12-18T23:23:59Z",
    "items": 40,
    "sale_items": 14,
    "seeded": true
@@ -191,8 +191,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:24:19Z",
-   "last_ok": "2026-12-18T22:24:19Z",
+   "read_at": "2026-12-18T23:19:00Z",
+   "last_ok": "2026-12-18T23:19:00Z",
    "items": 106,
    "sale_items": 104,
    "seeded": true
@@ -214,10 +214,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:27:37Z",
-   "last_ok": "2026-12-18T22:27:37Z",
-   "items": 54,
-   "sale_items": 54,
+   "read_at": "2026-12-18T23:23:51Z",
+   "last_ok": "2026-12-18T23:23:51Z",
+   "items": 57,
+   "sale_items": 57,
    "seeded": true
   },
   "MVMT": {
@@ -237,8 +237,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:27:38Z",
-   "last_ok": "2026-12-18T22:27:38Z",
+   "read_at": "2026-12-18T23:23:53Z",
+   "last_ok": "2026-12-18T23:23:53Z",
    "items": 288,
    "sale_items": 183,
    "seeded": true
@@ -260,9 +260,9 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:21:04Z",
-   "last_ok": "2026-12-18T22:21:04Z",
-   "items": 128,
+   "read_at": "2026-12-18T23:13:57Z",
+   "last_ok": "2026-12-18T23:13:57Z",
+   "items": 127,
    "sale_items": 27,
    "seeded": true
   },
@@ -283,8 +283,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:32:47Z",
-   "last_ok": "2026-12-18T22:32:47Z",
+   "read_at": "2026-12-18T23:29:11Z",
+   "last_ok": "2026-12-18T23:29:11Z",
    "items": 129,
    "sale_items": 69,
    "seeded": true
@@ -306,10 +306,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:24:22Z",
-   "last_ok": "2026-12-18T22:24:22Z",
-   "items": 224,
-   "sale_items": 94,
+   "read_at": "2026-12-18T23:19:04Z",
+   "last_ok": "2026-12-18T23:19:04Z",
+   "items": 225,
+   "sale_items": 95,
    "seeded": true
   },
   "Allbirds": {
@@ -329,8 +329,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:27:39Z",
-   "last_ok": "2026-12-18T22:27:39Z",
+   "read_at": "2026-12-18T23:23:53Z",
+   "last_ok": "2026-12-18T23:23:53Z",
    "items": 173,
    "sale_items": 109,
    "seeded": true
@@ -339,8 +339,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:32:49Z",
-   "last_ok": "2026-12-18T22:32:49Z",
+   "read_at": "2026-12-18T23:29:12Z",
+   "last_ok": "2026-12-18T23:29:12Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -362,8 +362,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:32:48Z",
-   "last_ok": "2026-12-18T22:32:48Z",
+   "read_at": "2026-12-18T23:29:12Z",
+   "last_ok": "2026-12-18T23:29:12Z",
    "items": 8,
    "sale_items": 8,
    "seeded": true
@@ -372,8 +372,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:32:52Z",
-   "last_ok": "2026-12-18T22:32:52Z",
+   "read_at": "2026-12-18T23:32:29Z",
+   "last_ok": "2026-12-18T23:32:29Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -382,8 +382,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:24:25Z",
-   "last_ok": "2026-12-18T22:24:25Z",
+   "read_at": "2026-12-18T23:19:07Z",
+   "last_ok": "2026-12-18T23:19:07Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -392,8 +392,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:24:20Z",
-   "last_ok": "2026-12-18T22:24:20Z",
+   "read_at": "2026-12-18T23:19:02Z",
+   "last_ok": "2026-12-18T23:19:02Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -402,18 +402,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:24:26Z",
-   "last_ok": "2026-12-18T22:24:26Z",
-   "items": 185,
-   "sale_items": 92,
+   "read_at": "2026-12-18T23:19:07Z",
+   "last_ok": "2026-12-18T23:19:07Z",
+   "items": 176,
+   "sale_items": 83,
    "seeded": true
   },
   "Shopbop": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:21:08Z",
-   "last_ok": "2026-12-18T22:21:08Z",
+   "read_at": "2026-12-18T23:18:56Z",
+   "last_ok": "2026-12-18T23:18:56Z",
    "items": 115,
    "sale_items": 114,
    "seeded": true
@@ -422,8 +422,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:21:09Z",
-   "last_ok": "2026-12-18T22:21:09Z",
+   "read_at": "2026-12-18T23:18:57Z",
+   "last_ok": "2026-12-18T23:18:57Z",
    "items": 31,
    "sale_items": 23,
    "seeded": true
@@ -432,18 +432,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:27:45Z",
-   "last_ok": "2026-12-18T22:27:45Z",
-   "items": 69,
-   "sale_items": 50,
+   "read_at": "2026-12-18T23:23:57Z",
+   "last_ok": "2026-12-18T23:23:57Z",
+   "items": 70,
+   "sale_items": 52,
    "seeded": true
   },
   "Nordstrom Rack: Tod's": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:27:48Z",
-   "last_ok": "2026-12-18T22:27:48Z",
+   "read_at": "2026-12-18T23:28:58Z",
+   "last_ok": "2026-12-18T23:28:58Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -452,8 +452,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:27:50Z",
-   "last_ok": "2026-12-18T22:27:50Z",
+   "read_at": "2026-12-18T23:28:59Z",
+   "last_ok": "2026-12-18T23:28:59Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -462,28 +462,28 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:32:36Z",
-   "last_ok": "2026-12-18T22:32:36Z",
-   "items": 64,
-   "sale_items": 58,
+   "read_at": "2026-12-18T23:29:01Z",
+   "last_ok": "2026-12-18T23:29:01Z",
+   "items": 66,
+   "sale_items": 60,
    "seeded": true
   },
   "Nordstrom Rack: Cole Haan": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:32:38Z",
-   "last_ok": "2026-12-18T22:32:38Z",
-   "items": 48,
-   "sale_items": 48,
+   "read_at": "2026-12-18T23:29:02Z",
+   "last_ok": "2026-12-18T23:29:02Z",
+   "items": 49,
+   "sale_items": 49,
    "seeded": true
   },
   "Nordstrom Rack: MacKenzie-Childs": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:38:13Z",
-   "last_ok": "2026-12-18T22:38:13Z",
+   "read_at": "2026-12-18T23:33:00Z",
+   "last_ok": "2026-12-18T23:33:00Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -492,18 +492,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:37:48Z",
-   "last_ok": "2026-12-18T22:37:48Z",
-   "items": 6,
-   "sale_items": 6,
+   "read_at": "2026-12-18T23:32:33Z",
+   "last_ok": "2026-12-18T23:32:33Z",
+   "items": 5,
+   "sale_items": 5,
    "seeded": true
   },
   "Nordstrom Rack: Ferragamo": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:32:51Z",
-   "last_ok": "2026-12-18T22:32:51Z",
+   "read_at": "2026-12-18T23:32:30Z",
+   "last_ok": "2026-12-18T23:32:30Z",
    "items": 1,
    "sale_items": 1,
    "seeded": true
@@ -512,8 +512,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:24:26Z",
-   "last_ok": "2026-12-18T22:24:26Z",
+   "read_at": "2026-12-18T23:23:49Z",
+   "last_ok": "2026-12-18T23:23:49Z",
    "items": 5,
    "sale_items": 5,
    "seeded": true
@@ -522,8 +522,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:32:39Z",
-   "last_ok": "2026-12-18T22:32:39Z",
+   "read_at": "2026-12-18T23:29:03Z",
+   "last_ok": "2026-12-18T23:29:03Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -532,8 +532,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:24:27Z",
-   "last_ok": "2026-12-18T22:24:27Z",
+   "read_at": "2026-12-18T23:23:50Z",
+   "last_ok": "2026-12-18T23:23:50Z",
    "items": 4,
    "sale_items": 4,
    "seeded": true
@@ -542,8 +542,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:37:47Z",
-   "last_ok": "2026-12-18T22:37:47Z",
+   "read_at": "2026-12-18T23:32:31Z",
+   "last_ok": "2026-12-18T23:32:31Z",
    "items": 3,
    "sale_items": 3,
    "seeded": true
@@ -552,8 +552,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:38:14Z",
-   "last_ok": "2026-12-18T22:38:14Z",
+   "read_at": "2026-12-18T23:09:22Z",
+   "last_ok": "2026-12-18T23:09:22Z",
    "items": 8,
    "sale_items": 8,
    "seeded": true
@@ -562,8 +562,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:38:15Z",
-   "last_ok": "2026-12-18T22:38:15Z",
+   "read_at": "2026-12-18T23:09:23Z",
+   "last_ok": "2026-12-18T23:09:23Z",
    "items": 2,
    "sale_items": 2,
    "seeded": true
@@ -572,8 +572,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:27:39Z",
-   "last_ok": "2026-12-18T22:27:39Z",
+   "read_at": "2026-12-18T23:23:54Z",
+   "last_ok": "2026-12-18T23:23:54Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -582,8 +582,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:37:47Z",
-   "last_ok": "2026-12-18T22:37:47Z",
+   "read_at": "2026-12-18T23:32:32Z",
+   "last_ok": "2026-12-18T23:32:32Z",
    "items": 3,
    "sale_items": 3,
    "seeded": true
@@ -592,8 +592,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:37:49Z",
-   "last_ok": "2026-12-18T22:37:49Z",
+   "read_at": "2026-12-18T23:32:34Z",
+   "last_ok": "2026-12-18T23:32:34Z",
    "items": 1,
    "sale_items": 1,
    "seeded": true
@@ -615,8 +615,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:21:07Z",
-   "last_ok": "2026-12-18T22:21:07Z",
+   "read_at": "2026-12-18T23:13:59Z",
+   "last_ok": "2026-12-18T23:13:59Z",
    "items": 327,
    "sale_items": 327,
    "seeded": true
@@ -653,8 +653,8 @@
     1,
     1
    ],
-   "read_at": "2026-12-18T22:21:05Z",
-   "last_ok": "2026-12-18T22:21:05Z",
+   "read_at": "2026-12-18T23:13:58Z",
+   "last_ok": "2026-12-18T23:13:58Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -676,8 +676,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:27:41Z",
-   "last_ok": "2026-12-18T22:27:41Z",
+   "read_at": "2026-12-18T23:23:55Z",
+   "last_ok": "2026-12-18T23:23:55Z",
    "items": 289,
    "sale_items": 89,
    "seeded": true
@@ -803,9 +803,9 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:32:43Z",
-   "last_ok": "2026-12-18T22:32:43Z",
-   "items": 83,
+   "read_at": "2026-12-18T23:29:07Z",
+   "last_ok": "2026-12-18T23:29:07Z",
+   "items": 79,
    "sale_items": 5,
    "seeded": true
   },
@@ -813,10 +813,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-18T22:37:57Z",
-   "last_ok": "2026-12-18T22:37:57Z",
+   "read_at": "2026-12-18T23:32:42Z",
+   "last_ok": "2026-12-18T23:32:42Z",
    "items": 195,
-   "sale_items": 119,
+   "sale_items": 122,
    "seeded": true
   },
   "Woot": {
@@ -836,8 +836,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-18T22:38:01Z",
-   "last_ok": "2026-12-18T22:38:01Z",
+   "read_at": "2026-12-18T23:32:48Z",
+   "last_ok": "2026-12-18T23:32:48Z",
    "items": 22,
    "sale_items": 13,
    "seeded": true
