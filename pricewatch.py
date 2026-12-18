@@ -98,32 +98,33 @@ def auto_queries():
 	for B in TRIPS:A+=[f"New York to {B} flight deal"]
 	A+=['designer sale extra off','luxury watch price drop','error fare New York','lululemon we made too much','Nordstrom designer sale','Saks designer sale','Woot Apple deal','Costco watch deal'];return A
 def run_searches(state):
-	E=state;from watcher import load as P,first_price as U,guess_category as V,max_percent_off as W;L=P(os.path.join(ROOT,'config.json'),{});Q=[A.lower()for A in L.get('junk_words',[])];B={}
+	E=state;from watcher import load as P,first_price as X,guess_category as Y,max_percent_off as Z;L=P(os.path.join(ROOT,'config.json'),{});Q=[A.lower()for A in L.get('junk_words',[])];B={}
 	for A in E.get('searches',[]):B.setdefault(A['q'].lower(),A)
 	for A in SEARCHES:
 		D=A['q'].lower()
 		if D in B:B[D]['at']=max(B[D]['at'],A['at']);B[D]['watch']=bool(B[D].get('watch')or A.get('watch'))
 		else:B[D]=A
-	X=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-604800));Y=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-3888000));Z=[A for A in B.values()if A['at']>=(Y if A.get('watch')else X)];E['searches']=sorted(Z,key=lambda x:x['at'])[-150:];H=sorted(E['searches'],key=lambda x:x.get('last',''))[:8];I=auto_queries();R=int(E.get('auto_i',0))%len(I);a=[{'q':I[(R+A)%len(I)],'auto':True}for A in range(AUTO_PER_SCAN)];E['auto_i']=(R+AUTO_PER_SCAN)%len(I);H=H+a;J=P(DEALS,[]);M={A['id']for A in J};F=0
-	for A in H:
-		N=urllib.parse.quote_plus(' '.join(words(A['q'])));S=[]
-		for b in(f"https://slickdeals.net/newsearch.php?q={N}&searcharea=deals&searchin=first&rss=1",f"https://news.google.com/rss/search?q={N}+when:7d&hl=en-US&gl=US&ceid=US%3Aen",f"https://www.bing.com/news/search?q={N}&format=rss&qft=interval%3d%228%22"):
-			try:S+=parse_feed(fetch(b))
-			except Exception as c:print('WARN search feed',c)
-		G=A['q']
-		if A.get('auto'):G=re.sub('(?i)\\b(sale|price drop|deal|record low|flight deal|extra off)\\b','',G).strip();G=re.sub('(?i)^new york to ','',G)
-		for K in S[:25]:
+	a=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-604800));b=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-3888000));c=[A for A in B.values()if A['at']>=(b if A.get('watch')else a)];E['searches']=sorted(c,key=lambda x:x['at'])[-150:];I=sorted(E['searches'],key=lambda x:x.get('last',''))[:8];J=auto_queries();R=int(E.get('auto_i',0))%len(J);d=[{'q':J[(R+A)%len(J)],'auto':True}for A in range(AUTO_PER_SCAN)];E['auto_i']=(R+AUTO_PER_SCAN)%len(J);I=I+d;F=P(DEALS,[]);M={A['id']for A in F};S={re.sub('\\W+',' ',(A.get('title')or'').lower()).strip()for A in F};G=0
+	for A in I:
+		N=urllib.parse.quote_plus(' '.join(words(A['q'])));T=[];U=[f"https://slickdeals.net/newsearch.php?q={N}&searcharea=deals&searchin=first&rss=1"]
+		if not A.get('auto'):U+=[f"https://news.google.com/rss/search?q={N}+when:7d&hl=en-US&gl=US&ceid=US%3Aen",f"https://www.bing.com/news/search?q={N}&format=rss&qft=interval%3d%228%22"]
+		for e in U:
+			try:T+=parse_feed(fetch(e))
+			except Exception as f:print('WARN search feed',f)
+		H=A['q']
+		if A.get('auto'):H=re.sub('(?i)\\b(sale|price drop|deal|record low|flight deal|extra off)\\b','',H).strip();H=re.sub('(?i)^new york to ','',H)
+		for K in T[:25]:
 			C=K['title']
-			if not matches(C,G)or not re.search('\\$\\s?\\d|\\d+%\\s*off',C,re.I):continue
+			if not matches(C,H)or not re.search('\\$\\s?\\d|\\d+%\\s*off',C,re.I):continue
 			if A.get('auto')and re.search('(?i)\\b(best|top \\d+|\\d+ best|review|vs\\.?|how to|guide|stock|shares|earnings|lawsuit)\\b',C):continue
 			if any(re.search('(?<![a-z0-9])'+re.escape(A)+'(?![a-z0-9])',C.lower())for A in Q):continue
-			O=hashlib.sha1(('search|'+K['id']).encode()).hexdigest()[:16]
-			if O in M:continue
-			M.add(O);T=f"{C} {K["text"]}";J.append({'id':O,'title':C,'url':K['link'],'why':''if A.get('auto')else f"Found for your search “{A["q"]}”",'category':V(T,{'category':'everything'},L),'source':('Web search: 'if A.get('auto')else'Search: ')+A['q'],'urgent':False,'hot':False,'pct':W(T)or None,'price':U(C),'found_at':now_iso()});F+=1
-		if not A.get('auto'):F+=similar_and_news(A,J,M,L,Q);A['last']=now_iso()
-	if F:
-		with open(DEALS,'w',encoding='utf-8')as d:json.dump(J[-2000:],d,indent=1,ensure_ascii=False)
-	print(f"searches: {len(H)} run, {F} deals added");return F
+			O=hashlib.sha1(('search|'+K['id']).encode()).hexdigest()[:16];V=re.sub('\\W+',' ',C.lower()).strip()
+			if O in M or V in S:continue
+			M.add(O);S.add(V);W=f"{C} {K["text"]}";F.append({'id':O,'title':C,'url':K['link'],'why':''if A.get('auto')else f"Found for your search “{A["q"]}”",'category':Y(W,{'category':'everything'},L),'source':('Web search: 'if A.get('auto')else'Search: ')+A['q'],'urgent':False,'hot':False,'pct':Z(W)or None,'price':X(C),'found_at':now_iso()});G+=1
+		if not A.get('auto'):G+=similar_and_news(A,F,M,L,Q);A['last']=now_iso()
+	if G:
+		with open(DEALS,'w',encoding='utf-8')as g:json.dump(F[-2000:],g,indent=1,ensure_ascii=False)
+	print(f"searches: {len(I)} run, {G} deals added");return G
 SALE_WORDS=re.compile('(?i)\\b(sale|% off|\\d+% off|discount|markdown|clearance|early access|black friday|cyber monday|promo|price drop|price cut|event|blowout|semi-annual|friends (?:and|&) family)\\b')
 UPCOMING=re.compile('(?i)\\b(starts?|starting|begins?|kicks? off|coming|upcoming|early access|announc\\w*|will|next week|this weekend|preview|dates?|countdown|returns?)\\b')
 NOT_NEWS=re.compile('(?i)\\b(stock|shares|earnings|lawsuit|layoffs?|ceo|revenue|investor|recall|review)\\b')
