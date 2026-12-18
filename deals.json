@@ -1050,7 +1050,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20EWR%20to%20HNL&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-18T19:41:22Z",
+   "checked": "",
    "route": [
     "NYC",
     "HNL"
@@ -1618,7 +1618,7 @@
    }
   ],
   "tp": {
-   "checked": "2026-12-18T19:41:22Z",
+   "checked": "",
    "route": [
     "NYC",
     "PDX"
@@ -5929,7 +5929,7 @@
   ],
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-18T19:41:22Z",
+   "checked": "",
    "route": [
     "NYC",
     "BKK"
@@ -12001,7 +12001,7 @@
   "route_fixed2": true,
   "checked_at": "2026-12-18T12:39:23Z",
   "tp": {
-   "checked": "2026-12-18T19:41:22Z",
+   "checked": "",
    "route": [
     "NYC",
     "SGN"
@@ -12211,7 +12211,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20SJU&hl=en&gl=us&curr=USD",
   "checked_at": "2026-12-18T12:43:51Z",
   "tp": {
-   "checked": "2026-12-18T19:41:22Z",
+   "checked": "",
    "route": [
     "NYC",
     "SJU"
@@ -25231,7 +25231,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20Chiang%20Mai%2C%20Thailand&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-18T18:42:58Z",
+   "checked": "",
    "route": [
     "NYC",
     "CNX"
@@ -25294,7 +25294,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20Georgetown%2C%20Guyana&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-18T18:42:58Z",
+   "checked": "",
    "route": [
     "NYC",
     "GEO"
@@ -25381,7 +25381,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20OGG&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-18T18:42:58Z",
+   "checked": "",
    "route": [
     "NYC",
     "OGG"
@@ -27440,7 +27440,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20OGG&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-18T19:41:22Z",
+   "checked": "",
    "route": [
     "NYC",
     "OGG"
@@ -28916,7 +28916,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20EWR%20to%20HKG&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-18T19:54:18Z",
+   "checked": "",
    "route": [
     "NYC",
     "HKG"
@@ -29003,7 +29003,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20Sacramento%2C%20California%20%28and%20vice%20versa%29&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-18T19:54:18Z",
+   "checked": "",
    "route": [
     "NYC",
     "SAC"
@@ -32260,7 +32260,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20EWR%20to%20SEA&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-18T18:15:18Z",
+   "checked": "",
    "route": [
     "NYC",
     "SEA"
@@ -35101,7 +35101,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20Cebu%2C%20Philippines&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-18T18:36:04Z",
+   "checked": "",
    "route": [
     "NYC",
     "CEB"
@@ -38433,7 +38433,7 @@
   "exact": false,
   "similar": "https://www.google.com/travel/flights?q=Flights%20New%20Jersey%20-%20Oahu%20Hawaii%20or%20Vice%20Versa",
   "tp": {
-   "checked": "2026-12-18T18:52:51Z",
+   "checked": "",
    "route": [
     "NYC",
     "HNL"
@@ -39156,7 +39156,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20Macao&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-18T18:57:44Z",
+   "checked": "",
    "route": [
     "NYC",
     "MFM"
@@ -39814,7 +39814,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20EWR%20to%20ICN&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-18T19:23:05Z",
+   "checked": "",
    "route": [
     "NYC",
     "ICN"

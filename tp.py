@@ -12,10 +12,10 @@ DEADLINE=time.time()+180
 HOLIDAYS={'lagbaomer':{'codes':['TLV'],'months':['2027-05','2027-06'],'arrive_from':'2027-05-10','day':'2027-05-24'}}
 DESTS={'miami':['MIA'],'cancun':['CUN'],'panama':['PTY'],'costarica':['SJO','LIR'],'israel':['TLV'],'bahamas':['NAS']}
 calls=0
-def ask(origin,dest,month):
+def ask(origin,dest,month,direct=False):
 	B=month;A=origin;global calls
 	if calls>=MAX_CALLS or time.time()>DEADLINE:return
-	calls+=1;C={'origin':A,'destination':dest,'departure_at':B,'one_way':'false','unique':'false','sorting':'price','direct':'false','currency':'usd','limit':30,'page':1,'market':'us'};D=urllib.request.Request(API+'?'+urllib.parse.urlencode(C),headers={'X-Access-Token':TOKEN,'Accept-Encoding':'identity'})
+	calls+=1;C={'origin':A,'destination':dest,'departure_at':B,'one_way':'false','unique':'false','sorting':'price','direct':'true'if direct else'false','currency':'usd','limit':30,'page':1,'market':'us'};D=urllib.request.Request(API+'?'+urllib.parse.urlencode(C),headers={'X-Access-Token':TOKEN,'Accept-Encoding':'identity'})
 	try:
 		with urllib.request.urlopen(D,timeout=20)as E:F=json.loads(E.read().decode('utf-8','ignore'))
 	except Exception as G:print('tp: ask failed',A,dest,B,str(G)[:80]);return
@@ -23,19 +23,26 @@ def ask(origin,dest,month):
 def trip(row):
 	A=row;C,D=(A.get('departure_at')or'')[:10],(A.get('return_at')or'')[:10]
 	if not C or not D or A.get('price')is None:return
-	B=A.get('link')or'';E='https://www.aviasales.com'+B+('&'if'?'in B else'?')+'marker='+MARKER if B else None;return{'depart':C,'return':D,'price':round(float(A['price'])),'airline':A.get('airline',''),'stops':A.get('transfers',0),'url':E}
-def best_trips(origin,dest,months,n=6):
-	C=[]
-	for F in months:
-		D=ask(origin,dest,F)
-		if D is None:return
-		C+=[A for A in(trip(A)for A in D)if A]
-	G=time.strftime('%Y-%m-%d');E,B=set(),[]
+	B=A.get('link')or'';E='https://www.aviasales.com'+B+('&'if'?'in B else'?')+'marker='+MARKER if B else None;return{'depart':C,'return':D,'price':round(float(A['price'])),'airline':A.get('airline',''),'stops':A.get('transfers',0),'stops_back':A.get('return_transfers',A.get('transfers',0)),'url':E}
+def best_trips(origin,dest,months,n=6,nonstop_too=False):
+	I=nonstop_too;H=months;G=origin;C=[]
+	for D in H:
+		B=ask(G,dest,D)
+		if B is None:return
+		C+=[A for A in(trip(A)for A in B)if A]
+	if I:
+		for D in H[:2]:
+			B=ask(G,dest,D,direct=True)
+			if B is None:break
+			C+=[dict(A,stops=0,stops_back=0)for A in(trip(A)for A in B)if A]
+	L=time.strftime('%Y-%m-%d');J,E,K=set(),[],[]
 	for A in sorted(C,key=lambda t:t['price']):
-		if A['depart']<=G or(A['depart'],A['return'])in E:continue
-		E.add((A['depart'],A['return']));B.append(A)
-		if len(B)>=n:break
-	return B
+		F=A['depart'],A['return'],A.get('stops',0)==0 and A.get('stops_back',0)==0
+		if A['depart']<=L or F in J:continue
+		J.add(F)
+		if F[2]and I:K.append(A)
+		elif len(E)<n:E.append(A)
+	return E+K[:n]
 MON={B:A+1 for(A,B)in enumerate(['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'])}
 def months_for(d):
 	C=time.gmtime();G=f"{d.get("window")or""} {d.get("title","")}";E=[]
@@ -95,7 +102,7 @@ def main():
 	for O in U:
 		J=route(O)
 		if not J:continue
-		A=best_trips(J[0],J[1],months_for(O))
+		A=best_trips(J[0],J[1],months_for(O),nonstop_too=True)
 		if A is None:break
 		O['tp']={'checked':G,'route':list(J),'trips':A};T,N=True,N+1
 	if T:
@@ -108,11 +115,11 @@ def main():
 		if not stale((C.get(D)or{}).get('checked')):continue
 		A=[]
 		for B in Y:
-			H=best_trips('NYC',B,P,n=10)
+			H=best_trips('NYC',B,P,n=10,nonstop_too=True)
 			if H is None:A=None;break
 			A+=[dict(A,to=B)for A in H]
 		if A is None:break
-		A.sort(key=lambda t:t['price']);C[D]={'checked':G,'trips':A[:10]};json.dump(C,open(OUT,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
+		A.sort(key=lambda t:t['price']);C[D]={'checked':G,'trips':A[:20]};json.dump(C,open(OUT,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
 	for(D,E)in HOLIDAYS.items():
 		if time.strftime('%Y-%m-%d')>E['day']or not stale((C.get(D)or{}).get('checked')):continue
 		A=[]

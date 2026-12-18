@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-18T18:42:58Z",
+  "checked": "",
   "trips": [
    {
     "depart": "2027-02-17",
@@ -95,7 +95,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-18T18:42:58Z",
+  "checked": "",
   "trips": [
    {
     "depart": "2027-01-10",
@@ -190,7 +190,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-18T18:42:58Z",
+  "checked": "",
   "trips": [
    {
     "depart": "2027-02-08",
@@ -222,7 +222,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-18T18:42:58Z",
+  "checked": "",
   "trips": [
    {
     "depart": "2027-01-29",
@@ -526,7 +526,7 @@
   }
  },
  "israel": {
-  "checked": "2026-12-18T18:21:26Z",
+  "checked": "",
   "trips": [
    {
     "depart": "2027-02-02",
@@ -621,7 +621,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-18T19:33:30Z",
+  "checked": "",
   "trips": [
    {
     "depart": "2027-01-05",
@@ -716,7 +716,7 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-18T19:41:22Z",
+  "checked": "",
   "trips": []
  }
 }
