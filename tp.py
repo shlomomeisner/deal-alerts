@@ -21,9 +21,9 @@ def ask(origin,dest,month,direct=False):
 	except Exception as G:print('tp: ask failed',A,dest,B,str(G)[:80]);return
 	return F.get('data')or[]
 def trip(row):
-	A=row;C,D=(A.get('departure_at')or'')[:10],(A.get('return_at')or'')[:10]
-	if not C or not D or A.get('price')is None:return
-	B=A.get('link')or'';E='https://www.aviasales.com'+B+('&'if'?'in B else'?')+'marker='+MARKER if B else None;return{'depart':C,'return':D,'price':round(float(A['price'])),'airline':A.get('airline',''),'stops':A.get('transfers',0),'stops_back':A.get('return_transfers',A.get('transfers',0)),'url':E}
+	A=row;B,C=(A.get('departure_at')or'')[:10],(A.get('return_at')or'')[:10]
+	if not B or not C or C<=B or A.get('price')is None:return
+	D=A.get('link')or'';E='https://www.aviasales.com'+D+('&'if'?'in D else'?')+'marker='+MARKER if D else None;return{'depart':B,'return':C,'price':round(float(A['price'])),'airline':A.get('airline',''),'stops':A.get('transfers',0),'stops_back':A.get('return_transfers',A.get('transfers',0)),'url':E}
 def best_trips(origin,dest,months,n=6,nonstop_too=False):
 	I=nonstop_too;H=months;G=origin;C=[]
 	for D in H:
