@@ -1,15 +1,15 @@
 {
  "miami": {
-  "checked": "2026-12-18T20:17:34Z",
+  "checked": "2026-12-18T22:18:07Z",
   "trips": [
    {
     "depart": "2027-02-17",
     "return": "2027-02-24",
-    "price": 88,
+    "price": 89,
     "airline": "F9",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1702MIA24021?t=F918028977001802909640000199LGAMIA18034881001803499200000185MIALGA_4dc386e5aa697b476286745c385c9c4a_7304&search_date=18122026&expected_price_uuid=01a28a70-2f07-8040-22f1-dc5ef16c8bc7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEBFu1y1vu0MpUoGvgr4sg&expected_price_source=share&expected_price_currency=usd&expected_price=88&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC1702MIA24021?t=F918028979401802909640000195LGAMIA18034881001803499200000185MIALGA_90ae130e645ae1bbe80a839c72bd03ad_7388&search_date=18122026&expected_price_uuid=01a28b2e-dc2a-8040-af4b-26fefe3dc55d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=n5j1FGDIYa9RMu_p1WOLQg&expected_price_source=share&expected_price_currency=usd&expected_price=89&marker=824481",
     "to": "MIA"
    },
    {
@@ -25,11 +25,11 @@
    {
     "depart": "2027-01-20",
     "return": "2027-01-27",
-    "price": 118,
+    "price": 114,
     "airline": "F9",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2001MIA27011?t=F918004249201800448860000399EWRATLMIA18010708801801094520000394MIAATLEWR_734a0e1dce424fa0db46dc43cfb66a5c_9794&search_date=18122026&expected_price_uuid=01a289d2-2229-8040-61e8-651359aafca3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GZ9eIHz2gm-d2ClGmQdPXA&expected_price_source=share&expected_price_currency=usd&expected_price=118&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC2001MIA27011?t=F918004249201800448860000399EWRATLMIA18010708801801094520000394MIAATLEWR_734a0e1dce424fa0db46dc43cfb66a5c_9463&search_date=18122026&expected_price_uuid=01a28ace-1e4c-8040-2af8-25eae9b29999&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GZ9eIHz2gm-d2ClGmQdPXA&expected_price_source=share&expected_price_currency=usd&expected_price=114&marker=824481",
     "to": "MIA"
    },
    {
@@ -205,7 +205,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-18T20:17:34Z",
+  "checked": "2026-12-18T22:18:07Z",
   "trips": [
    {
     "depart": "2027-01-10",
@@ -328,16 +328,6 @@
     "to": "CUN"
    },
    {
-    "depart": "2026-12-30",
-    "return": "2026-12-30",
-    "price": 416,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC3012CUN30121?t=B617986236001798639200000260JFKCUN17986611001798674900000230CUNEWR_9f3498fcf0a240bba5dd965c24ac1f51_34637&search_date=14122026&expected_price_uuid=01a276f8-d694-8040-6e07-8ab4cf2dc6ff&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jSnjKdzQwISRqZOfIWyZ5w&expected_price_source=share&expected_price_currency=usd&expected_price=416&marker=824481",
-    "to": "CUN"
-   },
-   {
     "depart": "2027-01-10",
     "return": "2027-01-14",
     "price": 437,
@@ -406,11 +396,21 @@
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0401CUN08011?t=UA17990641801799079900000262EWRCUN17993965801799410200000227CUNEWR_36841cfe11ace73b4db7c2c8b4098128_41340&search_date=18122026&expected_price_uuid=01a2897d-93e4-8030-e73f-bd94aee8ae04&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5sJyVTkgSUTctoeklivd8A&expected_price_source=share&expected_price_currency=usd&expected_price=497&marker=824481",
     "to": "CUN"
+   },
+   {
+    "depart": "2027-01-01",
+    "return": "2027-01-03",
+    "price": 498,
+    "airline": "UA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0101CUN03011?t=UA17987865601798802400000264EWRCUN17990067001799020500000230CUNEWR_5d5aefea861f31297c687645dd5f2146_41460&search_date=14122026&expected_price_uuid=01a27617-2845-8040-6aea-7a80c1679071&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dXkep4gbqUUtywQH06Mduw&expected_price_source=share&expected_price_currency=usd&expected_price=498&marker=824481",
+    "to": "CUN"
    }
   ]
  },
  "panama": {
-  "checked": "2026-12-18T20:17:34Z",
+  "checked": "2026-12-18T22:18:07Z",
   "trips": [
    {
     "depart": "2027-02-08",
@@ -891,11 +891,11 @@
    "place": null
   },
   "monc": {
-   "checked": "2026-12-18T20:17:34Z",
+   "checked": "2026-12-18T22:18:07Z",
    "place": null
   },
   "mon": {
-   "checked": "2026-12-18T20:17:34Z",
+   "checked": "2026-12-18T22:18:07Z",
    "place": null
   },
   "suit supply": {
