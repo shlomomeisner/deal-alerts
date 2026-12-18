@@ -9,7 +9,7 @@ API='https://api.travelpayouts.com/aviasales/v3/prices_for_dates'
 REFRESH_HOURS=2
 MAX_CALLS=90
 DEADLINE=time.time()+180
-DESTS={'miami':['MIA'],'cancun':['CUN'],'panama':['PTY'],'costarica':['SJO','LIR'],'israel':['TLV']}
+DESTS={'miami':['MIA'],'cancun':['CUN'],'panama':['PTY'],'costarica':['SJO','LIR'],'israel':['TLV'],'bahamas':['NAS']}
 calls=0
 def ask(origin,dest,month):
 	B=month;A=origin;global calls

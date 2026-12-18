@@ -3810,6 +3810,30 @@
       "url": "https://slickdeals.net/newsearch.php?q=lenovo+yoga&searcharea=deals&searchin=first&rss=1",
       "tier": "rotate",
       "save": "all"
+    },
+    {
+      "name": "Slickdeals: Bahamas flights",
+      "category": "flights",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=bahamas+flight&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Nassau",
+      "category": "flights",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=nassau&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Bahamas",
+      "category": "flights",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=bahamas&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
     }
   ],
   "home_airports": [
