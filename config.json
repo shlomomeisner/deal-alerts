@@ -3570,6 +3570,174 @@
       "url": "https://slickdeals.net/newsearch.php?q=el+al&searcharea=deals&searchin=first&rss=1",
       "tier": "rotate",
       "save": "all"
+    },
+    {
+      "name": "Slickdeals: Appliances",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=appliances&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Refrigerator",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=refrigerator&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Washer dryer",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=washer+dryer&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Dishwasher",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=dishwasher&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Range oven",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=range+oven&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Microwave",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=microwave&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Robot vacuum",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=robot+vacuum&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Air purifier",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=air+purifier&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Home Depot appliances",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=home+depot+appliance&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Lowe's appliances",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=lowes+appliance&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Best Buy appliances",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=best+buy+appliance&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: AJ Madison",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=aj+madison&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Abt",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=abt+electronics&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Whirlpool",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=whirlpool&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: LG appliance",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=lg+appliance&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Samsung Bespoke",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=samsung+bespoke&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Bosch dishwasher",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=bosch+dishwasher&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: GE Profile",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=ge+profile&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Miele",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=miele&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Shark vacuum",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=shark+vacuum&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
+    },
+    {
+      "name": "Slickdeals: Roborock",
+      "category": "home",
+      "filter": "everything",
+      "url": "https://slickdeals.net/newsearch.php?q=roborock&searcharea=deals&searchin=first&rss=1",
+      "tier": "rotate",
+      "save": "all"
     }
   ],
   "home_airports": [
