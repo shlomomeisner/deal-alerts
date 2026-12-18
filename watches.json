@@ -35,7 +35,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-18T18:07:07Z",
-   "last": "2026-12-18T20:20:49Z"
+   "last": "2026-12-18T20:49:02Z"
   },
   {
    "q": "Ferag",
@@ -44,7 +44,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-18T18:07:09Z",
-   "last": "2026-12-18T20:27:03Z"
+   "last": "2026-12-18T20:49:03Z"
   },
   {
    "q": "Gucci",
@@ -227,18 +227,44 @@
    "at": "2026-12-18T17:32:02Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-18T17:32:04Z",
-   "last": "2026-12-18T20:27:05Z"
+   "news": [
+    {
+     "title": "Delta SkyMiles Flash Sale: Flights Starting at Just 2,100 Miles One-Way",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UZTlyalVObjFKZ3JMeGN4TnRHVkZMWVVHazRmWTBiQl94SWthSVVSSmZ1LTdEbk1vQ18zY0JwRW5HdmVHMC00THIzOERkSS1LUllvQzFXdzE0bzhEOWdkTzMyR3prTGZjaTVXeUY3Q3Ixeld5WE1wYm5ZeENHZw?oc=5",
+     "upcoming": true,
+     "exact": true
+    },
+    {
+     "title": "Alaska/Hawaiian sale: Save up to 30% on domestic flights with promo code WINTER30",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2FjTERhLVV5RWFlX2s4WnZpVG1JNzhQZUo2MmtqTGh5RkxmVlNuX0xOdWsyOFByb09pVlpzMlF4SFk0ZmVBcmFRZU9ISkszQTVBR3NVOEwwQUdCXzZGa3JIYTYtOUZXbGlHNXpJb3ItR3lFakhrWXIzb0E0WUtpejMxNDRZeDhNa0N1cFlOMllZaTZiZzR1c29ERnVNbWhaUEVjRlZTOWhrUQ?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "New Flight Sale Offers Up to 30% Off U.S. Domestic Flights — But the Deal Ends Today |",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMFpyVHI3RExCbU1ZNVVHOFFXM1JCaG1PVlRhX2R0dm1iVGRHOEgtNmViWkhTYk5mSG0zNWRIQnFEUE5tWVc4ZUpBS1lEU1ZKVFA1MU84eXlTTTRDWWVjLUFmeTNVSmx6VmFZX3gzcnplcHFZZFRmNUFUTmpNeDlLNVpmY0ZuQ1ByaFJDUkJzRVE4VWZBek02Q1JTZ1pOMnRNbkE0OW43VUI2S1k?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-18T20:49:05Z",
+   "last": "2026-12-18T20:49:05Z"
   },
   {
    "q": "Flo",
    "at": "2026-12-18T17:32:02Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-18T17:32:06Z",
-   "last": "2026-12-18T20:27:07Z"
+   "news": [
+    {
+     "title": "Flo Rida Sioux City tickets on sale at Tyson Events Center",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeTNIa3ZqZ3ljeUNqb0d0LU1KMERhQnBaREdDb1h5WFN5R0FRRmNPTWhTclp3aERfRUhqQzNLSWtaVy1CZlYyNEhhSmdsSFhUbm02ZmJ1YUM1QlFaTWNjWnNRQWNrOUczdGtBdmZaSVB1Z0h6RXFMTE9LcWRHUTNfdjNnazFETE1kQ3NQVXk5cTZmZGRnZTl0eEJR?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-18T20:49:08Z",
+   "last": "2026-12-18T20:49:08Z"
   },
   {
    "q": "Mia",
@@ -283,8 +309,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-18T17:32:12Z",
-   "last": "2026-12-18T20:27:10Z"
+   "news_at": "2026-12-18T20:49:13Z",
+   "last": "2026-12-18T20:49:13Z"
   },
   {
    "q": "Aruba",
@@ -292,8 +318,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-18T17:32:14Z",
-   "last": "2026-12-18T20:27:11Z"
+   "news_at": "2026-12-18T20:49:15Z",
+   "last": "2026-12-18T20:49:15Z"
   },
   {
    "q": "iPhone Duo",
@@ -585,7 +611,7 @@
     }
    ],
    "news_at": "2026-12-18T19:20:39Z",
-   "last": "2026-12-18T20:27:06Z"
+   "last": "2026-12-18T20:49:07Z"
   },
   {
    "q": "Miami",
@@ -600,8 +626,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-18T17:32:09Z",
-   "last": "2026-12-18T20:27:09Z"
+   "news_at": "2026-12-18T20:49:11Z",
+   "last": "2026-12-18T20:49:11Z"
   },
   {
    "q": "mon",
@@ -672,6 +698,6 @@
    "last": "2026-12-18T20:43:49Z"
   }
  ],
- "auto_i": 15,
- "inbox_since": 1797626240666
+ "auto_i": 27,
+ "inbox_since": 1797626789818
 }
