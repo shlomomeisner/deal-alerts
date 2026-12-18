@@ -87,6 +87,14 @@
    "c": "fashion",
    "p": 76.4,
    "at": "2026-12-18T19:09:47Z"
+  },
+  "111eb49376beacd7": {
+   "v": -1,
+   "t": "Modoker Vintage Laptop Backpac... Women, Fits 15.6 Inch Laptops - down 6.17% ($5.85) to $88.95 from $94.80",
+   "s": "",
+   "c": "tech",
+   "p": 88.95,
+   "at": "2026-12-18T19:46:55Z"
   }
  },
  "model": {
@@ -172,12 +180,21 @@
    "brand:ferragamo": 0.693,
    "store:touch of modern: your brands": 0.693,
    "cat:fashion": 0.693,
-   "price:50-150": 0.693,
+   "price:50-150": 0.0,
    "w:classic": 0.693,
    "w:ferragamo": 0.693,
    "w:logo": 0.693,
    "w:sunglasses": 0.693,
-   "w:women's": 0.693
+   "w:women's": 0.693,
+   "cat:tech": -0.693,
+   "w:backpac": -0.693,
+   "w:down": -0.693,
+   "w:fits": -0.693,
+   "w:inch": -0.693,
+   "w:laptop": -0.693,
+   "w:laptops": -0.693,
+   "w:modoker": -0.693,
+   "w:vintage": -0.693
   },
   "counts": {
    "cat:alcohol": [
@@ -506,7 +523,7 @@
    ],
    "price:50-150": [
     1,
-    0
+    1
    ],
    "w:classic": [
     1,
@@ -527,6 +544,42 @@
    "w:women's": [
     1,
     0
+   ],
+   "cat:tech": [
+    0,
+    1
+   ],
+   "w:backpac": [
+    0,
+    1
+   ],
+   "w:down": [
+    0,
+    1
+   ],
+   "w:fits": [
+    0,
+    1
+   ],
+   "w:inch": [
+    0,
+    1
+   ],
+   "w:laptop": [
+    0,
+    1
+   ],
+   "w:laptops": [
+    0,
+    1
+   ],
+   "w:modoker": [
+    0,
+    1
+   ],
+   "w:vintage": [
+    0,
+    1
    ]
   },
   "hidden_keys": [
@@ -535,14 +588,15 @@
    "gofuch 3 in 1 electric vacuum sealer kit mason jar wine bott",
    "hamilton khaki navy frogman 41mm green dial automatic h77455",
    "korean air new york chiang mai thailand",
+   "modoker vintage laptop backpac women fits 15 6 inch laptops ",
    "round trip new york san juan puerto rico or vice versa",
    "round trip new york to bangkok thailand",
    "tissot carson 40mm black dial automatic t0854071105100",
    "tissot t sport sideral 41mm black dial automatic t1454079705"
   ],
-  "votes": 11,
+  "votes": 12,
   "keeps": 1
  },
- "updated": "2026-12-18T19:41:27Z",
- "inbox_since": 1797622826118
+ "updated": "2026-12-18T19:46:55Z",
+ "inbox_since": 1797623196727
 }
