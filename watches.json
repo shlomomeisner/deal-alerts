@@ -60,7 +60,7 @@
     }
    ],
    "news_at": "2026-12-18T18:12:37Z",
-   "last": "2026-12-18T20:20:39Z"
+   "last": "2026-12-18T20:43:54Z"
   },
   {
    "q": "AirPods",
@@ -106,7 +106,7 @@
     }
    ],
    "news_at": "2026-12-18T18:50:44Z",
-   "last": "2026-12-18T20:20:46Z"
+   "last": "2026-12-18T20:44:00Z"
   },
   {
    "q": "Flight from. Lga to m",
@@ -128,7 +128,7 @@
     }
    ],
    "news_at": "2026-12-18T19:51:45Z",
-   "last": "2026-12-18T20:20:42Z"
+   "last": "2026-12-18T20:43:57Z"
   },
   {
    "q": "Place to stay in Miami Jan 19-26",
@@ -174,7 +174,7 @@
     }
    ],
    "news_at": "2026-12-18T19:51:47Z",
-   "last": "2026-12-18T20:20:44Z"
+   "last": "2026-12-18T20:43:59Z"
   },
   {
    "q": "Place to stay in Miami Jan 1",
@@ -220,7 +220,7 @@
     }
    ],
    "news_at": "2026-12-18T19:51:39Z",
-   "last": "2026-12-18T20:20:37Z"
+   "last": "2026-12-18T20:43:53Z"
   },
   {
    "q": "Flights",
@@ -355,7 +355,7 @@
     }
    ],
    "news_at": "2026-12-18T18:33:28Z",
-   "last": "2026-12-18T20:20:48Z"
+   "last": "2026-12-18T20:44:02Z"
   },
   {
    "q": "Food",
@@ -653,9 +653,25 @@
     }
    ],
    "news_at": "2026-12-18T20:20:35Z",
-   "last": "2026-12-18T20:20:35Z"
+   "last": "2026-12-18T20:43:51Z"
+  },
+  {
+   "q": "Los",
+   "at": "2026-12-18T20:43:46Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Brian Wilson’s Los Angeles Estate Is for Sale",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ3YzOHBOYnlfbFdtM25HeFFRUUQ4bHFmZ21SemxadUpCdEtvUGdyVFZJV0otcnMtMlFMTW9YUGRzOXBDT0FPTHpod0h1cnpFOUpZTFFqZ04wSG85SkhLNHBkRW0temNzOUw3bGRxYmtyNlB4dHdOSGtrWFlBa1pTNm14eVU1b19QLTBzVE1mQko4bHV1U3doNVpCRDgwUUg2?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-18T20:43:49Z",
+   "last": "2026-12-18T20:43:49Z"
   }
  ],
- "auto_i": 3,
- "inbox_since": 1797625916437
+ "auto_i": 15,
+ "inbox_since": 1797626240666
 }
