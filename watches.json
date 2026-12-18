@@ -238,7 +238,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-18T17:32:06Z",
-   "last": "2026-12-18T18:55:38Z"
+   "last": "2026-12-18T19:20:41Z"
   },
   {
    "q": "Miami",
@@ -254,7 +254,7 @@
     }
    ],
    "news_at": "2026-12-18T17:32:09Z",
-   "last": "2026-12-18T18:55:40Z"
+   "last": "2026-12-18T19:20:42Z"
   },
   {
    "q": "Mia",
@@ -300,7 +300,7 @@
     }
    ],
    "news_at": "2026-12-18T17:32:12Z",
-   "last": "2026-12-18T18:55:42Z"
+   "last": "2026-12-18T19:20:44Z"
   },
   {
    "q": "Aruba",
@@ -309,7 +309,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-18T17:32:14Z",
-   "last": "2026-12-18T18:55:43Z"
+   "last": "2026-12-18T19:20:46Z"
   },
   {
    "q": "iPhone Duo",
@@ -417,7 +417,7 @@
     }
    ],
    "news_at": "2026-12-18T19:07:14Z",
-   "last": "2026-12-18T19:07:14Z"
+   "last": "2026-12-18T19:20:47Z"
   },
   {
    "q": "Fitbit air",
@@ -463,7 +463,7 @@
     }
    ],
    "news_at": "2026-12-18T19:07:16Z",
-   "last": "2026-12-18T19:07:16Z"
+   "last": "2026-12-18T19:20:50Z"
   },
   {
    "q": "Fitbit air7",
@@ -509,7 +509,7 @@
     }
    ],
    "news_at": "2026-12-18T19:07:19Z",
-   "last": "2026-12-18T19:07:19Z"
+   "last": "2026-12-18T19:20:51Z"
   },
   {
    "q": "Tickets",
@@ -556,8 +556,54 @@
    ],
    "news_at": "2026-12-18T19:07:21Z",
    "last": "2026-12-18T19:07:21Z"
+  },
+  {
+   "q": "meta",
+   "at": "2026-12-18T19:20:37Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Meta’s Black Friday Discount Returns: Quest 3S & Smart Glasses on Sale for a Limited Time",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SeDJSbVp4NnNuVzY3ODZYbDlhUExlX0hyLTBMaXVPcVZIbzR2dEJqNzZfWTBQZ0RYQjdCVmZOZ3g4bE9NTlJzQVZrMVhCX0o3Q1lFX213WFlCTU9fYUNDb1dRUW83UlhXZW43UzZiVUFVTGQxeFd3?oc=5",
+     "upcoming": true,
+     "exact": true
+    },
+    {
+     "title": "The Meta Quest 3S and $25 Meta Quest gift cards are back on sale again one last time",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb3VQY082WmlKRUk3YlZIN0dmWnY0UG1EYkxsQ2lTRlRYNmxYcHhLTU5hMF9KZGNNeTg0dlVqZDN0NFdYcXVoMTVpOTBYcFRSM3JfYW44bElmYjBwU3FQLVN1QmRIRUE5dk11emJXdi1iUTBTMzl2bnlLdXZ4RnpjVnBQTklxM3lROUdqel9CSW1oZXE3VnE3UE5tQjFMNDZUVGN0WTBsV011WkloTVliUW8taWlCVEZTMWc?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "These Bestselling Meta Glasses (Plus 'Oprah's Favorite') Are Up to 25% Off & Ship Before Christmas: Shop Online",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcUpYbWlKblhlZWZ0anFyWnNXdFVON3FtQTk5R2NuRWtjMG1RMVpXWFI4S3JCOTN2aXd3QU94TWFXUXBHQlY1N3dzbHIzUTdKUll4Yl9RbjdGNEFqb2ExcWRKYUo2clJ0Mjk1Ni1tRVJSNU9rTVMtenFNZ1V4RENtQ0hneGVZVjZRR1QtRXphVG1RMU9lYkhLTnBxZUxjcFFOTWU2OWxaYUFsTmRxWVpxLUZhTERMMER0Z1VkdW5UTHBhaDg?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Meta discount codes",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MZzYxc3RHYjBNUDV5OFlQTm12UjZCZ2lXemZwVnhDQlpOamJCcmFnWTNnUzBjaFN1REUxWHhnQTZlcUtYd1lmdDlTTEJuelVVVkJNWU8yMFJMd3pOelVFY3VKdjkybGRqYW5VR1pB?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Experience Incredible Adventures With ‘Star Wars’ Games on Meta Quest With Our Star Wars Holiday Sale!",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFFxQnkxTlFVbGdlRHBCa0dKdkFBdG83eE1uOWQzZng1dUxvSEhHc0MySTRNaDBFa05GLU5uRHRNckpuTFc2am9TbWpxeEhjdUQ0Nng1NnFZVUVGU0tnaFVGMHlfbzhUWnd4LWZiY1ZoRmY1NkNOVjN1NElHZnNVUDR2WnliSkxCM1diaWZ2QUtnaXNOVmlxOEV0NjU0SVJFbHA4dEpn?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Last chance for savings with up to 25% off Meta AI glasses",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYV81ZWdNc0FFa1IyczNfTW9VSTdVVVJUWDVrbEN1eF8zLTBTdlVPcmhOOWRXeUZhYXlJTGN5cjUtNG1qZDRscmZLMmdZNEppSW5FWU1FdGw1aWx6a0lobDVpMFVneUdtSVhGdmxmejhLRExPVEVxVkhrdHpPRUJUMDl3WW9MbUFmRGFNend5VVRmQTZNVHlTVkowOE0tYzJPYUFvWXpFOWNyUQ?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-18T19:20:39Z",
+   "last": "2026-12-18T19:20:39Z"
   }
  ],
- "auto_i": 72,
- "inbox_since": 1797621074499
+ "auto_i": 84,
+ "inbox_since": 1797621290516
 }
