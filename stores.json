@@ -17,10 +17,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T07:22:41Z",
-   "last_ok": "2026-12-19T07:22:41Z",
-   "items": 56,
-   "sale_items": 34,
+   "read_at": "2026-12-19T08:08:54Z",
+   "last_ok": "2026-12-19T08:08:54Z",
+   "items": 55,
+   "sale_items": 33,
    "seeded": true
   },
   "Touch of Modern": {
@@ -339,8 +339,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:17:32Z",
-   "last_ok": "2026-12-19T07:17:32Z",
+   "read_at": "2026-12-19T08:08:41Z",
+   "last_ok": "2026-12-19T08:08:41Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -1373,8 +1373,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T07:17:33Z",
-   "last_ok": "2026-12-19T07:17:33Z",
+   "read_at": "2026-12-19T08:08:42Z",
+   "last_ok": "2026-12-19T08:08:42Z",
    "items": 228,
    "sale_items": 101,
    "seeded": true
@@ -1435,8 +1435,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:17:34Z",
-   "last_ok": "2026-12-19T07:17:34Z",
+   "read_at": "2026-12-19T08:08:42Z",
+   "last_ok": "2026-12-19T08:08:42Z",
    "items": 5,
    "sale_items": 5,
    "seeded": true
@@ -1445,8 +1445,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:17:35Z",
-   "last_ok": "2026-12-19T07:17:35Z",
+   "read_at": "2026-12-19T08:08:43Z",
+   "last_ok": "2026-12-19T08:08:43Z",
    "items": 42,
    "sale_items": 28,
    "seeded": true
@@ -1455,8 +1455,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:22:28Z",
-   "last_ok": "2026-12-19T07:22:28Z",
+   "read_at": "2026-12-19T08:08:44Z",
+   "last_ok": "2026-12-19T08:08:44Z",
    "items": 6,
    "sale_items": 6,
    "seeded": true
@@ -1465,20 +1465,20 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:22:29Z",
-   "last_ok": "2026-12-19T07:22:29Z",
+   "read_at": "2026-12-19T08:08:46Z",
+   "last_ok": "2026-12-19T08:08:46Z",
    "items": 72,
-   "sale_items": 63,
+   "sale_items": 64,
    "seeded": true
   },
   "Nordstrom Rack: Sam Edelman": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:22:31Z",
-   "last_ok": "2026-12-19T07:22:31Z",
+   "read_at": "2026-12-19T08:08:47Z",
+   "last_ok": "2026-12-19T08:08:47Z",
    "items": 72,
-   "sale_items": 61,
+   "sale_items": 62,
    "seeded": true
   },
   "Rebecca Minkoff": {
@@ -1567,10 +1567,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:22:41Z",
-   "last_ok": "2026-12-19T07:22:41Z",
-   "items": 3,
-   "sale_items": 3,
+   "read_at": "2026-12-19T08:08:55Z",
+   "last_ok": "2026-12-19T08:08:55Z",
+   "items": 2,
+   "sale_items": 2,
    "seeded": true
   },
   "Nordstrom Rack: Theory": {
@@ -1597,10 +1597,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:22:40Z",
-   "last_ok": "2026-12-19T07:22:40Z",
-   "items": 195,
-   "sale_items": 121,
+   "read_at": "2026-12-19T08:08:54Z",
+   "last_ok": "2026-12-19T08:08:54Z",
+   "items": 196,
+   "sale_items": 120,
    "seeded": true
   },
   "Woot": {
@@ -1639,5 +1639,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T08:03:51Z"
+ "updated": "2026-12-19T08:09:05Z"
 }
