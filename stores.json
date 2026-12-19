@@ -168,8 +168,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:58:16Z",
-   "last_ok": "2026-12-19T15:58:16Z",
+   "read_at": "2026-12-19T16:50:04Z",
+   "last_ok": "2026-12-19T16:50:04Z",
    "items": 40,
    "sale_items": 14,
    "seeded": true
@@ -432,8 +432,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:03:08Z",
-   "last_ok": "2026-12-19T16:03:08Z",
+   "read_at": "2026-12-19T16:50:06Z",
+   "last_ok": "2026-12-19T16:50:06Z",
    "items": 68,
    "sale_items": 34,
    "seeded": true
@@ -442,8 +442,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:03:09Z",
-   "last_ok": "2026-12-19T16:03:09Z",
+   "read_at": "2026-12-19T16:50:07Z",
+   "last_ok": "2026-12-19T16:50:07Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -452,8 +452,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:03:09Z",
-   "last_ok": "2026-12-19T16:03:09Z",
+   "read_at": "2026-12-19T16:50:07Z",
+   "last_ok": "2026-12-19T16:50:07Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -676,8 +676,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:58:15Z",
-   "last_ok": "2026-12-19T15:58:15Z",
+   "read_at": "2026-12-19T16:50:04Z",
+   "last_ok": "2026-12-19T16:50:04Z",
    "items": 289,
    "sale_items": 89,
    "seeded": true
@@ -722,8 +722,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:03:10Z",
-   "last_ok": "2026-12-19T16:03:10Z",
+   "read_at": "2026-12-19T16:50:08Z",
+   "last_ok": "2026-12-19T16:50:08Z",
    "items": 234,
    "sale_items": 234,
    "seeded": true
@@ -745,8 +745,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:03:11Z",
-   "last_ok": "2026-12-19T16:03:11Z",
+   "read_at": "2026-12-19T16:50:09Z",
+   "last_ok": "2026-12-19T16:50:09Z",
    "items": 444,
    "sale_items": 260,
    "seeded": true
@@ -768,8 +768,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:03:15Z",
-   "last_ok": "2026-12-19T16:03:15Z",
+   "read_at": "2026-12-19T16:50:12Z",
+   "last_ok": "2026-12-19T16:50:12Z",
    "items": 173,
    "sale_items": 57,
    "seeded": true
@@ -1216,10 +1216,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:58:14Z",
-   "last_ok": "2026-12-19T15:58:14Z",
+   "read_at": "2026-12-19T16:50:02Z",
+   "last_ok": "2026-12-19T16:50:02Z",
    "items": 239,
-   "sale_items": 86,
+   "sale_items": 87,
    "seeded": true
   },
   "Ulla Johnson": {
@@ -1446,8 +1446,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:03:14Z",
-   "last_ok": "2026-12-19T16:03:14Z",
+   "read_at": "2026-12-19T16:50:11Z",
+   "last_ok": "2026-12-19T16:50:11Z",
    "items": 296,
    "sale_items": 245,
    "seeded": true
@@ -1951,5 +1951,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T16:45:15Z"
+ "updated": "2026-12-19T16:50:24Z"
 }
