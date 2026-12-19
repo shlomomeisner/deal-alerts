@@ -54,7 +54,7 @@ def product_key(d):
 	return re.sub('[?#].*$','',B.lower()).rstrip('/')or None
 RECHECKS_PER_SCAN=15
 DEADLINE=time.time()+200
-POST_HOSTS='spaceexplored.com','electrek.co','dronedj.com','appleinsider.com','9to5google.com','engadget.com','theverge.com','tomsguide.com','bgr.com','thepointsguy.com','onemileatatime.com','viewfromthewing.com','traveloffpath.com','slickdeals.net','dealnews.com','9to5toys.com','9to5mac.com','macrumors.com','dealsplus.com','bradsdeals.com','techbargains.com','reddit.com','news.google.com','fly4free.com','theflightdeal.com','secretflying.com','camelcamelcamel.com'
+POST_HOSTS='spaceexplored.com','electrek.co','dronedj.com','appleinsider.com','9to5google.com','engadget.com','theverge.com','tomsguide.com','bgr.com','thepointsguy.com','onemileatatime.com','viewfromthewing.com','traveloffpath.com','slickdeals.net','dealnews.com','9to5toys.com','9to5mac.com','macrumors.com','dealsplus.com','bradsdeals.com','techbargains.com','reddit.com','news.google.com','fly4free.com','theflightdeal.com','secretflying.com','camelcamelcamel.com','bensbargains.com'
 REDIRECT_HOSTS=POST_HOSTS+('go.redirectingat.com','redirect.viglink.com','click.linksynergy.com','linksynergy.walmart.com','goto.walmart.com','bestbuy.7tiv.net','howl.me','shop-links.co','sjv.io','pxf.io','anrdoezrs.net','dpbolvw.net','jdoqocy.com','kqzyfj.com','tkqlhce.com','awin1.com','prf.hn','avantlink.com','shareasale.com','rstyle.me','narrativ.com','bit.ly','amzn.to','skimresources.com','go.skimresources.com')
 TRACKING=re.compile('^(utm_|tag$|ref$|ref_$|linkCode$|linkId$|ascsubtag$|camp$|creative|irgwc$|clickid$|irclickid$|afsrc$|sharedid$|subid|sid$|u1$|cjevent$|ranMID$|ranEAID$|ranSiteID$|mcid$|epik$|th$|psc$|smid$|sdtid$|aff|affiliate|wmlspartner$|veh$)',re.I)
 SMARTWATCH='galaxy watch','apple watch','pixel watch','garmin','fitbit','amazfit','smartwatch','smart watch','whoop','oura'
@@ -119,7 +119,7 @@ def similar_for(d):
 	A,B=store_search(d,d.get('store')or'');return A or shopping(d)
 LAST_HINT={'store':''}
 DOUBT=re.compile('(woot\\.com/search|jomashop\\.com/search|ulta\\.com/search|staples\\.com/|fragrancenet\\.com/search|saksfifthavenue\\.com/search|typekit|fonts\\.|videoplayer|\\.(css|js|png|jpe?g|gif|webp)(\\?|$))',re.I)
-BAD_HOST=re.compile('(^|\\.)(twitter|x|facebook|youtube|instagram|google|apple\\.news|wp|wordpress|gravatar|videoplayerhub|jwplayer|vimeo|tiktok|pinterest|reddit|threads|bsky|disqus|feedburner|gstatic|cloudfront|doubleclick|typekit|fonts|linkedin|podcasts\\.apple|apps\\.apple|music\\.apple|bing|9to5mac|9to5google|9to5toys|electrek|dronedj|spaceexplored|space\\.com)(\\.|$)|videoplayer|cdn\\.|static\\.|img\\.|\\.(jpg|png|gif|webp)$',re.I)
+BAD_HOST=re.compile('(^|\\.)(twitter|x|facebook|youtube|instagram|google|apple\\.news|wp|wordpress|gravatar|videoplayerhub|jwplayer|vimeo|tiktok|pinterest|reddit|threads|bsky|disqus|feedburner|gstatic|cloudfront|doubleclick|typekit|fonts|linkedin|podcasts\\.apple|apps\\.apple|music\\.apple|bing|9to5mac|9to5google|9to5toys|electrek|dronedj|spaceexplored|space\\.com|digitalkeysbox)(\\.|$)|videoplayer|cdn\\.|static\\.|img\\.|\\.(jpg|png|gif|webp)$',re.I)
 def og_image(html):B=re.search('<meta[^>]+property=["\\\']og:image["\\\'][^>]+content=["\\\']([^"\\\']+)',html or'')or re.search('<meta[^>]+content=["\\\']([^"\\\']+)["\\\'][^>]+property=["\\\']og:image',html or'');A=unescape_amp(B.group(1))if B else None;return A if A and A.startswith('http')and not re.search('(?i)logo|default|placeholder|share-image',A)else None
 def store_link_from_post(post_url):
 	D=post_url;LAST_HINT['store']='';LAST_HINT['image']=None;I,A=get(D)
@@ -271,35 +271,36 @@ def main():
 	for E in FILES:
 		try:D[E]=json.load(open(E,encoding='utf-8'))
 		except(FileNotFoundError,json.JSONDecodeError):D[E]=[]
-	I=V=d=0;from watcher import first_price as w,was_price as x,is_roundup as y,has_any as P,ITEM_WORDS as e,SCENT_WORDS as f,is_watch as z,guess_category as A0,is_home;g=[int(B.group(1))for C in D.values()for A in C for D in(A.get('url')or'',A.get('source_url')or'')for B in[re.search('slickdeals\\.net/[fe]/(\\d{6,})',D)]if B];h=max(g)if g else 0
+	H=V=d=0;from watcher import first_price as w,was_price as x,is_roundup as y,has_any as P,ITEM_WORDS as e,SCENT_WORDS as f,is_watch as z,guess_category as A0,is_home;g=[int(B.group(1))for C in D.values()for A in C for D in(A.get('url')or'',A.get('source_url')or'')for B in[re.search('slickdeals\\.net/[fe]/(\\d{6,})',D)]if B];h=max(g)if g else 0
 	def i(d):A=re.search('slickdeals\\.net/[fe]/(\\d{6,})',(d.get('url')or'')+' '+(d.get('source_url')or''));return int(A.group(1))if A else 10**9
 	Q={}
-	for H in D.values():
-		for A in H:
+	for I in D.values():
+		for A in I:
 			L=product_key(A)
 			if L and(L not in Q or(i(A),A.get('found_at',''))>(i(Q[L]),Q[L].get('found_at',''))):Q[L]=A
-	for(E,H)in D.items():
+	for(E,I)in D.items():
 		R=[]
-		for A in H:
+		for A in I:
 			F=A.get('title')or'';S=re.search('slickdeals\\.net/[fe]/(\\d{6,})',(A.get('url')or'')+' '+(A.get('source_url')or''))
 			if S and h:
 				j=(h-int(S.group(1)))/SD_THREADS_PER_DAY
-				if j>MAX_SD_AGE_DAYS:I+=1;B=True;continue
+				if j>MAX_SD_AGE_DAYS:H+=1;B=True;continue
 				k=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-j*86400))
 				if not A.get('posted_at')or A['posted_at']>k:A['posted_at']=k;B=True
-			if M.get('accessory_re')and A.get('category')!='flights'and re.search(M['accessory_re'],F[:200],re.I)and not P(F,M.get('luxury_words',[])):I+=1;B=True;continue
-			if not A.get('exact')and re.search('(^|\\.)(bing\\.com|googlesyndication\\.com|doubleclick\\.net)$',host(A.get('url',''))):I+=1;B=True;continue
-			if A.get('category')!='flights'and unverified_too_old(A):I+=1;B=True;continue
+			if M.get('accessory_re')and A.get('category')!='flights'and re.search(M['accessory_re'],F[:200],re.I)and not P(F,M.get('luxury_words',[])):H+=1;B=True;continue
+			if not A.get('exact')and re.search('(^|\\.)(bing\\.com|googlesyndication\\.com|doubleclick\\.net)$',host(A.get('url',''))):H+=1;B=True;continue
+			if'amazon.com'in host(A.get('url',''))and not A.get('store_reader')and re.search('[?&]smid=(?!ATVPDKIKX0DER\\b)[A-Z0-9]{8,}',A.get('url','')):H+=1;B=True;continue
+			if A.get('category')!='flights'and unverified_too_old(A):H+=1;B=True;continue
 			if A.get('category')=='flights'and GADGET.search(F)and re.search('\\$\\s?\\d',F):
 				A['category'],B='tech',True
 				for L in('depart','return','window','picked','cheap_dates','date_links','fcode'):A.pop(L,None)
 				if A.get('source_url')and'google.com/travel'in A.get('url',''):A['url']=A['source_url']
 				A.pop('link_tried3',None);A.pop('link_tried4',None)
-			elif A.get('category')=='flights'and not_a_flight_deal(A):I+=1;B=True;continue
-			if'amazon.com'in host(A.get('url',''))and not A.get('store_reader')and(A.get('posted_at')or A.get('found_at')or'9')<time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-AMAZON_MAX_HOURS*3600)):I+=1;B=True;continue
-			if A.get('category')=='flights'and flight_is_stale(A):I+=1;B=True;continue
+			elif A.get('category')=='flights'and not_a_flight_deal(A):H+=1;B=True;continue
+			if'amazon.com'in host(A.get('url',''))and not A.get('store_reader')and(A.get('posted_at')or A.get('found_at')or'9')<time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-AMAZON_MAX_HOURS*3600)):H+=1;B=True;continue
+			if A.get('category')=='flights'and flight_is_stale(A):H+=1;B=True;continue
 			l=product_key(A)
-			if l and Q.get(l)is not A:I+=1;B=True;continue
+			if l and Q.get(l)is not A:H+=1;B=True;continue
 			if'$'in F:
 				O,N=w(F),x(F)
 				if O is not None and O!=A.get('price'):A['price']=O;B=True
@@ -311,23 +312,23 @@ def main():
 			if A.get('category')=='fragrance'and P(F,e)and not P(F,f):A['category']='fashion';B=True
 			elif A.get('category')=='fashion'and P(F,f)and not P(F,e):A['category']='fragrance';B=True
 			C=(A.get('title')or'').lower()
-			if any(re.search('(?<![a-z0-9])'+re.escape(A)+'(?![a-z0-9])',C)for A in v)or ACCESSORY.search(C)and not REAL_PRODUCT.search(C)or(GAME.search(C)or PLATFORM.search(C))and not HARDWARE.search(C)or CHEAP_JEWELRY.search(C):I+=1;B=True;continue
-			if A.get('category')=='flights'and re.search('\\b(hotel|resort|/double|/night|hostel)\\b',C):I+=1;B=True;continue
+			if any(re.search('(?<![a-z0-9])'+re.escape(A)+'(?![a-z0-9])',C)for A in v)or ACCESSORY.search(C)and not REAL_PRODUCT.search(C)or(GAME.search(C)or PLATFORM.search(C))and not HARDWARE.search(C)or CHEAP_JEWELRY.search(C):H+=1;B=True;continue
+			if A.get('category')=='flights'and re.search('\\b(hotel|resort|/double|/night|hostel)\\b',C):H+=1;B=True;continue
 			if A.get('category')=='watches'and any(A in C for A in SMARTWATCH):A['category']='tech';B=True
 			R.append(A)
 		D[E]=R
 	n=lambda d:((d.get('category')=='flights')==bool(TFD_TITLE.search(d.get('title',''))or d.get('tp')),bool(d.get('exact')),d.get('checked_at')or'',d.get('found_at')or'');T={}
-	for H in D.values():
-		for A in H:
+	for I in D.values():
+		for A in I:
 			if A.get('id')and(A['id']not in T or n(A)>n(T[A['id']])):T[A['id']]=A
-	for(E,H)in D.items():
+	for(E,I)in D.items():
 		R,o=[],set()
-		for A in H:
-			if A.get('id')and(T.get(A['id'])is not A or A['id']in o):I+=1;B=True;continue
+		for A in I:
+			if A.get('id')and(T.get(A['id'])is not A or A['id']in o):H+=1;B=True;continue
 			o.add(A.get('id'));R.append(A)
 		D[E]=R
-	for H in D.values():
-		for A in H:
+	for I in D.values():
+		for A in I:
 			C=A.get('title','')
 			if A.get('category')!='flights'and re.search('\\$\\s?\\d',C)and FARE_WORDS.search(C)and re.search('(?i)\\b(new york|nyc|jfk|ewr|lga|newark)\\b',C)and not GADGET.search(C)and re.search('(?i)roundtrip, including all taxes|airfares?|\\bfares?\\b|non-?stop|vice versa',C):A['category'],A['route_fixed2'],B='flights',False,True
 	K=[B for A in D.values()for B in A]
@@ -416,13 +417,13 @@ def main():
 		else:A['tried_at']=now_iso()
 		B=True
 	if b:
-		for E in D:A6=len(D[E]);D[E]=[A for A in D[E]if A['id']not in b];I+=A6-len(D[E])
+		for E in D:A6=len(D[E]);D[E]=[A for A in D[E]if A['id']not in b];H+=A6-len(D[E])
 	if B:
-		for(E,H)in D.items():
-			if not H and not os.path.exists(E):continue
-			H.sort(key=lambda d:d.get('found_at',''))
-			if E.endswith('hunted.json'):H.reverse()
-			with open(E,'w',encoding='utf-8')as c:json.dump(H,c,indent=1,ensure_ascii=False)
+		for(E,I)in D.items():
+			if not I and not os.path.exists(E):continue
+			I.sort(key=lambda d:d.get('found_at',''))
+			if E.endswith('hunted.json'):I.reverse()
+			with open(E,'w',encoding='utf-8')as c:json.dump(I,c,indent=1,ensure_ascii=False)
 		with open(os.path.join(ROOT,'status.json'),'w')as c:json.dump({'last_run':now_iso()},c)
-	print(f"cleanup: store links fixed {V}, re-checked live {d}, removed {I}")
+	print(f"cleanup: store links fixed {V}, re-checked live {d}, removed {H}")
 if __name__=='__main__':main()

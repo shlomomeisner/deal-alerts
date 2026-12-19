@@ -4558,7 +4558,10 @@
     "pre-worn",
     "preworn",
     "decant",
-    "decants"
+    "decants",
+    "blu ray",
+    "lifetime license",
+    "software key"
   ],
   "accessory_re": "\\b(otterbox|case-mate|spigen|moko|smartish|zagg|mous|belkin|esr|torras|casetify|speck|incipio|supcase|tech21)\\b|\\b(case|cover|folio|sleeve|skin|stand|mount|holder) for\\b|\\bfor (apple |the |samsung )?(iphone|ipad|galaxy|macbook|airpods|apple watch|surface)\\b|screen protector|tempered glass|\\b(phone|iphone|ipad|galaxy) (case|cover)\\b|\\bwatch bands?\\b|\\btv (stand|mount|antenna)\\b|\\bwall mount\\b|charging cable|\\bcharger\\b",
   "keep_alcohol": true,
