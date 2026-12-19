@@ -145,8 +145,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:23:01Z",
-   "last_ok": "2026-12-19T15:23:01Z",
+   "read_at": "2026-12-19T16:13:19Z",
+   "last_ok": "2026-12-19T16:13:19Z",
    "items": 99,
    "sale_items": 98,
    "seeded": true
@@ -191,8 +191,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:23:04Z",
-   "last_ok": "2026-12-19T15:23:04Z",
+   "read_at": "2026-12-19T16:13:21Z",
+   "last_ok": "2026-12-19T16:13:21Z",
    "items": 106,
    "sale_items": 104,
    "seeded": true
@@ -382,8 +382,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T15:21:28Z",
-   "last_ok": "2026-12-19T15:21:28Z",
+   "read_at": "2026-12-19T16:13:13Z",
+   "last_ok": "2026-12-19T16:13:13Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -402,8 +402,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T15:22:56Z",
-   "last_ok": "2026-12-19T15:22:56Z",
+   "read_at": "2026-12-19T16:13:14Z",
+   "last_ok": "2026-12-19T16:13:14Z",
    "items": 177,
    "sale_items": 85,
    "seeded": true
@@ -512,8 +512,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T15:22:58Z",
-   "last_ok": "2026-12-19T15:22:58Z",
+   "read_at": "2026-12-19T16:13:15Z",
+   "last_ok": "2026-12-19T16:13:15Z",
    "items": 4,
    "sale_items": 4,
    "seeded": true
@@ -1308,8 +1308,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:21:22Z",
-   "last_ok": "2026-12-19T15:21:22Z",
+   "read_at": "2026-12-19T16:13:05Z",
+   "last_ok": "2026-12-19T16:13:05Z",
    "items": 18,
    "sale_items": 11,
    "seeded": true
@@ -1782,10 +1782,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T15:23:03Z",
-   "last_ok": "2026-12-19T15:23:03Z",
+   "read_at": "2026-12-19T16:13:20Z",
+   "last_ok": "2026-12-19T16:13:20Z",
    "items": 72,
-   "sale_items": 65,
+   "sale_items": 64,
    "seeded": true
   },
   "Rebecca Minkoff": {
@@ -1854,18 +1854,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T15:22:57Z",
-   "last_ok": "2026-12-19T15:22:57Z",
-   "items": 26,
-   "sale_items": 26,
+   "read_at": "2026-12-19T16:13:15Z",
+   "last_ok": "2026-12-19T16:13:15Z",
+   "items": 24,
+   "sale_items": 24,
    "seeded": true
   },
   "Nordstrom Rack: Emporio Armani": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T15:22:59Z",
-   "last_ok": "2026-12-19T15:22:59Z",
+   "read_at": "2026-12-19T16:13:16Z",
+   "last_ok": "2026-12-19T16:13:16Z",
    "items": 24,
    "sale_items": 24,
    "seeded": true
@@ -1894,10 +1894,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T15:21:27Z",
-   "last_ok": "2026-12-19T15:21:27Z",
-   "items": 82,
-   "sale_items": 4,
+   "read_at": "2026-12-19T16:13:12Z",
+   "last_ok": "2026-12-19T16:13:12Z",
+   "items": 81,
+   "sale_items": 5,
    "seeded": true
   },
   "Touch of Modern: your brands": {
@@ -1946,5 +1946,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T16:08:23Z"
+ "updated": "2026-12-19T16:13:32Z"
 }
