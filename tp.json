@@ -1236,16 +1236,6 @@
     "to": "NAS"
    },
    {
-    "depart": "2026-12-29",
-    "return": "2027-01-08",
-    "price": 473,
-    "airline": "AA",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0301NAS09011?t=B617990061001799061660000926JFKFLLNAS17995194001799571600000870NASFLLLGA_a851c51db0b081a7c558454b7a2c8faa_36448&search_date=19122026&expected_price_uuid=01a28bd2-4d0a-8040-a1cb-0b6515606323&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CoGMK22SqMPYYAI69BIFgw&expected_price_source=share&expected_price_currency=usd&expected_price=438&marker=824481",
-    "to": "NAS"
-   },
-   {
     "depart": "2027-01-03",
     "return": "2027-01-09",
     "price": 488,
