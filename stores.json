@@ -1058,8 +1058,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T06:57:23Z",
-   "last_ok": "2026-12-19T06:57:23Z",
+   "read_at": "2026-12-19T07:43:42Z",
+   "last_ok": "2026-12-19T07:43:42Z",
    "items": 47,
    "sale_items": 28,
    "seeded": true
@@ -1255,8 +1255,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T06:57:28Z",
-   "last_ok": "2026-12-19T06:57:28Z",
+   "read_at": "2026-12-19T07:43:46Z",
+   "last_ok": "2026-12-19T07:43:46Z",
    "items": 368,
    "sale_items": 332,
    "seeded": true
@@ -1269,8 +1269,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T06:57:29Z",
-   "last_ok": "2026-12-19T06:57:29Z",
+   "read_at": "2026-12-19T07:43:47Z",
+   "last_ok": "2026-12-19T07:43:47Z",
    "items": 372,
    "sale_items": 302,
    "seeded": true
@@ -1379,6 +1379,58 @@
    "sale_items": 101,
    "seeded": true
   },
+  "Everlane": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T07:43:37Z",
+   "last_ok": "2026-12-19T07:43:37Z",
+   "items": 156,
+   "sale_items": 64,
+   "seeded": true
+  },
+  "Cotopaxi": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T07:43:39Z",
+   "last_ok": "2026-12-19T07:43:39Z",
+   "items": 79,
+   "sale_items": 64,
+   "seeded": true
+  },
+  "CALPAK": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T07:43:40Z",
+   "last_ok": "2026-12-19T07:43:40Z",
+   "items": 90,
+   "sale_items": 44,
+   "seeded": true
+  },
+  "Skullcandy": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T07:43:41Z",
+   "last_ok": "2026-12-19T07:43:41Z",
+   "items": 22,
+   "sale_items": 16,
+   "seeded": true
+  },
   "Nordstrom Rack: Tissot": {
    "on": true,
    "fails": 0,
@@ -1455,8 +1507,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T06:57:24Z",
-   "last_ok": "2026-12-19T06:57:24Z",
+   "read_at": "2026-12-19T07:43:43Z",
+   "last_ok": "2026-12-19T07:43:43Z",
    "items": 72,
    "sale_items": 71,
    "seeded": true
@@ -1465,18 +1517,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T06:57:25Z",
-   "last_ok": "2026-12-19T06:57:25Z",
-   "items": 37,
-   "sale_items": 36,
+   "read_at": "2026-12-19T07:43:44Z",
+   "last_ok": "2026-12-19T07:43:44Z",
+   "items": 36,
+   "sale_items": 35,
    "seeded": true
   },
   "Nordstrom Rack: Marc Jacobs": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T06:57:26Z",
-   "last_ok": "2026-12-19T06:57:26Z",
+   "read_at": "2026-12-19T07:43:45Z",
+   "last_ok": "2026-12-19T07:43:45Z",
    "items": 23,
    "sale_items": 23,
    "seeded": true
@@ -1587,5 +1639,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T07:39:38Z"
+ "updated": "2026-12-19T07:43:53Z"
 }
