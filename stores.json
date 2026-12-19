@@ -995,6 +995,110 @@
    "sale_items": 28,
    "seeded": true
   },
+  "Larroudé": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T02:41:19Z",
+   "last_ok": "2026-12-19T02:41:19Z",
+   "items": 322,
+   "sale_items": 249,
+   "seeded": true
+  },
+  "Loeffler Randall": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T02:41:21Z",
+   "last_ok": "2026-12-19T02:41:21Z",
+   "items": 174,
+   "sale_items": 174,
+   "seeded": true
+  },
+  "Mansur Gavriel": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T02:41:23Z",
+   "last_ok": "2026-12-19T02:41:23Z",
+   "items": 143,
+   "sale_items": 128,
+   "seeded": true
+  },
+  "Dolce Vita": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T02:41:25Z",
+   "last_ok": "2026-12-19T02:41:25Z",
+   "items": 240,
+   "sale_items": 88,
+   "seeded": true
+  },
+  "Ulla Johnson": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T02:41:26Z",
+   "last_ok": "2026-12-19T02:41:26Z",
+   "items": 321,
+   "sale_items": 321,
+   "seeded": true
+  },
+  "Veronica Beard": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T02:41:28Z",
+   "last_ok": "2026-12-19T02:41:28Z",
+   "items": 25,
+   "sale_items": 16,
+   "seeded": true
+  },
+  "Nisolo": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T02:41:30Z",
+   "last_ok": "2026-12-19T02:41:30Z",
+   "items": 73,
+   "sale_items": 22,
+   "seeded": true
+  },
+  "Parachute Home": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T02:41:32Z",
+   "last_ok": "2026-12-19T02:41:32Z",
+   "items": 18,
+   "sale_items": 11,
+   "seeded": true
+  },
   "Nordstrom Rack: Stuart Weitzman": {
    "on": true,
    "fails": 0,
@@ -1039,20 +1143,20 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:55:22Z",
-   "last_ok": "2026-12-19T01:55:22Z",
-   "items": 28,
-   "sale_items": 28,
+   "read_at": "2026-12-19T02:41:34Z",
+   "last_ok": "2026-12-19T02:41:34Z",
+   "items": 27,
+   "sale_items": 27,
    "seeded": true
   },
   "Nordstrom Rack: Emporio Armani": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:55:23Z",
-   "last_ok": "2026-12-19T01:55:23Z",
-   "items": 25,
-   "sale_items": 25,
+   "read_at": "2026-12-19T02:41:35Z",
+   "last_ok": "2026-12-19T02:41:35Z",
+   "items": 24,
+   "sale_items": 24,
    "seeded": true
   },
   "Nordstrom Rack: Balmain": {
@@ -1131,5 +1235,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T02:34:05Z"
+ "updated": "2026-12-19T02:41:42Z"
 }
