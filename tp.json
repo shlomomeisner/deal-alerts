@@ -671,39 +671,39 @@
  },
  "search": {
   "pajar coat": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "gucci guilt perfum": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "gucci": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "ferag": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "guc": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "airpods": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "place to stay in miami jan 1": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "place to stay in miami jan 19-26": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "flight from. lga to m": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "flights": {
@@ -711,7 +711,7 @@
    "place": null
   },
   "aruba": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": "Aruba",
    "code": "AUA",
    "trips": [
@@ -772,7 +772,7 @@
    "place": null
   },
   "miami": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": "Miami",
    "code": "MIA",
    "trips": [
@@ -859,19 +859,19 @@
    ]
   },
   "flo": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "iphone duo": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "flight": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "tickets": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "fitbit air7": {
@@ -883,11 +883,11 @@
    "place": null
   },
   "food": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "meta": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "monc": {
@@ -899,11 +899,11 @@
    "place": null
   },
   "suit supply": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   },
   "los": {
-   "checked": "2026-12-19T15:48:54Z",
+   "checked": "2026-12-19T17:48:59Z",
    "place": null
   }
  },
@@ -1308,11 +1308,11 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-19T15:48:54Z",
+  "checked": "2026-12-19T17:48:59Z",
   "trips": []
  },
  "la": {
-  "checked": "2026-12-19T15:48:54Z",
+  "checked": "2026-12-19T17:48:59Z",
   "trips": [
    {
     "depart": "2027-01-19",
@@ -1445,16 +1445,6 @@
     "to": "LAX"
    },
    {
-    "depart": "2027-01-07",
-    "return": "2027-01-10",
-    "price": 287,
-    "airline": "AA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0701LAX10011?t=AA17993133001799324700000370JFKLAX17995894801799619780000325LAXJFK_6608e08fcd42c7eca10d9251bea74eb1_23845&search_date=14122026&expected_price_uuid=01a2726b-9b60-8040-a605-041363eeb3c4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1OqsDqNVLGQapDWlZ2rEuw&expected_price_source=share&expected_price_currency=usd&expected_price=287&marker=824481",
-    "to": "LAX"
-   },
-   {
     "depart": "2027-01-08",
     "return": "2027-01-10",
     "price": 288,
@@ -1512,6 +1502,16 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1901LAX26011?t=B618003456601800358140000388JFKLAX18009580801800988320000324LAXJFK_6d29ed66399b5c5e08ea6f8e9061fb5f_24478&search_date=13122026&expected_price_uuid=01a26e70-564a-8030-e05e-4a58aec33e49&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0pqDTaYdOYXwfzFO1uQ16g&expected_price_source=share&expected_price_currency=usd&expected_price=295&marker=824481",
+    "to": "LAX"
+   },
+   {
+    "depart": "2027-01-18",
+    "return": "2027-01-24",
+    "price": 295,
+    "airline": "UA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC1801LAX24011?t=UA18002862001800297900000375EWRLAX18007902001800820620000327LAXJFK_712ebc495a8c4f70feb8fa3f9fcb63dc_24486&search_date=18122026&expected_price_uuid=01a28b60-a7b3-8040-ada5-003e078b542a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k-dvw2qtUeZEbpeJWKes8Q&expected_price_source=share&expected_price_currency=usd&expected_price=295&marker=824481",
     "to": "LAX"
    }
   ]
