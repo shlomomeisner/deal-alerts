@@ -711,20 +711,10 @@
    "place": null
   },
   "aruba": {
-   "checked": "2026-12-18T23:44:52Z",
+   "checked": "2026-12-19T01:47:03Z",
    "place": "Aruba",
    "code": "AUA",
    "trips": [
-    {
-     "depart": "2027-02-17",
-     "return": "2027-02-21",
-     "price": 204,
-     "airline": "UA",
-     "stops": 0,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC1702AUA21021?t=UA18028470001802867400000280EWRAUA18032220001803306180001463AUAORDLGA_75ca34bcaff7eb89f1207730c5128c9a_16951&search_date=14122026&expected_price_uuid=01a27669-7d0b-8040-2c43-70becf2b4607&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lqz4QXSAcGjkiaUA1lUdlg&expected_price_source=share&expected_price_currency=usd&expected_price=204&marker=824481",
-     "to": "AUA"
-    },
     {
      "depart": "2027-01-16",
      "return": "2027-01-22",
@@ -756,6 +746,16 @@
      "to": "AUA"
     },
     {
+     "depart": "2027-02-17",
+     "return": "2027-02-21",
+     "price": 333,
+     "airline": "B6",
+     "stops": 0,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC1702AUA21021?t=UA18028569001802877900000290JFKAUA18032220001803304260001431AUAORDEWR_d60a9a032cd9369a240727656a46fe02_27726&search_date=19122026&expected_price_uuid=01a28bad-d2b3-8040-aa31-c8569bef391a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oWbKbcNEf3gOthgCVRLoDQ&expected_price_source=share&expected_price_currency=usd&expected_price=333&marker=824481",
+     "to": "AUA"
+    },
+    {
      "depart": "2027-01-05",
      "return": "2027-01-08",
      "price": 346,
@@ -768,11 +768,11 @@
    ]
   },
   "mia": {
-   "checked": "2026-12-18T23:44:52Z",
+   "checked": "2026-12-19T01:47:03Z",
    "place": null
   },
   "miami": {
-   "checked": "2026-12-18T23:44:52Z",
+   "checked": "2026-12-19T01:47:03Z",
    "place": "Miami",
    "code": "MIA",
    "trips": [
