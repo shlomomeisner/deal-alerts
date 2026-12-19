@@ -1,15 +1,15 @@
 {
  "miami": {
-  "checked": "2026-12-19T09:32:32Z",
+  "checked": "2026-12-19T11:34:37Z",
   "trips": [
    {
     "depart": "2027-02-17",
     "return": "2027-02-24",
-    "price": 89,
+    "price": 105,
     "airline": "F9",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1702MIA24021?t=F918028979401802909640000195LGAMIA18034881001803499200000185MIALGA_90ae130e645ae1bbe80a839c72bd03ad_7388&search_date=18122026&expected_price_uuid=01a28b2e-dc2a-8040-af4b-26fefe3dc55d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=n5j1FGDIYa9RMu_p1WOLQg&expected_price_source=share&expected_price_currency=usd&expected_price=89&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC1702MIA24021?t=F918028977001802909640000199LGAMIA18034881001803499200000185MIALGA_4dc386e5aa697b476286745c385c9c4a_8745&search_date=19122026&expected_price_uuid=01a28dd6-eaa7-8040-a59d-70e63bc822e4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEBFu1y1vu0MpUoGvgr4sg&expected_price_source=share&expected_price_currency=usd&expected_price=105&marker=824481",
     "to": "MIA"
    },
    {
@@ -205,7 +205,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-19T09:32:32Z",
+  "checked": "2026-12-19T11:34:37Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -410,7 +410,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-19T09:32:32Z",
+  "checked": "2026-12-19T11:34:37Z",
   "trips": [
    {
     "depart": "2027-02-08",
@@ -465,7 +465,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-19T09:32:32Z",
+  "checked": "2026-12-19T11:34:37Z",
   "trips": [
    {
     "depart": "2027-02-12",
@@ -768,7 +768,7 @@
    ]
   },
   "mia": {
-   "checked": "2026-12-19T09:32:32Z",
+   "checked": "2026-12-19T11:34:37Z",
    "place": null
   },
   "miami": {
@@ -908,7 +908,7 @@
   }
  },
  "israel": {
-  "checked": "2026-12-19T09:32:32Z",
+  "checked": "2026-12-19T11:34:37Z",
   "trips": [
    {
     "depart": "2027-02-02",
@@ -1113,7 +1113,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-19T09:32:32Z",
+  "checked": "2026-12-19T11:34:37Z",
   "trips": [
    {
     "depart": "2027-01-05",
@@ -1517,7 +1517,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-19T09:32:32Z",
+  "checked": "2026-12-19T11:34:37Z",
   "trips": [
    {
     "depart": "2027-02-01",
