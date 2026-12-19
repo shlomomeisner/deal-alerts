@@ -11,7 +11,7 @@
     0,
     0,
     0,
-    1,
+    0,
     0,
     0,
     0,
@@ -339,8 +339,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:03:14Z",
-   "last_ok": "2026-12-19T01:03:14Z",
+   "read_at": "2026-12-19T01:37:18Z",
+   "last_ok": "2026-12-19T01:37:18Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -362,8 +362,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T01:03:14Z",
-   "last_ok": "2026-12-19T01:03:14Z",
+   "read_at": "2026-12-19T01:37:18Z",
+   "last_ok": "2026-12-19T01:37:18Z",
    "items": 8,
    "sale_items": 8,
    "seeded": true
@@ -372,8 +372,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:03:15Z",
-   "last_ok": "2026-12-19T01:03:15Z",
+   "read_at": "2026-12-19T01:37:20Z",
+   "last_ok": "2026-12-19T01:37:20Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -492,8 +492,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:07:55Z",
-   "last_ok": "2026-12-19T01:07:55Z",
+   "read_at": "2026-12-19T01:37:23Z",
+   "last_ok": "2026-12-19T01:37:23Z",
    "items": 4,
    "sale_items": 4,
    "seeded": true
@@ -502,8 +502,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:03:15Z",
-   "last_ok": "2026-12-19T01:03:15Z",
+   "read_at": "2026-12-19T01:37:21Z",
+   "last_ok": "2026-12-19T01:37:21Z",
    "items": 1,
    "sale_items": 1,
    "seeded": true
@@ -542,10 +542,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:03:16Z",
-   "last_ok": "2026-12-19T01:03:16Z",
-   "items": 4,
-   "sale_items": 4,
+   "read_at": "2026-12-19T01:37:21Z",
+   "last_ok": "2026-12-19T01:37:21Z",
+   "items": 3,
+   "sale_items": 3,
    "seeded": true
   },
   "Nordstrom Rack: Versace": {
@@ -582,8 +582,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:07:54Z",
-   "last_ok": "2026-12-19T01:07:54Z",
+   "read_at": "2026-12-19T01:37:22Z",
+   "last_ok": "2026-12-19T01:37:22Z",
    "items": 3,
    "sale_items": 3,
    "seeded": true
@@ -592,8 +592,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:07:55Z",
-   "last_ok": "2026-12-19T01:07:55Z",
+   "read_at": "2026-12-19T01:37:23Z",
+   "last_ok": "2026-12-19T01:37:23Z",
    "items": 1,
    "sale_items": 1,
    "seeded": true
@@ -1049,8 +1049,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:08:03Z",
-   "last_ok": "2026-12-19T01:08:03Z",
+   "read_at": "2026-12-19T01:37:31Z",
+   "last_ok": "2026-12-19T01:37:31Z",
    "items": 196,
    "sale_items": 121,
    "seeded": true
@@ -1072,10 +1072,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T01:08:11Z",
-   "last_ok": "2026-12-19T01:08:11Z",
-   "items": 17,
-   "sale_items": 10,
+   "read_at": "2026-12-19T01:37:39Z",
+   "last_ok": "2026-12-19T01:37:39Z",
+   "items": 18,
+   "sale_items": 11,
    "seeded": true
   },
   "Jomashop": {
@@ -1091,5 +1091,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T01:35:28Z"
+ "updated": "2026-12-19T01:37:52Z"
 }
