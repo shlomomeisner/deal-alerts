@@ -422,8 +422,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:11:40Z",
-   "last_ok": "2026-12-19T00:11:40Z",
+   "read_at": "2026-12-19T00:48:22Z",
+   "last_ok": "2026-12-19T00:48:22Z",
    "items": 31,
    "sale_items": 23,
    "seeded": true
@@ -939,47 +939,95 @@
   "Boy Smells": {
    "on": true,
    "fails": 0,
-   "checks": []
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T00:48:13Z",
+   "last_ok": "2026-12-19T00:48:13Z",
+   "items": 45,
+   "sale_items": 27,
+   "seeded": true
   },
   "Nordstrom Rack: Stuart Weitzman": {
    "on": true,
    "fails": 0,
-   "checks": []
+   "checks": [],
+   "read_at": "2026-12-19T00:48:16Z",
+   "last_ok": "2026-12-19T00:48:16Z",
+   "items": 72,
+   "sale_items": 72,
+   "seeded": true
   },
   "Nordstrom Rack: Longchamp": {
    "on": true,
    "fails": 0,
-   "checks": []
+   "checks": [],
+   "read_at": "2026-12-19T00:48:16Z",
+   "last_ok": "2026-12-19T00:48:16Z",
+   "items": 38,
+   "sale_items": 37,
+   "seeded": true
   },
   "Nordstrom Rack: Marc Jacobs": {
    "on": true,
    "fails": 0,
-   "checks": []
+   "checks": [],
+   "read_at": "2026-12-19T00:48:17Z",
+   "last_ok": "2026-12-19T00:48:17Z",
+   "items": 24,
+   "sale_items": 24,
+   "seeded": true
   },
   "Nordstrom Rack: Tumi": {
    "on": true,
    "fails": 0,
-   "checks": []
+   "checks": [],
+   "read_at": "2026-12-19T00:48:18Z",
+   "last_ok": "2026-12-19T00:48:18Z",
+   "items": 2,
+   "sale_items": 2,
+   "seeded": true
   },
   "Nordstrom Rack: Kate Spade": {
    "on": true,
    "fails": 0,
-   "checks": []
+   "checks": [],
+   "read_at": "2026-12-19T00:48:19Z",
+   "last_ok": "2026-12-19T00:48:19Z",
+   "items": 28,
+   "sale_items": 28,
+   "seeded": true
   },
   "Nordstrom Rack: Emporio Armani": {
    "on": true,
    "fails": 0,
-   "checks": []
+   "checks": [],
+   "read_at": "2026-12-19T00:48:19Z",
+   "last_ok": "2026-12-19T00:48:19Z",
+   "items": 25,
+   "sale_items": 25,
+   "seeded": true
   },
   "Nordstrom Rack: Balmain": {
    "on": true,
    "fails": 0,
-   "checks": []
+   "checks": [],
+   "read_at": "2026-12-19T00:48:20Z",
+   "last_ok": "2026-12-19T00:48:20Z",
+   "items": 5,
+   "sale_items": 5,
+   "seeded": true
   },
   "Nordstrom Rack: Theory": {
    "on": true,
    "fails": 0,
-   "checks": []
+   "checks": [],
+   "read_at": "2026-12-19T00:48:21Z",
+   "last_ok": "2026-12-19T00:48:21Z",
+   "items": 72,
+   "sale_items": 72,
+   "seeded": true
   },
   "Touch of Modern: designer ties": {
    "on": true,
@@ -1037,5 +1085,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T00:41:19Z"
+ "updated": "2026-12-19T00:48:30Z"
 }
