@@ -1331,10 +1331,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:53:17Z",
-   "last_ok": "2026-12-19T15:53:17Z",
-   "items": 366,
-   "sale_items": 330,
+   "read_at": "2026-12-19T16:40:05Z",
+   "last_ok": "2026-12-19T16:40:05Z",
+   "items": 365,
+   "sale_items": 329,
    "seeded": true
   },
   "A.P.C.": {
@@ -1377,8 +1377,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:48:10Z",
-   "last_ok": "2026-12-19T15:48:10Z",
+   "read_at": "2026-12-19T16:39:57Z",
+   "last_ok": "2026-12-19T16:39:57Z",
    "items": 395,
    "sale_items": 369,
    "seeded": true
@@ -1400,8 +1400,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:48:11Z",
-   "last_ok": "2026-12-19T15:48:11Z",
+   "read_at": "2026-12-19T16:39:58Z",
+   "last_ok": "2026-12-19T16:39:58Z",
    "items": 365,
    "sale_items": 275,
    "seeded": true
@@ -1423,8 +1423,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:53:10Z",
-   "last_ok": "2026-12-19T15:53:10Z",
+   "read_at": "2026-12-19T16:40:02Z",
+   "last_ok": "2026-12-19T16:40:02Z",
    "items": 263,
    "sale_items": 120,
    "seeded": true
@@ -1607,8 +1607,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:48:11Z",
-   "last_ok": "2026-12-19T15:48:11Z",
+   "read_at": "2026-12-19T16:39:59Z",
+   "last_ok": "2026-12-19T16:39:59Z",
    "items": 287,
    "sale_items": 278,
    "seeded": true
@@ -1622,8 +1622,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:53:05Z",
-   "last_ok": "2026-12-19T15:53:05Z",
+   "read_at": "2026-12-19T16:39:59Z",
+   "last_ok": "2026-12-19T16:39:59Z",
    "items": 128,
    "sale_items": 18,
    "seeded": true
@@ -1645,8 +1645,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:53:08Z",
-   "last_ok": "2026-12-19T15:53:08Z",
+   "read_at": "2026-12-19T16:40:00Z",
+   "last_ok": "2026-12-19T16:40:00Z",
    "items": 49,
    "sale_items": 12,
    "seeded": true
@@ -1819,8 +1819,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T15:53:14Z",
-   "last_ok": "2026-12-19T15:53:14Z",
+   "read_at": "2026-12-19T16:40:03Z",
+   "last_ok": "2026-12-19T16:40:03Z",
    "items": 72,
    "sale_items": 71,
    "seeded": true
@@ -1829,8 +1829,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T15:53:14Z",
-   "last_ok": "2026-12-19T15:53:14Z",
+   "read_at": "2026-12-19T16:40:04Z",
+   "last_ok": "2026-12-19T16:40:04Z",
    "items": 34,
    "sale_items": 33,
    "seeded": true
@@ -1839,10 +1839,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T15:53:16Z",
-   "last_ok": "2026-12-19T15:53:16Z",
-   "items": 24,
-   "sale_items": 24,
+   "read_at": "2026-12-19T16:40:04Z",
+   "last_ok": "2026-12-19T16:40:04Z",
+   "items": 23,
+   "sale_items": 23,
    "seeded": true
   },
   "Nordstrom Rack: Tumi": {
@@ -1951,5 +1951,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T16:34:55Z"
+ "updated": "2026-12-19T16:40:11Z"
 }
