@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-18T22:30:29Z",
+  "checked": "2026-12-19T00:31:34Z",
   "trips": [
    {
     "depart": "2027-02-17",
@@ -103,6 +103,26 @@
     "to": "MIA"
    },
    {
+    "depart": "2027-01-20",
+    "return": "2027-01-23",
+    "price": 143,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC2001MIA23011?t=F918004249201800448860000399EWRATLMIA18007038001800734640000514MIADFWLGA_03f389c27975490212b3ba3954ba6472_11927&search_date=17122026&expected_price_uuid=01a28405-64ec-8040-a146-cf410e8f21ee&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hZKFw6FBeKP-Hb6ShR3LgA&expected_price_source=share&expected_price_currency=usd&expected_price=143&marker=824481",
+    "to": "MIA"
+   },
+   {
+    "depart": "2027-01-26",
+    "return": "2027-02-01",
+    "price": 143,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC2601MIA01021?t=F918009433201800971100000463EWRATLMIA18015028801801526520000394MIAATLEWR_ad1f6ce3343e4f20547107e7dc8d2e3e_11923&search_date=17122026&expected_price_uuid=01a285db-2680-8040-2681-06525d6637aa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vy_am6_lOnpHXMxijjk5UQ&expected_price_source=share&expected_price_currency=usd&expected_price=143&marker=824481",
+    "to": "MIA"
+   },
+   {
     "depart": "2027-01-12",
     "return": "2027-01-19",
     "price": 158,
@@ -171,11 +191,21 @@
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1701MIA20011?t=AA18001656001800177300000195JFKMIA18004283401800439140000180MIALGA_326507a85ea4e6c128138c8cefe92879_14153&search_date=14122026&expected_price_uuid=01a27530-73d1-8030-6a3d-42b3059b10b5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jXlNE7HBjMY2LFSm4oaTbw&expected_price_source=share&expected_price_currency=usd&expected_price=170&marker=824481",
     "to": "MIA"
+   },
+   {
+    "depart": "2027-01-20",
+    "return": "2027-01-23",
+    "price": 175,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2001MIA23011?t=AA18004248001800436500000195JFKMIA18006910201800702000000183MIAJFK_93fabfcd5758b18dfd9154da51865cd6_14606&search_date=17122026&expected_price_uuid=01a28405-64ec-8040-a146-cf410e8f21ee&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q9xCWMrERL1q0IX8jb2cCw&expected_price_source=share&expected_price_currency=usd&expected_price=175&marker=824481",
+    "to": "MIA"
    }
   ]
  },
  "cancun": {
-  "checked": "2026-12-18T22:30:29Z",
+  "checked": "2026-12-19T00:31:34Z",
   "trips": [
    {
     "depart": "2027-01-10",
@@ -330,11 +360,11 @@
    {
     "depart": "2026-12-31",
     "return": "2027-01-06",
-    "price": 482,
+    "price": 483,
     "airline": "UA",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC3112CUN06011?t=UA17987134801798729200000262EWRCUN17992237801799237400000227CUNEWR_70ffd96cfd849ffe8d04e5ee208cee5e_40045&search_date=15122026&expected_price_uuid=01a27c1a-26c7-8031-29d6-e7000763f3ee&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=46gOhPRIFC2Q6HhlUOm0tg&expected_price_source=share&expected_price_currency=usd&expected_price=482&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC3112CUN06011?t=UA17987185801798734300000262EWRCUN17992237801799237400000227CUNEWR_55b1a2d53ad291c92f7b1d92ccde5e24_40240&search_date=18122026&expected_price_uuid=01a28b97-f21d-8030-292a-bafa3f8b1619&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HH56bqR9CIT0xZrFzyjMzw&expected_price_source=share&expected_price_currency=usd&expected_price=483&marker=824481",
     "to": "CUN"
    },
    {
@@ -380,7 +410,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-18T22:30:29Z",
+  "checked": "2026-12-19T00:31:34Z",
   "trips": [
    {
     "depart": "2027-02-08",
@@ -403,6 +433,16 @@
     "to": "PTY"
    },
    {
+    "depart": "2027-01-14",
+    "return": "2027-01-19",
+    "price": 887,
+    "airline": "CM",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC1401PTY19011?t=CM17998932001799912940000329JFKPTY18003457801800363420000294PTYJFK_3f60c23fef2dbc2a34bd18535326b007_73803&search_date=16122026&expected_price_uuid=01a27e38-60ab-8030-242d-29453ec539e3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=58ElxqEUn652iVrTmhDbNg&expected_price_source=share&expected_price_currency=usd&expected_price=887&marker=824481",
+    "to": "PTY"
+   },
+   {
     "depart": "2026-12-31",
     "return": "2027-01-02",
     "price": 951,
@@ -410,6 +450,16 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC3112PTY02011?t=AV17987271001798766400000655JFKBOGPTY17988570001798894500000625PTYBOGJFK_1b9211a32b6b4923da6b910514e7cc04_78940&search_date=16122026&expected_price_uuid=01a27c58-b65c-8040-22b6-8243254883b7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_d8NIWyVPf9aekZlQQaA_Q&expected_price_source=share&expected_price_currency=usd&expected_price=951&marker=824481",
+    "to": "PTY"
+   },
+   {
+    "depart": "2026-12-31",
+    "return": "2027-01-02",
+    "price": 1042,
+    "airline": "CM",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC3112PTY02011?t=CM17986797601798699200000324JFKPTY17989269601798945140000303PTYJFK_675eac07233a13d31da4c3e6f9592fd3_86480&search_date=16122026&expected_price_uuid=01a27c58-b65c-8040-22b6-8243254883b7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aovRuxym68er9O4GX7NLgg&expected_price_source=share&expected_price_currency=usd&expected_price=1042&marker=824481",
     "to": "PTY"
    }
   ]
@@ -621,43 +671,43 @@
  },
  "search": {
   "pajar coat": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "gucci guilt perfum": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "gucci": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "ferag": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "guc": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "airpods": {
-   "checked": "2026-12-18T21:57:54Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "place to stay in miami jan 1": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "place to stay in miami jan 19-26": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "flight from. lga to m": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "flights": {
-   "checked": "2026-12-18T21:43:28Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "aruba": {
@@ -809,51 +859,51 @@
    ]
   },
   "flo": {
-   "checked": "2026-12-18T21:43:28Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "iphone duo": {
-   "checked": "2026-12-18T21:43:28Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "flight": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "tickets": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "fitbit air7": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "fitbit air": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "food": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "meta": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "monc": {
-   "checked": "2026-12-18T22:30:29Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "mon": {
-   "checked": "2026-12-18T22:30:29Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "suit supply": {
-   "checked": "2026-12-18T22:30:29Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   },
   "los": {
-   "checked": "2026-12-18T21:38:04Z",
+   "checked": "2026-12-19T00:31:34Z",
    "place": null
   }
  },
