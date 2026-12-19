@@ -176,6 +176,7 @@
       "url": "https://slickdeals.net/newsearch.php?q=tom+ford&searcharea=deals&searchin=first&rss=1"
     },
     {
+      "skip": "assassin|\\bgames?\\b|xbox|playstation|ps5|nintendo|switch 2|steam",
       "name": "Slickdeals: Creed",
       "category": "fragrance",
       "filter": "everything",
@@ -1490,6 +1491,7 @@
       "save": "all"
     },
     {
+      "skip": "assassin|\\bgames?\\b|xbox|playstation|ps5|nintendo|switch 2|steam",
       "name": "Slickdeals: Creed Aventus",
       "category": "fragrance",
       "filter": "everything",
