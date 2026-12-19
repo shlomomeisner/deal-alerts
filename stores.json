@@ -283,8 +283,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T02:58:23Z",
-   "last_ok": "2026-12-19T02:58:23Z",
+   "read_at": "2026-12-19T03:37:52Z",
+   "last_ok": "2026-12-19T03:37:52Z",
    "items": 129,
    "sale_items": 69,
    "seeded": true
@@ -339,8 +339,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T02:58:24Z",
-   "last_ok": "2026-12-19T02:58:24Z",
+   "read_at": "2026-12-19T03:37:53Z",
+   "last_ok": "2026-12-19T03:37:53Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -362,8 +362,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T02:58:25Z",
-   "last_ok": "2026-12-19T02:58:25Z",
+   "read_at": "2026-12-19T03:37:54Z",
+   "last_ok": "2026-12-19T03:37:54Z",
    "items": 8,
    "sale_items": 8,
    "seeded": true
@@ -372,8 +372,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:03:14Z",
-   "last_ok": "2026-12-19T03:03:14Z",
+   "read_at": "2026-12-19T03:37:54Z",
+   "last_ok": "2026-12-19T03:37:54Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -492,18 +492,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:03:17Z",
-   "last_ok": "2026-12-19T03:03:17Z",
-   "items": 4,
-   "sale_items": 4,
+   "read_at": "2026-12-19T03:37:57Z",
+   "last_ok": "2026-12-19T03:37:57Z",
+   "items": 6,
+   "sale_items": 6,
    "seeded": true
   },
   "Nordstrom Rack: Ferragamo": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:03:15Z",
-   "last_ok": "2026-12-19T03:03:15Z",
+   "read_at": "2026-12-19T03:37:55Z",
+   "last_ok": "2026-12-19T03:37:55Z",
    "items": 1,
    "sale_items": 1,
    "seeded": true
@@ -542,8 +542,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:03:16Z",
-   "last_ok": "2026-12-19T03:03:16Z",
+   "read_at": "2026-12-19T03:37:56Z",
+   "last_ok": "2026-12-19T03:37:56Z",
    "items": 4,
    "sale_items": 4,
    "seeded": true
@@ -582,8 +582,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:03:18Z",
-   "last_ok": "2026-12-19T03:03:18Z",
+   "read_at": "2026-12-19T03:37:58Z",
+   "last_ok": "2026-12-19T03:37:58Z",
    "items": 3,
    "sale_items": 3,
    "seeded": true
@@ -592,8 +592,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:03:19Z",
-   "last_ok": "2026-12-19T03:03:19Z",
+   "read_at": "2026-12-19T03:37:59Z",
+   "last_ok": "2026-12-19T03:37:59Z",
    "items": 1,
    "sale_items": 1,
    "seeded": true
@@ -1236,10 +1236,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:03:29Z",
-   "last_ok": "2026-12-19T03:03:29Z",
-   "items": 194,
-   "sale_items": 121,
+   "read_at": "2026-12-19T03:38:08Z",
+   "last_ok": "2026-12-19T03:38:08Z",
+   "items": 195,
+   "sale_items": 122,
    "seeded": true
   },
   "Woot": {
@@ -1278,5 +1278,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T03:35:54Z"
+ "updated": "2026-12-19T03:38:19Z"
 }
