@@ -745,8 +745,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:50:09Z",
-   "last_ok": "2026-12-19T16:50:09Z",
+   "read_at": "2026-12-19T17:38:06Z",
+   "last_ok": "2026-12-19T17:38:06Z",
    "items": 444,
    "sale_items": 260,
    "seeded": true
@@ -768,8 +768,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:50:12Z",
-   "last_ok": "2026-12-19T16:50:12Z",
+   "read_at": "2026-12-19T17:38:09Z",
+   "last_ok": "2026-12-19T17:38:09Z",
    "items": 173,
    "sale_items": 57,
    "seeded": true
@@ -791,8 +791,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:54:44Z",
-   "last_ok": "2026-12-19T16:54:44Z",
+   "read_at": "2026-12-19T17:38:10Z",
+   "last_ok": "2026-12-19T17:38:10Z",
    "items": 53,
    "sale_items": 23,
    "seeded": true
@@ -1124,8 +1124,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:54:45Z",
-   "last_ok": "2026-12-19T16:54:45Z",
+   "read_at": "2026-12-19T17:38:10Z",
+   "last_ok": "2026-12-19T17:38:10Z",
    "items": 45,
    "sale_items": 26,
    "seeded": true
@@ -1446,8 +1446,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:50:11Z",
-   "last_ok": "2026-12-19T16:50:11Z",
+   "read_at": "2026-12-19T17:38:08Z",
+   "last_ok": "2026-12-19T17:38:08Z",
    "items": 296,
    "sale_items": 245,
    "seeded": true
@@ -1560,8 +1560,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:54:45Z",
-   "last_ok": "2026-12-19T16:54:45Z",
+   "read_at": "2026-12-19T17:38:11Z",
+   "last_ok": "2026-12-19T17:38:11Z",
    "items": 155,
    "sale_items": 63,
    "seeded": true
@@ -1576,8 +1576,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:54:46Z",
-   "last_ok": "2026-12-19T16:54:46Z",
+   "read_at": "2026-12-19T17:38:12Z",
+   "last_ok": "2026-12-19T17:38:12Z",
    "items": 78,
    "sale_items": 63,
    "seeded": true
@@ -1591,8 +1591,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:54:47Z",
-   "last_ok": "2026-12-19T16:54:47Z",
+   "read_at": "2026-12-19T17:38:13Z",
+   "last_ok": "2026-12-19T17:38:13Z",
    "items": 90,
    "sale_items": 44,
    "seeded": true
@@ -1781,6 +1781,32 @@
    "last_ok": "2026-12-19T17:20:46Z",
    "items": 125,
    "sale_items": 94,
+   "seeded": true
+  },
+  "Malone Souliers": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T17:38:03Z",
+   "last_ok": "2026-12-19T17:38:03Z",
+   "items": 131,
+   "sale_items": 130,
+   "seeded": true
+  },
+  "Johanna Ortiz": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T17:38:04Z",
+   "last_ok": "2026-12-19T17:38:04Z",
+   "items": 134,
+   "sale_items": 134,
    "seeded": true
   },
   "Nordstrom Rack: Tissot": {
@@ -1991,5 +2017,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T17:36:14Z"
+ "updated": "2026-12-19T17:38:20Z"
 }
