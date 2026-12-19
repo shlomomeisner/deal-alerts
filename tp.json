@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-19T13:39:02Z",
+  "checked": "2026-12-19T15:39:05Z",
   "trips": [
    {
     "depart": "2027-02-17",
@@ -205,7 +205,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-19T13:39:02Z",
+  "checked": "2026-12-19T15:39:05Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -248,16 +248,6 @@
     "to": "CUN"
    },
    {
-    "depart": "2027-02-05",
-    "return": "2027-02-10",
-    "price": 342,
-    "airline": "AM",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0502CUN10021?t=AM18018387001801877520000647JFKMEXCUN18022389601802271240000538CUNMEXJFK_b8d330ccd432261d908cb039ab416819_28353&search_date=12122026&expected_price_uuid=01a26a7b-2c3c-8040-218b-ff86bf27aa17&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hPGS-y2VVV85xUZUJ8j5iQ&expected_price_source=share&expected_price_currency=usd&expected_price=342&marker=824481",
-    "to": "CUN"
-   },
-   {
     "depart": "2027-01-22",
     "return": "2027-02-01",
     "price": 348,
@@ -275,16 +265,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC0402CUN08021?t=AM18017747401801823400000811LGADFWCUN18021192001802177100000965CUNMEXJFK_7715f5b43db166dfe197e4cafa1c20e9_29249&search_date=16122026&expected_price_uuid=01a28136-a29e-8031-6d27-e788c04bc18b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4iNf4Lnn41lZGceY1APOgA&expected_price_source=share&expected_price_currency=usd&expected_price=349&marker=824481",
-    "to": "CUN"
-   },
-   {
-    "depart": "2027-02-04",
-    "return": "2027-02-11",
-    "price": 350,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0402CUN11021?t=AM18017747401801823400000811LGADFWCUN18023253601802357640000538CUNMEXJFK_e2c0f2ca5a25613cadf3540207216fba_29002&search_date=12122026&expected_price_uuid=01a26a7c-5047-8031-6dec-d2a49d499e94&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aBJXU3m6zT6fmcGsqmtzHA&expected_price_source=share&expected_price_currency=usd&expected_price=350&marker=824481",
     "to": "CUN"
    },
    {
@@ -308,6 +288,26 @@
     "to": "CUN"
    },
    {
+    "depart": "2027-01-01",
+    "return": "2027-01-13",
+    "price": 361,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0101CUN13011?t=AA17987874001798803300000265JFKCUN17998486201799872200000393CUNMIALGA_d9d8f9793e66f9d713e80d1bdeb45e2f_30244&search_date=17122026&expected_price_uuid=01a282a9-76a6-8040-6f49-b049dec41ff5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jCt0cFcFbnygk7-ZEiZ8EA&expected_price_source=share&expected_price_currency=usd&expected_price=361&marker=824481",
+    "to": "CUN"
+   },
+   {
+    "depart": "2027-01-09",
+    "return": "2027-01-17",
+    "price": 364,
+    "airline": "AC",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0901CUN17011?t=AC17995002001799534700000575LGAYULCUN18002214001800262680000688CUNYYZLGA_6706e35bc685bcaae30d58329f43658f_30498&search_date=17122026&expected_price_uuid=01a281b6-45f0-8031-6382-59ae727ee509&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Nk3eimMYlgFRYOVm49vJvQ&expected_price_source=share&expected_price_currency=usd&expected_price=364&marker=824481",
+    "to": "CUN"
+   },
+   {
     "depart": "2027-01-17",
     "return": "2027-01-22",
     "price": 370,
@@ -315,6 +315,16 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1701CUN22011?t=AA18001698001800185700000265JFKCUN18006375001800651900000240CUNJFK_43d648e8c3344c2c1ab9fe91cdbfc011_30709&search_date=15122026&expected_price_uuid=01a27afc-4b33-8040-25c1-248136f1388b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3Fvil-sCkN8QoFufMk4iMA&expected_price_source=share&expected_price_currency=usd&expected_price=370&marker=824481",
+    "to": "CUN"
+   },
+   {
+    "depart": "2026-12-20",
+    "return": "2026-12-22",
+    "price": 403,
+    "airline": "B6",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2012CUN22121?t=B617977710001797786900000265JFKCUN17979390001797952440000224CUNJFK_cca48f54bc67322540e8ef65aaeaf756_33542&search_date=19122026&expected_price_uuid=01a28ea1-b3f0-8040-2c34-014e9fe3d4c0&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CYcdFK-znd4FA9hKG9i2kg&expected_price_source=share&expected_price_currency=usd&expected_price=403&marker=824481",
     "to": "CUN"
    },
    {
@@ -396,21 +406,11 @@
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0401CUN08011?t=UA17990641801799079900000262EWRCUN17993965801799410200000227CUNEWR_36841cfe11ace73b4db7c2c8b4098128_41340&search_date=18122026&expected_price_uuid=01a2897d-93e4-8030-e73f-bd94aee8ae04&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5sJyVTkgSUTctoeklivd8A&expected_price_source=share&expected_price_currency=usd&expected_price=497&marker=824481",
     "to": "CUN"
-   },
-   {
-    "depart": "2027-01-01",
-    "return": "2027-01-03",
-    "price": 498,
-    "airline": "UA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0101CUN03011?t=UA17987865601798802400000264EWRCUN17990067001799020500000230CUNEWR_5d5aefea861f31297c687645dd5f2146_41460&search_date=14122026&expected_price_uuid=01a27617-2845-8040-6aea-7a80c1679071&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dXkep4gbqUUtywQH06Mduw&expected_price_source=share&expected_price_currency=usd&expected_price=498&marker=824481",
-    "to": "CUN"
    }
   ]
  },
  "panama": {
-  "checked": "2026-12-19T13:39:02Z",
+  "checked": "2026-12-19T15:39:05Z",
   "trips": [
    {
     "depart": "2027-02-08",
@@ -465,7 +465,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-19T13:39:02Z",
+  "checked": "2026-12-19T15:39:05Z",
   "trips": [
    {
     "depart": "2027-02-12",
@@ -768,7 +768,7 @@
    ]
   },
   "mia": {
-   "checked": "2026-12-19T13:39:02Z",
+   "checked": "2026-12-19T15:39:05Z",
    "place": null
   },
   "miami": {
@@ -908,7 +908,7 @@
   }
  },
  "israel": {
-  "checked": "2026-12-19T13:39:02Z",
+  "checked": "2026-12-19T15:39:05Z",
   "trips": [
    {
     "depart": "2027-02-02",
@@ -1113,7 +1113,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-19T13:39:02Z",
+  "checked": "2026-12-19T15:39:05Z",
   "trips": [
    {
     "depart": "2027-01-05",
@@ -1517,7 +1517,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-19T13:39:02Z",
+  "checked": "2026-12-19T15:39:05Z",
   "trips": [
    {
     "depart": "2027-02-01",
