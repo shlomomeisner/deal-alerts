@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-19T07:31:42Z",
+  "checked": "2026-12-19T09:32:32Z",
   "trips": [
    {
     "depart": "2027-02-17",
@@ -205,7 +205,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-19T07:31:42Z",
+  "checked": "2026-12-19T09:32:32Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -410,7 +410,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-19T07:31:42Z",
+  "checked": "2026-12-19T09:32:32Z",
   "trips": [
    {
     "depart": "2027-02-08",
@@ -465,7 +465,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-19T07:31:42Z",
+  "checked": "2026-12-19T09:32:32Z",
   "trips": [
    {
     "depart": "2027-02-12",
@@ -768,7 +768,7 @@
    ]
   },
   "mia": {
-   "checked": "2026-12-19T07:31:42Z",
+   "checked": "2026-12-19T09:32:32Z",
    "place": null
   },
   "miami": {
@@ -908,7 +908,7 @@
   }
  },
  "israel": {
-  "checked": "2026-12-19T07:31:42Z",
+  "checked": "2026-12-19T09:32:32Z",
   "trips": [
    {
     "depart": "2027-02-02",
@@ -1113,7 +1113,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-19T07:31:42Z",
+  "checked": "2026-12-19T09:32:32Z",
   "trips": [
    {
     "depart": "2027-01-05",
@@ -1517,16 +1517,16 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-19T07:31:42Z",
+  "checked": "2026-12-19T09:32:32Z",
   "trips": [
    {
     "depart": "2027-02-01",
     "return": "2027-02-04",
-    "price": 163,
+    "price": 160,
     "airline": "F9",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0102SJU04021?t=F918014739001801504440000449LGAATLSJU18017486401801785720000678SJUATLEWR_35e6dddb33eff70ed1e9c80a433b5f21_13590&search_date=17122026&expected_price_uuid=01a285d5-b4bc-8040-a416-f7da5299c7c6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Tf3kkx4UHeHS2YM9qCz_6Q&expected_price_source=share&expected_price_currency=usd&expected_price=163&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0102SJU04021?t=F918014739001801504440000449LGAATLSJU18017486401801785720000678SJUATLEWR_35e6dddb33eff70ed1e9c80a433b5f21_13320&search_date=19122026&expected_price_uuid=01a28d7b-4633-8040-aaf2-2ac3d6669fbc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Tf3kkx4UHeHS2YM9qCz_6Q&expected_price_source=share&expected_price_currency=usd&expected_price=160&marker=824481",
     "to": "SJU"
    },
    {
@@ -1710,13 +1710,13 @@
     "to": "AUA"
    },
    {
-    "depart": "2027-01-29",
-    "return": "2027-02-02",
-    "price": 306,
-    "airline": "B6",
-    "stops": 1,
+    "depart": "2027-02-02",
+    "return": "2027-02-11",
+    "price": 308,
+    "airline": "AA",
+    "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2901PUJ02021?t=B618012561001801316760000951JFKSJUPUJ18015739201801584960000244PUJJFK_6c7bad502c02a773523e9823b1044031_25452&search_date=18122026&expected_price_uuid=01a289a2-139f-8040-aa7d-c6725b23bd6d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9ETFPXJhL1DiKaHKqdQF-Q&expected_price_source=share&expected_price_currency=usd&expected_price=306&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0202PUJ11021?t=AA18015672601801585620000246JFKPUJ18023566801802368800000262PUJJFK_c8726f02f0c1c92ad64796d36398d8d0_25616&search_date=15122026&expected_price_uuid=01a27995-ecc9-8040-21cf-deb0c7e6b8d5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lgF987GYHfuEOXLwSiRWBA&expected_price_source=share&expected_price_currency=usd&expected_price=308&marker=824481",
     "to": "PUJ"
    }
   ]
