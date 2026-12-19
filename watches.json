@@ -23,7 +23,7 @@
     }
    ],
    "news_at": "2026-12-19T06:37:50Z",
-   "last": "2026-12-19T07:39:48Z"
+   "last": "2026-12-19T08:32:58Z"
   },
   {
    "q": "Pajar coat",
@@ -32,7 +32,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T06:37:51Z",
-   "last": "2026-12-19T07:39:49Z"
+   "last": "2026-12-19T08:24:12Z"
   },
   {
    "q": "Guc",
@@ -41,7 +41,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T06:52:57Z",
-   "last": "2026-12-19T07:39:50Z"
+   "last": "2026-12-19T08:28:57Z"
   },
   {
    "q": "Ferag",
@@ -72,7 +72,7 @@
     }
    ],
    "news_at": "2026-12-19T07:02:54Z",
-   "last": "2026-12-19T07:34:49Z"
+   "last": "2026-12-19T08:31:01Z"
   },
   {
    "q": "AirPods",
@@ -139,8 +139,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-19T05:08:41Z",
-   "last": "2026-12-19T07:34:52Z"
+   "news_at": "2026-12-19T08:19:12Z",
+   "last": "2026-12-19T08:31:04Z"
   },
   {
    "q": "Place to stay in Miami Jan 19-26",
@@ -232,7 +232,7 @@
     }
    ],
    "news_at": "2026-12-19T05:39:25Z",
-   "last": "2026-12-19T07:34:57Z"
+   "last": "2026-12-19T08:32:49Z"
   },
   {
    "q": "Flights",
@@ -260,7 +260,7 @@
     }
    ],
    "news_at": "2026-12-19T06:22:35Z",
-   "last": "2026-12-19T07:34:54Z"
+   "last": "2026-12-19T08:32:48Z"
   },
   {
    "q": "Flo",
@@ -276,7 +276,7 @@
     }
    ],
    "news_at": "2026-12-19T06:07:27Z",
-   "last": "2026-12-19T07:35:00Z"
+   "last": "2026-12-19T08:32:52Z"
   },
   {
    "q": "Mia",
@@ -331,7 +331,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T07:30:08Z",
-   "last": "2026-12-19T07:30:08Z"
+   "last": "2026-12-19T08:30:59Z"
   },
   {
    "q": "iPhone Duo",
@@ -371,7 +371,7 @@
     }
    ],
    "news_at": "2026-12-19T06:17:23Z",
-   "last": "2026-12-19T07:39:47Z"
+   "last": "2026-12-19T08:32:57Z"
   },
   {
    "q": "Flight",
@@ -402,6 +402,12 @@
      "exact": true
     },
     {
+     "title": "St. Nicholas Food Pantry seeks new location after church sale",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd3UydnplcDdWTElNbU8yNHhVZXB2Y3VBUVQ4WXIwSmRicUZObk80aXV6OE83QS16SDQ2X21qQVF5T3FMSmFabkJqTl9PZWQyTzhuS05Yb1AyYnh2NUZsZVZhM0swdUZfQkpXN3NYZnQyTU8tYUphUFEta2RDZDBSbFBQajFScE9UeWhkclAxcmpYOVJOdTFKY0RqcUtuOGRFclHSAbYBQVVfeXFMUFNwM0dEUmtSdUdKMk1rUGwzSmYzX0QyWlRoZ0prZ2FXc3M0OEFPdnFiS2k3QkhkV3k4eFNvZWVpVHBKUjVhMDlfN3d2US04QndPQ0dkYkc1MnhmcEhNVUFQWW01bEVMMS15ZEU1V0tINl9NbnpQSk8wOXVNRXBMWWp1cWxCWDUzcFdLd2Y2aW1BUDBaeVVHbFYteWJiRWJFUi13dFF5a3pxa3d6LW9NN09IR3l2T0E?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
      "title": "News | True Food Kitchen finds buyer in bankruptcy sale",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1hndnBJb0VsYWZVMW9mWE5EaGc0eFRCMVdsUUV5dkRNQVl5OUc5anI2Y1BiZktiQ1RuNER4RmY5UXV1TGFhR2pCT2hEOXhKcEF6NHduYU9kRUppNnVGVUJ4dXdQZThHbzVLcEJyNXdXbXFDa2hSYmhzYlBNZ0MzMU1ub1lyMnpVeGJHZHJ5ZnNGV25x?oc=5",
      "upcoming": false,
@@ -410,12 +416,6 @@
     {
      "title": "Linq Tunnel Bus offering $5 fare discount for holiday food donations",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmFuX0FodWFxNUxKY2RON0luWEduNzNuWHNOQlZ0b2pQVlhRNWxfU2cyZkJJVFhNU3cwVWtsY3A4SVQ1SUVEdVJRVmRweHI0TmlVNUhNejkyY05lbXgwczVvTjI2anh3YVZZRHFRT2FTSHkzd0dhVVpuZjlxWEFSYWplT2FjV0VFVXJjaE4tTWtHOFdrbWZVMS13MHJSMTRy?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "St. Nicholas Food Pantry seeks new location after church sale",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRUF3TEF6ZjZMdnZaSzBmdUFzNVpjX0ZFeWZuUHRXQkdwQUNBUVdWY3lON2FlTnZYVHRqRVhkS05kcWdmaS1YZlBLSFdDYW1Kd0J6a3JwRzZSU1BseW1HTkxjVWlVY1F3ejdNcm9KLTE2TmtHV2JSaGpsQVpuNGVXdXhPUWpWai1xazdLWTkzTG5VX0szWHplSGhLN0FpRkhYNGE2UWFUZmtnQQ?oc=5",
      "upcoming": false,
      "exact": true
     },
@@ -432,8 +432,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-19T04:44:42Z",
-   "last": "2026-12-19T07:34:48Z"
+   "news_at": "2026-12-19T07:49:02Z",
+   "last": "2026-12-19T08:31:00Z"
   },
   {
    "q": "Fitbit air",
@@ -571,7 +571,7 @@
     }
    ],
    "news_at": "2026-12-19T07:39:44Z",
-   "last": "2026-12-19T07:39:44Z"
+   "last": "2026-12-19T08:32:55Z"
   },
   {
    "q": "meta",
@@ -617,7 +617,7 @@
     }
    ],
    "news_at": "2026-12-19T07:34:59Z",
-   "last": "2026-12-19T07:34:59Z"
+   "last": "2026-12-19T08:32:51Z"
   },
   {
    "q": "Miami",
@@ -642,7 +642,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T05:52:35Z",
-   "last": "2026-12-19T07:39:42Z"
+   "last": "2026-12-19T08:32:54Z"
   },
   {
    "q": "monc",
@@ -650,8 +650,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-19T05:23:46Z",
-   "last": "2026-12-19T07:34:53Z"
+   "news_at": "2026-12-19T08:31:05Z",
+   "last": "2026-12-19T08:31:05Z"
   },
   {
    "q": "Suit supply",
@@ -685,7 +685,7 @@
     }
    ],
    "news_at": "2026-12-19T05:47:49Z",
-   "last": "2026-12-19T07:39:54Z"
+   "last": "2026-12-19T08:29:01Z"
   },
   {
    "q": "Los",
@@ -701,7 +701,7 @@
     }
    ],
    "news_at": "2026-12-19T06:53:00Z",
-   "last": "2026-12-19T07:39:52Z"
+   "last": "2026-12-19T08:28:59Z"
   }
  ],
  "auto_i": 99,
