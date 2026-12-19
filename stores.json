@@ -40,10 +40,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T02:25:33Z",
-   "last_ok": "2026-12-19T02:25:33Z",
-   "items": 1135,
-   "sale_items": 840,
+   "read_at": "2026-12-19T03:08:23Z",
+   "last_ok": "2026-12-19T03:08:23Z",
+   "items": 1138,
+   "sale_items": 843,
    "seeded": true
   },
   "Ksubi": {
@@ -99,8 +99,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T02:25:35Z",
-   "last_ok": "2026-12-19T02:25:35Z",
+   "read_at": "2026-12-19T03:08:24Z",
+   "last_ok": "2026-12-19T03:08:24Z",
    "items": 206,
    "sale_items": 189,
    "seeded": true
@@ -920,6 +920,16 @@
    "fails": 0,
    "checks": [
     0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "read_at": "2026-12-19T02:30:23Z",
@@ -964,8 +974,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T02:15:38Z",
-   "last_ok": "2026-12-19T02:15:38Z",
+   "read_at": "2026-12-19T03:08:07Z",
+   "last_ok": "2026-12-19T03:08:07Z",
    "items": 37,
    "sale_items": 9,
    "seeded": true
@@ -977,8 +987,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T02:15:39Z",
-   "last_ok": "2026-12-19T02:15:39Z",
+   "read_at": "2026-12-19T03:08:08Z",
+   "last_ok": "2026-12-19T03:08:08Z",
    "items": 65,
    "sale_items": 63,
    "seeded": true
@@ -990,10 +1000,11 @@
     1,
     0,
     1,
+    1,
     1
    ],
-   "read_at": "2026-12-19T02:15:40Z",
-   "last_ok": "2026-12-19T02:15:40Z",
+   "read_at": "2026-12-19T03:08:08Z",
+   "last_ok": "2026-12-19T03:08:08Z",
    "items": 4,
    "sale_items": 3,
    "seeded": true
@@ -1007,8 +1018,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T02:20:20Z",
-   "last_ok": "2026-12-19T02:20:20Z",
+   "read_at": "2026-12-19T03:08:09Z",
+   "last_ok": "2026-12-19T03:08:09Z",
    "items": 47,
    "sale_items": 28,
    "seeded": true
@@ -1121,18 +1132,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T02:20:22Z",
-   "last_ok": "2026-12-19T02:20:22Z",
+   "read_at": "2026-12-19T03:08:10Z",
+   "last_ok": "2026-12-19T03:08:10Z",
    "items": 72,
-   "sale_items": 72,
+   "sale_items": 71,
    "seeded": true
   },
   "Nordstrom Rack: Longchamp": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T02:20:23Z",
-   "last_ok": "2026-12-19T02:20:23Z",
+   "read_at": "2026-12-19T03:08:11Z",
+   "last_ok": "2026-12-19T03:08:11Z",
    "items": 39,
    "sale_items": 38,
    "seeded": true
@@ -1141,8 +1152,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T02:20:24Z",
-   "last_ok": "2026-12-19T02:20:24Z",
+   "read_at": "2026-12-19T03:08:12Z",
+   "last_ok": "2026-12-19T03:08:12Z",
    "items": 23,
    "sale_items": 23,
    "seeded": true
@@ -1151,8 +1162,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T02:20:25Z",
-   "last_ok": "2026-12-19T02:20:25Z",
+   "read_at": "2026-12-19T03:08:12Z",
+   "last_ok": "2026-12-19T03:08:12Z",
    "items": 2,
    "sale_items": 2,
    "seeded": true
@@ -1253,5 +1264,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T03:03:58Z"
+ "updated": "2026-12-19T03:08:36Z"
 }
