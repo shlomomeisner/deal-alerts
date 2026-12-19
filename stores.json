@@ -1305,6 +1305,108 @@
    "sale_items": 246,
    "seeded": true
   },
+  "Rowing Blazers": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T05:47:06Z",
+   "last_ok": "2026-12-19T05:47:06Z",
+   "items": 254,
+   "sale_items": 171,
+   "seeded": true
+  },
+  "Schutz": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T05:47:08Z",
+   "last_ok": "2026-12-19T05:47:08Z",
+   "items": 255,
+   "sale_items": 174,
+   "seeded": true
+  },
+  "Bruno Magli": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T05:47:10Z",
+   "last_ok": "2026-12-19T05:47:10Z",
+   "items": 106,
+   "sale_items": 61,
+   "seeded": true
+  },
+  "A.L.C.": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T05:47:12Z",
+   "last_ok": "2026-12-19T05:47:12Z",
+   "items": 228,
+   "sale_items": 101,
+   "seeded": true
+  },
+  "Nordstrom Rack: Tissot": {
+   "on": true,
+   "fails": 0,
+   "checks": [],
+   "read_at": "2026-12-19T05:47:15Z",
+   "last_ok": "2026-12-19T05:47:15Z",
+   "items": 5,
+   "sale_items": 5,
+   "seeded": true
+  },
+  "Nordstrom Rack: Michael Kors": {
+   "on": true,
+   "fails": 0,
+   "checks": [],
+   "read_at": "2026-12-19T05:47:16Z",
+   "last_ok": "2026-12-19T05:47:16Z",
+   "items": 42,
+   "sale_items": 28,
+   "seeded": true
+  },
+  "Nordstrom Rack: Coach": {
+   "on": true,
+   "fails": 0,
+   "checks": [],
+   "read_at": "2026-12-19T05:47:17Z",
+   "last_ok": "2026-12-19T05:47:17Z",
+   "items": 6,
+   "sale_items": 6,
+   "seeded": true
+  },
+  "Nordstrom Rack: Vince": {
+   "on": true,
+   "fails": 0,
+   "checks": [],
+   "read_at": "2026-12-19T05:47:18Z",
+   "last_ok": "2026-12-19T05:47:18Z",
+   "items": 72,
+   "sale_items": 63,
+   "seeded": true
+  },
+  "Nordstrom Rack: Sam Edelman": {
+   "on": true,
+   "fails": 0,
+   "checks": [],
+   "read_at": "2026-12-19T05:47:21Z",
+   "last_ok": "2026-12-19T05:47:21Z",
+   "items": 72,
+   "sale_items": 61,
+   "seeded": true
+  },
   "Rebecca Minkoff": {
    "on": false,
    "fails": 0,
@@ -1421,10 +1523,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T05:03:16Z",
-   "last_ok": "2026-12-19T05:03:16Z",
-   "items": 195,
-   "sale_items": 122,
+   "read_at": "2026-12-19T05:47:29Z",
+   "last_ok": "2026-12-19T05:47:29Z",
+   "items": 197,
+   "sale_items": 121,
    "seeded": true
   },
   "Woot": {
@@ -1463,5 +1565,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T05:44:23Z"
+ "updated": "2026-12-19T05:47:40Z"
 }
