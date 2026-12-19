@@ -699,10 +699,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T03:55:31Z",
-   "last_ok": "2026-12-19T03:55:31Z",
-   "items": 90,
-   "sale_items": 12,
+   "read_at": "2026-12-19T04:39:29Z",
+   "last_ok": "2026-12-19T04:39:29Z",
+   "items": 89,
+   "sale_items": 11,
    "seeded": true
   },
   "Velasca": {
@@ -722,8 +722,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T03:55:33Z",
-   "last_ok": "2026-12-19T03:55:33Z",
+   "read_at": "2026-12-19T04:39:30Z",
+   "last_ok": "2026-12-19T04:39:30Z",
    "items": 235,
    "sale_items": 235,
    "seeded": true
@@ -1082,6 +1082,7 @@
    "checks": [
     0,
     0,
+    0,
     0
    ],
    "read_at": "2026-12-19T04:00:40Z",
@@ -1207,6 +1208,104 @@
    "last_ok": "2026-12-19T04:05:21Z",
    "items": 18,
    "sale_items": 11,
+   "seeded": true
+  },
+  "Khaite": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T04:39:12Z",
+   "last_ok": "2026-12-19T04:39:12Z",
+   "items": 368,
+   "sale_items": 332,
+   "seeded": true
+  },
+  "A.P.C.": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T04:39:13Z",
+   "last_ok": "2026-12-19T04:39:13Z",
+   "items": 373,
+   "sale_items": 303,
+   "seeded": true
+  },
+  "Vince Camuto": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T04:39:16Z",
+   "last_ok": "2026-12-19T04:39:16Z",
+   "items": 395,
+   "sale_items": 369,
+   "seeded": true
+  },
+  "Marc Fisher LTD": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T04:39:18Z",
+   "last_ok": "2026-12-19T04:39:18Z",
+   "items": 366,
+   "sale_items": 275,
+   "seeded": true
+  },
+  "Mother": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T04:39:20Z",
+   "last_ok": "2026-12-19T04:39:20Z",
+   "items": 265,
+   "sale_items": 122,
+   "seeded": true
+  },
+  "Hudson Jeans": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T04:39:22Z",
+   "last_ok": "2026-12-19T04:39:22Z",
+   "items": 297,
+   "sale_items": 246,
+   "seeded": true
+  },
+  "Rebecca Minkoff": {
+   "on": true,
+   "fails": 0,
+   "checks": [],
+   "read_at": "2026-12-19T04:39:24Z",
+   "last_ok": "2026-12-19T04:39:24Z",
+   "items": 204,
+   "sale_items": 74,
+   "seeded": true
+  },
+  "Tecovas": {
+   "on": true,
+   "fails": 0,
+   "checks": [],
+   "read_at": "2026-12-19T04:39:26Z",
+   "last_ok": "2026-12-19T04:39:26Z",
+   "items": 100,
+   "sale_items": 79,
    "seeded": true
   },
   "Nordstrom Rack: Stuart Weitzman": {
@@ -1345,5 +1444,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T04:33:01Z"
+ "updated": "2026-12-19T04:39:38Z"
 }
