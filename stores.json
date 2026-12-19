@@ -168,8 +168,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:50:04Z",
-   "last_ok": "2026-12-19T16:50:04Z",
+   "read_at": "2026-12-19T17:35:54Z",
+   "last_ok": "2026-12-19T17:35:54Z",
    "items": 40,
    "sale_items": 14,
    "seeded": true
@@ -432,18 +432,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:50:06Z",
-   "last_ok": "2026-12-19T16:50:06Z",
+   "read_at": "2026-12-19T17:35:57Z",
+   "last_ok": "2026-12-19T17:35:57Z",
    "items": 68,
-   "sale_items": 34,
+   "sale_items": 33,
    "seeded": true
   },
   "Nordstrom Rack: Tod's": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:50:07Z",
-   "last_ok": "2026-12-19T16:50:07Z",
+   "read_at": "2026-12-19T17:35:58Z",
+   "last_ok": "2026-12-19T17:35:58Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -452,8 +452,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:50:07Z",
-   "last_ok": "2026-12-19T16:50:07Z",
+   "read_at": "2026-12-19T17:35:59Z",
+   "last_ok": "2026-12-19T17:35:59Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -572,8 +572,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:45:08Z",
-   "last_ok": "2026-12-19T16:45:08Z",
+   "read_at": "2026-12-19T17:35:50Z",
+   "last_ok": "2026-12-19T17:35:50Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -676,8 +676,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:50:04Z",
-   "last_ok": "2026-12-19T16:50:04Z",
+   "read_at": "2026-12-19T17:35:55Z",
+   "last_ok": "2026-12-19T17:35:55Z",
    "items": 289,
    "sale_items": 89,
    "seeded": true
@@ -722,8 +722,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:50:08Z",
-   "last_ok": "2026-12-19T16:50:08Z",
+   "read_at": "2026-12-19T17:35:59Z",
+   "last_ok": "2026-12-19T17:35:59Z",
    "items": 234,
    "sale_items": 234,
    "seeded": true
@@ -1170,8 +1170,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:45:08Z",
-   "last_ok": "2026-12-19T16:45:08Z",
+   "read_at": "2026-12-19T17:35:51Z",
+   "last_ok": "2026-12-19T17:35:51Z",
    "items": 174,
    "sale_items": 174,
    "seeded": true
@@ -1193,10 +1193,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:45:08Z",
-   "last_ok": "2026-12-19T16:45:08Z",
-   "items": 143,
-   "sale_items": 128,
+   "read_at": "2026-12-19T17:35:52Z",
+   "last_ok": "2026-12-19T17:35:52Z",
+   "items": 142,
+   "sale_items": 127,
    "seeded": true
   },
   "Dolce Vita": {
@@ -1216,10 +1216,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:50:02Z",
-   "last_ok": "2026-12-19T16:50:02Z",
+   "read_at": "2026-12-19T17:35:53Z",
+   "last_ok": "2026-12-19T17:35:53Z",
    "items": 239,
-   "sale_items": 87,
+   "sale_items": 88,
    "seeded": true
   },
   "Ulla Johnson": {
@@ -1525,6 +1525,8 @@
    "on": true,
    "fails": 0,
    "checks": [
+    0,
+    0,
     0,
     0,
     0,
@@ -1989,5 +1991,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T17:30:49Z"
+ "updated": "2026-12-19T17:36:14Z"
 }
