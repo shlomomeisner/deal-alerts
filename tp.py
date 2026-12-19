@@ -31,12 +31,17 @@ def link_matches(link,dep,ret,price):
 	def C(a,b):return abs(time.mktime(time.strptime(a,'%Y-%m-%d'))-time.mktime(time.strptime(b,'%Y-%m-%d')))<=1296e2
 	if len(A)>=2 and not(C(A[0],dep)and C(A[-1],ret)):return False
 	D=re.search('[?&]expected_price=(\\d+(?:\\.\\d+)?)',link);return not D or abs(float(D.group(1))-float(price))<=1
+def stops_match(link,stops,stops_back):
+	B=re.search('[?&]t=([^&]+)',link);A=re.findall('\\d{20}((?:[A-Z]{3})+)',B.group(1).split('_')[0])if B else[]
+	if len(A)!=2:return True
+	return len(A[0])//3-2==(stops or 0)and len(A[1])//3-2==(stops_back or 0)
 def trip(row):
 	A=row;C,D=(A.get('departure_at')or'')[:10],(A.get('return_at')or'')[:10]
 	if not C or not D or D<=C or A.get('price')is None:return
 	B=A.get('link')or''
 	if not from_nyc(A,B):return
 	if B and not link_matches(B,C,D,A['price']):return
+	if not stops_match(B,A.get('transfers',0),A.get('return_transfers',A.get('transfers',0))):return
 	E='https://www.aviasales.com'+B+('&'if'?'in B else'?')+'marker='+MARKER if B else None;return{'depart':C,'return':D,'price':round(float(A['price'])),'airline':A.get('airline',''),'stops':A.get('transfers',0),'stops_back':A.get('return_transfers',A.get('transfers',0)),'url':E}
 def best_trips(origin,dest,months,n=6,nonstop_too=False):
 	I=nonstop_too;H=months;G=origin;C=[]
