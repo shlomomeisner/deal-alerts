@@ -23,7 +23,7 @@
     }
    ],
    "news_at": "2026-12-19T06:37:50Z",
-   "last": "2026-12-19T07:23:07Z"
+   "last": "2026-12-19T07:39:48Z"
   },
   {
    "q": "Pajar coat",
@@ -32,7 +32,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T06:37:51Z",
-   "last": "2026-12-19T07:23:09Z"
+   "last": "2026-12-19T07:39:49Z"
   },
   {
    "q": "Guc",
@@ -41,7 +41,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T06:52:57Z",
-   "last": "2026-12-19T07:23:10Z"
+   "last": "2026-12-19T07:39:50Z"
   },
   {
    "q": "Ferag",
@@ -371,7 +371,7 @@
     }
    ],
    "news_at": "2026-12-19T06:17:23Z",
-   "last": "2026-12-19T07:23:06Z"
+   "last": "2026-12-19T07:39:47Z"
   },
   {
    "q": "Flight",
@@ -540,12 +540,6 @@
      "exact": true
     },
     {
-     "title": "Softball Announces 2027 Schedule; Season Tickets on Sale Now!",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDJtMktlXzVLOWR4eG9NOU5Yc1hnOHljSDNtX0hYQWRWTGVlam9STkpkakViS0w0ZnM1RVp6TVJoU3V0azBBTlU1WlVZcElNOXJjT0kxdHBwMnBGbDladFk2bGlzYW9kMUQ2RTlyWnpNSGt5STczNURxS0R1TGdXM3ZQaVdvRWpJbFd6ZGhJUUUzMnFoYkYtWkN0RnNvWFJHZUxuakVyUQ?oc=5",
-     "upcoming": true,
-     "exact": true
-    },
-    {
      "title": "Men’s Volleyball Season Tickets Now on Sale",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ084YVE3SERhQnI0bDJnMUlVWlc2TXZYS1RPR2tia3VLRVpUTjZ6TWdwOUJxajFSVmU3OXdxdkRwdlhyQkdhdXAwNTBrYmNHcE9BU01GaG9GM0F0d1ZzUkRWc3FFTWI5c3c5cmpleXc5SFM1YjVfOG1lUG0yanBuNTBqQmFxbmxDRGh1MloxbHZzaU52T1ZJaUJHM0FFTC1FeE1aYzNZWldYcE5YTXAxbkQ3SQ?oc=5",
      "upcoming": false,
@@ -568,10 +562,16 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVDJzSXN0ei14ZU82S05hSjNkZVNCcGNILWRxcHkyU09UNDViN0ZUMmJzc3RyUUZUY0h2RGtwUVhkWUEtOHFLTTBLSml6N19jQVB3b05fUzV0cWdlRE5PRlNpUEp1aDFCdkcwOE9jSHU2ZVFnMS12Nk5ZQ0dKMTEzQ3lROXg0T29nRmFJdl9FQnVwU0VBRERvVENWXzZ4X0JBVC1oTnRuNGZzZDlwa0hXU2tVRVFCc0dw?oc=5",
      "upcoming": false,
      "exact": true
+    },
+    {
+     "title": "Charlotte FC Sprint Season Single Match Tickets On Sale Now!",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNnpYQ2k3OTJUVHdDeWxoNi1HbDRSNksyZGtYZVVXR2FSak9jcmZLT3k5MnB2QWZWMk9PMVRvYVhGb2lTN1ZZVFJwRFdvMjJwR25feVFkcEl6WGZJMGNBczRsYll3YzJySWkxajJzMlB1bC1BYXA2NFJMbDZSVnVQRkJRMVRoWFFKSkEzUmFxOTQ5QzlGYmlsMFdzYlF3QWFLU0l1ZA?oc=5",
+     "upcoming": false,
+     "exact": true
     }
    ],
-   "news_at": "2026-12-19T04:30:38Z",
-   "last": "2026-12-19T07:23:04Z"
+   "news_at": "2026-12-19T07:39:44Z",
+   "last": "2026-12-19T07:39:44Z"
   },
   {
    "q": "meta",
@@ -642,7 +642,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T05:52:35Z",
-   "last": "2026-12-19T07:23:02Z"
+   "last": "2026-12-19T07:39:42Z"
   },
   {
    "q": "monc",
@@ -685,7 +685,7 @@
     }
    ],
    "news_at": "2026-12-19T05:47:49Z",
-   "last": "2026-12-19T07:26:13Z"
+   "last": "2026-12-19T07:39:54Z"
   },
   {
    "q": "Los",
@@ -701,9 +701,9 @@
     }
    ],
    "news_at": "2026-12-19T06:53:00Z",
-   "last": "2026-12-19T07:26:11Z"
+   "last": "2026-12-19T07:39:52Z"
   }
  ],
- "auto_i": 75,
+ "auto_i": 87,
  "inbox_since": 1797626789818
 }
