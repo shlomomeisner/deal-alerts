@@ -960,10 +960,12 @@
     0,
     0,
     0,
+    0,
+    0,
     0
    ],
-   "read_at": "2026-12-19T03:03:39Z",
-   "last_ok": "2026-12-19T03:03:39Z",
+   "read_at": "2026-12-19T03:45:25Z",
+   "last_ok": "2026-12-19T03:45:25Z",
    "items": 115,
    "sale_items": 65,
    "seeded": true
@@ -973,10 +975,12 @@
    "fails": 0,
    "checks": [
     0,
+    0,
+    0,
     0
    ],
-   "read_at": "2026-12-19T03:03:40Z",
-   "last_ok": "2026-12-19T03:03:40Z",
+   "read_at": "2026-12-19T03:45:26Z",
+   "last_ok": "2026-12-19T03:45:26Z",
    "items": 104,
    "sale_items": 35,
    "seeded": true
@@ -986,10 +990,12 @@
    "fails": 0,
    "checks": [
     0,
+    0,
+    0,
     0
    ],
-   "read_at": "2026-12-19T03:08:07Z",
-   "last_ok": "2026-12-19T03:08:07Z",
+   "read_at": "2026-12-19T03:45:28Z",
+   "last_ok": "2026-12-19T03:45:28Z",
    "items": 37,
    "sale_items": 9,
    "seeded": true
@@ -999,29 +1005,27 @@
    "fails": 0,
    "checks": [
     0,
+    0,
+    0,
     0
    ],
-   "read_at": "2026-12-19T03:08:08Z",
-   "last_ok": "2026-12-19T03:08:08Z",
+   "read_at": "2026-12-19T03:45:30Z",
+   "last_ok": "2026-12-19T03:45:30Z",
    "items": 65,
    "sale_items": 63,
    "seeded": true
   },
   "Ember": {
-   "on": true,
+   "on": false,
    "fails": 0,
-   "checks": [
-    1,
-    0,
-    1,
-    1,
-    1
-   ],
-   "read_at": "2026-12-19T03:08:08Z",
-   "last_ok": "2026-12-19T03:08:08Z",
+   "checks": [],
+   "read_at": "2026-12-19T03:45:31Z",
+   "last_ok": "2026-12-19T03:45:31Z",
    "items": 4,
    "sale_items": 3,
-   "seeded": true
+   "seeded": true,
+   "off_at": 1797651943.1148896,
+   "off_reason": "5 of its last 7 links were dead"
   },
   "Boy Smells": {
    "on": true,
@@ -1030,10 +1034,12 @@
     0,
     0,
     0,
+    0,
+    0,
     0
    ],
-   "read_at": "2026-12-19T03:08:09Z",
-   "last_ok": "2026-12-19T03:08:09Z",
+   "read_at": "2026-12-19T03:45:32Z",
+   "last_ok": "2026-12-19T03:45:32Z",
    "items": 47,
    "sale_items": 28,
    "seeded": true
@@ -1146,8 +1152,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:08:10Z",
-   "last_ok": "2026-12-19T03:08:10Z",
+   "read_at": "2026-12-19T03:45:35Z",
+   "last_ok": "2026-12-19T03:45:35Z",
    "items": 72,
    "sale_items": 71,
    "seeded": true
@@ -1156,18 +1162,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:08:11Z",
-   "last_ok": "2026-12-19T03:08:11Z",
-   "items": 39,
-   "sale_items": 38,
+   "read_at": "2026-12-19T03:45:36Z",
+   "last_ok": "2026-12-19T03:45:36Z",
+   "items": 38,
+   "sale_items": 37,
    "seeded": true
   },
   "Nordstrom Rack: Marc Jacobs": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:08:12Z",
-   "last_ok": "2026-12-19T03:08:12Z",
+   "read_at": "2026-12-19T03:45:38Z",
+   "last_ok": "2026-12-19T03:45:38Z",
    "items": 23,
    "sale_items": 23,
    "seeded": true
@@ -1259,10 +1265,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T03:03:38Z",
-   "last_ok": "2026-12-19T03:03:38Z",
-   "items": 17,
-   "sale_items": 11,
+   "read_at": "2026-12-19T03:45:24Z",
+   "last_ok": "2026-12-19T03:45:24Z",
+   "items": 20,
+   "sale_items": 12,
    "seeded": true
   },
   "Jomashop": {
@@ -1278,5 +1284,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T03:40:43Z"
+ "updated": "2026-12-19T03:45:48Z"
 }
