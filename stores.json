@@ -552,8 +552,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:45:22Z",
-   "last_ok": "2026-12-19T01:45:22Z",
+   "read_at": "2026-12-19T02:20:25Z",
+   "last_ok": "2026-12-19T02:20:25Z",
    "items": 8,
    "sale_items": 8,
    "seeded": true
@@ -562,8 +562,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:45:23Z",
-   "last_ok": "2026-12-19T01:45:23Z",
+   "read_at": "2026-12-19T02:20:26Z",
+   "last_ok": "2026-12-19T02:20:26Z",
    "items": 2,
    "sale_items": 2,
    "seeded": true
@@ -699,8 +699,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T01:45:23Z",
-   "last_ok": "2026-12-19T01:45:23Z",
+   "read_at": "2026-12-19T02:20:26Z",
+   "last_ok": "2026-12-19T02:20:26Z",
    "items": 90,
    "sale_items": 12,
    "seeded": true
@@ -722,8 +722,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T01:45:24Z",
-   "last_ok": "2026-12-19T01:45:24Z",
+   "read_at": "2026-12-19T02:20:27Z",
+   "last_ok": "2026-12-19T02:20:27Z",
    "items": 235,
    "sale_items": 235,
    "seeded": true
@@ -745,8 +745,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T01:45:25Z",
-   "last_ok": "2026-12-19T01:45:25Z",
+   "read_at": "2026-12-19T02:20:29Z",
+   "last_ok": "2026-12-19T02:20:29Z",
    "items": 444,
    "sale_items": 257,
    "seeded": true
@@ -755,6 +755,8 @@
    "on": true,
    "fails": 0,
    "checks": [
+    0,
+    0,
     0,
     0,
     0
@@ -975,20 +977,22 @@
    "fails": 0,
    "checks": [
     0,
+    0,
+    0,
     0
    ],
-   "read_at": "2026-12-19T01:40:22Z",
-   "last_ok": "2026-12-19T01:40:22Z",
-   "items": 44,
-   "sale_items": 26,
+   "read_at": "2026-12-19T02:20:20Z",
+   "last_ok": "2026-12-19T02:20:20Z",
+   "items": 47,
+   "sale_items": 28,
    "seeded": true
   },
   "Nordstrom Rack: Stuart Weitzman": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:40:23Z",
-   "last_ok": "2026-12-19T01:40:23Z",
+   "read_at": "2026-12-19T02:20:22Z",
+   "last_ok": "2026-12-19T02:20:22Z",
    "items": 72,
    "sale_items": 72,
    "seeded": true
@@ -997,28 +1001,28 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:40:24Z",
-   "last_ok": "2026-12-19T01:40:24Z",
-   "items": 38,
-   "sale_items": 37,
+   "read_at": "2026-12-19T02:20:23Z",
+   "last_ok": "2026-12-19T02:20:23Z",
+   "items": 39,
+   "sale_items": 38,
    "seeded": true
   },
   "Nordstrom Rack: Marc Jacobs": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:40:25Z",
-   "last_ok": "2026-12-19T01:40:25Z",
-   "items": 24,
-   "sale_items": 24,
+   "read_at": "2026-12-19T02:20:24Z",
+   "last_ok": "2026-12-19T02:20:24Z",
+   "items": 23,
+   "sale_items": 23,
    "seeded": true
   },
   "Nordstrom Rack: Tumi": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:40:25Z",
-   "last_ok": "2026-12-19T01:40:25Z",
+   "read_at": "2026-12-19T02:20:25Z",
+   "last_ok": "2026-12-19T02:20:25Z",
    "items": 2,
    "sale_items": 2,
    "seeded": true
@@ -1119,5 +1123,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T02:15:52Z"
+ "updated": "2026-12-19T02:20:44Z"
 }
