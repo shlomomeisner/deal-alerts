@@ -1176,6 +1176,16 @@
     "to": "NAS"
    },
    {
+    "depart": "2027-01-05",
+    "return": "2027-01-19",
+    "price": 413,
+    "airline": "B6",
+    "stops": 0,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0501NAS19011?t=B617991405001799152560000201JFKNAS18003834001800435360000866NASFLLJFK_a90f914acf61ed2136d0d359c2cf13f1_34366&search_date=19122026&expected_price_uuid=01a28bcd-9971-8031-6497-f99fb496c83f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cl34wuMdFZGZNPoi7HtilA&expected_price_source=share&expected_price_currency=usd&expected_price=413&marker=824481",
+    "to": "NAS"
+   },
+   {
     "depart": "2027-02-11",
     "return": "2027-02-14",
     "price": 415,
@@ -1232,7 +1242,17 @@
     "airline": "AA",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2912NAS08011?t=AA17985240001798543620000327JFKCLTNAS17994070201799425680000311NASDCAJFK_225940dc5aae98fd04e5e08c7d180c95_39632&search_date=16122026&expected_price_uuid=01a27fe3-a908-8031-638a-eeb93f4eac81&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-rqB5DY3GFytk-yyQOqOaw&expected_price_source=share&expected_price_currency=usd&expected_price=473&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0301NAS09011?t=B617990061001799061660000926JFKFLLNAS17995194001799571600000870NASFLLLGA_a851c51db0b081a7c558454b7a2c8faa_36448&search_date=19122026&expected_price_uuid=01a28bd2-4d0a-8040-a1cb-0b6515606323&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CoGMK22SqMPYYAI69BIFgw&expected_price_source=share&expected_price_currency=usd&expected_price=438&marker=824481",
+    "to": "NAS"
+   },
+   {
+    "depart": "2027-01-03",
+    "return": "2027-01-09",
+    "price": 488,
+    "airline": "B6",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0301NAS09011?t=B617989801201798991760000194JFKNAS17994993001799510880000193NASEWR_5443134cb16b43c382ceaf4afca22cca_40625&search_date=19122026&expected_price_uuid=01a28bd2-4d0a-8040-a1cb-0b6515606323&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zpra711Wc6vepWxwrfrKqw&expected_price_source=share&expected_price_currency=usd&expected_price=488&marker=824481",
     "to": "NAS"
    },
    {
@@ -1256,13 +1276,13 @@
     "to": "NAS"
    },
    {
-    "depart": "2026-12-25",
-    "return": "2027-01-07",
-    "price": 516,
+    "depart": "2027-01-05",
+    "return": "2027-01-19",
+    "price": 527,
     "airline": "B6",
     "stops": 0,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2512NAS07011?t=B617982025201798214160000194JFKNAS17993352001799365620000507NASFLLLGA_42d1a2a328325f370cf145959501ca52_42869&search_date=13122026&expected_price_uuid=01a27070-d75f-8031-67d0-062b5f5a3cc6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zQzFfsDx5smPPwjPVb8lpQ&expected_price_source=share&expected_price_currency=usd&expected_price=516&marker=824481",
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0501NAS19011?t=B617991405001799152560000201JFKNAS18003666001800377580000183NASJFK_dbb51cb0fc4f8810b4e219e7ea3d028b_43823&search_date=19122026&expected_price_uuid=01a28bcd-9971-8031-6497-f99fb496c83f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1n6ZltVqrqGJjyIZ_GS1Yg&expected_price_source=share&expected_price_currency=usd&expected_price=527&marker=824481",
     "to": "NAS"
    },
    {
