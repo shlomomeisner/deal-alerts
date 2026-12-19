@@ -32,7 +32,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T15:58:38Z",
-   "last": "2026-12-19T17:05:19Z"
+   "last": "2026-12-19T17:17:04Z"
   },
   {
    "q": "Guc",
@@ -232,7 +232,7 @@
     }
    ],
    "news_at": "2026-12-19T15:27:56Z",
-   "last": "2026-12-19T17:05:16Z"
+   "last": "2026-12-19T17:17:02Z"
   },
   {
    "q": "Flights",
@@ -276,7 +276,7 @@
     }
    ],
    "news_at": "2026-12-19T15:28:00Z",
-   "last": "2026-12-19T17:05:20Z"
+   "last": "2026-12-19T17:17:05Z"
   },
   {
    "q": "Mia",
@@ -490,8 +490,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-19T14:11:27Z",
-   "last": "2026-12-19T17:00:30Z"
+   "news_at": "2026-12-19T17:16:56Z",
+   "last": "2026-12-19T17:16:56Z"
   },
   {
    "q": "Fitbit air7",
@@ -518,6 +518,12 @@
      "exact": false
     },
     {
+     "title": "Google Fitbit Air gets its first-ever discount — get one of the best screenless fitness trackers for less than $90",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVDB4aWZQeWp0YWhDcjNnSmFSZzJETkVDZWtydXA3TXV6ZzJNdzlqZ0Y2V25CN2NjOW1fckRlRFNRTTZrTVNlWU0ySmxPRHIyeXZQQXYtRDZVQmo4TFYzTlhkYlFndEhrLWFFSEF5WFdDUG51REItMHhJOTdQd3U0UVBlT0pHa0xOMG9FN3ZYTGhWdU9MTEg4bzR5TVN2N2FnbW5qcEtTRmZvZWJmTlE4UV9zQmE5eGlvUXBCTkdUUzZVaFFBVjlEeFRseUhkTm1vT2NGNnkzYWJTS1JtT09iUm5tX2dmc01Mb0VYR19oa2hJeU15MjZZbEpkYVRvc0tMUnFNYw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
      "title": "Make Every Step Count With This Nearly 40% Off Fitbit Fitness Tracker Deal",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWksySHNHZXJwMVdjeVVNMk5xeXEyT3FDeWFPUUtkcjd0MWVQZGZUYmxhT0N1eFM3WmlUbWFZdjVnTms3N1U0bUh6bXNhM1hHbm1lV0ZBeUJmLW9oVnNRWkJKWDdLN1pDallqZXhSUmYwSThZb2RyYVBQUjFWUGlPYXUtazEyaUZ0cm5rVzdhYUdEU3c?oc=5",
      "upcoming": false,
@@ -528,16 +534,10 @@
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjdBSnVWbnNRc1Q5bWplTXBlU3ZNQVVXQkxlc2xZYlIxQ0pINHRGLWtSTFNDU3lnTEM2ZDJfSXFrbVlFaGhTZGFfLUdTYVFiY0NubEw1aFc1VHdNcXZOdFVhUXNjcTBsdHBZb2x2bThTTnllTmVUMG51a2hiMjFGUzRNRzE4aExHa3hVcw?oc=5",
      "upcoming": false,
      "exact": false
-    },
-    {
-     "title": "Google Fitbit Air gets its first-ever discount — get one of the best screenless fitness trackers for less than $90",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVDB4aWZQeWp0YWhDcjNnSmFSZzJETkVDZWtydXA3TXV6ZzJNdzlqZ0Y2V25CN2NjOW1fckRlRFNRTTZrTVNlWU0ySmxPRHIyeXZQQXYtRDZVQmo4TFYzTlhkYlFndEhrLWFFSEF5WFdDUG51REItMHhJOTdQd3U0UVBlT0pHa0xOMG9FN3ZYTGhWdU9MTEg4bzR5TVN2N2FnbW5qcEtTRmZvZWJmTlE4UV9zQmE5eGlvUXBCTkdUUzZVaFFBVjlEeFRseUhkTm1vT2NGNnkzYWJTS1JtT09iUm5tX2dmc01Mb0VYR19oa2hJeU15MjZZbEpkYVRvc0tMUnFNYw?oc=5",
-     "upcoming": false,
-     "exact": false
     }
    ],
-   "news_at": "2026-12-19T14:11:29Z",
-   "last": "2026-12-19T17:05:12Z"
+   "news_at": "2026-12-19T17:16:57Z",
+   "last": "2026-12-19T17:16:57Z"
   },
   {
    "q": "Tickets",
@@ -583,7 +583,7 @@
     }
    ],
    "news_at": "2026-12-19T16:50:30Z",
-   "last": "2026-12-19T17:05:15Z"
+   "last": "2026-12-19T17:17:00Z"
   },
   {
    "q": "meta",
@@ -623,7 +623,7 @@
     }
    ],
    "news_at": "2026-12-19T14:31:22Z",
-   "last": "2026-12-19T17:05:18Z"
+   "last": "2026-12-19T17:17:03Z"
   },
   {
    "q": "Miami",
@@ -648,7 +648,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T15:21:49Z",
-   "last": "2026-12-19T17:05:13Z"
+   "last": "2026-12-19T17:16:59Z"
   },
   {
    "q": "monc",
@@ -710,6 +710,6 @@
    "last": "2026-12-19T17:10:12Z"
   }
  ],
- "auto_i": 183,
+ "auto_i": 6,
  "inbox_since": 1797626789818
 }
