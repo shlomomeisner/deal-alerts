@@ -122,9 +122,9 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:45:06Z",
-   "last_ok": "2026-12-19T16:45:06Z",
-   "items": 301,
+   "read_at": "2026-12-19T17:30:35Z",
+   "last_ok": "2026-12-19T17:30:35Z",
+   "items": 300,
    "sale_items": 120,
    "seeded": true
   },
@@ -532,8 +532,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:45:06Z",
-   "last_ok": "2026-12-19T16:45:06Z",
+   "read_at": "2026-12-19T17:30:36Z",
+   "last_ok": "2026-12-19T17:30:36Z",
    "items": 4,
    "sale_items": 4,
    "seeded": true
@@ -814,8 +814,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:45:01Z",
-   "last_ok": "2026-12-19T16:45:01Z",
+   "read_at": "2026-12-19T17:30:31Z",
+   "last_ok": "2026-12-19T17:30:31Z",
    "items": 43,
    "sale_items": 30,
    "seeded": true
@@ -837,8 +837,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:45:02Z",
-   "last_ok": "2026-12-19T16:45:02Z",
+   "read_at": "2026-12-19T17:30:32Z",
+   "last_ok": "2026-12-19T17:30:32Z",
    "items": 285,
    "sale_items": 231,
    "seeded": true
@@ -860,8 +860,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:45:03Z",
-   "last_ok": "2026-12-19T16:45:03Z",
+   "read_at": "2026-12-19T17:30:33Z",
+   "last_ok": "2026-12-19T17:30:33Z",
    "items": 112,
    "sale_items": 53,
    "seeded": true
@@ -1147,8 +1147,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:45:04Z",
-   "last_ok": "2026-12-19T16:45:04Z",
+   "read_at": "2026-12-19T17:30:34Z",
+   "last_ok": "2026-12-19T17:30:34Z",
    "items": 315,
    "sale_items": 242,
    "seeded": true
@@ -1331,8 +1331,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:40:05Z",
-   "last_ok": "2026-12-19T16:40:05Z",
+   "read_at": "2026-12-19T17:30:28Z",
+   "last_ok": "2026-12-19T17:30:28Z",
    "items": 365,
    "sale_items": 329,
    "seeded": true
@@ -1354,8 +1354,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:45:00Z",
-   "last_ok": "2026-12-19T16:45:00Z",
+   "read_at": "2026-12-19T17:30:29Z",
+   "last_ok": "2026-12-19T17:30:29Z",
    "items": 372,
    "sale_items": 302,
    "seeded": true
@@ -1525,6 +1525,13 @@
    "on": true,
    "fails": 0,
    "checks": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0
    ],
@@ -1860,20 +1867,20 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:40:04Z",
-   "last_ok": "2026-12-19T16:40:04Z",
-   "items": 34,
-   "sale_items": 33,
+   "read_at": "2026-12-19T17:30:25Z",
+   "last_ok": "2026-12-19T17:30:25Z",
+   "items": 36,
+   "sale_items": 35,
    "seeded": true
   },
   "Nordstrom Rack: Marc Jacobs": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:40:04Z",
-   "last_ok": "2026-12-19T16:40:04Z",
-   "items": 23,
-   "sale_items": 23,
+   "read_at": "2026-12-19T17:30:26Z",
+   "last_ok": "2026-12-19T17:30:26Z",
+   "items": 24,
+   "sale_items": 24,
    "seeded": true
   },
   "Nordstrom Rack: Tumi": {
@@ -1982,5 +1989,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T17:26:10Z"
+ "updated": "2026-12-19T17:30:49Z"
 }
