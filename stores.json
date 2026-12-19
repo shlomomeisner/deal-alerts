@@ -329,8 +329,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T03:33:14Z",
-   "last_ok": "2026-12-19T03:33:14Z",
+   "read_at": "2026-12-19T04:05:23Z",
+   "last_ok": "2026-12-19T04:05:23Z",
    "items": 174,
    "sale_items": 110,
    "seeded": true
@@ -382,8 +382,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:33:13Z",
-   "last_ok": "2026-12-19T03:33:13Z",
+   "read_at": "2026-12-19T04:05:23Z",
+   "last_ok": "2026-12-19T04:05:23Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -402,8 +402,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:33:15Z",
-   "last_ok": "2026-12-19T03:33:15Z",
+   "read_at": "2026-12-19T04:05:25Z",
+   "last_ok": "2026-12-19T04:05:25Z",
    "items": 185,
    "sale_items": 93,
    "seeded": true
@@ -512,8 +512,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:33:16Z",
-   "last_ok": "2026-12-19T03:33:16Z",
+   "read_at": "2026-12-19T04:05:26Z",
+   "last_ok": "2026-12-19T04:05:26Z",
    "items": 5,
    "sale_items": 5,
    "seeded": true
@@ -1096,6 +1096,15 @@
    "fails": 0,
    "checks": [
     0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "read_at": "2026-12-19T04:00:40Z",
@@ -1108,6 +1117,9 @@
    "on": true,
    "fails": 0,
    "checks": [
+    0,
+    0,
+    0,
     0,
     0,
     0
@@ -1125,8 +1137,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T03:23:16Z",
-   "last_ok": "2026-12-19T03:23:16Z",
+   "read_at": "2026-12-19T04:05:19Z",
+   "last_ok": "2026-12-19T04:05:19Z",
    "items": 321,
    "sale_items": 321,
    "seeded": true
@@ -1138,8 +1150,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T03:23:17Z",
-   "last_ok": "2026-12-19T03:23:17Z",
+   "read_at": "2026-12-19T04:05:20Z",
+   "last_ok": "2026-12-19T04:05:20Z",
    "items": 25,
    "sale_items": 16,
    "seeded": true
@@ -1151,8 +1163,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T03:23:17Z",
-   "last_ok": "2026-12-19T03:23:17Z",
+   "read_at": "2026-12-19T04:05:20Z",
+   "last_ok": "2026-12-19T04:05:20Z",
    "items": 73,
    "sale_items": 22,
    "seeded": true
@@ -1164,8 +1176,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T03:28:10Z",
-   "last_ok": "2026-12-19T03:28:10Z",
+   "read_at": "2026-12-19T04:05:21Z",
+   "last_ok": "2026-12-19T04:05:21Z",
    "items": 18,
    "sale_items": 11,
    "seeded": true
@@ -1214,18 +1226,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:28:11Z",
-   "last_ok": "2026-12-19T03:28:11Z",
-   "items": 27,
-   "sale_items": 27,
+   "read_at": "2026-12-19T04:05:22Z",
+   "last_ok": "2026-12-19T04:05:22Z",
+   "items": 26,
+   "sale_items": 26,
    "seeded": true
   },
   "Nordstrom Rack: Emporio Armani": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T03:28:11Z",
-   "last_ok": "2026-12-19T03:28:11Z",
+   "read_at": "2026-12-19T04:05:22Z",
+   "last_ok": "2026-12-19T04:05:22Z",
    "items": 24,
    "sale_items": 24,
    "seeded": true
@@ -1306,5 +1318,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T04:00:54Z"
+ "updated": "2026-12-19T04:05:31Z"
 }
