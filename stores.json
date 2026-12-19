@@ -17,10 +17,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T08:54:50Z",
-   "last_ok": "2026-12-19T08:54:50Z",
-   "items": 55,
-   "sale_items": 33,
+   "read_at": "2026-12-19T09:46:08Z",
+   "last_ok": "2026-12-19T09:46:08Z",
+   "items": 53,
+   "sale_items": 32,
    "seeded": true
   },
   "Touch of Modern": {
@@ -283,9 +283,9 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T08:54:44Z",
-   "last_ok": "2026-12-19T08:54:44Z",
-   "items": 129,
+   "read_at": "2026-12-19T09:46:03Z",
+   "last_ok": "2026-12-19T09:46:03Z",
+   "items": 128,
    "sale_items": 69,
    "seeded": true
   },
@@ -339,8 +339,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T08:54:45Z",
-   "last_ok": "2026-12-19T08:54:45Z",
+   "read_at": "2026-12-19T09:46:04Z",
+   "last_ok": "2026-12-19T09:46:04Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -1390,8 +1390,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T08:54:45Z",
-   "last_ok": "2026-12-19T08:54:45Z",
+   "read_at": "2026-12-19T09:46:04Z",
+   "last_ok": "2026-12-19T09:46:04Z",
    "items": 228,
    "sale_items": 101,
    "seeded": true
@@ -1449,12 +1449,38 @@
    "sale_items": 16,
    "seeded": true
   },
+  "STAUD": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T09:45:59Z",
+   "last_ok": "2026-12-19T09:45:59Z",
+   "items": 168,
+   "sale_items": 114,
+   "seeded": true
+  },
+  "Jenni Kayne": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T09:46:01Z",
+   "last_ok": "2026-12-19T09:46:01Z",
+   "items": 120,
+   "sale_items": 77,
+   "seeded": true
+  },
   "Nordstrom Rack: Tissot": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T08:54:46Z",
-   "last_ok": "2026-12-19T08:54:46Z",
+   "read_at": "2026-12-19T09:46:05Z",
+   "last_ok": "2026-12-19T09:46:05Z",
    "items": 5,
    "sale_items": 5,
    "seeded": true
@@ -1463,8 +1489,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T08:54:47Z",
-   "last_ok": "2026-12-19T08:54:47Z",
+   "read_at": "2026-12-19T09:46:06Z",
+   "last_ok": "2026-12-19T09:46:06Z",
    "items": 42,
    "sale_items": 28,
    "seeded": true
@@ -1473,8 +1499,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T08:54:47Z",
-   "last_ok": "2026-12-19T08:54:47Z",
+   "read_at": "2026-12-19T09:46:07Z",
+   "last_ok": "2026-12-19T09:46:07Z",
    "items": 6,
    "sale_items": 6,
    "seeded": true
@@ -1483,8 +1509,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T08:54:49Z",
-   "last_ok": "2026-12-19T08:54:49Z",
+   "read_at": "2026-12-19T09:46:08Z",
+   "last_ok": "2026-12-19T09:46:08Z",
    "items": 72,
    "sale_items": 64,
    "seeded": true
@@ -1657,5 +1683,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T09:36:14Z"
+ "updated": "2026-12-19T09:46:25Z"
 }
