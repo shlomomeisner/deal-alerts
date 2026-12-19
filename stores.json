@@ -145,8 +145,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:44:06Z",
-   "last_ok": "2026-12-19T05:44:06Z",
+   "read_at": "2026-12-19T06:27:03Z",
+   "last_ok": "2026-12-19T06:27:03Z",
    "items": 99,
    "sale_items": 98,
    "seeded": true
@@ -283,8 +283,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:44:08Z",
-   "last_ok": "2026-12-19T05:44:08Z",
+   "read_at": "2026-12-19T06:27:05Z",
+   "last_ok": "2026-12-19T06:27:05Z",
    "items": 129,
    "sale_items": 69,
    "seeded": true
@@ -329,8 +329,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:39:10Z",
-   "last_ok": "2026-12-19T05:39:10Z",
+   "read_at": "2026-12-19T06:26:58Z",
+   "last_ok": "2026-12-19T06:26:58Z",
    "items": 174,
    "sale_items": 110,
    "seeded": true
@@ -339,8 +339,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T05:44:10Z",
-   "last_ok": "2026-12-19T05:44:10Z",
+   "read_at": "2026-12-19T06:27:06Z",
+   "last_ok": "2026-12-19T06:27:06Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -382,8 +382,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T05:39:11Z",
-   "last_ok": "2026-12-19T05:39:11Z",
+   "read_at": "2026-12-19T06:27:00Z",
+   "last_ok": "2026-12-19T06:27:00Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -402,10 +402,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T05:39:11Z",
-   "last_ok": "2026-12-19T05:39:11Z",
-   "items": 184,
-   "sale_items": 92,
+   "read_at": "2026-12-19T06:27:01Z",
+   "last_ok": "2026-12-19T06:27:01Z",
+   "items": 185,
+   "sale_items": 93,
    "seeded": true
   },
   "Shopbop": {
@@ -512,10 +512,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T05:39:12Z",
-   "last_ok": "2026-12-19T05:39:12Z",
-   "items": 5,
-   "sale_items": 5,
+   "read_at": "2026-12-19T06:27:01Z",
+   "last_ok": "2026-12-19T06:27:01Z",
+   "items": 4,
+   "sale_items": 4,
    "seeded": true
   },
   "Nordstrom Rack: Burberry": {
@@ -1235,8 +1235,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:39:08Z",
-   "last_ok": "2026-12-19T05:39:08Z",
+   "read_at": "2026-12-19T06:26:57Z",
+   "last_ok": "2026-12-19T06:26:57Z",
    "items": 18,
    "sale_items": 11,
    "seeded": true
@@ -1488,8 +1488,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T05:39:09Z",
-   "last_ok": "2026-12-19T05:39:09Z",
+   "read_at": "2026-12-19T06:26:58Z",
+   "last_ok": "2026-12-19T06:26:58Z",
    "items": 26,
    "sale_items": 26,
    "seeded": true
@@ -1498,8 +1498,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T05:39:10Z",
-   "last_ok": "2026-12-19T05:39:10Z",
+   "read_at": "2026-12-19T06:26:59Z",
+   "last_ok": "2026-12-19T06:26:59Z",
    "items": 24,
    "sale_items": 24,
    "seeded": true
@@ -1580,5 +1580,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T06:22:27Z"
+ "updated": "2026-12-19T06:27:13Z"
 }
