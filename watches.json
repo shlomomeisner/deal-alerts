@@ -32,7 +32,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T12:51:47Z",
-   "last": "2026-12-19T14:16:12Z"
+   "last": "2026-12-19T14:31:23Z"
   },
   {
    "q": "Guc",
@@ -41,7 +41,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T13:06:48Z",
-   "last": "2026-12-19T14:16:15Z"
+   "last": "2026-12-19T14:31:26Z"
   },
   {
    "q": "Ferag",
@@ -50,7 +50,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T14:01:31Z",
-   "last": "2026-12-19T14:16:17Z"
+   "last": "2026-12-19T14:31:29Z"
   },
   {
    "q": "Gucci",
@@ -239,7 +239,7 @@
     }
    ],
    "news_at": "2026-12-19T12:15:23Z",
-   "last": "2026-12-19T14:16:13Z"
+   "last": "2026-12-19T14:31:25Z"
   },
   {
    "q": "Mia",
@@ -294,7 +294,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-19T13:35:55Z",
-   "last": "2026-12-19T14:16:18Z"
+   "last": "2026-12-19T14:31:30Z"
   },
   {
    "q": "iPhone Duo",
@@ -408,7 +408,7 @@
     }
    ],
    "news_at": "2026-12-19T14:16:21Z",
-   "last": "2026-12-19T14:16:21Z"
+   "last": "2026-12-19T14:31:32Z"
   },
   {
    "q": "Fitbit air",
@@ -555,12 +555,6 @@
    "watch": false,
    "news": [
     {
-     "title": "Meta’s Black Friday Discount Returns: Quest 3S & Smart Glasses on Sale for a Limited Time",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SeDJSbVp4NnNuVzY3ODZYbDlhUExlX0hyLTBMaXVPcVZIbzR2dEJqNzZfWTBQZ0RYQjdCVmZOZ3g4bE9NTlJzQVZrMVhCX0o3Q1lFX213WFlCTU9fYUNDb1dRUW83UlhXZW43UzZiVUFVTGQxeFd3?oc=5",
-     "upcoming": true,
-     "exact": true
-    },
-    {
      "title": "The Meta Quest 3S and $25 Meta Quest gift cards are back on sale again one last time",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb3VQY082WmlKRUk3YlZIN0dmWnY0UG1EYkxsQ2lTRlRYNmxYcHhLTU5hMF9KZGNNeTg0dlVqZDN0NFdYcXVoMTVpOTBYcFRSM3JfYW44bElmYjBwU3FQLVN1QmRIRUE5dk11emJXdi1iUTBTMzl2bnlLdXZ4RnpjVnBQTklxM3lROUdqel9CSW1oZXE3VnE3UE5tQjFMNDZUVGN0WTBsV011WkloTVliUW8taWlCVEZTMWc?oc=5",
      "upcoming": false,
@@ -591,8 +585,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-19T11:28:26Z",
-   "last": "2026-12-19T14:11:36Z"
+   "news_at": "2026-12-19T14:31:22Z",
+   "last": "2026-12-19T14:31:22Z"
   },
   {
    "q": "Miami",
@@ -676,9 +670,9 @@
     }
    ],
    "news_at": "2026-12-19T13:06:50Z",
-   "last": "2026-12-19T14:16:16Z"
+   "last": "2026-12-19T14:31:28Z"
   }
  ],
- "auto_i": 3,
+ "auto_i": 15,
  "inbox_since": 1797626789818
 }

@@ -329,8 +329,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T13:37:54Z",
-   "last_ok": "2026-12-19T13:37:54Z",
+   "read_at": "2026-12-19T14:30:49Z",
+   "last_ok": "2026-12-19T14:30:49Z",
    "items": 174,
    "sale_items": 110,
    "seeded": true
@@ -382,8 +382,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T13:38:03Z",
-   "last_ok": "2026-12-19T13:38:03Z",
+   "read_at": "2026-12-19T14:31:02Z",
+   "last_ok": "2026-12-19T14:31:02Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -462,8 +462,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T13:37:52Z",
-   "last_ok": "2026-12-19T13:37:52Z",
+   "read_at": "2026-12-19T14:30:49Z",
+   "last_ok": "2026-12-19T14:30:49Z",
    "items": 65,
    "sale_items": 55,
    "seeded": true
@@ -472,8 +472,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T13:37:54Z",
-   "last_ok": "2026-12-19T13:37:54Z",
+   "read_at": "2026-12-19T14:30:51Z",
+   "last_ok": "2026-12-19T14:30:51Z",
    "items": 46,
    "sale_items": 46,
    "seeded": true
@@ -522,8 +522,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T13:37:54Z",
-   "last_ok": "2026-12-19T13:37:54Z",
+   "read_at": "2026-12-19T14:30:52Z",
+   "last_ok": "2026-12-19T14:30:52Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -1054,6 +1054,12 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "read_at": "2026-12-19T14:10:46Z",
@@ -1217,10 +1223,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T13:37:55Z",
-   "last_ok": "2026-12-19T13:37:55Z",
-   "items": 319,
-   "sale_items": 319,
+   "read_at": "2026-12-19T14:30:53Z",
+   "last_ok": "2026-12-19T14:30:53Z",
+   "items": 318,
+   "sale_items": 318,
    "seeded": true
   },
   "Veronica Beard": {
@@ -1240,8 +1246,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T13:37:56Z",
-   "last_ok": "2026-12-19T13:37:56Z",
+   "read_at": "2026-12-19T14:30:55Z",
+   "last_ok": "2026-12-19T14:30:55Z",
    "items": 27,
    "sale_items": 17,
    "seeded": true
@@ -1263,8 +1269,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T13:37:57Z",
-   "last_ok": "2026-12-19T13:37:57Z",
+   "read_at": "2026-12-19T14:30:55Z",
+   "last_ok": "2026-12-19T14:30:55Z",
    "items": 72,
    "sale_items": 22,
    "seeded": true
@@ -1286,8 +1292,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T13:37:58Z",
-   "last_ok": "2026-12-19T13:37:58Z",
+   "read_at": "2026-12-19T14:30:56Z",
+   "last_ok": "2026-12-19T14:30:56Z",
    "items": 18,
    "sale_items": 11,
    "seeded": true
@@ -1768,8 +1774,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T13:38:02Z",
-   "last_ok": "2026-12-19T13:38:02Z",
+   "read_at": "2026-12-19T14:31:01Z",
+   "last_ok": "2026-12-19T14:31:01Z",
    "items": 80,
    "sale_items": 5,
    "seeded": true
@@ -1820,5 +1826,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T14:26:05Z"
+ "updated": "2026-12-19T14:31:17Z"
 }
