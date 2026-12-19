@@ -14,6 +14,7 @@ def flight_is_stale(d):
 	if D and max(D)<int(A[:4]):return True
 	if d.get('return')and d['return']<A and not d.get('picked'):return True
 	if d.get('cheap_dates')and max(d['cheap_dates'])<A:return True
+	if d.get('buy_by')and d['buy_by']<A:return True
 	B=[]
 	for E in re.finditer('(?i)\\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\.?(?:\\s+\\d{1,2}(?:st|nd|rd|th)?)?,?\\s+(20\\d\\d)\\b',C):B.append((int(E.group(2)),MONTHS[E.group(1)[:3].lower()]))
 	if B:
@@ -195,25 +196,27 @@ def polite_host(url):
 	if'theflightdeal.com'in A and int(time.time()//300)%12!=0:return False
 	return True
 def flight_dates(post_url):
-	G=post_url;K,L=get(G)
-	if K in(403,429,503,0):BLOCKED.add(host(G));return
-	if K!=200 or not L:return{}
-	B=re.sub('[ \\t\\xa0]+',' ',page_text(L));A={};M=re.search('(?i)(valid for travel|travel (?:dates?|period|window)|dates?|travel)\\s*(?:is|are|:)?\\s*((?:in|from|between|during)?[^\\n.]{0,10}'+MON+'[^\\n.]{0,90})',B)
-	if M:A['window']=re.sub('\\s+',' ',M.group(2)).strip(' :-')[:110]
-	N=re.search('(?i)sample (?:travel )?dates?|example dates?|dates? (?:found|available|seen)|e\\.g\\.',B);E=SAMPLE.search(B,N.end())if N else None
-	if not E and'slickdeals.net'in G:S=B[B.find('Deal Details'):]if'Deal Details'in B else B;E=SAMPLE.search(S[:6000])
-	if E:
-		T,U,O,V,F=E.groups();C=MONTHS[T[:3].lower()];H=MONTHS[O[:3].lower()]if O else C;I=time.gmtime();J=int(F)if F else I.tm_year if C>=I.tm_mon else I.tm_year+1;P=J+(1 if H<C else 0)
-		if F and H<C:J-=1;P=int(F)
-		Q=f"{J:04d}-{C:02d}-{int(U):02d}"
-		if Q>=time.strftime('%Y-%m-%d',time.gmtime()):A['depart']=Q;A['return']=f"{P:04d}-{H:02d}-{int(V):02d}"
-	R=re.search('(?i)valid for travel\\s+((?:from|in|between|during)?[^\\n]{5,200}?)(?:\\.|\\n|$)',B)
-	if R:A['window']=re.sub('\\s+',' ',R.group(1)).strip(' :-')[:140]
-	D=cheap_dates(B)
-	if D:
-		A['cheap_dates']=D
-		if'depart'not in A or A['depart']not in D:A['depart'],A['return']=D[0],D[0]
-	return A
+	I=post_url;L,M=get(I)
+	if L in(403,429,503,0):BLOCKED.add(host(I));return
+	if L!=200 or not M:return{}
+	A=re.sub('[ \\t\\xa0]+',' ',page_text(M));B={};N=re.search('(?i)(valid for travel|travel (?:dates?|period|window)|dates?|travel)\\s*(?:is|are|:)?\\s*((?:in|from|between|during)?[^\\n.]{0,10}'+MON+'[^\\n.]{0,90})',A)
+	if N:B['window']=re.sub('\\s+',' ',N.group(2)).strip(' :-')[:110]
+	O=re.search('(?i)sample (?:travel )?dates?|example dates?|dates? (?:found|available|seen)|e\\.g\\.',A);G=SAMPLE.search(A,O.end())if O else None
+	if not G and'slickdeals.net'in I:U=A[A.find('Deal Details'):]if'Deal Details'in A else A;G=SAMPLE.search(U[:6000])
+	if G:
+		V,W,P,X,D=G.groups();E=MONTHS[V[:3].lower()];J=MONTHS[P[:3].lower()]if P else E;C=time.gmtime();K=int(D)if D else C.tm_year if E>=C.tm_mon else C.tm_year+1;Q=K+(1 if J<E else 0)
+		if D and J<E:K-=1;Q=int(D)
+		R=f"{K:04d}-{E:02d}-{int(W):02d}"
+		if R>=time.strftime('%Y-%m-%d',time.gmtime()):B['depart']=R;B['return']=f"{Q:04d}-{J:02d}-{int(X):02d}"
+	S=re.search('(?i)valid for travel\\s+((?:from|in|between|during)?[^\\n]{5,200}?)(?:\\.|\\n|$)',A)
+	if S:B['window']=re.sub('\\s+',' ',S.group(1)).strip(' :-')[:140]
+	F=re.search('(?i)must (?:be )?purchase[d]?[^.\\n]{0,80}?\\bby\\s+'+MON+'\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s*(20\\d\\d))?',A)
+	if F:C=time.gmtime();T=MONTHS[F.group(1)[:3].lower()];D=int(F.group(3))if F.group(3)else C.tm_year if T>=C.tm_mon-1 else C.tm_year+1;B['buy_by']=f"{D:04d}-{T:02d}-{int(F.group(2)):02d}"
+	H=cheap_dates(A)
+	if H:
+		B['cheap_dates']=H
+		if'depart'not in B:B['depart'],B['return']=H[0],H[0]
+	return B
 DATE1=re.compile('(?i)\\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?,?\\s+(20\\d\\d)\\b')
 def cheap_dates(text):
 	E=time.strftime('%Y-%m-%d',time.gmtime());A=[]
@@ -271,7 +274,7 @@ def main():
 	for E in FILES:
 		try:D[E]=json.load(open(E,encoding='utf-8'))
 		except(FileNotFoundError,json.JSONDecodeError):D[E]=[]
-	H=V=d=0;from watcher import first_price as w,was_price as x,is_roundup as y,has_any as P,ITEM_WORDS as e,SCENT_WORDS as f,is_watch as z,guess_category as A0,is_home;g=[int(B.group(1))for C in D.values()for A in C for D in(A.get('url')or'',A.get('source_url')or'')for B in[re.search('slickdeals\\.net/[fe]/(\\d{6,})',D)]if B];h=max(g)if g else 0
+	F=V=d=0;from watcher import first_price as w,was_price as x,is_roundup as y,has_any as P,ITEM_WORDS as e,SCENT_WORDS as f,is_watch as z,guess_category as A0,is_home;g=[int(B.group(1))for C in D.values()for A in C for D in(A.get('url')or'',A.get('source_url')or'')for B in[re.search('slickdeals\\.net/[fe]/(\\d{6,})',D)]if B];h=max(g)if g else 0
 	def i(d):A=re.search('slickdeals\\.net/[fe]/(\\d{6,})',(d.get('url')or'')+' '+(d.get('source_url')or''));return int(A.group(1))if A else 10**9
 	Q={}
 	for I in D.values():
@@ -281,39 +284,40 @@ def main():
 	for(E,I)in D.items():
 		R=[]
 		for A in I:
-			F=A.get('title')or'';S=re.search('slickdeals\\.net/[fe]/(\\d{6,})',(A.get('url')or'')+' '+(A.get('source_url')or''))
+			G=A.get('title')or'';S=re.search('slickdeals\\.net/[fe]/(\\d{6,})',(A.get('url')or'')+' '+(A.get('source_url')or''))
 			if S and h:
 				j=(h-int(S.group(1)))/SD_THREADS_PER_DAY
-				if j>MAX_SD_AGE_DAYS:H+=1;B=True;continue
+				if j>MAX_SD_AGE_DAYS:F+=1;B=True;continue
 				k=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-j*86400))
 				if not A.get('posted_at')or A['posted_at']>k:A['posted_at']=k;B=True
-			if M.get('accessory_re')and A.get('category')!='flights'and re.search(M['accessory_re'],F[:200],re.I)and not P(F,M.get('luxury_words',[])):H+=1;B=True;continue
-			if not A.get('exact')and re.search('(^|\\.)(bing\\.com|googlesyndication\\.com|doubleclick\\.net)$',host(A.get('url',''))):H+=1;B=True;continue
-			if'amazon.com'in host(A.get('url',''))and not A.get('store_reader')and re.search('[?&]smid=(?!ATVPDKIKX0DER\\b)[A-Z0-9]{8,}',A.get('url','')):H+=1;B=True;continue
-			if A.get('category')!='flights'and unverified_too_old(A):H+=1;B=True;continue
-			if A.get('category')=='flights'and GADGET.search(F)and re.search('\\$\\s?\\d',F):
+			if M.get('accessory_re')and A.get('category')!='flights'and re.search(M['accessory_re'],G[:200],re.I)and not P(G,M.get('luxury_words',[])):F+=1;B=True;continue
+			if not A.get('store_reader')and re.search('amazon\\.com/(?:[^/?#]+/)?(?:dp|gp/product)/\\d{9}[\\dX](?![A-Z0-9])',A.get('url',''),re.I):F+=1;B=True;continue
+			if not A.get('exact')and re.search('(^|\\.)(bing\\.com|googlesyndication\\.com|doubleclick\\.net)$',host(A.get('url',''))):F+=1;B=True;continue
+			if'amazon.com'in host(A.get('url',''))and not A.get('store_reader')and re.search('[?&]smid=(?!ATVPDKIKX0DER\\b)[A-Z0-9]{8,}',A.get('url','')):F+=1;B=True;continue
+			if A.get('category')!='flights'and unverified_too_old(A):F+=1;B=True;continue
+			if A.get('category')=='flights'and GADGET.search(G)and re.search('\\$\\s?\\d',G):
 				A['category'],B='tech',True
 				for L in('depart','return','window','picked','cheap_dates','date_links','fcode'):A.pop(L,None)
 				if A.get('source_url')and'google.com/travel'in A.get('url',''):A['url']=A['source_url']
 				A.pop('link_tried3',None);A.pop('link_tried4',None)
-			elif A.get('category')=='flights'and not_a_flight_deal(A):H+=1;B=True;continue
-			if'amazon.com'in host(A.get('url',''))and not A.get('store_reader')and(A.get('posted_at')or A.get('found_at')or'9')<time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-AMAZON_MAX_HOURS*3600)):H+=1;B=True;continue
-			if A.get('category')=='flights'and flight_is_stale(A):H+=1;B=True;continue
+			elif A.get('category')=='flights'and not_a_flight_deal(A):F+=1;B=True;continue
+			if'amazon.com'in host(A.get('url',''))and not A.get('store_reader')and(A.get('posted_at')or A.get('found_at')or'9')<time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(time.time()-AMAZON_MAX_HOURS*3600)):F+=1;B=True;continue
+			if A.get('category')=='flights'and flight_is_stale(A):F+=1;B=True;continue
 			l=product_key(A)
-			if l and Q.get(l)is not A:H+=1;B=True;continue
-			if'$'in F:
-				O,N=w(F),x(F)
+			if l and Q.get(l)is not A:F+=1;B=True;continue
+			if'$'in G:
+				O,N=w(G),x(G)
 				if O is not None and O!=A.get('price'):A['price']=O;B=True
 				if N and O and N>O and not A.get('was'):A['was']=N;A['pct']=A.get('pct')or round((1-O/N)*100);B=True
-			if A.get('category')=='watches'and not A.get('store_reader')and not z(F,M):A['category']=A0(F,{'category':'everything'},M);B=True
-			if A.get('category')in('everything','amazon','tech')and is_home(F):A['category']='home';B=True
-			m=y(F,M)
+			if A.get('category')=='watches'and not A.get('store_reader')and not z(G,M):A['category']=A0(G,{'category':'everything'},M);B=True
+			if A.get('category')in('everything','amazon','tech')and is_home(G):A['category']='home';B=True
+			m=y(G,M)
 			if bool(A.get('roundup'))!=m:A['roundup']=m;B=True
-			if A.get('category')=='fragrance'and P(F,e)and not P(F,f):A['category']='fashion';B=True
-			elif A.get('category')=='fashion'and P(F,f)and not P(F,e):A['category']='fragrance';B=True
+			if A.get('category')=='fragrance'and P(G,e)and not P(G,f):A['category']='fashion';B=True
+			elif A.get('category')=='fashion'and P(G,f)and not P(G,e):A['category']='fragrance';B=True
 			C=(A.get('title')or'').lower()
-			if any(re.search('(?<![a-z0-9])'+re.escape(A)+'(?![a-z0-9])',C)for A in v)or ACCESSORY.search(C)and not REAL_PRODUCT.search(C)or(GAME.search(C)or PLATFORM.search(C))and not HARDWARE.search(C)or CHEAP_JEWELRY.search(C):H+=1;B=True;continue
-			if A.get('category')=='flights'and re.search('\\b(hotel|resort|/double|/night|hostel)\\b',C):H+=1;B=True;continue
+			if any(re.search('(?<![a-z0-9])'+re.escape(A)+'(?![a-z0-9])',C)for A in v)or ACCESSORY.search(C)and not REAL_PRODUCT.search(C)or(GAME.search(C)or PLATFORM.search(C))and not HARDWARE.search(C)or CHEAP_JEWELRY.search(C):F+=1;B=True;continue
+			if A.get('category')=='flights'and re.search('\\b(hotel|resort|/double|/night|hostel)\\b',C):F+=1;B=True;continue
 			if A.get('category')=='watches'and any(A in C for A in SMARTWATCH):A['category']='tech';B=True
 			R.append(A)
 		D[E]=R
@@ -324,7 +328,7 @@ def main():
 	for(E,I)in D.items():
 		R,o=[],set()
 		for A in I:
-			if A.get('id')and(T.get(A['id'])is not A or A['id']in o):H+=1;B=True;continue
+			if A.get('id')and(T.get(A['id'])is not A or A['id']in o):F+=1;B=True;continue
 			o.add(A.get('id'));R.append(A)
 		D[E]=R
 	for I in D.values():
@@ -350,7 +354,7 @@ def main():
 				W=flight_dates(J)
 				if W is None and A.get('dates_fail',0)<24:A['dates_fail']=A.get('dates_fail',0)+1;B=True;continue
 				if W:
-					for L in('depart','return','window','picked','cheap_dates','date_links'):A.pop(L,None)
+					for L in('depart','return','window','picked','cheap_dates','date_links','buy_by'):A.pop(L,None)
 					A.update(W);A['route_fixed2']=False
 			A['dates_tried3']=A['dates_tried4']=A['dates_tried5']=A['dates_tried6']=True;B=True
 	for A in K:
@@ -387,16 +391,16 @@ def main():
 		A['link_tried3']=A['link_tried4']=True;B=True
 		if not is_post(A.get('url','')):A['url']=A['source_url']
 		if A.get('category')=='flights':A['source_url'],A['route_fixed2']=A['url'],True;A['url']=flight_link(A);V+=1;continue
-		G=None
-		if A.get('store_url'):G=follow(A['store_url'])or(A['store_url']if not is_post(A['store_url'])else None)
-		G=G or store_link_from_post(A['url'])
-		if not G and('costco'in(LAST_HINT.get('store')or'').lower()or re.search('(?i)\\bcostco\\b',A.get('title',''))):G=costco_match(A.get('title',''))
+		H=None
+		if A.get('store_url'):H=follow(A['store_url'])or(A['store_url']if not is_post(A['store_url'])else None)
+		H=H or store_link_from_post(A['url'])
+		if not H and('costco'in(LAST_HINT.get('store')or'').lower()or re.search('(?i)\\bcostco\\b',A.get('title',''))):H=costco_match(A.get('title',''))
 		if LAST_HINT.get('image')and not A.get('image'):A['image']=LAST_HINT['image']
-		if not G:G,_=store_search(A,LAST_HINT['store'])
-		if G and is_product(G):G=verified(G,A)
-		if G:
-			A['source_url'],A['url']=A['url'],G;V+=1
-			if not A.get('store'):A['store']=host(G).split('.')[-2].title()if'.'in host(G)else None
+		if not H:H,_=store_search(A,LAST_HINT['store'])
+		if H and is_product(H):H=verified(H,A)
+		if H:
+			A['source_url'],A['url']=A['url'],H;V+=1
+			if not A.get('store'):A['store']=host(H).split('.')[-2].title()if'.'in host(H)else None
 	for A in K:
 		if A.get('category')=='flights'or A.get('store_reader'):continue
 		a=is_product(A.get('url',''))
@@ -417,7 +421,7 @@ def main():
 		else:A['tried_at']=now_iso()
 		B=True
 	if b:
-		for E in D:A6=len(D[E]);D[E]=[A for A in D[E]if A['id']not in b];H+=A6-len(D[E])
+		for E in D:A6=len(D[E]);D[E]=[A for A in D[E]if A['id']not in b];F+=A6-len(D[E])
 	if B:
 		for(E,I)in D.items():
 			if not I and not os.path.exists(E):continue
@@ -425,5 +429,5 @@ def main():
 			if E.endswith('hunted.json'):I.reverse()
 			with open(E,'w',encoding='utf-8')as c:json.dump(I,c,indent=1,ensure_ascii=False)
 		with open(os.path.join(ROOT,'status.json'),'w')as c:json.dump({'last_run':now_iso()},c)
-	print(f"cleanup: store links fixed {V}, re-checked live {d}, removed {H}")
+	print(f"cleanup: store links fixed {V}, re-checked live {d}, removed {F}")
 if __name__=='__main__':main()
