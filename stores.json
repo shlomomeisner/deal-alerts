@@ -329,8 +329,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:54:48Z",
-   "last_ok": "2026-12-19T16:54:48Z",
+   "read_at": "2026-12-19T18:34:05Z",
+   "last_ok": "2026-12-19T18:34:05Z",
    "items": 174,
    "sale_items": 110,
    "seeded": true
@@ -462,20 +462,20 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:54:49Z",
-   "last_ok": "2026-12-19T16:54:49Z",
-   "items": 63,
-   "sale_items": 54,
+   "read_at": "2026-12-19T18:34:07Z",
+   "last_ok": "2026-12-19T18:34:07Z",
+   "items": 65,
+   "sale_items": 56,
    "seeded": true
   },
   "Nordstrom Rack: Cole Haan": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:54:50Z",
-   "last_ok": "2026-12-19T16:54:50Z",
-   "items": 47,
-   "sale_items": 47,
+   "read_at": "2026-12-19T18:34:08Z",
+   "last_ok": "2026-12-19T18:34:08Z",
+   "items": 46,
+   "sale_items": 46,
    "seeded": true
   },
   "Nordstrom Rack: MacKenzie-Childs": {
@@ -522,8 +522,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T16:54:50Z",
-   "last_ok": "2026-12-19T16:54:50Z",
+   "read_at": "2026-12-19T18:34:09Z",
+   "last_ok": "2026-12-19T18:34:09Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -1239,10 +1239,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:59:55Z",
-   "last_ok": "2026-12-19T16:59:55Z",
-   "items": 318,
-   "sale_items": 318,
+   "read_at": "2026-12-19T18:34:09Z",
+   "last_ok": "2026-12-19T18:34:09Z",
+   "items": 317,
+   "sale_items": 317,
    "seeded": true
   },
   "Veronica Beard": {
@@ -1262,10 +1262,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:59:56Z",
-   "last_ok": "2026-12-19T16:59:56Z",
-   "items": 26,
-   "sale_items": 16,
+   "read_at": "2026-12-19T18:34:11Z",
+   "last_ok": "2026-12-19T18:34:11Z",
+   "items": 25,
+   "sale_items": 15,
    "seeded": true
   },
   "Nisolo": {
@@ -1285,8 +1285,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:59:57Z",
-   "last_ok": "2026-12-19T16:59:57Z",
+   "read_at": "2026-12-19T18:34:11Z",
+   "last_ok": "2026-12-19T18:34:11Z",
    "items": 72,
    "sale_items": 22,
    "seeded": true
@@ -1308,8 +1308,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T16:59:57Z",
-   "last_ok": "2026-12-19T16:59:57Z",
+   "read_at": "2026-12-19T18:34:12Z",
+   "last_ok": "2026-12-19T18:34:12Z",
    "items": 18,
    "sale_items": 11,
    "seeded": true
@@ -1602,10 +1602,12 @@
    "fails": 0,
    "checks": [
     0,
+    0,
+    0,
     0
    ],
-   "read_at": "2026-12-19T16:54:47Z",
-   "last_ok": "2026-12-19T16:54:47Z",
+   "read_at": "2026-12-19T18:34:04Z",
+   "last_ok": "2026-12-19T18:34:04Z",
    "items": 22,
    "sale_items": 16,
    "seeded": true
@@ -1965,8 +1967,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:00:01Z",
-   "last_ok": "2026-12-19T17:00:01Z",
+   "read_at": "2026-12-19T18:34:16Z",
+   "last_ok": "2026-12-19T18:34:16Z",
    "items": 83,
    "sale_items": 5,
    "seeded": true
@@ -2017,5 +2019,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T17:38:20Z"
+ "updated": "2026-12-19T18:34:31Z"
 }

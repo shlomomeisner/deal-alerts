@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-19T16:30:48Z",
+  "checked": "2026-12-19T18:35:01Z",
   "trips": [
    {
     "depart": "2027-02-17",
@@ -63,6 +63,16 @@
     "to": "MIA"
    },
    {
+    "depart": "2027-01-21",
+    "return": "2027-01-27",
+    "price": 136,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC2101MIA27011?t=F918005113201800538560000454EWRATLMIA18010497001801078980000488MIAATLLGA_170d38e693b646d7ba67202681a02035_11320&search_date=19122026&expected_price_uuid=01a28f88-1a8e-8031-6933-863789dcba8a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SMsNztOZYUubQabfn69HIA&expected_price_source=share&expected_price_currency=usd&expected_price=136&marker=824481",
+    "to": "MIA"
+   },
+   {
     "depart": "2027-02-25",
     "return": "2027-03-03",
     "price": 137,
@@ -110,16 +120,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2601MIA01021?t=F918009433201800971100000463EWRATLMIA18015028801801526520000394MIAATLEWR_ad1f6ce3343e4f20547107e7dc8d2e3e_11923&search_date=17122026&expected_price_uuid=01a285db-2680-8040-2681-06525d6637aa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vy_am6_lOnpHXMxijjk5UQ&expected_price_source=share&expected_price_currency=usd&expected_price=143&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-01-20",
-    "return": "2027-02-01",
-    "price": 143,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2001MIA01021?t=F918004249201800448860000399EWRATLMIA18014965801801585740001486MIADTWLGA_10e5fddb953f2cb740ecc8930d640914_11870&search_date=15122026&expected_price_uuid=01a27c15-cd58-8040-65c1-cc8c25f51cde&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uRMDZs6pYpjwNOiQGKJEQw&expected_price_source=share&expected_price_currency=usd&expected_price=143&marker=824481",
     "to": "MIA"
    },
    {
@@ -205,7 +205,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-19T16:30:48Z",
+  "checked": "2026-12-19T18:35:01Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -410,7 +410,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-19T16:30:48Z",
+  "checked": "2026-12-19T18:35:01Z",
   "trips": [
    {
     "depart": "2027-02-08",
@@ -465,7 +465,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-19T16:30:48Z",
+  "checked": "2026-12-19T18:35:01Z",
   "trips": [
    {
     "depart": "2027-02-12",
@@ -908,7 +908,7 @@
   }
  },
  "israel": {
-  "checked": "2026-12-19T16:30:48Z",
+  "checked": "2026-12-19T18:35:01Z",
   "trips": [
    {
     "depart": "2027-02-02",
@@ -1113,7 +1113,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-19T16:30:48Z",
+  "checked": "2026-12-19T18:35:01Z",
   "trips": [
    {
     "depart": "2027-01-05",
