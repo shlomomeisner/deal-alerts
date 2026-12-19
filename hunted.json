@@ -1,22 +1,22 @@
 [
  {
-  "id": "202610290500-sony-wh1000xm5-refurb-woot",
+  "id": "202610290500-beats-studio-pro-refurb-woot",
   "category": "tech",
-  "checked_at": "2026-12-18T22:55:58Z",
+  "checked_at": "2026-12-18T22:55:59Z",
   "found_at": "2026-10-29T05:00:00Z",
   "hot": false,
-  "pct": 43,
-  "price": 227.99,
+  "pct": 60,
+  "price": 139.99,
   "source": "Woot",
   "store": "Woot",
-  "title": "Sony WH-1000XM5 ANC Headphones (Grade A refurb)",
+  "title": "Beats Studio Pro ANC Headphones (Grade A refurb)",
   "urgent": false,
-  "url": "https://electronics.woot.com/offers/sony-wh-1000xm5-wireless-active-noise-cancelling-headphones-grade-a-refurbished-5",
-  "was": 398,
-  "why": "Sony XM5 for $227.99 refurbished at Woot, 43% under list.",
+  "url": "https://electronics.woot.com/offers/beats-studio-pro-anc-wireless-headphones-grade-a-refurbished-4",
+  "was": 349.95,
+  "why": "Beats Studio Pro for $139.99 refurbished at Woot, 60% under list; deal runs until sold out.",
   "exact": true,
-  "similar": "https://www.google.com/search?q=site%3Awoot.com+Sony+WH-1000XM5+ANC+Headphones",
-  "taste": -1.59
+  "similar": "https://www.google.com/search?q=site%3Awoot.com+Beats+Studio+Pro+ANC+Headphones",
+  "taste": -0.69
  },
  {
   "id": "202610290500-beats-studio-buds-plus-refurb-woot",
@@ -38,23 +38,23 @@
   "taste": -0.69
  },
  {
-  "id": "202610290500-beats-studio-pro-refurb-woot",
+  "id": "202610290500-sony-wh1000xm5-refurb-woot",
   "category": "tech",
-  "checked_at": "2026-12-18T22:55:59Z",
+  "checked_at": "2026-12-18T22:55:58Z",
   "found_at": "2026-10-29T05:00:00Z",
   "hot": false,
-  "pct": 60,
-  "price": 139.99,
+  "pct": 43,
+  "price": 227.99,
   "source": "Woot",
   "store": "Woot",
-  "title": "Beats Studio Pro ANC Headphones (Grade A refurb)",
+  "title": "Sony WH-1000XM5 ANC Headphones (Grade A refurb)",
   "urgent": false,
-  "url": "https://electronics.woot.com/offers/beats-studio-pro-anc-wireless-headphones-grade-a-refurbished-4",
-  "was": 349.95,
-  "why": "Beats Studio Pro for $139.99 refurbished at Woot, 60% under list; deal runs until sold out.",
+  "url": "https://electronics.woot.com/offers/sony-wh-1000xm5-wireless-active-noise-cancelling-headphones-grade-a-refurbished-5",
+  "was": 398,
+  "why": "Sony XM5 for $227.99 refurbished at Woot, 43% under list.",
   "exact": true,
-  "similar": "https://www.google.com/search?q=site%3Awoot.com+Beats+Studio+Pro+ANC+Headphones",
-  "taste": -0.69
+  "similar": "https://www.google.com/search?q=site%3Awoot.com+Sony+WH-1000XM5+ANC+Headphones",
+  "taste": -1.59
  },
  {
   "id": "ea5c6ea7638d8448",
@@ -68,7 +68,7 @@
   "store": "Jomashop",
   "title": "Jomashop Pre-Holiday Sale: Up to 75% off + free shipping w/ $100",
   "urgent": false,
-  "url": "https://www.dealnews.com/Jomashop-Pre-Holiday-Sale-Up-to-75-off-free-shipping-w-100/22322565.html?iref=rss",
+  "url": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+Pre-Holiday+Up+to+75+off+%2B+w",
   "why": "Gucci 75% off",
   "exact": false,
   "similar": "https://www.google.com/search?q=site%3Ajomashop.com+Jomashop+Pre-Holiday+Up+to+75+off+%2B+w",
@@ -76,7 +76,8 @@
   "tried_at": "2026-12-18T22:55:59Z",
   "link_tried4": true,
   "source_url": "https://www.dealnews.com/Jomashop-Pre-Holiday-Sale-Up-to-75-off-free-shipping-w-100/22322565.html?iref=rss",
-  "pic_tried": true
+  "pic_tried": true,
+  "link_tried3": true
  },
  {
   "category": "fashion",
