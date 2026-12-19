@@ -1,0 +1,19 @@
+name: probe
+on:
+  push:
+    branches: [probe]
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: mkdir -p out && python3 probe20.py
+      - if: always()
+        run: |
+          cd out && git init -q && git checkout -q -b probe-shots && git add -A
+          git -c user.name=probe -c user.email=probe@users.noreply.github.com commit -qm "probe results 20"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" probe-shots
