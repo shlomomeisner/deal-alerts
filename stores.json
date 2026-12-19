@@ -806,6 +806,181 @@
    "sale_items": 5,
    "seeded": true
   },
+  "Birdies": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T00:40:56Z",
+   "last_ok": "2026-12-19T00:40:56Z",
+   "items": 76,
+   "sale_items": 76,
+   "seeded": true
+  },
+  "Sarah Flint": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T00:40:58Z",
+   "last_ok": "2026-12-19T00:40:58Z",
+   "items": 240,
+   "sale_items": 142,
+   "seeded": true
+  },
+  "Wolf & Shepherd": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T00:41:00Z",
+   "last_ok": "2026-12-19T00:41:00Z",
+   "items": 26,
+   "sale_items": 26,
+   "seeded": true
+  },
+  "Taft": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T00:41:02Z",
+   "last_ok": "2026-12-19T00:41:02Z",
+   "items": 89,
+   "sale_items": 88,
+   "seeded": true
+  },
+  "Frank And Oak": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T00:41:03Z",
+   "last_ok": "2026-12-19T00:41:03Z",
+   "items": 115,
+   "sale_items": 70,
+   "seeded": true
+  },
+  "HexClad": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T00:41:04Z",
+   "last_ok": "2026-12-19T00:41:04Z",
+   "items": 115,
+   "sale_items": 65,
+   "seeded": true
+  },
+  "Our Place": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T00:41:06Z",
+   "last_ok": "2026-12-19T00:41:06Z",
+   "items": 104,
+   "sale_items": 35,
+   "seeded": true
+  },
+  "Levoit": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T00:41:07Z",
+   "last_ok": "2026-12-19T00:41:07Z",
+   "items": 37,
+   "sale_items": 9,
+   "seeded": true
+  },
+  "Brooklinen": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T00:41:10Z",
+   "last_ok": "2026-12-19T00:41:10Z",
+   "items": 65,
+   "sale_items": 63,
+   "seeded": true
+  },
+  "Ember": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    1,
+    0
+   ],
+   "read_at": "2026-12-19T00:41:11Z",
+   "last_ok": "2026-12-19T00:41:11Z",
+   "items": 4,
+   "sale_items": 3,
+   "seeded": true
+  },
+  "Boy Smells": {
+   "on": true,
+   "fails": 0,
+   "checks": []
+  },
+  "Nordstrom Rack: Stuart Weitzman": {
+   "on": true,
+   "fails": 0,
+   "checks": []
+  },
+  "Nordstrom Rack: Longchamp": {
+   "on": true,
+   "fails": 0,
+   "checks": []
+  },
+  "Nordstrom Rack: Marc Jacobs": {
+   "on": true,
+   "fails": 0,
+   "checks": []
+  },
+  "Nordstrom Rack: Tumi": {
+   "on": true,
+   "fails": 0,
+   "checks": []
+  },
+  "Nordstrom Rack: Kate Spade": {
+   "on": true,
+   "fails": 0,
+   "checks": []
+  },
+  "Nordstrom Rack: Emporio Armani": {
+   "on": true,
+   "fails": 0,
+   "checks": []
+  },
+  "Nordstrom Rack: Balmain": {
+   "on": true,
+   "fails": 0,
+   "checks": []
+  },
+  "Nordstrom Rack: Theory": {
+   "on": true,
+   "fails": 0,
+   "checks": []
+  },
   "Touch of Modern: designer ties": {
    "on": true,
    "fails": 0,
@@ -862,5 +1037,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T00:34:17Z"
+ "updated": "2026-12-19T00:41:19Z"
 }
