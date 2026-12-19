@@ -21121,7 +21121,7 @@
   "url": "https://www.nordstromrack.com/s/kate-spade-new-york-nina-metallic-shoulder-bag/8372495?color=444445DBCW",
   "exact": true,
   "similar": "https://www.google.com/search?tbm=shop&q=Kate+Spade+New+York+nina+metallic+shoulder+bag",
-  "why": "85% off at Nordstrom Rack: Kate Spade",
+  "why": "84% off at Nordstrom Rack: Kate Spade",
   "category": "fashion",
   "source": "Nordstrom Rack: Kate Spade sale",
   "store": "Nordstrom Rack: Kate Spade",
@@ -65738,30 +65738,6 @@
   "taste": 0.69
  },
  {
-  "id": "7411dd224b864016",
-  "title": "JENNIFER TANK",
-  "url": "https://www.nililotan.com/products/jennifer-tank-1?variant=40034281062518",
-  "exact": true,
-  "similar": "https://www.nililotan.com/search?q=JENNIFER+TANK",
-  "why": "50% off at Nili Lotan",
-  "category": "fashion",
-  "source": "Nili Lotan sale",
-  "store": "Nili Lotan",
-  "store_reader": "Nili Lotan",
-  "urgent": false,
-  "hot": true,
-  "pct": 50,
-  "price": 75.0,
-  "was": 150.0,
-  "found_at": "2026-12-19T14:36:21Z",
-  "seen_at": "2026-12-19T15:24:30Z",
-  "checked_at": "2026-12-19T14:36:21Z",
-  "image": "https://cdn.shopify.com/s/files/1/0021/7595/9158/files/H21_11330_K65_JENNIFER_RIB_TANK_WASHED_BLACK.jpg?v=1750778825",
-  "gender": "women",
-  "kind": "CL Parent",
-  "taste": 0.69
- },
- {
   "id": "d811da16bd4f8796",
   "title": "JENNIFER TANK",
   "url": "https://www.nililotan.com/products/jennifer-tank-white?variant=44056758550646",
@@ -68496,7 +68472,7 @@
  {
   "id": "030876a22fb31888",
   "title": "American: New York – St. Thomas, US Virgin Islands. $281 (Basic Economy) / $381 (Regular Economy). Roundtrip, including all Taxes - The Flight Deal",
-  "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTJqBRIDTllDcgUSA1NUVBoaEgoyMDI3LTAxLTE3agUSA1NUVHIFEgNOWUNAAUgBmAEB&hl=en&gl=us&curr=USD",
+  "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMDJqBRIDTllDcgUSA1NUVBoaEgoyMDI3LTAyLTA5agUSA1NUVHIFEgNOWUNAAUgBmAEB&hl=en&gl=us&curr=USD",
   "why": "",
   "category": "flights",
   "source": "Google: Flight Deal NYC",
@@ -68506,9 +68482,8 @@
   "price": 281.0,
   "found_at": "2026-12-19T15:06:25Z",
   "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMXFEczdHVFIxTHdFUWdrU3BBaEtCVkhPSEJzU3Z1emxENm9DYU5ZbFpCWUQ0XzZtRTJEWHJPc2FwU1A1V1NEdGg1VU1yRkZ1a3BJTm8yMXM2Z3N2d2JjUmVlZ0ZaSFhkbjQtWHN6blhIUDhSNkc4a3U0WlpIMzBkOTFEOEc3XzktWnhoVmNjMUxwRXAxOTlJMlctbzNrYWs5ZWJFOXNLYmMwS1d5Zm9USGdOQ1VrUEcwbWRlNkV5Ujc2T0FjVFNvaDNtZGlFNy16ZFhNTDUta3V4ZUdZTERVQ3V6Y0M2dEo1Z1FZ?oc=5",
-  "picked": true,
-  "depart": "2027-01-12",
-  "return": "2027-01-17",
+  "depart": "2027-02-02",
+  "return": "2027-02-09",
   "fcode": [
    "NYC",
    "STT"
@@ -68596,15 +68571,6 @@
      "stops": 1,
      "stops_back": 2,
      "url": "https://www.aviasales.com/search/NYC1802PHX21021?t=F918029880001803019920000652LGADFWPHX18032461201803341400001468PHXLASATLEWR_162e27b020db3f98d6d1c2aad8e993ce_24098&search_date=19122026&expected_price_uuid=01a28ea4-6974-8040-ada2-48e94c148c61&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1IGA7KfwLUArYb13e8Kaug&expected_price_source=share&expected_price_currency=usd&expected_price=290&marker=824481"
-    },
-    {
-     "depart": "2026-12-24",
-     "return": "2026-12-25",
-     "price": 446,
-     "airline": "UA",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC2412PHX25121?t=AS17980992001798128540000609EWRDCAIADPHX17981784001798212600000450PHXSANEWR_ce93cef76f40563ca5edc06eabb512b4_37130&search_date=14122026&expected_price_uuid=01a27680-e221-8030-e543-2d0d7afc9af0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=I79cnyqERra24CfaQSjR0w&expected_price_source=share&expected_price_currency=usd&expected_price=446&marker=824481"
     },
     {
      "depart": "2027-01-02",
