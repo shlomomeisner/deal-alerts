@@ -122,10 +122,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:06:40Z",
-   "last_ok": "2026-12-19T15:06:40Z",
+   "read_at": "2026-12-19T15:58:09Z",
+   "last_ok": "2026-12-19T15:58:09Z",
    "items": 302,
-   "sale_items": 119,
+   "sale_items": 120,
    "seeded": true
   },
   "Frame": {
@@ -168,8 +168,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:11:24Z",
-   "last_ok": "2026-12-19T15:11:24Z",
+   "read_at": "2026-12-19T15:58:16Z",
+   "last_ok": "2026-12-19T15:58:16Z",
    "items": 40,
    "sale_items": 14,
    "seeded": true
@@ -532,10 +532,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T15:11:19Z",
-   "last_ok": "2026-12-19T15:11:19Z",
-   "items": 5,
-   "sale_items": 5,
+   "read_at": "2026-12-19T15:58:11Z",
+   "last_ok": "2026-12-19T15:58:11Z",
+   "items": 4,
+   "sale_items": 4,
    "seeded": true
   },
   "Nordstrom Rack: Tom Ford": {
@@ -572,8 +572,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T15:11:20Z",
-   "last_ok": "2026-12-19T15:11:20Z",
+   "read_at": "2026-12-19T15:58:13Z",
+   "last_ok": "2026-12-19T15:58:13Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -676,8 +676,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:11:23Z",
-   "last_ok": "2026-12-19T15:11:23Z",
+   "read_at": "2026-12-19T15:58:15Z",
+   "last_ok": "2026-12-19T15:58:15Z",
    "items": 289,
    "sale_items": 89,
    "seeded": true
@@ -860,8 +860,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:06:35Z",
-   "last_ok": "2026-12-19T15:06:35Z",
+   "read_at": "2026-12-19T15:58:05Z",
+   "last_ok": "2026-12-19T15:58:05Z",
    "items": 112,
    "sale_items": 53,
    "seeded": true
@@ -1147,10 +1147,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:06:37Z",
-   "last_ok": "2026-12-19T15:06:37Z",
-   "items": 318,
-   "sale_items": 245,
+   "read_at": "2026-12-19T15:58:07Z",
+   "last_ok": "2026-12-19T15:58:07Z",
+   "items": 317,
+   "sale_items": 244,
    "seeded": true
   },
   "Loeffler Randall": {
@@ -1170,8 +1170,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:11:19Z",
-   "last_ok": "2026-12-19T15:11:19Z",
+   "read_at": "2026-12-19T15:58:12Z",
+   "last_ok": "2026-12-19T15:58:12Z",
    "items": 174,
    "sale_items": 174,
    "seeded": true
@@ -1193,8 +1193,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:11:20Z",
-   "last_ok": "2026-12-19T15:11:20Z",
+   "read_at": "2026-12-19T15:58:13Z",
+   "last_ok": "2026-12-19T15:58:13Z",
    "items": 143,
    "sale_items": 128,
    "seeded": true
@@ -1216,8 +1216,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T15:11:22Z",
-   "last_ok": "2026-12-19T15:11:22Z",
+   "read_at": "2026-12-19T15:58:14Z",
+   "last_ok": "2026-12-19T15:58:14Z",
    "items": 239,
    "sale_items": 86,
    "seeded": true
@@ -1931,5 +1931,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T15:53:36Z"
+ "updated": "2026-12-19T15:58:27Z"
 }
