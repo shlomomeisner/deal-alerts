@@ -992,8 +992,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:18:14Z",
-   "last_ok": "2026-12-19T05:18:14Z",
+   "read_at": "2026-12-19T06:06:57Z",
+   "last_ok": "2026-12-19T06:06:57Z",
    "items": 104,
    "sale_items": 35,
    "seeded": true
@@ -1007,10 +1007,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:18:14Z",
-   "last_ok": "2026-12-19T05:18:14Z",
-   "items": 37,
-   "sale_items": 9,
+   "read_at": "2026-12-19T06:06:57Z",
+   "last_ok": "2026-12-19T06:06:57Z",
+   "items": 35,
+   "sale_items": 8,
    "seeded": true
   },
   "Brooklinen": {
@@ -1022,8 +1022,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:18:16Z",
-   "last_ok": "2026-12-19T05:18:16Z",
+   "read_at": "2026-12-19T06:06:58Z",
+   "last_ok": "2026-12-19T06:06:58Z",
    "items": 65,
    "sale_items": 63,
    "seeded": true
@@ -1051,8 +1051,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:18:16Z",
-   "last_ok": "2026-12-19T05:18:16Z",
+   "read_at": "2026-12-19T06:06:59Z",
+   "last_ok": "2026-12-19T06:06:59Z",
    "items": 47,
    "sale_items": 28,
    "seeded": true
@@ -1206,6 +1206,10 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "read_at": "2026-12-19T05:39:07Z",
@@ -1239,8 +1243,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:23:18Z",
-   "last_ok": "2026-12-19T05:23:18Z",
+   "read_at": "2026-12-19T06:07:05Z",
+   "last_ok": "2026-12-19T06:07:05Z",
    "items": 368,
    "sale_items": 332,
    "seeded": true
@@ -1250,12 +1254,13 @@
    "fails": 0,
    "checks": [
     0,
+    0,
     0
    ],
-   "read_at": "2026-12-19T05:23:19Z",
-   "last_ok": "2026-12-19T05:23:19Z",
-   "items": 373,
-   "sale_items": 303,
+   "read_at": "2026-12-19T06:07:06Z",
+   "last_ok": "2026-12-19T06:07:06Z",
+   "items": 372,
+   "sale_items": 302,
    "seeded": true
   },
   "Vince Camuto": {
@@ -1265,8 +1270,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:23:20Z",
-   "last_ok": "2026-12-19T05:23:20Z",
+   "read_at": "2026-12-19T06:07:08Z",
+   "last_ok": "2026-12-19T06:07:08Z",
    "items": 395,
    "sale_items": 369,
    "seeded": true
@@ -1438,8 +1443,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T05:18:19Z",
-   "last_ok": "2026-12-19T05:18:19Z",
+   "read_at": "2026-12-19T06:07:01Z",
+   "last_ok": "2026-12-19T06:07:01Z",
    "items": 72,
    "sale_items": 71,
    "seeded": true
@@ -1448,8 +1453,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T05:18:20Z",
-   "last_ok": "2026-12-19T05:18:20Z",
+   "read_at": "2026-12-19T06:07:02Z",
+   "last_ok": "2026-12-19T06:07:02Z",
    "items": 37,
    "sale_items": 36,
    "seeded": true
@@ -1458,10 +1463,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T05:18:22Z",
-   "last_ok": "2026-12-19T05:18:22Z",
-   "items": 25,
-   "sale_items": 25,
+   "read_at": "2026-12-19T06:07:03Z",
+   "last_ok": "2026-12-19T06:07:03Z",
+   "items": 23,
+   "sale_items": 23,
    "seeded": true
   },
   "Nordstrom Rack: Tumi": {
@@ -1570,5 +1575,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T06:02:27Z"
+ "updated": "2026-12-19T06:07:17Z"
 }
