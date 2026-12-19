@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import hashlib,json,os,re,time,urllib.parse,urllib.request
-from watcher import fetch,parse_feed
+from watcher import fetch,parse_feed,trim_deals
 import sms
 ROOT=os.path.dirname(os.path.abspath(__file__))
 WATCHES=os.path.join(ROOT,'watches.json')
@@ -123,7 +123,7 @@ def run_searches(state):
 			M.add(O);S.add(V);W=f"{C} {K["text"]}";F.append({'id':O,'title':C,'url':K['link'],'why':''if A.get('auto')else f"Found for your search “{A["q"]}”",'category':Y(W,{'category':'everything'},L),'source':('Web search: 'if A.get('auto')else'Search: ')+A['q'],'urgent':False,'hot':False,'pct':Z(W)or None,'price':X(C),'found_at':now_iso()});G+=1
 		if not A.get('auto'):G+=similar_and_news(A,F,M,L,Q);A['last']=now_iso()
 	if G:
-		with open(DEALS,'w',encoding='utf-8')as g:json.dump(F[-2000:],g,indent=1,ensure_ascii=False)
+		with open(DEALS,'w',encoding='utf-8')as g:json.dump(trim_deals(F),g,indent=1,ensure_ascii=False)
 	print(f"searches: {len(I)} run, {G} deals added");return G
 SALE_WORDS=re.compile('(?i)\\b(sale|% off|\\d+% off|discount|markdown|clearance|early access|black friday|cyber monday|promo|price drop|price cut|event|blowout|semi-annual|friends (?:and|&) family)\\b')
 UPCOMING=re.compile('(?i)\\b(starts?|starting|begins?|kicks? off|coming|upcoming|early access|announc\\w*|will|next week|this weekend|preview|dates?|countdown|returns?)\\b')
