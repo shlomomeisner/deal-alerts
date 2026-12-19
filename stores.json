@@ -17,10 +17,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:10:02Z",
-   "last_ok": "2026-12-19T17:10:02Z",
-   "items": 47,
-   "sale_items": 26,
+   "read_at": "2026-12-19T17:58:05Z",
+   "last_ok": "2026-12-19T17:58:05Z",
+   "items": 49,
+   "sale_items": 29,
    "seeded": true
   },
   "Touch of Modern": {
@@ -339,8 +339,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:10:00Z",
-   "last_ok": "2026-12-19T17:10:00Z",
+   "read_at": "2026-12-19T17:58:01Z",
+   "last_ok": "2026-12-19T17:58:01Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -422,10 +422,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:14:49Z",
-   "last_ok": "2026-12-19T17:14:49Z",
+   "read_at": "2026-12-19T17:58:11Z",
+   "last_ok": "2026-12-19T17:58:11Z",
    "items": 34,
-   "sale_items": 26,
+   "sale_items": 27,
    "seeded": true
   },
   "Nordstrom Rack": {
@@ -502,8 +502,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:14:47Z",
-   "last_ok": "2026-12-19T17:14:47Z",
+   "read_at": "2026-12-19T17:58:09Z",
+   "last_ok": "2026-12-19T17:58:09Z",
    "items": 1,
    "sale_items": 1,
    "seeded": true
@@ -542,10 +542,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:14:47Z",
-   "last_ok": "2026-12-19T17:14:47Z",
-   "items": 3,
-   "sale_items": 3,
+   "read_at": "2026-12-19T17:58:10Z",
+   "last_ok": "2026-12-19T17:58:10Z",
+   "items": 4,
+   "sale_items": 4,
    "seeded": true
   },
   "Nordstrom Rack: Versace": {
@@ -582,8 +582,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:14:48Z",
-   "last_ok": "2026-12-19T17:14:48Z",
+   "read_at": "2026-12-19T17:58:10Z",
+   "last_ok": "2026-12-19T17:58:10Z",
    "items": 3,
    "sale_items": 3,
    "seeded": true
@@ -1535,10 +1535,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "read_at": "2026-12-19T17:10:00Z",
-   "last_ok": "2026-12-19T17:10:00Z",
+   "read_at": "2026-12-19T17:58:02Z",
+   "last_ok": "2026-12-19T17:58:02Z",
    "items": 228,
    "sale_items": 101,
    "seeded": true
@@ -1812,8 +1813,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:10:01Z",
-   "last_ok": "2026-12-19T17:10:01Z",
+   "read_at": "2026-12-19T17:58:04Z",
+   "last_ok": "2026-12-19T17:58:04Z",
    "items": 5,
    "sale_items": 5,
    "seeded": true
@@ -1822,8 +1823,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:10:02Z",
-   "last_ok": "2026-12-19T17:10:02Z",
+   "read_at": "2026-12-19T17:58:07Z",
+   "last_ok": "2026-12-19T17:58:07Z",
    "items": 40,
    "sale_items": 28,
    "seeded": true
@@ -1832,8 +1833,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:14:46Z",
-   "last_ok": "2026-12-19T17:14:46Z",
+   "read_at": "2026-12-19T17:58:08Z",
+   "last_ok": "2026-12-19T17:58:08Z",
    "items": 6,
    "sale_items": 6,
    "seeded": true
@@ -2016,5 +2017,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T17:53:23Z"
+ "updated": "2026-12-19T17:58:26Z"
 }
