@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-19T00:31:34Z",
+  "checked": "2026-12-19T02:36:07Z",
   "trips": [
    {
     "depart": "2027-02-17",
@@ -205,7 +205,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-19T00:31:34Z",
+  "checked": "2026-12-19T02:36:07Z",
   "trips": [
    {
     "depart": "2027-01-10",
@@ -288,16 +288,6 @@
     "to": "CUN"
    },
    {
-    "depart": "2027-01-15",
-    "return": "2027-01-18",
-    "price": 352,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1501CUN18011?t=AC18000465001800097440000849LGADFWCUN18002985001800390840001539CUNYULEWR_f3bb4885da8db79f4d9759db0031193a_29207&search_date=12122026&expected_price_uuid=01a2681a-4cf5-8040-6b3e-1d783360ab12&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PpsAhMs6CvtRLgZn7MF1AQ&expected_price_source=share&expected_price_currency=usd&expected_price=352&marker=824481",
-    "to": "CUN"
-   },
-   {
     "depart": "2027-01-29",
     "return": "2027-02-07",
     "price": 354,
@@ -305,6 +295,16 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2901CUN07021?t=F918012563401801305000000811LGADFWCUN18020358001802101080001088CUNYYZLGA_caa4a29919d5b27b5ada035a4ce0ec0d_29536&search_date=17122026&expected_price_uuid=01a28635-66ec-8040-633a-1e41fdaab7ed&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BtGBmPEsuaU8ALX1Vv4qZA&expected_price_source=share&expected_price_currency=usd&expected_price=354&marker=824481",
+    "to": "CUN"
+   },
+   {
+    "depart": "2027-01-01",
+    "return": "2027-01-13",
+    "price": 361,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0101CUN13011?t=AA17987874001798803300000265JFKCUN17998486201799872200000393CUNMIALGA_d9d8f9793e66f9d713e80d1bdeb45e2f_30244&search_date=17122026&expected_price_uuid=01a282a9-76a6-8040-6f49-b049dec41ff5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jCt0cFcFbnygk7-ZEiZ8EA&expected_price_source=share&expected_price_currency=usd&expected_price=361&marker=824481",
     "to": "CUN"
    },
    {
@@ -410,7 +410,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-19T00:31:34Z",
+  "checked": "2026-12-19T02:36:07Z",
   "trips": [
    {
     "depart": "2027-02-08",
@@ -465,7 +465,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-19T00:24:26Z",
+  "checked": "2026-12-19T02:36:07Z",
   "trips": [
    {
     "depart": "2027-02-12",
@@ -671,60 +671,50 @@
  },
  "search": {
   "pajar coat": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "gucci guilt perfum": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "gucci": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "ferag": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "guc": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "airpods": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "place to stay in miami jan 1": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "place to stay in miami jan 19-26": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "flight from. lga to m": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "flights": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "aruba": {
-   "checked": "2026-12-18T23:44:52Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": "Aruba",
    "code": "AUA",
    "trips": [
-    {
-     "depart": "2027-02-17",
-     "return": "2027-02-21",
-     "price": 204,
-     "airline": "UA",
-     "stops": 0,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC1702AUA21021?t=UA18028470001802867400000280EWRAUA18032220001803306180001463AUAORDLGA_75ca34bcaff7eb89f1207730c5128c9a_16951&search_date=14122026&expected_price_uuid=01a27669-7d0b-8040-2c43-70becf2b4607&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lqz4QXSAcGjkiaUA1lUdlg&expected_price_source=share&expected_price_currency=usd&expected_price=204&marker=824481",
-     "to": "AUA"
-    },
     {
      "depart": "2027-01-16",
      "return": "2027-01-22",
@@ -756,6 +746,16 @@
      "to": "AUA"
     },
     {
+     "depart": "2027-02-17",
+     "return": "2027-02-21",
+     "price": 333,
+     "airline": "B6",
+     "stops": 0,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC1702AUA21021?t=UA18028569001802877900000290JFKAUA18032220001803304260001431AUAORDEWR_d60a9a032cd9369a240727656a46fe02_27726&search_date=19122026&expected_price_uuid=01a28bad-d2b3-8040-aa31-c8569bef391a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oWbKbcNEf3gOthgCVRLoDQ&expected_price_source=share&expected_price_currency=usd&expected_price=333&marker=824481",
+     "to": "AUA"
+    },
+    {
      "depart": "2027-01-05",
      "return": "2027-01-08",
      "price": 346,
@@ -768,11 +768,11 @@
    ]
   },
   "mia": {
-   "checked": "2026-12-18T23:44:52Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "miami": {
-   "checked": "2026-12-18T23:44:52Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": "Miami",
    "code": "MIA",
    "trips": [
@@ -859,56 +859,56 @@
    ]
   },
   "flo": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "iphone duo": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "flight": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "tickets": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "fitbit air7": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "fitbit air": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "food": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "meta": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "monc": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "mon": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "suit supply": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   },
   "los": {
-   "checked": "2026-12-19T00:31:34Z",
+   "checked": "2026-12-19T02:36:07Z",
    "place": null
   }
  },
  "israel": {
-  "checked": "2026-12-19T00:24:26Z",
+  "checked": "2026-12-19T02:36:07Z",
   "trips": [
    {
     "depart": "2027-02-02",
@@ -1113,7 +1113,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-19T00:24:26Z",
+  "checked": "2026-12-19T02:36:07Z",
   "trips": [
    {
     "depart": "2027-01-05",
@@ -1123,16 +1123,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC0501NAS12011?t=AA17991280801799150640000376JFKMIANAS17997526201799771280000311NASDCAJFK_02250e383739d5783df1b539032cbc58_24127&search_date=13122026&expected_price_uuid=01a26cbf-0447-8040-a731-1e613a884eaa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gfXrZuTW_Z25ejKxQDX3zQ&expected_price_source=share&expected_price_currency=usd&expected_price=291&marker=824481",
-    "to": "NAS"
-   },
-   {
-    "depart": "2027-01-08",
-    "return": "2027-01-11",
-    "price": 291,
-    "airline": "AA",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0801NAS11011?t=AA17993895601799414160000410JFKCLTNAS17996662201799684880000311NASDCAJFK_b2cfd747c0f7f6fd0a8e22a624ef99ab_24127&search_date=12122026&expected_price_uuid=01a26817-b1f3-8040-6bce-b5c0e623ee68&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FsTQmvda8IVFYnKMKYic3Q&expected_price_source=share&expected_price_currency=usd&expected_price=291&marker=824481",
     "to": "NAS"
    },
    {
@@ -1176,23 +1166,13 @@
     "to": "NAS"
    },
    {
-    "depart": "2027-01-08",
-    "return": "2027-01-11",
-    "price": 395,
-    "airline": "UA",
+    "depart": "2027-01-05",
+    "return": "2027-01-19",
+    "price": 413,
+    "airline": "B6",
     "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0801NAS11011?t=UA17994064201799418420000200EWRNAS17996754001799686380000183NASJFK_3a36f6b3bdfb94fff921aebffeb09c6f_32775&search_date=12122026&expected_price_uuid=01a26817-b1f3-8040-6bce-b5c0e623ee68&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2Phd4eE1qncRUG96IcZMGA&expected_price_source=share&expected_price_currency=usd&expected_price=395&marker=824481",
-    "to": "NAS"
-   },
-   {
-    "depart": "2027-01-15",
-    "return": "2027-01-18",
-    "price": 407,
-    "airline": "UA",
-    "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1501NAS18011?t=UA18000462001800106380001003EWRIAHNAS18003075001800355680000803NASYYZLGA_51a3c06d5043d53e2626df7f4609a127_33771&search_date=12122026&expected_price_uuid=01a26819-2cf2-8040-643f-992dc96f6ad6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-C6GwJe4ZeFzI69Cm-zR_w&expected_price_source=share&expected_price_currency=usd&expected_price=407&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0501NAS19011?t=B617991405001799152560000201JFKNAS18003834001800435360000866NASFLLJFK_a90f914acf61ed2136d0d359c2cf13f1_34366&search_date=19122026&expected_price_uuid=01a28bcd-9971-8031-6497-f99fb496c83f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cl34wuMdFZGZNPoi7HtilA&expected_price_source=share&expected_price_currency=usd&expected_price=413&marker=824481",
     "to": "NAS"
    },
    {
@@ -1236,6 +1216,16 @@
     "to": "NAS"
    },
    {
+    "depart": "2027-01-03",
+    "return": "2027-01-09",
+    "price": 438,
+    "airline": "B6",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0301NAS09011?t=B617990061001799061660000926JFKFLLNAS17995194001799571600000870NASFLLLGA_a851c51db0b081a7c558454b7a2c8faa_36448&search_date=19122026&expected_price_uuid=01a28bd2-4d0a-8040-a1cb-0b6515606323&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CoGMK22SqMPYYAI69BIFgw&expected_price_source=share&expected_price_currency=usd&expected_price=438&marker=824481",
+    "to": "NAS"
+   },
+   {
     "depart": "2026-12-29",
     "return": "2027-01-08",
     "price": 473,
@@ -1243,6 +1233,16 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2912NAS08011?t=AA17985240001798543620000327JFKCLTNAS17994070201799425680000311NASDCAJFK_225940dc5aae98fd04e5e08c7d180c95_39632&search_date=16122026&expected_price_uuid=01a27fe3-a908-8031-638a-eeb93f4eac81&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-rqB5DY3GFytk-yyQOqOaw&expected_price_source=share&expected_price_currency=usd&expected_price=473&marker=824481",
+    "to": "NAS"
+   },
+   {
+    "depart": "2027-01-03",
+    "return": "2027-01-09",
+    "price": 488,
+    "airline": "B6",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0301NAS09011?t=B617989801201798991760000194JFKNAS17994993001799510880000193NASEWR_5443134cb16b43c382ceaf4afca22cca_40625&search_date=19122026&expected_price_uuid=01a28bd2-4d0a-8040-a1cb-0b6515606323&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zpra711Wc6vepWxwrfrKqw&expected_price_source=share&expected_price_currency=usd&expected_price=488&marker=824481",
     "to": "NAS"
    },
    {
@@ -1263,6 +1263,16 @@
     "stops": 0,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2512NAS07011?t=B617982025201798214160000194JFKNAS17993352001799365620000507NASFLLLGA_42d1a2a328325f370cf145959501ca52_42869&search_date=13122026&expected_price_uuid=01a27070-d75f-8031-67d0-062b5f5a3cc6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zQzFfsDx5smPPwjPVb8lpQ&expected_price_source=share&expected_price_currency=usd&expected_price=516&marker=824481",
+    "to": "NAS"
+   },
+   {
+    "depart": "2027-01-05",
+    "return": "2027-01-19",
+    "price": 527,
+    "airline": "B6",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0501NAS19011?t=B617991405001799152560000201JFKNAS18003666001800377580000183NASJFK_dbb51cb0fc4f8810b4e219e7ea3d028b_43823&search_date=19122026&expected_price_uuid=01a28bcd-9971-8031-6497-f99fb496c83f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1n6ZltVqrqGJjyIZ_GS1Yg&expected_price_source=share&expected_price_currency=usd&expected_price=527&marker=824481",
     "to": "NAS"
    },
    {
@@ -1294,25 +1304,15 @@
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0201NAS04011?t=B617988937201798905360000194JFKNAS17990832001799094780000193NASEWR_63934d634006e005feb3b71e76e6a699_51881&search_date=14122026&expected_price_uuid=01a2761f-e43e-8040-2d86-4ef8246340d1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YPG3VZS3BBwq4vIfkPi3LA&expected_price_source=share&expected_price_currency=usd&expected_price=623&marker=824481",
     "to": "NAS"
-   },
-   {
-    "depart": "2027-01-15",
-    "return": "2027-01-18",
-    "price": 807,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1501NAS18011?t=B618000045001800016560000201JFKNAS18002898001800301380000193NASEWR_e6035d8e4ce0e6d0c0dcc0017aa00480_66961&search_date=12122026&expected_price_uuid=01a26819-2cf2-8040-643f-992dc96f6ad6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wKY0_wlnEQyCdpeMIgpxKQ&expected_price_source=share&expected_price_currency=usd&expected_price=807&marker=824481",
-    "to": "NAS"
    }
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-19T00:24:26Z",
+  "checked": "2026-12-19T02:36:07Z",
   "trips": []
  },
  "la": {
-  "checked": "2026-12-19T00:24:26Z",
+  "checked": "2026-12-19T02:36:07Z",
   "trips": [
    {
     "depart": "2027-01-19",
