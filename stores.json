@@ -13,14 +13,14 @@
     0,
     0,
     0,
-    1,
+    0,
     0,
     0
    ],
-   "read_at": "2026-12-19T00:53:04Z",
-   "last_ok": "2026-12-19T00:53:04Z",
+   "read_at": "2026-12-19T01:28:02Z",
+   "last_ok": "2026-12-19T01:28:02Z",
    "items": 50,
-   "sale_items": 30,
+   "sale_items": 29,
    "seeded": true
   },
   "Touch of Modern": {
@@ -76,8 +76,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T00:53:09Z",
-   "last_ok": "2026-12-19T00:53:09Z",
+   "read_at": "2026-12-19T01:28:05Z",
+   "last_ok": "2026-12-19T01:28:05Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -122,8 +122,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T00:57:56Z",
-   "last_ok": "2026-12-19T00:57:56Z",
+   "read_at": "2026-12-19T01:33:05Z",
+   "last_ok": "2026-12-19T01:33:05Z",
    "items": 302,
    "sale_items": 119,
    "seeded": true
@@ -145,8 +145,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T01:03:10Z",
-   "last_ok": "2026-12-19T01:03:10Z",
+   "read_at": "2026-12-19T01:35:13Z",
+   "last_ok": "2026-12-19T01:35:13Z",
    "items": 99,
    "sale_items": 98,
    "seeded": true
@@ -168,8 +168,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T00:58:02Z",
-   "last_ok": "2026-12-19T00:58:02Z",
+   "read_at": "2026-12-19T01:35:03Z",
+   "last_ok": "2026-12-19T01:35:03Z",
    "items": 40,
    "sale_items": 14,
    "seeded": true
@@ -191,8 +191,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T00:53:05Z",
-   "last_ok": "2026-12-19T00:53:05Z",
+   "read_at": "2026-12-19T01:28:04Z",
+   "last_ok": "2026-12-19T01:28:04Z",
    "items": 106,
    "sale_items": 104,
    "seeded": true
@@ -214,8 +214,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T00:53:11Z",
-   "last_ok": "2026-12-19T00:53:11Z",
+   "read_at": "2026-12-19T01:32:58Z",
+   "last_ok": "2026-12-19T01:32:58Z",
    "items": 58,
    "sale_items": 58,
    "seeded": true
@@ -237,8 +237,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T00:53:13Z",
-   "last_ok": "2026-12-19T00:53:13Z",
+   "read_at": "2026-12-19T01:33:00Z",
+   "last_ok": "2026-12-19T01:33:00Z",
    "items": 287,
    "sale_items": 182,
    "seeded": true
@@ -283,8 +283,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T01:03:13Z",
-   "last_ok": "2026-12-19T01:03:13Z",
+   "read_at": "2026-12-19T01:35:15Z",
+   "last_ok": "2026-12-19T01:35:15Z",
    "items": 129,
    "sale_items": 69,
    "seeded": true
@@ -306,8 +306,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T00:53:09Z",
-   "last_ok": "2026-12-19T00:53:09Z",
+   "read_at": "2026-12-19T01:28:07Z",
+   "last_ok": "2026-12-19T01:28:07Z",
    "items": 225,
    "sale_items": 95,
    "seeded": true
@@ -329,8 +329,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T00:57:54Z",
-   "last_ok": "2026-12-19T00:57:54Z",
+   "read_at": "2026-12-19T01:33:01Z",
+   "last_ok": "2026-12-19T01:33:01Z",
    "items": 174,
    "sale_items": 110,
    "seeded": true
@@ -339,8 +339,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:03:14Z",
-   "last_ok": "2026-12-19T01:03:14Z",
+   "read_at": "2026-12-19T01:37:18Z",
+   "last_ok": "2026-12-19T01:37:18Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -362,8 +362,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T01:03:14Z",
-   "last_ok": "2026-12-19T01:03:14Z",
+   "read_at": "2026-12-19T01:37:18Z",
+   "last_ok": "2026-12-19T01:37:18Z",
    "items": 8,
    "sale_items": 8,
    "seeded": true
@@ -372,8 +372,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:03:15Z",
-   "last_ok": "2026-12-19T01:03:15Z",
+   "read_at": "2026-12-19T01:37:20Z",
+   "last_ok": "2026-12-19T01:37:20Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -382,8 +382,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:53:10Z",
-   "last_ok": "2026-12-19T00:53:10Z",
+   "read_at": "2026-12-19T01:32:58Z",
+   "last_ok": "2026-12-19T01:32:58Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -392,8 +392,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:53:07Z",
-   "last_ok": "2026-12-19T00:53:07Z",
+   "read_at": "2026-12-19T01:28:04Z",
+   "last_ok": "2026-12-19T01:28:04Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -402,10 +402,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:53:11Z",
-   "last_ok": "2026-12-19T00:53:11Z",
-   "items": 177,
-   "sale_items": 84,
+   "read_at": "2026-12-19T01:33:00Z",
+   "last_ok": "2026-12-19T01:33:00Z",
+   "items": 176,
+   "sale_items": 83,
    "seeded": true
   },
   "Shopbop": {
@@ -422,8 +422,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:48:22Z",
-   "last_ok": "2026-12-19T00:48:22Z",
+   "read_at": "2026-12-19T01:28:02Z",
+   "last_ok": "2026-12-19T01:28:02Z",
    "items": 31,
    "sale_items": 23,
    "seeded": true
@@ -432,8 +432,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:58:01Z",
-   "last_ok": "2026-12-19T00:58:01Z",
+   "read_at": "2026-12-19T01:35:02Z",
+   "last_ok": "2026-12-19T01:35:02Z",
    "items": 69,
    "sale_items": 51,
    "seeded": true
@@ -442,8 +442,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:58:03Z",
-   "last_ok": "2026-12-19T00:58:03Z",
+   "read_at": "2026-12-19T01:35:04Z",
+   "last_ok": "2026-12-19T01:35:04Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -452,8 +452,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:58:03Z",
-   "last_ok": "2026-12-19T00:58:03Z",
+   "read_at": "2026-12-19T01:35:04Z",
+   "last_ok": "2026-12-19T01:35:04Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -462,20 +462,20 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:58:05Z",
-   "last_ok": "2026-12-19T00:58:05Z",
-   "items": 66,
-   "sale_items": 60,
+   "read_at": "2026-12-19T01:35:05Z",
+   "last_ok": "2026-12-19T01:35:05Z",
+   "items": 63,
+   "sale_items": 57,
    "seeded": true
   },
   "Nordstrom Rack: Cole Haan": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:03:04Z",
-   "last_ok": "2026-12-19T01:03:04Z",
-   "items": 48,
-   "sale_items": 48,
+   "read_at": "2026-12-19T01:35:06Z",
+   "last_ok": "2026-12-19T01:35:06Z",
+   "items": 47,
+   "sale_items": 47,
    "seeded": true
   },
   "Nordstrom Rack: MacKenzie-Childs": {
@@ -492,8 +492,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:07:55Z",
-   "last_ok": "2026-12-19T01:07:55Z",
+   "read_at": "2026-12-19T01:37:23Z",
+   "last_ok": "2026-12-19T01:37:23Z",
    "items": 4,
    "sale_items": 4,
    "seeded": true
@@ -502,8 +502,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:03:15Z",
-   "last_ok": "2026-12-19T01:03:15Z",
+   "read_at": "2026-12-19T01:37:21Z",
+   "last_ok": "2026-12-19T01:37:21Z",
    "items": 1,
    "sale_items": 1,
    "seeded": true
@@ -512,8 +512,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:53:13Z",
-   "last_ok": "2026-12-19T00:53:13Z",
+   "read_at": "2026-12-19T01:33:01Z",
+   "last_ok": "2026-12-19T01:33:01Z",
    "items": 5,
    "sale_items": 5,
    "seeded": true
@@ -522,8 +522,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:03:05Z",
-   "last_ok": "2026-12-19T01:03:05Z",
+   "read_at": "2026-12-19T01:35:07Z",
+   "last_ok": "2026-12-19T01:35:07Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -532,8 +532,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:57:54Z",
-   "last_ok": "2026-12-19T00:57:54Z",
+   "read_at": "2026-12-19T01:33:03Z",
+   "last_ok": "2026-12-19T01:33:03Z",
    "items": 4,
    "sale_items": 4,
    "seeded": true
@@ -542,10 +542,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:03:16Z",
-   "last_ok": "2026-12-19T01:03:16Z",
-   "items": 4,
-   "sale_items": 4,
+   "read_at": "2026-12-19T01:37:21Z",
+   "last_ok": "2026-12-19T01:37:21Z",
+   "items": 3,
+   "sale_items": 3,
    "seeded": true
   },
   "Nordstrom Rack: Versace": {
@@ -572,8 +572,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:57:55Z",
-   "last_ok": "2026-12-19T00:57:55Z",
+   "read_at": "2026-12-19T01:33:04Z",
+   "last_ok": "2026-12-19T01:33:04Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -582,8 +582,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:07:54Z",
-   "last_ok": "2026-12-19T01:07:54Z",
+   "read_at": "2026-12-19T01:37:22Z",
+   "last_ok": "2026-12-19T01:37:22Z",
    "items": 3,
    "sale_items": 3,
    "seeded": true
@@ -592,8 +592,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:07:55Z",
-   "last_ok": "2026-12-19T01:07:55Z",
+   "read_at": "2026-12-19T01:37:23Z",
+   "last_ok": "2026-12-19T01:37:23Z",
    "items": 1,
    "sale_items": 1,
    "seeded": true
@@ -676,8 +676,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T00:57:57Z",
-   "last_ok": "2026-12-19T00:57:57Z",
+   "read_at": "2026-12-19T01:33:06Z",
+   "last_ok": "2026-12-19T01:33:06Z",
    "items": 289,
    "sale_items": 89,
    "seeded": true
@@ -999,8 +999,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:48:19Z",
-   "last_ok": "2026-12-19T00:48:19Z",
+   "read_at": "2026-12-19T01:27:58Z",
+   "last_ok": "2026-12-19T01:27:58Z",
    "items": 28,
    "sale_items": 28,
    "seeded": true
@@ -1009,8 +1009,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:48:19Z",
-   "last_ok": "2026-12-19T00:48:19Z",
+   "read_at": "2026-12-19T01:27:59Z",
+   "last_ok": "2026-12-19T01:27:59Z",
    "items": 25,
    "sale_items": 25,
    "seeded": true
@@ -1019,18 +1019,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:48:20Z",
-   "last_ok": "2026-12-19T00:48:20Z",
-   "items": 5,
-   "sale_items": 5,
+   "read_at": "2026-12-19T01:28:00Z",
+   "last_ok": "2026-12-19T01:28:00Z",
+   "items": 4,
+   "sale_items": 4,
    "seeded": true
   },
   "Nordstrom Rack: Theory": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T00:48:21Z",
-   "last_ok": "2026-12-19T00:48:21Z",
+   "read_at": "2026-12-19T01:28:01Z",
+   "last_ok": "2026-12-19T01:28:01Z",
    "items": 72,
    "sale_items": 72,
    "seeded": true
@@ -1039,9 +1039,9 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:03:08Z",
-   "last_ok": "2026-12-19T01:03:08Z",
-   "items": 79,
+   "read_at": "2026-12-19T01:35:11Z",
+   "last_ok": "2026-12-19T01:35:11Z",
+   "items": 80,
    "sale_items": 5,
    "seeded": true
   },
@@ -1049,8 +1049,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T01:08:03Z",
-   "last_ok": "2026-12-19T01:08:03Z",
+   "read_at": "2026-12-19T01:37:31Z",
+   "last_ok": "2026-12-19T01:37:31Z",
    "items": 196,
    "sale_items": 121,
    "seeded": true
@@ -1072,10 +1072,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T01:08:11Z",
-   "last_ok": "2026-12-19T01:08:11Z",
-   "items": 17,
-   "sale_items": 10,
+   "read_at": "2026-12-19T01:37:39Z",
+   "last_ok": "2026-12-19T01:37:39Z",
+   "items": 18,
+   "sale_items": 11,
    "seeded": true
   },
   "Jomashop": {
