@@ -552,8 +552,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:20:42Z",
-   "last_ok": "2026-12-19T17:20:42Z",
+   "read_at": "2026-12-19T18:13:08Z",
+   "last_ok": "2026-12-19T18:13:08Z",
    "items": 6,
    "sale_items": 6,
    "seeded": true
@@ -562,8 +562,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:18:59Z",
-   "last_ok": "2026-12-19T17:18:59Z",
+   "read_at": "2026-12-19T18:13:01Z",
+   "last_ok": "2026-12-19T18:13:01Z",
    "items": 2,
    "sale_items": 2,
    "seeded": true
@@ -906,8 +906,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:20:39Z",
-   "last_ok": "2026-12-19T17:20:39Z",
+   "read_at": "2026-12-19T18:13:06Z",
+   "last_ok": "2026-12-19T18:13:06Z",
    "items": 76,
    "sale_items": 76,
    "seeded": true
@@ -929,8 +929,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:20:43Z",
-   "last_ok": "2026-12-19T17:20:43Z",
+   "read_at": "2026-12-19T18:13:09Z",
+   "last_ok": "2026-12-19T18:13:09Z",
    "items": 240,
    "sale_items": 142,
    "seeded": true
@@ -998,8 +998,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:18:59Z",
-   "last_ok": "2026-12-19T17:18:59Z",
+   "read_at": "2026-12-19T18:13:01Z",
+   "last_ok": "2026-12-19T18:13:01Z",
    "items": 115,
    "sale_items": 70,
    "seeded": true
@@ -1021,8 +1021,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:18:59Z",
-   "last_ok": "2026-12-19T17:18:59Z",
+   "read_at": "2026-12-19T18:13:02Z",
+   "last_ok": "2026-12-19T18:13:02Z",
    "items": 114,
    "sale_items": 65,
    "seeded": true
@@ -1044,8 +1044,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:19:00Z",
-   "last_ok": "2026-12-19T17:19:00Z",
+   "read_at": "2026-12-19T18:13:04Z",
+   "last_ok": "2026-12-19T18:13:04Z",
    "items": 104,
    "sale_items": 35,
    "seeded": true
@@ -1067,8 +1067,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:19:00Z",
-   "last_ok": "2026-12-19T17:19:00Z",
+   "read_at": "2026-12-19T18:13:06Z",
+   "last_ok": "2026-12-19T18:13:06Z",
    "items": 36,
    "sale_items": 8,
    "seeded": true
@@ -1752,8 +1752,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:20:44Z",
-   "last_ok": "2026-12-19T17:20:44Z",
+   "read_at": "2026-12-19T18:13:10Z",
+   "last_ok": "2026-12-19T18:13:10Z",
    "items": 163,
    "sale_items": 163,
    "seeded": true
@@ -1765,10 +1765,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:20:45Z",
-   "last_ok": "2026-12-19T17:20:45Z",
-   "items": 145,
-   "sale_items": 128,
+   "read_at": "2026-12-19T18:13:11Z",
+   "last_ok": "2026-12-19T18:13:11Z",
+   "items": 144,
+   "sale_items": 127,
    "seeded": true
   },
   "Freda Salvador": {
@@ -2018,5 +2018,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T18:08:49Z"
+ "updated": "2026-12-19T18:13:21Z"
 }
