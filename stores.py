@@ -13,7 +13,7 @@ FAILS_TO_OFF=6
 DEAD_RATIO_OFF=.3
 RETRY_AFTER=86400
 STALE_AFTER=259200
-DEFAULT_READERS=[{'name':'Alo Yoga','kind':'shopify','domain':'www.aloyoga.com','category':'fashion'},{'name':'Touch of Modern','kind':'shopify','domain':'touchofmodern.com','min_pct':25,'sellers':True,'collections':['designer-sunglasses','bvlgari-tag-heuer-omega-more-pre-owned-luxury-watches','breitling-pre-owned-luxury-swiss-watches','bottega-veneta-prada-fendi-more-pre-owned-designer-bags','cartier-chopard-bvlgari-more-pre-owned-designer-jewelry','designer-scents-in-smaller-sizes','apparel-tomo']},{'name':'Ksubi','kind':'shopify','domain':'ksubi.com','category':'fashion'},{'name':'Represent','kind':'shopify','domain':'representclo.com','category':'fashion'},{'name':'Taylor Stitch','kind':'shopify','domain':'www.taylorstitch.com','category':'fashion'},{'name':'Outerknown','kind':'shopify','domain':'www.outerknown.com','category':'fashion'},{'name':'Frame','kind':'shopify','domain':'frame-store.com','category':'fashion'},{'name':'Noah','kind':'shopify','domain':'noahny.com','category':'fashion'},{'name':'John Elliott','kind':'shopify','domain':'www.johnelliott.com','category':'fashion'},{'name':'Quay','kind':'shopify','domain':'www.quay.com','category':'fashion'},{'name':'MVMT','kind':'shopify','domain':'www.mvmt.com','category':'watches'},{'name':'Marine Layer','kind':'shopify','domain':'www.marinelayer.com','category':'fashion'},{'name':'Psycho Bunny','kind':'shopify','domain':'www.psychobunny.com','category':'fashion'},{'name':'Faherty','kind':'shopify','domain':'fahertybrand.com','category':'fashion'},{'name':'Allbirds','kind':'shopify','domain':'www.allbirds.com','category':'fashion'},{'name':'Kith','kind':'shopify','domain':'kith.com','category':'fashion'},{'name':'Fear of God','kind':'shopify','domain':'fearofgod.com','category':'fashion'},{'name':'Aimé Leon Dore','kind':'shopify','domain':'www.aimeleondore.com','category':'fashion'},{'name':'Amiri','kind':'shopify','domain':'www.amiri.com','category':'fashion'},{'name':'Stüssy','kind':'shopify','domain':'www.stussy.com','category':'fashion'},{'name':'Nike','kind':'nike','url':'https://www.nike.com/w/sale-3yaep','category':'fashion','min_pct':25},{'name':'Shopbop','kind':'shopbop','url':'https://www.shopbop.com/sale/br/v=1/13594.htm','category':'fashion','min_pct':25},{'name':'Ulta','kind':'ulta','url':'https://www.ulta.com/promotion/sale','category':'fragrance','min_pct':25},{'name':'Nordstrom Rack','kind':'rack','url':'https://www.nordstromrack.com/clearance','min_pct':50},{'name':"Nordstrom Rack: Tod's",'kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=tods','brand':"Tod's",'min_pct':25},{'name':'Nordstrom Rack: Stefano Ricci','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=stefano-ricci','brand':'Stefano Ricci','min_pct':25},{'name':'Nordstrom Rack: UGG','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=ugg','brand':'UGG','min_pct':25},{'name':'Nordstrom Rack: Cole Haan','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=cole-haan','brand':'Cole Haan','min_pct':25},{'name':'Nordstrom Rack: MacKenzie-Childs','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=mackenzie-childs','brand':'MacKenzie-Childs','min_pct':25},{'name':'Nordstrom Rack: Gucci','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=gucci','brand':'Gucci','min_pct':25},{'name':'Nordstrom Rack: Ferragamo','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=ferragamo','brand':'Ferragamo','min_pct':25},{'name':'Nordstrom Rack: Ray-Ban','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=ray-ban','brand':'Ray-Ban','min_pct':25},{'name':'Nordstrom Rack: Burberry','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=burberry','brand':'Burberry','min_pct':25},{'name':'Nordstrom Rack: Saint Laurent','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=saint-laurent','brand':'Saint Laurent','min_pct':25},{'name':'Nordstrom Rack: Tom Ford','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=tom-ford','brand':'Tom Ford','min_pct':25},{'name':'Nordstrom Rack: Versace','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=versace','brand':'Versace','min_pct':25},{'name':'Nordstrom Rack: Valentino','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=valentino','brand':'Valentino','min_pct':25},{'name':'Nordstrom Rack: Alexander McQueen','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=alexander-mcqueen','brand':'Alexander McQueen','min_pct':25},{'name':'Nordstrom Rack: Givenchy','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=givenchy','brand':'Givenchy','min_pct':25},{'name':'Nordstrom Rack: Balenciaga','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=balenciaga','brand':'Balenciaga','min_pct':25},{'name':'Mackage','kind':'shopify','domain':'www.mackage.com','category':'fashion','min_pct':25,'name_items':True},{'name':'Rudsak','kind':'shopify','domain':'www.rudsak.com','category':'fashion','min_pct':25,'name_items':True},{'name':'Aviator Nation','kind':'shopify','domain':'www.aviatornation.com','category':'fashion','min_pct':20,'name_items':True},{'name':'Moose Knuckles','kind':'shopify','domain':'www.mooseknucklescanada.com','category':'fashion','min_pct':25,'name_items':True,'collections':['sale']},{'name':'KOIO','kind':'shopify','domain':'www.koio.co','category':'fashion','min_pct':25,'sellers':True},{'name':'Velasca','kind':'shopify','domain':'www.velasca.com','category':'fashion','min_pct':25},{'name':'Cole Haan','kind':'shopify','domain':'www.colehaan.com','category':'fashion','min_pct':40},{'name':"Rothy's",'kind':'shopify','domain':'www.rothys.com','category':'fashion','min_pct':25},{'name':'Steve Madden','kind':'shopify','domain':'www.stevemadden.com','category':'fashion','min_pct':40},{'name':'Naadam','kind':'shopify','domain':'www.naadam.co','category':'fashion','min_pct':30},{'name':'Sunspel','kind':'shopify','domain':'www.sunspel.com','category':'fashion','min_pct':30},{'name':'UNTUCKit','kind':'shopify','domain':'www.untuckit.com','category':'fashion','min_pct':30},{'name':'Glossier','kind':'shopify','domain':'www.glossier.com','category':'fragrance','min_pct':25},{'name':'Birdies','kind':'shopify','domain':'www.birdies.com','category':'fashion','min_pct':30,'gender':'women'},{'name':'Sarah Flint','kind':'shopify','domain':'www.sarahflint.com','category':'fashion','min_pct':40,'gender':'women'},{'name':'Wolf & Shepherd','kind':'shopify','domain':'www.wolfandshepherd.com','category':'fashion','min_pct':30},{'name':'Taft','kind':'shopify','domain':'taftclothing.com','category':'fashion','min_pct':30},{'name':'Frank And Oak','kind':'shopify','domain':'www.frankandoak.com','category':'fashion','min_pct':30,'sellers':True},{'name':'HexClad','kind':'shopify','domain':'hexclad.com','category':'home','min_pct':30},{'name':'Our Place','kind':'shopify','domain':'fromourplace.com','category':'home','min_pct':30},{'name':'Levoit','kind':'shopify','domain':'levoit.com','category':'home','min_pct':30},{'name':'Brooklinen','kind':'shopify','domain':'www.brooklinen.com','category':'home','min_pct':30},{'name':'Ember','kind':'shopify','domain':'ember.com','category':'home','min_pct':30},{'name':'Boy Smells','kind':'shopify','domain':'www.boysmells.com','min_pct':30},{'name':'Nordstrom Rack: Stuart Weitzman','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=stuart-weitzman','brand':'Stuart Weitzman','min_pct':25},{'name':'Nordstrom Rack: Longchamp','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=longchamp','brand':'Longchamp','min_pct':25},{'name':'Nordstrom Rack: Marc Jacobs','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=marc-jacobs','brand':'Marc Jacobs','min_pct':25},{'name':'Nordstrom Rack: Tumi','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=tumi','brand':'Tumi','min_pct':25},{'name':'Nordstrom Rack: Kate Spade','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=kate-spade-new-york','brand':'Kate Spade','min_pct':25},{'name':'Nordstrom Rack: Emporio Armani','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=emporio-armani','brand':'Emporio Armani','min_pct':25},{'name':'Nordstrom Rack: Balmain','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=balmain','brand':'Balmain','min_pct':25},{'name':'Nordstrom Rack: Theory','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=theory','brand':'Theory','min_pct':25},{'name':'Touch of Modern: designer ties','kind':'shopify_search','domain':'touchofmodern.com','category':'fashion','min_pct':20,'sellers':True,'queries':['Ferragamo tie','Gucci tie','Hermes tie','Tom Ford tie','Brioni tie','Zegna tie','Thom Browne tie','Versace tie','Burberry tie','Stefano Ricci tie','Kiton tie','Canali tie','Armani tie','Ralph Lauren tie'],'must':"(?i)^(?!.*\\b(?:tie[- ]?(?:neck|front|waist|back|detail|strap|up|dye|sleeve)|blouse|dress|top|shirt|skirt|cardigan|jacket|sweater)\\b)\\b(?:Ferragamo|Gucci|Herm[eè]s|Tom Ford|Brioni|Zegna|Thom Browne|Versace|Burberry|Stefano Ricci|Kiton|Canali|Armani|Dolce|Prada|Valentino|Saint Laurent|Balenciaga|Givenchy|Moschino|Ralph Lauren|Hugo Boss|BOSS|Charvet|Isaia|Drake'?s|Turnbull|Eton|Brunello|Cucinelli|Paul Smith|Lanvin|Dior|Fendi|Etro|Missoni|Marinella)\\b.*\\b(?:neck)?ties?\\b|\\b(?:neck)?ties?\\b.*\\b(?:Ferragamo|Gucci|Herm[eè]s|Tom Ford|Brioni|Zegna|Thom Browne|Versace|Burberry|Stefano Ricci|Kiton|Canali|Armani|Dolce|Prada|Valentino|Saint Laurent|Balenciaga|Givenchy|Moschino|Ralph Lauren|Hugo Boss|BOSS|Charvet|Isaia|Drake'?s|Turnbull|Eton|Brunello|Cucinelli|Paul Smith|Lanvin|Dior|Fendi|Etro|Missoni|Marinella)\\b"},{'name':'Touch of Modern: your brands','kind':'shopify_search','domain':'touchofmodern.com','min_pct':25,'sellers':True,'queries':['Prada','Moncler','Mackage','Gucci','Ferragamo','Ray-Ban','Christian Louboutin','Valentino','Hermes','Alexander McQueen','Canada Goose','Saint Laurent','Burberry','Tom Ford','Lululemon','Stefano Ricci','Louis Vuitton','UGG','Cole Haan','MacKenzie-Childs','Aviator Nation']},{'name':'Woot','kind':'woot','url':'https://sellout.woot.com/','min_pct':40},{'name':'Jomashop','kind':'off','off_reason':'blocks automated reads (bot protection on its product API)'},{'name':'Mr Porter','kind':'off','off_reason':"blocks GitHub's servers (Access Denied on every page)"}]
+DEFAULT_READERS=[{'name':'Alo Yoga','kind':'shopify','domain':'www.aloyoga.com','category':'fashion'},{'name':'Touch of Modern','kind':'shopify','domain':'touchofmodern.com','min_pct':25,'sellers':True,'collections':['designer-sunglasses','bvlgari-tag-heuer-omega-more-pre-owned-luxury-watches','breitling-pre-owned-luxury-swiss-watches','bottega-veneta-prada-fendi-more-pre-owned-designer-bags','cartier-chopard-bvlgari-more-pre-owned-designer-jewelry','designer-scents-in-smaller-sizes','apparel-tomo']},{'name':'Ksubi','kind':'shopify','domain':'ksubi.com','category':'fashion'},{'name':'Represent','kind':'shopify','domain':'representclo.com','category':'fashion'},{'name':'Taylor Stitch','kind':'shopify','domain':'www.taylorstitch.com','category':'fashion'},{'name':'Outerknown','kind':'shopify','domain':'www.outerknown.com','category':'fashion'},{'name':'Frame','kind':'shopify','domain':'frame-store.com','category':'fashion'},{'name':'Noah','kind':'shopify','domain':'noahny.com','category':'fashion'},{'name':'John Elliott','kind':'shopify','domain':'www.johnelliott.com','category':'fashion'},{'name':'Quay','kind':'shopify','domain':'www.quay.com','category':'fashion'},{'name':'MVMT','kind':'shopify','domain':'www.mvmt.com','category':'watches'},{'name':'Marine Layer','kind':'shopify','domain':'www.marinelayer.com','category':'fashion'},{'name':'Psycho Bunny','kind':'shopify','domain':'www.psychobunny.com','category':'fashion'},{'name':'Faherty','kind':'shopify','domain':'fahertybrand.com','category':'fashion'},{'name':'Allbirds','kind':'shopify','domain':'www.allbirds.com','category':'fashion'},{'name':'Kith','kind':'shopify','domain':'kith.com','category':'fashion'},{'name':'Fear of God','kind':'shopify','domain':'fearofgod.com','category':'fashion'},{'name':'Aimé Leon Dore','kind':'shopify','domain':'www.aimeleondore.com','category':'fashion'},{'name':'Amiri','kind':'shopify','domain':'www.amiri.com','category':'fashion'},{'name':'Stüssy','kind':'shopify','domain':'www.stussy.com','category':'fashion'},{'name':'Nike','kind':'nike','url':'https://www.nike.com/w/sale-3yaep','category':'fashion','min_pct':25},{'name':'Shopbop','kind':'shopbop','url':'https://www.shopbop.com/sale/br/v=1/13594.htm','category':'fashion','min_pct':25},{'name':'Ulta','kind':'ulta','url':'https://www.ulta.com/promotion/sale','category':'fragrance','min_pct':25},{'name':'Nordstrom Rack','kind':'rack','url':'https://www.nordstromrack.com/clearance','min_pct':50},{'name':"Nordstrom Rack: Tod's",'kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=tods','brand':"Tod's",'min_pct':25},{'name':'Nordstrom Rack: Stefano Ricci','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=stefano-ricci','brand':'Stefano Ricci','min_pct':25},{'name':'Nordstrom Rack: UGG','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=ugg','brand':'UGG','min_pct':25},{'name':'Nordstrom Rack: Cole Haan','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=cole-haan','brand':'Cole Haan','min_pct':25},{'name':'Nordstrom Rack: MacKenzie-Childs','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=mackenzie-childs','brand':'MacKenzie-Childs','min_pct':25},{'name':'Nordstrom Rack: Gucci','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=gucci','brand':'Gucci','min_pct':25},{'name':'Nordstrom Rack: Ferragamo','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=ferragamo','brand':'Ferragamo','min_pct':25},{'name':'Nordstrom Rack: Ray-Ban','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=ray-ban','brand':'Ray-Ban','min_pct':25},{'name':'Nordstrom Rack: Burberry','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=burberry','brand':'Burberry','min_pct':25},{'name':'Nordstrom Rack: Saint Laurent','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=saint-laurent','brand':'Saint Laurent','min_pct':25},{'name':'Nordstrom Rack: Tom Ford','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=tom-ford','brand':'Tom Ford','min_pct':25},{'name':'Nordstrom Rack: Versace','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=versace','brand':'Versace','min_pct':25},{'name':'Nordstrom Rack: Valentino','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=valentino','brand':'Valentino','min_pct':25},{'name':'Nordstrom Rack: Alexander McQueen','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=alexander-mcqueen','brand':'Alexander McQueen','min_pct':25},{'name':'Nordstrom Rack: Givenchy','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=givenchy','brand':'Givenchy','min_pct':25},{'name':'Nordstrom Rack: Balenciaga','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=balenciaga','brand':'Balenciaga','min_pct':25},{'name':'Mackage','kind':'shopify','domain':'www.mackage.com','category':'fashion','min_pct':25,'name_items':True},{'name':'Rudsak','kind':'shopify','domain':'www.rudsak.com','category':'fashion','min_pct':25,'name_items':True},{'name':'Aviator Nation','kind':'shopify','domain':'www.aviatornation.com','category':'fashion','min_pct':20,'name_items':True},{'name':'Moose Knuckles','kind':'shopify','domain':'www.mooseknucklescanada.com','category':'fashion','min_pct':25,'name_items':True,'collections':['sale']},{'name':'KOIO','kind':'shopify','domain':'www.koio.co','category':'fashion','min_pct':25,'sellers':True},{'name':'Velasca','kind':'shopify','domain':'www.velasca.com','category':'fashion','min_pct':25},{'name':'Cole Haan','kind':'shopify','domain':'www.colehaan.com','category':'fashion','min_pct':40},{'name':"Rothy's",'kind':'shopify','domain':'www.rothys.com','category':'fashion','min_pct':25},{'name':'Steve Madden','kind':'shopify','domain':'www.stevemadden.com','category':'fashion','min_pct':40},{'name':'Naadam','kind':'shopify','domain':'www.naadam.co','category':'fashion','min_pct':30},{'name':'Sunspel','kind':'shopify','domain':'www.sunspel.com','category':'fashion','min_pct':30},{'name':'UNTUCKit','kind':'shopify','domain':'www.untuckit.com','category':'fashion','min_pct':30},{'name':'Glossier','kind':'shopify','domain':'www.glossier.com','category':'fragrance','min_pct':25},{'name':'Birdies','kind':'shopify','domain':'www.birdies.com','category':'fashion','min_pct':30,'gender':'women'},{'name':'Sarah Flint','kind':'shopify','domain':'www.sarahflint.com','category':'fashion','min_pct':40,'gender':'women'},{'name':'Wolf & Shepherd','kind':'shopify','domain':'www.wolfandshepherd.com','category':'fashion','min_pct':30},{'name':'Taft','kind':'shopify','domain':'taftclothing.com','category':'fashion','min_pct':30},{'name':'Frank And Oak','kind':'shopify','domain':'www.frankandoak.com','category':'fashion','min_pct':30,'sellers':True},{'name':'HexClad','kind':'shopify','domain':'hexclad.com','category':'home','min_pct':30},{'name':'Our Place','kind':'shopify','domain':'fromourplace.com','category':'home','min_pct':30},{'name':'Levoit','kind':'shopify','domain':'levoit.com','category':'home','min_pct':30},{'name':'Brooklinen','kind':'shopify','domain':'www.brooklinen.com','category':'home','min_pct':30},{'name':'Ember','kind':'shopify','domain':'ember.com','category':'home','min_pct':30},{'name':'Boy Smells','kind':'shopify','domain':'www.boysmells.com','min_pct':30},{'name':'Larroudé','kind':'shopify','domain':'www.larroude.com','category':'fashion','min_pct':40,'gender':'women'},{'name':'Loeffler Randall','kind':'shopify','domain':'www.loefflerrandall.com','category':'fashion','min_pct':30,'gender':'women'},{'name':'Mansur Gavriel','kind':'shopify','domain':'www.mansurgavriel.com','category':'fashion','min_pct':30,'gender':'women'},{'name':'Dolce Vita','kind':'shopify','domain':'www.dolcevita.com','category':'fashion','min_pct':40,'gender':'women','name_items':True},{'name':'Ulla Johnson','kind':'shopify','domain':'www.ullajohnson.com','category':'fashion','min_pct':40,'gender':'women'},{'name':'Veronica Beard','kind':'shopify','domain':'www.veronicabeard.com','category':'fashion','min_pct':40,'gender':'women'},{'name':'Nisolo','kind':'shopify','domain':'www.nisolo.com','category':'fashion','min_pct':30},{'name':'Parachute Home','kind':'shopify','domain':'www.parachutehome.com','category':'home','min_pct':30},{'name':'Nordstrom Rack: Stuart Weitzman','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=stuart-weitzman','brand':'Stuart Weitzman','min_pct':25},{'name':'Nordstrom Rack: Longchamp','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=longchamp','brand':'Longchamp','min_pct':25},{'name':'Nordstrom Rack: Marc Jacobs','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=marc-jacobs','brand':'Marc Jacobs','min_pct':25},{'name':'Nordstrom Rack: Tumi','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=tumi','brand':'Tumi','min_pct':25},{'name':'Nordstrom Rack: Kate Spade','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=kate-spade-new-york','brand':'Kate Spade','min_pct':25},{'name':'Nordstrom Rack: Emporio Armani','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=emporio-armani','brand':'Emporio Armani','min_pct':25},{'name':'Nordstrom Rack: Balmain','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=balmain','brand':'Balmain','min_pct':25},{'name':'Nordstrom Rack: Theory','kind':'rack','url':'https://www.nordstromrack.com/clearance?filterByBrand=theory','brand':'Theory','min_pct':25},{'name':'Touch of Modern: designer ties','kind':'shopify_search','domain':'touchofmodern.com','category':'fashion','min_pct':20,'sellers':True,'queries':['Ferragamo tie','Gucci tie','Hermes tie','Tom Ford tie','Brioni tie','Zegna tie','Thom Browne tie','Versace tie','Burberry tie','Stefano Ricci tie','Kiton tie','Canali tie','Armani tie','Ralph Lauren tie'],'must':"(?i)^(?!.*\\b(?:tie[- ]?(?:neck|front|waist|back|detail|strap|up|dye|sleeve)|blouse|dress|top|shirt|skirt|cardigan|jacket|sweater)\\b)\\b(?:Ferragamo|Gucci|Herm[eè]s|Tom Ford|Brioni|Zegna|Thom Browne|Versace|Burberry|Stefano Ricci|Kiton|Canali|Armani|Dolce|Prada|Valentino|Saint Laurent|Balenciaga|Givenchy|Moschino|Ralph Lauren|Hugo Boss|BOSS|Charvet|Isaia|Drake'?s|Turnbull|Eton|Brunello|Cucinelli|Paul Smith|Lanvin|Dior|Fendi|Etro|Missoni|Marinella)\\b.*\\b(?:neck)?ties?\\b|\\b(?:neck)?ties?\\b.*\\b(?:Ferragamo|Gucci|Herm[eè]s|Tom Ford|Brioni|Zegna|Thom Browne|Versace|Burberry|Stefano Ricci|Kiton|Canali|Armani|Dolce|Prada|Valentino|Saint Laurent|Balenciaga|Givenchy|Moschino|Ralph Lauren|Hugo Boss|BOSS|Charvet|Isaia|Drake'?s|Turnbull|Eton|Brunello|Cucinelli|Paul Smith|Lanvin|Dior|Fendi|Etro|Missoni|Marinella)\\b"},{'name':'Touch of Modern: your brands','kind':'shopify_search','domain':'touchofmodern.com','min_pct':25,'sellers':True,'queries':['Prada','Moncler','Mackage','Gucci','Ferragamo','Ray-Ban','Christian Louboutin','Valentino','Hermes','Alexander McQueen','Canada Goose','Saint Laurent','Burberry','Tom Ford','Lululemon','Stefano Ricci','Louis Vuitton','UGG','Cole Haan','MacKenzie-Childs','Aviator Nation']},{'name':'Woot','kind':'woot','url':'https://sellout.woot.com/','min_pct':40},{'name':'Jomashop','kind':'off','off_reason':'blocks automated reads (bot protection on its product API)'},{'name':'Mr Porter','kind':'off','off_reason':"blocks GitHub's servers (Access Denied on every page)"}]
 def now_iso(t=None):return time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(t or time.time()))
 def load(path,default):
 	try:
@@ -84,20 +84,20 @@ DECANT=re.compile('(?i)\\b(decants?|samples?|sampler|vials?|atomi[sz]er|perfumes
 SMALL=re.compile('(?i)\\b(?:[1-9]|1[0-5])(?:\\.\\d+)?\\s?ml\\b')
 FRAGRANCE=re.compile('(?i)\\b(edp|edt|eau de (?:parfum|toilette|cologne)|parfum|cologne|fragrance|perfume|extrait)\\b')
 def read_shopbop(r):
-	L,V,E=get(r['url'],timeout=40,limit=8000000)
-	if L!=200 or'"products":['not in E:return
-	M,G,H=json.JSONDecoder(),[],set()
-	for N in re.finditer(re.escape('"products":['),E):
-		try:O=M.raw_decode(E,N.end()-1)[0]
+	N,W,E=get(r['url'],timeout=40,limit=8000000)
+	if N!=200 or'"products":['not in E:return
+	O,G,H=json.JSONDecoder(),[],set()
+	for P in re.finditer(re.escape('"products":['),E):
+		try:Q=O.raw_decode(E,P.end()-1)[0]
 		except ValueError:continue
-		for P in O:
-			A=(P or{}).get('product')or{};I,J=A.get('lowPrice')or{},A.get('retailPrice')or{};C=A.get('productSin')
-			if not C or C in H or not I.get('onSale')or A.get('inStock')is False:continue
-			H.add(C);Q,R=money(I.get('price')),money(J.get('usdPrice')or J.get('price'));F,D=(A.get('designerName')or'').strip(),(A.get('shortDescription')or'').strip();S=re.sub('[^a-z0-9]+','-',f"{D} {F}".lower()).strip('-')or'item';B=None
-			for T in A.get('colors')or[]:
-				for K in(T.get('images')or[])[:1]:B=K.get('src')or K.get('url')
+		for R in Q:
+			A=(R or{}).get('product')or{};I,J=A.get('lowPrice')or{},A.get('retailPrice')or{};K=A.get('highPrice')or I;C=A.get('productSin')
+			if not C or C in H or not I.get('onSale')or not K.get('onSale')or A.get('inStock')is False:continue
+			H.add(C);S,T=money(K.get('price')),money(J.get('usdPrice')or J.get('price'));F,D=(A.get('designerName')or'').strip(),(A.get('shortDescription')or'').strip();U=re.sub('[^a-z0-9]+','-',f"{D} {F}".lower()).strip('-')or'item';B=None
+			for L in A.get('colors')or[]:
+				for M in(L.get('images')or L.get('imagesWithMetadata')or[])[:1]:B=M.get('src')or M.get('url')
 				if B:break
-			U=str(A.get('gender')or'').lower();G.append({'key':str(C),'gender':'men'if U.startswith('m')else'women','title':f"{F} {D}".strip()if F.lower()not in D.lower()else D,'price':Q,'was':R,'url':f"https://www.shopbop.com/{S}/vp/v=1/{C}.htm",'image':'https:'+B if B and B.startswith('//')else B,'tags':'','kind_text':''})
+			V=str(A.get('gender')or'').lower();G.append({'key':str(C),'gender':'men'if V.startswith('m')else'women','title':f"{F} {D}".strip()if F.lower()not in D.lower()else D,'price':S,'was':T,'url':f"https://www.shopbop.com/{U}/vp/v=1/{C}.htm",'image':'https:'+B if B and B.startswith('//')else'https://m.media-amazon.com/images/G/01/Shopbop/p'+B if B and B.startswith('/')else B,'tags':'','kind_text':''})
 	return G
 ULTA_ITEM=re.compile('"url":"(https:\\\\u002F\\\\u002Fwww\\.ulta\\.com\\\\u002Fp\\\\u002F[^"]+)".{0,4000}?"imageUrl":"([^"]*)".{0,1500}?"brandName":"([^"]*)","productName":"([^"]*)".{0,300}?"listPrice":"\\$([\\d,.]+)","salePrice":"\\$([\\d,.]+)"',re.S)
 def read_ulta(r):
@@ -129,14 +129,14 @@ def read_nike(r):
 					J.add(F);A=K.get('subTitle')or'';T='kids'if re.search('(?i)kid|baby|toddler|infant|little|big kids',A)else'women'if re.search('(?i)women',A)else'men'if re.search('(?i)\\bmen',A)else None;L=K.get('title')or'';I.append({'key':F,'title':f"{L} ({A})"if A else L,'price':float(E['currentPrice']),'was':float(E['initialPrice']),'url':D,'gender':T,'image':(C.get('colorwayImages')or{}).get('squarishURL'),'tags':'','kind_text':A})
 	return I
 def read_rack(r):
-	N,P,O=get(r['url'],timeout=30,limit=8000000);F=re.findall('<article\\b.*?</article>',O,re.S)
-	if N!=200 or not F:return
-	G=[]
-	for A in F:
-		B=re.search('href="(/s/[^"?]+/\\d+)([^"]*)"',A);H=re.search('[?&](?:amp;)?color=([A-Za-z0-9]+)',B.group(2))if B else None;I=re.search('<h3[^>]*>.*?<a[^>]*>(.*?)</a>',A,re.S);J=re.search('</div><div class="[^"]*">([^<]{2,60})</div><h3',A);K=re.search('Current Price \\$([\\d,.]+)',A);L=re.search('Comparable value \\$([\\d,.]+)',A);M=re.search('<img src="([^"]+)"',A)
-		if not(B and I and K and L):continue
-		D=html.unescape(re.sub('<[^>]+>','',I.group(1))).strip();E=html.unescape(J.group(1)).strip()if J else'';C=re.search('-(women|men|girls|boys|kids|baby|toddler)/\\d+$',B.group(1));C=C and('women'if C.group(1)=='women'else'men'if C.group(1)=='men'else'kids');G.append({'key':B.group(1).rsplit('/',1)[1],'title':f"{E} {D}".strip()if E and E.lower()not in D.lower()else D,**({'gender':C}if C else{}),'price':money(K.group(1)),'was':money(L.group(1)),'url':'https://www.nordstromrack.com'+B.group(1)+(f"?color={H.group(1)}"if H else''),'image':html.unescape(M.group(1))if M else None})
-	return G
+	N,P,O=get(r['url'],timeout=30,limit=8000000);G=re.findall('<article\\b.*?</article>',O,re.S)
+	if N!=200 or not G:return
+	H=[]
+	for A in G:
+		B=re.search('href="(/s/[^"?]+/\\d+)([^"]*)"',A);I=re.search('[?&](?:amp;)?color=([A-Za-z0-9]+)',B.group(2))if B else None;J=re.search('<h3[^>]*>.*?<a[^>]*>(.*?)</a>',A,re.S);K=re.search('</div><div class="[^"]*">([^<]{2,60})</div><h3',A);D=re.search('Current Price \\$([\\d,.]+)(?: to \\$([\\d,.]+))?',A);L=re.search('Comparable value \\$([\\d,.]+)',A);M=re.search('<img src="([^"]+)"',A)
+		if not(B and J and D and L):continue
+		E=html.unescape(re.sub('<[^>]+>','',J.group(1))).strip();F=html.unescape(K.group(1)).strip()if K else'';C=re.search('-(women|men|girls|boys|kids|baby|toddler)/\\d+$',B.group(1));C=C and('women'if C.group(1)=='women'else'men'if C.group(1)=='men'else'kids');H.append({'key':B.group(1).rsplit('/',1)[1],'title':f"{F} {E}".strip()if F and F.lower()not in E.lower()else E,**({'gender':C}if C else{}),'price':money(D.group(2)or D.group(1)),'was':money(L.group(1)),'url':'https://www.nordstromrack.com'+B.group(1)+(f"?color={I.group(1)}"if I else''),'image':html.unescape(M.group(1))if M else None})
+	return H
 def read_shopify_search(r):
 	G,M=[],set()
 	for P in r.get('queries',[]):
@@ -201,102 +201,107 @@ def check_link(d,reader):
 		return'LIVE'if A==200 else'UNKNOWN'
 	return'UNKNOWN'
 def main():
-	K=load(CONFIG,{});sys.path.insert(0,ROOT);from watcher import guess_category as n,evaluate as o,notify as p;U=K.get('store_readers')or DEFAULT_READERS;N=load(STATUS,{});F=N.setdefault('readers',{});E=load(DEALS,[]);O={A['id']:A for A in E};f=time.time();V,g,W=0,[],0;h=set();X=set();Y=[]
-	for B in U:
-		D=F.setdefault(B['name'],{'on':B['kind']!='off','fails':0,'checks':[]})
-		if B['kind']=='off':D.update(on=False,off_reason=B.get('off_reason','off'));continue
+	L=load(CONFIG,{});sys.path.insert(0,ROOT);from watcher import guess_category as n,evaluate as o,notify as p;V=L.get('store_readers')or DEFAULT_READERS;Q=load(STATUS,{});F=Q.setdefault('readers',{});E=load(DEALS,[]);M={A['id']:A for A in E};f=time.time();W,g,X=0,[],0;h=set();R=set();Y=[]
+	for C in V:
+		D=F.setdefault(C['name'],{'on':C['kind']!='off','fails':0,'checks':[]})
+		if C['kind']=='off':D.update(on=False,off_reason=C.get('off_reason','off'));continue
 		if not D.get('on')and f-D.get('off_at',0)<RETRY_AFTER:continue
-		Y.append(B)
-	Y.sort(key=lambda r:F[r['name']].get('read_at',''));Z=Y[:READERS_PER_SCAN];q=[A.lower()for A in K.get('junk_words',[])]
-	for B in Z:
+		Y.append(C)
+	Y.sort(key=lambda r:F[r['name']].get('read_at',''));Z=Y[:READERS_PER_SCAN];q=[A.lower()for A in L.get('junk_words',[])]
+	for C in Z:
 		if time.time()>DEADLINE:break
-		D=F[B['name']];r={C:A for(C,A)in O.items()if A.get('store_reader')==B['name']}
-		try:I=read_woot(B,r)if B['kind']=='woot'else{'shopify':read_shopify,'rack':read_rack,'shopify_search':read_shopify_search,'shopbop':read_shopbop,'ulta':read_ulta,'nike':read_nike}[B['kind']](B)
-		except Exception as a:print('WARN store',B['name'],a);I=None
+		D=F[C['name']];r={B:A for(B,A)in M.items()if A.get('store_reader')==C['name']}
+		try:H=read_woot(C,r)if C['kind']=='woot'else{'shopify':read_shopify,'rack':read_rack,'shopify_search':read_shopify_search,'shopbop':read_shopbop,'ulta':read_ulta,'nike':read_nike}[C['kind']](C)
+		except Exception as a:print('WARN store',C['name'],a);H=None
 		D['read_at']=now_iso()
-		if I is None:
+		if H is None:
 			D['fails']=D.get('fails',0)+1
-			if D['fails']>=FAILS_TO_OFF and D.get('on'):D.update(on=False,off_at=time.time(),off_reason=f"stopped answering ({D["fails"]} reads in a row)");print(f"store {B["name"]}: switched OFF — {D["off_reason"]}")
+			if D['fails']>=FAILS_TO_OFF and D.get('on'):D.update(on=False,off_at=time.time(),off_reason=f"stopped answering ({D["fails"]} reads in a row)");print(f"store {C["name"]}: switched OFF — {D["off_reason"]}")
 			elif not D.get('on'):D['off_at']=time.time()
 			continue
-		if not D.get('on'):print(f"store {B["name"]}: back ON")
-		D.update(on=True,fails=0,last_ok=now_iso(),items=len(I));D.pop('off_reason',None);s=B['kind']=='rack'and B.get('brand')or B['kind']=='shopbop'or B['kind']=='shopify'and len(I)<480
-		if s and I:
-			t={did(B['name'],A['key'])for A in I}
+		if not D.get('on'):print(f"store {C["name"]}: back ON")
+		D.update(on=True,fails=0,last_ok=now_iso(),items=len(H));D.pop('off_reason',None);s=C['kind']=='rack'and C.get('brand')or C['kind']=='shopbop'or C['kind']=='shopify'and len(H)<480
+		if s and H:
+			t={did(C['name'],A['key'])for A in H}
 			for A in E:
-				if A.get('store_reader')!=B['name']:continue
+				if A.get('store_reader')!=C['name']:continue
 				if A['id']in t:A.pop('missing',None)
 				else:
 					A['missing']=A.get('missing',0)+1
-					if A['missing']>=2:X.add(A['id'])
-		u=B.get('min_pct',30);P=[]
-		for C in I:
-			if not(C.get('price')and C.get('was')and C['was']>C['price']):continue
-			G=round((1-C['price']/C['was'])*100);H=C['title'].lower()
-			if re.search('\\b(test(ing)?|sample|gift ?card|e-?gift|donation|shipping protection|route)\\b',H)or C['price']<5:continue
-			v=' '.join(str(C.get(A)or'')for A in('vendor','kind_text','tags','url')).lower()
-			if DECANT.search(H)or DECANT.search(v)or FRAGRANCE.search(H)and SMALL.search(H)and G>=50:
-				if did(B['name'],C['key'])in O:X.add(did(B['name'],C['key']))
+					if A['missing']>=2:R.add(A['id'])
+		u=C.get('min_pct',30);N=[]
+		for B in H:
+			if not(B.get('price')and B.get('was')and B['was']>B['price']):continue
+			G=round((1-B['price']/B['was'])*100);I=B['title'].lower()
+			if re.search('\\b(test(ing)?|sample|gift ?card|e-?gift|donation|shipping protection|route)\\b',I)or B['price']<5:continue
+			v=' '.join(str(B.get(A)or'')for A in('vendor','kind_text','tags','url')).lower()
+			if DECANT.search(I)or DECANT.search(v)or FRAGRANCE.search(I)and SMALL.search(I)and G>=50:
+				if did(C['name'],B['key'])in M:R.add(did(C['name'],B['key']))
 				continue
-			if G<u or G>95 or any(re.search('(?<![a-z0-9])'+re.escape(A)+'(?![a-z0-9])',H)for A in q):continue
-			if B.get('brand')and not re.search('(?<![a-z])'+re.escape(B['brand'].lower()).replace('\\-','-?')+'(?![a-z])',H):continue
-			if B.get('must')and not re.search(B['must'],C['title']):continue
-			if B['kind']=='shopify_search'and not any(A.lower().replace('-','').split()[-1]in H.replace('-','')for A in B.get('queries',[])):continue
-			if B['kind']=='rack'and not B.get('brand')and G<70 and not any(A.lower()in H for A in K.get('luxury_brands',[])+K.get('fashion_brands',[])):continue
-			P.append((G,C))
-		P.sort(key=lambda x:-x[0]);i=0;D['sale_items']=len(P)
-		for(G,C)in P[:MAX_PER_STORE]:
-			Q=did(B['name'],C['key']);A=O.get(Q)
+			if G<u or G>95 or any(re.search('(?<![a-z0-9])'+re.escape(A)+'(?![a-z0-9])',I)for A in q):continue
+			if C.get('brand')and not re.search('(?<![a-z])'+re.escape(C['brand'].lower()).replace('\\-','-?')+'(?![a-z])',I):continue
+			if C.get('must')and not re.search(C['must'],B['title']):continue
+			if C['kind']=='shopify_search'and not any(A.lower().replace('-','').split()[-1]in I.replace('-','')for A in C.get('queries',[])):continue
+			if C['kind']=='rack'and not C.get('brand')and G<70 and not any(A.lower()in I for A in L.get('luxury_brands',[])+L.get('fashion_brands',[])):continue
+			N.append((G,B))
+		N.sort(key=lambda x:-x[0]);w={did(C['name'],A['key'])for(B,A)in N}
+		for B in H:
+			J=did(C['name'],B['key'])
+			if J in M and J not in w:R.add(J)
+		i=0;D['sale_items']=len(N)
+		for(G,B)in N[:MAX_PER_STORE]:
+			J=did(C['name'],B['key']);A=M.get(J)
 			if A:
-				A.update(price=C['price'],was=C['was'],pct=G,seen_at=now_iso(),url=C['url'],title=C['title'])
-				if C.get('gender'):A['gender']=C['gender']
-				if kind_of(C):A['kind']=kind_of(C)
-				for R in('cur','orig'):
-					if C.get(R):A[R]=C[R]
-					else:A.pop(R,None)
+				A.update(price=B['price'],was=B['was'],pct=G,seen_at=now_iso(),url=B['url'],title=B['title'])
+				if B.get('gender'):A['gender']=B['gender']
+				if B.get('image')and not str(A.get('image')or'').startswith('http'):A['image']=B['image']
+				if kind_of(B):A['kind']=kind_of(B)
+				for S in('cur','orig'):
+					if B.get(S):A[S]=B[S]
+					else:A.pop(S,None)
 				continue
-			w=f"{C["title"]} {C.get("kind_text","")} {C.get("tags","")[:200]}";x=n(w,{'category':B.get('category','everything')},K);A={'id':Q,'title':C['title'],'url':C['url'],'exact':True,'similar':search_link(B,C['title']),'why':f"{G}% off at {B["name"]}",'category':x,'source':f"{B["name"]} sale",'store':B['name'],'store_reader':B['name'],'urgent':False,'hot':True,'pct':G,'price':C['price'],'was':C['was'],'found_at':now_iso(),'seen_at':now_iso(),'checked_at':now_iso(),**({'image':C['image']}if C.get('image')else{}),**({'cur':C['cur']}if C.get('cur')else{}),**({'orig':C['orig']}if C.get('orig')else{}),**({'gender':C['gender']}if C.get('gender')else{}),**({'kind':kind_of(C)}if kind_of(C)else{})};E.append(A);O[Q]=A;V+=1;y,b,L=o({'title':f"{C["title"]} {G}% off",'text':''},{'filter':'everything'},K);A['urgent']=bool(L)
-			if y and D.get('seeded'):g.append((L,A,b))
-			if i<2 and B['kind']in('shopify','woot')and time.time()<DEADLINE:
-				i+=1;J=check_link(A,B)
-				if J!='UNKNOWN':D['checks']=(D.get('checks',[])+[1 if J=='DEAD'else 0])[-12:]
-				if J=='DEAD':h.add(Q)
+			x=f"{B["title"]} {B.get("kind_text","")} {B.get("tags","")[:200]}";y=n(x,{'category':C.get('category','everything')},L);A={'id':J,'title':B['title'],'url':B['url'],'exact':True,'similar':search_link(C,B['title']),'why':f"{G}% off at {C["name"]}",'category':y,'source':f"{C["name"]} sale",'store':C['name'],'store_reader':C['name'],'urgent':False,'hot':True,'pct':G,'price':B['price'],'was':B['was'],'found_at':now_iso(),'seen_at':now_iso(),'checked_at':now_iso(),**({'image':B['image']}if B.get('image')else{}),**({'cur':B['cur']}if B.get('cur')else{}),**({'orig':B['orig']}if B.get('orig')else{}),**({'gender':B['gender']}if B.get('gender')else{}),**({'kind':kind_of(B)}if kind_of(B)else{})};E.append(A);M[J]=A;W+=1;z,b,O=o({'title':f"{B["title"]} {G}% off",'text':''},{'filter':'everything'},L);A['urgent']=bool(O)
+			if z and D.get('seeded'):g.append((O,A,b))
+			if i<2 and C['kind']in('shopify','woot')and time.time()<DEADLINE:
+				i+=1;K=check_link(A,C)
+				if K!='UNKNOWN':D['checks']=(D.get('checks',[])+[1 if K=='DEAD'else 0])[-12:]
+				if K=='DEAD':h.add(J)
 		D['seeded']=True
-	S={A['name']:A for A in U};T=set(h)|X;z=sorted((A for A in E if A.get('store_reader')in S and S[A['store_reader']]['kind']in('shopify','woot')),key=lambda d:d.get('checked_at',''))
-	for A in z[:CHECKS_PER_SCAN]:
+	T={A['name']:A for A in V};U=set(h)|R;A0=sorted((A for A in E if A.get('store_reader')in T and T[A['store_reader']]['kind']in('shopify','woot')),key=lambda d:d.get('checked_at',''))
+	for A in A0[:CHECKS_PER_SCAN]:
 		if time.time()>DEADLINE:break
-		J=check_link(A,S[A['store_reader']]);D=F[A['store_reader']]
-		if J=='UNKNOWN':continue
-		A['checked_at']=now_iso();D['checks']=(D.get('checks',[])+[1 if J=='DEAD'else 0])[-12:]
-		if J=='DEAD':T.add(A['id'])
-	for(A0,D)in F.items():
-		M=D.get('checks',[])
-		if D.get('on')and len(M)>=6 and sum(M)/len(M)>=DEAD_RATIO_OFF:D.update(on=False,off_at=time.time(),off_reason=f"{sum(M)} of its last {len(M)} links were dead",checks=[]);print(f"store {A0}: switched OFF — {D["off_reason"]}")
-	A1=now_iso(f-STALE_AFTER)
+		K=check_link(A,T[A['store_reader']]);D=F[A['store_reader']]
+		if K=='UNKNOWN':continue
+		A['checked_at']=now_iso();D['checks']=(D.get('checks',[])+[1 if K=='DEAD'else 0])[-12:]
+		if K=='DEAD':U.add(A['id'])
+	for(A1,D)in F.items():
+		P=D.get('checks',[])
+		if D.get('on')and len(P)>=6 and sum(P)/len(P)>=DEAD_RATIO_OFF:D.update(on=False,off_at=time.time(),off_reason=f"{sum(P)} of its last {len(P)} links were dead",checks=[]);print(f"store {A1}: switched OFF — {D["off_reason"]}")
+	A2=now_iso(f-STALE_AFTER)
 	for A in E:
-		B=S.get(A.get('store_reader'))
-		if B and B['kind']in('rack','woot','nike','shopbop','ulta')and A.get('seen_at',A.get('found_at',''))<A1:T.add(A['id'])
-	A2={A for(A,B)in F.items()if not B.get('on')}
+		C=T.get(A.get('store_reader'))
+		if C and C['kind']in('rack','woot','nike','shopbop','ulta')and A.get('seen_at',A.get('found_at',''))<A2:U.add(A['id'])
+	A3={A for(A,B)in F.items()if not B.get('on')}
 	for A in E:
-		A['store_off']=A.get('store_reader')in A2 or None
+		A['store_off']=A.get('store_reader')in A3 or None
 		if not A['store_off']:A.pop('store_off')
-	if T:A3=len(E);E=[A for A in E if A['id']not in T];W=A3-len(E)
-	j=os.environ.get('NTFY_TOPIC','').strip();A4=os.environ.get('NTFY_SERVER','https://ntfy.sh').strip()or'https://ntfy.sh'
+	if U:A4=len(E);E=[A for A in E if A['id']not in U];X=A4-len(E)
+	j=os.environ.get('NTFY_TOPIC','').strip();A5=os.environ.get('NTFY_SERVER','https://ntfy.sh').strip()or'https://ntfy.sh'
 	try:import taste as k;c=k.load_model()
 	except Exception:c=None
 	d=0
-	for(L,A,b)in sorted(g,key=lambda a:-a[1]['pct']):
+	for(O,A,b)in sorted(g,key=lambda a:-a[1]['pct']):
 		if d>=5:break
 		if c and k.score(c,A)[1]:continue
-		l=('🚨 'if L else'🔥 ')+(b or f"{A["pct"]}% off");A5=f"{A["title"]} — ${A["price"]:g} (was ${A["was"]:g})\n{A["store"]}"
+		l=('🚨 'if O else'🔥 ')+(b or f"{A["pct"]}% off");A6=f"{A["title"]} — ${A["price"]:g} (was ${A["was"]:g})\n{A["store"]}"
 		if j:
-			try:p(j,A4,l,A5,A['url'],L,['shopping_bags','fire']);d+=1;time.sleep(1)
+			try:p(j,A5,l,A6,A['url'],O,['shopping_bags','fire']);d+=1;time.sleep(1)
 			except Exception as a:print('WARN notify',a)
 		else:print('[dry-run]',l,'|',A['title'],'|',A['url'])
-	N['updated']=now_iso();N['readers']={A['name']:F[A['name']]for A in U if A['name']in F}
-	with open(STATUS,'w',encoding='utf-8')as e:json.dump(N,e,indent=1,ensure_ascii=False)
-	if V or W or Z:
+	Q['updated']=now_iso();Q['readers']={A['name']:F[A['name']]for A in V if A['name']in F}
+	with open(STATUS,'w',encoding='utf-8')as e:json.dump(Q,e,indent=1,ensure_ascii=False)
+	if W or X or Z:
 		E.sort(key=lambda d:d.get('found_at',''))
 		with open(DEALS,'w',encoding='utf-8')as e:json.dump(E[-2000:],e,indent=1,ensure_ascii=False)
-	m=[A for(A,B)in F.items()if B.get('on')];print(f"stores: read {", ".join(A["name"]for A in Z)or"none"}; added {V}, removed {W}, alerts {d}; on {len(m)}, off {len(F)-len(m)}")
+	m=[A for(A,B)in F.items()if B.get('on')];print(f"stores: read {", ".join(A["name"]for A in Z)or"none"}; added {W}, removed {X}, alerts {d}; on {len(m)}, off {len(F)-len(m)}")
 if __name__=='__main__':main()

@@ -10,7 +10,7 @@ REFRESH_HOURS=2
 MAX_CALLS=90
 DEADLINE=time.time()+180
 HOLIDAYS={'lagbaomer':{'codes':['TLV'],'months':['2027-05','2027-06'],'arrive_from':'2027-05-10','day':'2027-05-24'}}
-DESTS={'miami':['MIA'],'cancun':['CUN'],'panama':['PTY'],'costarica':['SJO','LIR'],'israel':['TLV'],'bahamas':['NAS'],'la':['LAX','BUR','LGB']}
+DESTS={'miami':['MIA'],'cancun':['CUN'],'panama':['PTY'],'costarica':['SJO','LIR'],'israel':['TLV'],'bahamas':['NAS'],'caribbean':['SJU','PUJ','AUA'],'la':['LAX','BUR','LGB']}
 calls=0
 def ask(origin,dest,month,direct=False):
 	B=month;A=origin;global calls
