@@ -814,8 +814,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T10:21:03Z",
-   "last_ok": "2026-12-19T10:21:03Z",
+   "read_at": "2026-12-19T11:06:45Z",
+   "last_ok": "2026-12-19T11:06:45Z",
    "items": 43,
    "sale_items": 30,
    "seeded": true
@@ -837,10 +837,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T10:21:04Z",
-   "last_ok": "2026-12-19T10:21:04Z",
-   "items": 286,
-   "sale_items": 232,
+   "read_at": "2026-12-19T11:06:46Z",
+   "last_ok": "2026-12-19T11:06:46Z",
+   "items": 285,
+   "sale_items": 231,
    "seeded": true
   },
   "UNTUCKit": {
@@ -860,8 +860,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T10:21:05Z",
-   "last_ok": "2026-12-19T10:21:05Z",
+   "read_at": "2026-12-19T11:06:47Z",
+   "last_ok": "2026-12-19T11:06:47Z",
    "items": 112,
    "sale_items": 53,
    "seeded": true
@@ -1115,8 +1115,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T10:21:06Z",
-   "last_ok": "2026-12-19T10:21:06Z",
+   "read_at": "2026-12-19T11:06:48Z",
+   "last_ok": "2026-12-19T11:06:48Z",
    "items": 320,
    "sale_items": 247,
    "seeded": true
@@ -1288,10 +1288,11 @@
    "checks": [
     0,
     0,
+    0,
     0
    ],
-   "read_at": "2026-12-19T10:21:00Z",
-   "last_ok": "2026-12-19T10:21:00Z",
+   "read_at": "2026-12-19T11:06:43Z",
+   "last_ok": "2026-12-19T11:06:43Z",
    "items": 367,
    "sale_items": 331,
    "seeded": true
@@ -1304,8 +1305,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T10:21:01Z",
-   "last_ok": "2026-12-19T10:21:01Z",
+   "read_at": "2026-12-19T11:06:44Z",
+   "last_ok": "2026-12-19T11:06:44Z",
    "items": 372,
    "sale_items": 302,
    "seeded": true
@@ -1465,8 +1466,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T10:15:59Z",
-   "last_ok": "2026-12-19T10:15:59Z",
+   "read_at": "2026-12-19T11:06:39Z",
+   "last_ok": "2026-12-19T11:06:39Z",
    "items": 22,
    "sale_items": 16,
    "seeded": true
@@ -1573,8 +1574,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T10:16:00Z",
-   "last_ok": "2026-12-19T10:16:00Z",
+   "read_at": "2026-12-19T11:06:40Z",
+   "last_ok": "2026-12-19T11:06:40Z",
    "items": 72,
    "sale_items": 72,
    "seeded": true
@@ -1583,18 +1584,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T10:16:01Z",
-   "last_ok": "2026-12-19T10:16:01Z",
-   "items": 36,
-   "sale_items": 35,
+   "read_at": "2026-12-19T11:06:41Z",
+   "last_ok": "2026-12-19T11:06:41Z",
+   "items": 35,
+   "sale_items": 34,
    "seeded": true
   },
   "Nordstrom Rack: Marc Jacobs": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T10:20:59Z",
-   "last_ok": "2026-12-19T10:20:59Z",
+   "read_at": "2026-12-19T11:06:42Z",
+   "last_ok": "2026-12-19T11:06:42Z",
    "items": 23,
    "sale_items": 23,
    "seeded": true
@@ -1705,5 +1706,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T11:02:00Z"
+ "updated": "2026-12-19T11:06:56Z"
 }
