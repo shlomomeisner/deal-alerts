@@ -329,8 +329,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T04:05:23Z",
-   "last_ok": "2026-12-19T04:05:23Z",
+   "read_at": "2026-12-19T05:39:10Z",
+   "last_ok": "2026-12-19T05:39:10Z",
    "items": 174,
    "sale_items": 110,
    "seeded": true
@@ -382,8 +382,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T04:05:23Z",
-   "last_ok": "2026-12-19T04:05:23Z",
+   "read_at": "2026-12-19T05:39:11Z",
+   "last_ok": "2026-12-19T05:39:11Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -402,10 +402,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T04:05:25Z",
-   "last_ok": "2026-12-19T04:05:25Z",
-   "items": 185,
-   "sale_items": 93,
+   "read_at": "2026-12-19T05:39:11Z",
+   "last_ok": "2026-12-19T05:39:11Z",
+   "items": 184,
+   "sale_items": 92,
    "seeded": true
   },
   "Shopbop": {
@@ -512,8 +512,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T04:05:26Z",
-   "last_ok": "2026-12-19T04:05:26Z",
+   "read_at": "2026-12-19T05:39:12Z",
+   "last_ok": "2026-12-19T05:39:12Z",
    "items": 5,
    "sale_items": 5,
    "seeded": true
@@ -1157,8 +1157,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T04:05:19Z",
-   "last_ok": "2026-12-19T04:05:19Z",
+   "read_at": "2026-12-19T05:39:06Z",
+   "last_ok": "2026-12-19T05:39:06Z",
    "items": 321,
    "sale_items": 321,
    "seeded": true
@@ -1180,8 +1180,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T04:05:20Z",
-   "last_ok": "2026-12-19T04:05:20Z",
+   "read_at": "2026-12-19T05:39:07Z",
+   "last_ok": "2026-12-19T05:39:07Z",
    "items": 25,
    "sale_items": 16,
    "seeded": true
@@ -1195,8 +1195,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T04:05:20Z",
-   "last_ok": "2026-12-19T04:05:20Z",
+   "read_at": "2026-12-19T05:39:07Z",
+   "last_ok": "2026-12-19T05:39:07Z",
    "items": 73,
    "sale_items": 22,
    "seeded": true
@@ -1213,8 +1213,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T04:05:21Z",
-   "last_ok": "2026-12-19T04:05:21Z",
+   "read_at": "2026-12-19T05:39:08Z",
+   "last_ok": "2026-12-19T05:39:08Z",
    "items": 18,
    "sale_items": 11,
    "seeded": true
@@ -1298,24 +1298,26 @@
    "seeded": true
   },
   "Rebecca Minkoff": {
-   "on": true,
+   "on": false,
    "fails": 0,
    "checks": [],
    "read_at": "2026-12-19T04:39:24Z",
    "last_ok": "2026-12-19T04:39:24Z",
    "items": 204,
    "sale_items": 74,
-   "seeded": true
+   "seeded": true,
+   "off_reason": "product pages block automated checks (403), so links can't be verified"
   },
   "Tecovas": {
-   "on": true,
+   "on": false,
    "fails": 0,
    "checks": [],
    "read_at": "2026-12-19T04:39:26Z",
    "last_ok": "2026-12-19T04:39:26Z",
    "items": 100,
    "sale_items": 79,
-   "seeded": true
+   "seeded": true,
+   "off_reason": "custom storefront: product links can't be verified the Shopify way"
   },
   "Nordstrom Rack: Stuart Weitzman": {
    "on": true,
@@ -1361,8 +1363,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T04:05:22Z",
-   "last_ok": "2026-12-19T04:05:22Z",
+   "read_at": "2026-12-19T05:39:09Z",
+   "last_ok": "2026-12-19T05:39:09Z",
    "items": 26,
    "sale_items": 26,
    "seeded": true
@@ -1371,8 +1373,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T04:05:22Z",
-   "last_ok": "2026-12-19T04:05:22Z",
+   "read_at": "2026-12-19T05:39:10Z",
+   "last_ok": "2026-12-19T05:39:10Z",
    "items": 24,
    "sale_items": 24,
    "seeded": true
@@ -1453,5 +1455,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T04:44:38Z"
+ "updated": "2026-12-19T05:39:20Z"
 }
