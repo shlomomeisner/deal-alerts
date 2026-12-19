@@ -168,8 +168,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T07:58:37Z",
-   "last_ok": "2026-12-19T07:58:37Z",
+   "read_at": "2026-12-19T08:44:48Z",
+   "last_ok": "2026-12-19T08:44:48Z",
    "items": 40,
    "sale_items": 14,
    "seeded": true
@@ -432,18 +432,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:58:39Z",
-   "last_ok": "2026-12-19T07:58:39Z",
-   "items": 69,
-   "sale_items": 30,
+   "read_at": "2026-12-19T08:44:50Z",
+   "last_ok": "2026-12-19T08:44:50Z",
+   "items": 68,
+   "sale_items": 29,
    "seeded": true
   },
   "Nordstrom Rack: Tod's": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:58:39Z",
-   "last_ok": "2026-12-19T07:58:39Z",
+   "read_at": "2026-12-19T08:44:50Z",
+   "last_ok": "2026-12-19T08:44:50Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -452,8 +452,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:58:40Z",
-   "last_ok": "2026-12-19T07:58:40Z",
+   "read_at": "2026-12-19T08:44:51Z",
+   "last_ok": "2026-12-19T08:44:51Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -462,8 +462,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:58:41Z",
-   "last_ok": "2026-12-19T07:58:41Z",
+   "read_at": "2026-12-19T08:44:52Z",
+   "last_ok": "2026-12-19T08:44:52Z",
    "items": 63,
    "sale_items": 53,
    "seeded": true
@@ -472,8 +472,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:58:43Z",
-   "last_ok": "2026-12-19T07:58:43Z",
+   "read_at": "2026-12-19T08:44:53Z",
+   "last_ok": "2026-12-19T08:44:53Z",
    "items": 45,
    "sale_items": 45,
    "seeded": true
@@ -522,8 +522,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:58:43Z",
-   "last_ok": "2026-12-19T07:58:43Z",
+   "read_at": "2026-12-19T08:44:54Z",
+   "last_ok": "2026-12-19T08:44:54Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -676,8 +676,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T07:53:44Z",
-   "last_ok": "2026-12-19T07:53:44Z",
+   "read_at": "2026-12-19T08:44:47Z",
+   "last_ok": "2026-12-19T08:44:47Z",
    "items": 289,
    "sale_items": 89,
    "seeded": true
@@ -1182,10 +1182,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T07:58:44Z",
-   "last_ok": "2026-12-19T07:58:44Z",
-   "items": 321,
-   "sale_items": 321,
+   "read_at": "2026-12-19T08:44:54Z",
+   "last_ok": "2026-12-19T08:44:54Z",
+   "items": 320,
+   "sale_items": 320,
    "seeded": true
   },
   "Veronica Beard": {
@@ -1596,9 +1596,9 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:58:47Z",
-   "last_ok": "2026-12-19T07:58:47Z",
-   "items": 82,
+   "read_at": "2026-12-19T08:44:58Z",
+   "last_ok": "2026-12-19T08:44:58Z",
+   "items": 81,
    "sale_items": 5,
    "seeded": true
   },
@@ -1648,5 +1648,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T08:40:00Z"
+ "updated": "2026-12-19T08:45:13Z"
 }
