@@ -145,8 +145,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T02:10:30Z",
-   "last_ok": "2026-12-19T02:10:30Z",
+   "read_at": "2026-12-19T02:58:20Z",
+   "last_ok": "2026-12-19T02:58:20Z",
    "items": 99,
    "sale_items": 98,
    "seeded": true
@@ -283,8 +283,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T02:10:31Z",
-   "last_ok": "2026-12-19T02:10:31Z",
+   "read_at": "2026-12-19T02:58:23Z",
+   "last_ok": "2026-12-19T02:58:23Z",
    "items": 129,
    "sale_items": 69,
    "seeded": true
@@ -339,8 +339,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T02:10:33Z",
-   "last_ok": "2026-12-19T02:10:33Z",
+   "read_at": "2026-12-19T02:58:24Z",
+   "last_ok": "2026-12-19T02:58:24Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -362,8 +362,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T02:10:34Z",
-   "last_ok": "2026-12-19T02:10:34Z",
+   "read_at": "2026-12-19T02:58:25Z",
+   "last_ok": "2026-12-19T02:58:25Z",
    "items": 8,
    "sale_items": 8,
    "seeded": true
@@ -442,8 +442,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T02:05:26Z",
-   "last_ok": "2026-12-19T02:05:26Z",
+   "read_at": "2026-12-19T02:58:08Z",
+   "last_ok": "2026-12-19T02:58:08Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -452,8 +452,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T02:05:27Z",
-   "last_ok": "2026-12-19T02:05:27Z",
+   "read_at": "2026-12-19T02:58:09Z",
+   "last_ok": "2026-12-19T02:58:09Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -462,20 +462,20 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T02:05:28Z",
-   "last_ok": "2026-12-19T02:05:28Z",
-   "items": 63,
-   "sale_items": 57,
+   "read_at": "2026-12-19T02:58:11Z",
+   "last_ok": "2026-12-19T02:58:11Z",
+   "items": 65,
+   "sale_items": 56,
    "seeded": true
   },
   "Nordstrom Rack: Cole Haan": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T02:10:24Z",
-   "last_ok": "2026-12-19T02:10:24Z",
-   "items": 46,
-   "sale_items": 46,
+   "read_at": "2026-12-19T02:58:13Z",
+   "last_ok": "2026-12-19T02:58:13Z",
+   "items": 45,
+   "sale_items": 45,
    "seeded": true
   },
   "Nordstrom Rack: MacKenzie-Childs": {
@@ -522,8 +522,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T02:10:24Z",
-   "last_ok": "2026-12-19T02:10:24Z",
+   "read_at": "2026-12-19T02:58:14Z",
+   "last_ok": "2026-12-19T02:58:14Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -847,6 +847,13 @@
    "on": true,
    "fails": 0,
    "checks": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -1183,9 +1190,9 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T02:10:28Z",
-   "last_ok": "2026-12-19T02:10:28Z",
-   "items": 81,
+   "read_at": "2026-12-19T02:58:18Z",
+   "last_ok": "2026-12-19T02:58:18Z",
+   "items": 80,
    "sale_items": 5,
    "seeded": true
   },
@@ -1235,5 +1242,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T02:53:41Z"
+ "updated": "2026-12-19T02:58:41Z"
 }
