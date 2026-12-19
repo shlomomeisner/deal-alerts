@@ -283,8 +283,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:09:59Z",
-   "last_ok": "2026-12-19T17:09:59Z",
+   "read_at": "2026-12-19T17:53:08Z",
+   "last_ok": "2026-12-19T17:53:08Z",
    "items": 129,
    "sale_items": 69,
    "seeded": true
@@ -492,8 +492,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:04:59Z",
-   "last_ok": "2026-12-19T17:04:59Z",
+   "read_at": "2026-12-19T17:53:02Z",
+   "last_ok": "2026-12-19T17:53:02Z",
    "items": 4,
    "sale_items": 4,
    "seeded": true
@@ -1619,8 +1619,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:09:57Z",
-   "last_ok": "2026-12-19T17:09:57Z",
+   "read_at": "2026-12-19T17:53:06Z",
+   "last_ok": "2026-12-19T17:53:06Z",
    "items": 169,
    "sale_items": 114,
    "seeded": true
@@ -1634,8 +1634,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:09:58Z",
-   "last_ok": "2026-12-19T17:09:58Z",
+   "read_at": "2026-12-19T17:53:07Z",
+   "last_ok": "2026-12-19T17:53:07Z",
    "items": 118,
    "sale_items": 75,
    "seeded": true
@@ -1693,19 +1693,16 @@
    "seeded": true
   },
   "Nili Lotan": {
-   "on": true,
+   "on": false,
    "fails": 0,
-   "checks": [
-    0,
-    0,
-    1,
-    1
-   ],
-   "read_at": "2026-12-19T17:04:57Z",
-   "last_ok": "2026-12-19T17:04:57Z",
-   "items": 161,
-   "sale_items": 69,
-   "seeded": true
+   "checks": [],
+   "read_at": "2026-12-19T17:52:59Z",
+   "last_ok": "2026-12-19T17:52:59Z",
+   "items": 162,
+   "sale_items": 70,
+   "seeded": true,
+   "off_at": 1797702797.8868895,
+   "off_reason": "2 of its last 6 links were dead"
   },
   "L'AGENCE": {
    "on": true,
@@ -1714,8 +1711,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:04:57Z",
-   "last_ok": "2026-12-19T17:04:57Z",
+   "read_at": "2026-12-19T17:53:01Z",
+   "last_ok": "2026-12-19T17:53:01Z",
    "items": 31,
    "sale_items": 21,
    "seeded": true
@@ -1727,8 +1724,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:04:59Z",
-   "last_ok": "2026-12-19T17:04:59Z",
+   "read_at": "2026-12-19T17:53:03Z",
+   "last_ok": "2026-12-19T17:53:03Z",
    "items": 128,
    "sale_items": 18,
    "seeded": true
@@ -1740,8 +1737,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T17:09:56Z",
-   "last_ok": "2026-12-19T17:09:56Z",
+   "read_at": "2026-12-19T17:53:04Z",
+   "last_ok": "2026-12-19T17:53:04Z",
    "items": 112,
    "sale_items": 35,
    "seeded": true
@@ -1947,8 +1944,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:09:56Z",
-   "last_ok": "2026-12-19T17:09:56Z",
+   "read_at": "2026-12-19T17:53:05Z",
+   "last_ok": "2026-12-19T17:53:05Z",
    "items": 1,
    "sale_items": 1,
    "seeded": true
@@ -1977,10 +1974,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T17:04:55Z",
-   "last_ok": "2026-12-19T17:04:55Z",
+   "read_at": "2026-12-19T17:52:58Z",
+   "last_ok": "2026-12-19T17:52:58Z",
    "items": 199,
-   "sale_items": 122,
+   "sale_items": 121,
    "seeded": true
   },
   "Woot": {
@@ -2019,5 +2016,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T17:48:30Z"
+ "updated": "2026-12-19T17:53:23Z"
 }
