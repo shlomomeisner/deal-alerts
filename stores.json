@@ -40,8 +40,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T07:29:43Z",
-   "last_ok": "2026-12-19T07:29:43Z",
+   "read_at": "2026-12-19T08:18:53Z",
+   "last_ok": "2026-12-19T08:18:53Z",
    "items": 1138,
    "sale_items": 843,
    "seeded": true
@@ -76,8 +76,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T07:29:27Z",
-   "last_ok": "2026-12-19T07:29:27Z",
+   "read_at": "2026-12-19T08:18:37Z",
+   "last_ok": "2026-12-19T08:18:37Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -214,8 +214,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T07:29:27Z",
-   "last_ok": "2026-12-19T07:29:27Z",
+   "read_at": "2026-12-19T08:18:38Z",
+   "last_ok": "2026-12-19T08:18:38Z",
    "items": 57,
    "sale_items": 57,
    "seeded": true
@@ -237,8 +237,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T07:29:29Z",
-   "last_ok": "2026-12-19T07:29:29Z",
+   "read_at": "2026-12-19T08:18:38Z",
+   "last_ok": "2026-12-19T08:18:38Z",
    "items": 287,
    "sale_items": 182,
    "seeded": true
@@ -306,10 +306,10 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T07:29:29Z",
-   "last_ok": "2026-12-19T07:29:29Z",
-   "items": 223,
-   "sale_items": 94,
+   "read_at": "2026-12-19T08:18:40Z",
+   "last_ok": "2026-12-19T08:18:40Z",
+   "items": 233,
+   "sale_items": 98,
    "seeded": true
   },
   "Allbirds": {
@@ -392,8 +392,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:29:28Z",
-   "last_ok": "2026-12-19T07:29:28Z",
+   "read_at": "2026-12-19T08:18:38Z",
+   "last_ok": "2026-12-19T08:18:38Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -422,10 +422,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:29:24Z",
-   "last_ok": "2026-12-19T07:29:24Z",
+   "read_at": "2026-12-19T08:18:35Z",
+   "last_ok": "2026-12-19T08:18:35Z",
    "items": 34,
-   "sale_items": 24,
+   "sale_items": 26,
    "seeded": true
   },
   "Nordstrom Rack": {
@@ -1360,8 +1360,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T07:25:55Z",
-   "last_ok": "2026-12-19T07:25:55Z",
+   "read_at": "2026-12-19T08:18:34Z",
+   "last_ok": "2026-12-19T08:18:34Z",
    "items": 106,
    "sale_items": 61,
    "seeded": true
@@ -1537,8 +1537,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:29:30Z",
-   "last_ok": "2026-12-19T07:29:30Z",
+   "read_at": "2026-12-19T08:18:42Z",
+   "last_ok": "2026-12-19T08:18:42Z",
    "items": 2,
    "sale_items": 2,
    "seeded": true
@@ -1577,8 +1577,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T07:29:26Z",
-   "last_ok": "2026-12-19T07:29:26Z",
+   "read_at": "2026-12-19T08:18:36Z",
+   "last_ok": "2026-12-19T08:18:36Z",
    "items": 72,
    "sale_items": 72,
    "seeded": true
@@ -1639,5 +1639,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T08:14:00Z"
+ "updated": "2026-12-19T08:19:00Z"
 }
