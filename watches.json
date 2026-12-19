@@ -72,7 +72,7 @@
     }
    ],
    "news_at": "2026-12-19T10:11:25Z",
-   "last": "2026-12-19T10:26:22Z"
+   "last": "2026-12-19T10:35:26Z"
   },
   {
    "q": "AirPods",
@@ -140,7 +140,7 @@
     }
    ],
    "news_at": "2026-12-19T08:19:12Z",
-   "last": "2026-12-19T10:26:24Z"
+   "last": "2026-12-19T10:35:28Z"
   },
   {
    "q": "Place to stay in Miami Jan 19-26",
@@ -186,7 +186,7 @@
     }
    ],
    "news_at": "2026-12-19T08:50:11Z",
-   "last": "2026-12-19T10:21:30Z"
+   "last": "2026-12-19T10:35:15Z"
   },
   {
    "q": "Place to stay in Miami Jan 1",
@@ -321,8 +321,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-19T07:30:06Z",
-   "last": "2026-12-19T10:26:18Z"
+   "news_at": "2026-12-19T10:35:21Z",
+   "last": "2026-12-19T10:35:21Z"
   },
   {
    "q": "Aruba",
@@ -330,8 +330,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-19T07:30:08Z",
-   "last": "2026-12-19T10:26:19Z"
+   "news_at": "2026-12-19T10:35:23Z",
+   "last": "2026-12-19T10:35:23Z"
   },
   {
    "q": "iPhone Duo",
@@ -390,10 +390,16 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMFpyVHI3RExCbU1ZNVVHOFFXM1JCaG1PVlRhX2R0dm1iVGRHOEgtNmViWkhTYk5mSG0zNWRIQnFEUE5tWVc4ZUpBS1lEU1ZKVFA1MU84eXlTTTRDWWVjLUFmeTNVSmx6VmFZX3gzcnplcHFZZFRmNUFUTmpNeDlLNVpmY0ZuQ1ByaFJDUkJzRVE4VWZBek02Q1JTZ1pOMnRNbkE0OW43VUI2S1k?oc=5",
      "upcoming": false,
      "exact": true
+    },
+    {
+     "title": "Alaska/Hawaiian sale: Save up to 30% on domestic flights with promo code WINTER30",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2FjTERhLVV5RWFlX2s4WnZpVG1JNzhQZUo2MmtqTGh5RkxmVlNuX0xOdWsyOFByb09pVlpzMlF4SFk0ZmVBcmFRZU9ISkszQTVBR3NVOEwwQUdCXzZGa3JIYTYtOUZXbGlHNXpJb3ItR3lFakhrWXIzb0E0WUtpejMxNDRZeDhNa0N1cFlOMllZaTZiZzR1c29ERnVNbWhaUEVjRlZTOWhrUQ?oc=5",
+     "upcoming": false,
+     "exact": true
     }
    ],
-   "news_at": "2026-12-19T07:30:01Z",
-   "last": "2026-12-19T10:26:15Z"
+   "news_at": "2026-12-19T10:35:17Z",
+   "last": "2026-12-19T10:35:17Z"
   },
   {
    "q": "Food",
@@ -439,7 +445,7 @@
     }
    ],
    "news_at": "2026-12-19T07:49:02Z",
-   "last": "2026-12-19T10:26:21Z"
+   "last": "2026-12-19T10:35:24Z"
   },
   {
    "q": "Fitbit air",
@@ -638,8 +644,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-19T07:30:03Z",
-   "last": "2026-12-19T10:26:16Z"
+   "news_at": "2026-12-19T10:35:19Z",
+   "last": "2026-12-19T10:35:19Z"
   },
   {
    "q": "mon",
@@ -710,6 +716,6 @@
    "last": "2026-12-19T10:31:24Z"
   }
  ],
- "auto_i": 21,
+ "auto_i": 33,
  "inbox_since": 1797626789818
 }
