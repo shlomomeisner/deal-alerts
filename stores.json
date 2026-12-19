@@ -329,8 +329,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T12:04:53Z",
-   "last_ok": "2026-12-19T12:04:53Z",
+   "read_at": "2026-12-19T13:37:54Z",
+   "last_ok": "2026-12-19T13:37:54Z",
    "items": 174,
    "sale_items": 110,
    "seeded": true
@@ -382,8 +382,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T12:09:43Z",
-   "last_ok": "2026-12-19T12:09:43Z",
+   "read_at": "2026-12-19T13:38:03Z",
+   "last_ok": "2026-12-19T13:38:03Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -462,8 +462,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T12:04:51Z",
-   "last_ok": "2026-12-19T12:04:51Z",
+   "read_at": "2026-12-19T13:37:52Z",
+   "last_ok": "2026-12-19T13:37:52Z",
    "items": 65,
    "sale_items": 55,
    "seeded": true
@@ -472,10 +472,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T12:04:52Z",
-   "last_ok": "2026-12-19T12:04:52Z",
-   "items": 45,
-   "sale_items": 45,
+   "read_at": "2026-12-19T13:37:54Z",
+   "last_ok": "2026-12-19T13:37:54Z",
+   "items": 46,
+   "sale_items": 46,
    "seeded": true
   },
   "Nordstrom Rack: MacKenzie-Childs": {
@@ -522,8 +522,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T12:04:52Z",
-   "last_ok": "2026-12-19T12:04:52Z",
+   "read_at": "2026-12-19T13:37:54Z",
+   "last_ok": "2026-12-19T13:37:54Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -1207,8 +1207,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T12:04:53Z",
-   "last_ok": "2026-12-19T12:04:53Z",
+   "read_at": "2026-12-19T13:37:55Z",
+   "last_ok": "2026-12-19T13:37:55Z",
    "items": 319,
    "sale_items": 319,
    "seeded": true
@@ -1230,8 +1230,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T12:04:54Z",
-   "last_ok": "2026-12-19T12:04:54Z",
+   "read_at": "2026-12-19T13:37:56Z",
+   "last_ok": "2026-12-19T13:37:56Z",
    "items": 27,
    "sale_items": 17,
    "seeded": true
@@ -1253,9 +1253,9 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T12:09:42Z",
-   "last_ok": "2026-12-19T12:09:42Z",
-   "items": 73,
+   "read_at": "2026-12-19T13:37:57Z",
+   "last_ok": "2026-12-19T13:37:57Z",
+   "items": 72,
    "sale_items": 22,
    "seeded": true
   },
@@ -1276,8 +1276,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T12:09:42Z",
-   "last_ok": "2026-12-19T12:09:42Z",
+   "read_at": "2026-12-19T13:37:58Z",
+   "last_ok": "2026-12-19T13:37:58Z",
    "items": 18,
    "sale_items": 11,
    "seeded": true
@@ -1697,10 +1697,10 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T12:09:42Z",
-   "last_ok": "2026-12-19T12:09:42Z",
-   "items": 78,
-   "sale_items": 4,
+   "read_at": "2026-12-19T13:38:02Z",
+   "last_ok": "2026-12-19T13:38:02Z",
+   "items": 80,
+   "sale_items": 5,
    "seeded": true
   },
   "Touch of Modern: your brands": {
@@ -1749,5 +1749,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T12:44:34Z"
+ "updated": "2026-12-19T13:38:18Z"
 }
