@@ -63,8 +63,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:13:22Z",
-   "last_ok": "2026-12-19T05:13:22Z",
+   "read_at": "2026-12-19T06:02:03Z",
+   "last_ok": "2026-12-19T06:02:03Z",
    "items": 146,
    "sale_items": 146,
    "seeded": true
@@ -552,18 +552,18 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T05:13:26Z",
-   "last_ok": "2026-12-19T05:13:26Z",
-   "items": 8,
-   "sale_items": 8,
+   "read_at": "2026-12-19T06:02:08Z",
+   "last_ok": "2026-12-19T06:02:08Z",
+   "items": 7,
+   "sale_items": 7,
    "seeded": true
   },
   "Nordstrom Rack: Valentino": {
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T05:18:06Z",
-   "last_ok": "2026-12-19T05:18:06Z",
+   "read_at": "2026-12-19T06:02:09Z",
+   "last_ok": "2026-12-19T06:02:09Z",
    "items": 2,
    "sale_items": 2,
    "seeded": true
@@ -881,8 +881,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:13:22Z",
-   "last_ok": "2026-12-19T05:13:22Z",
+   "read_at": "2026-12-19T06:02:03Z",
+   "last_ok": "2026-12-19T06:02:03Z",
    "items": 76,
    "sale_items": 76,
    "seeded": true
@@ -896,8 +896,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:13:24Z",
-   "last_ok": "2026-12-19T05:13:24Z",
+   "read_at": "2026-12-19T06:02:05Z",
+   "last_ok": "2026-12-19T06:02:05Z",
    "items": 240,
    "sale_items": 142,
    "seeded": true
@@ -919,8 +919,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:13:25Z",
-   "last_ok": "2026-12-19T05:13:25Z",
+   "read_at": "2026-12-19T06:02:06Z",
+   "last_ok": "2026-12-19T06:02:06Z",
    "items": 26,
    "sale_items": 26,
    "seeded": true
@@ -934,8 +934,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:13:25Z",
-   "last_ok": "2026-12-19T05:13:25Z",
+   "read_at": "2026-12-19T06:02:06Z",
+   "last_ok": "2026-12-19T06:02:06Z",
    "items": 89,
    "sale_items": 88,
    "seeded": true
@@ -957,8 +957,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:13:25Z",
-   "last_ok": "2026-12-19T05:13:25Z",
+   "read_at": "2026-12-19T06:02:07Z",
+   "last_ok": "2026-12-19T06:02:07Z",
    "items": 115,
    "sale_items": 70,
    "seeded": true
@@ -974,10 +974,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "read_at": "2026-12-19T05:18:06Z",
-   "last_ok": "2026-12-19T05:18:06Z",
+   "read_at": "2026-12-19T06:02:09Z",
+   "last_ok": "2026-12-19T06:02:09Z",
    "items": 115,
    "sale_items": 65,
    "seeded": true
@@ -1198,6 +1199,10 @@
    "on": true,
    "fails": 0,
    "checks": [
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -1546,8 +1551,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T05:18:13Z",
-   "last_ok": "2026-12-19T05:18:13Z",
+   "read_at": "2026-12-19T06:02:14Z",
+   "last_ok": "2026-12-19T06:02:14Z",
    "items": 19,
    "sale_items": 12,
    "seeded": true
@@ -1565,5 +1570,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T05:57:28Z"
+ "updated": "2026-12-19T06:02:27Z"
 }
