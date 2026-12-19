@@ -283,8 +283,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T13:01:28Z",
-   "last_ok": "2026-12-19T13:01:28Z",
+   "read_at": "2026-12-19T14:36:35Z",
+   "last_ok": "2026-12-19T14:36:35Z",
    "items": 129,
    "sale_items": 69,
    "seeded": true
@@ -339,8 +339,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T13:01:29Z",
-   "last_ok": "2026-12-19T13:01:29Z",
+   "read_at": "2026-12-19T14:36:36Z",
+   "last_ok": "2026-12-19T14:36:36Z",
    "items": 0,
    "sale_items": 0,
    "seeded": true
@@ -492,8 +492,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T13:01:25Z",
-   "last_ok": "2026-12-19T13:01:25Z",
+   "read_at": "2026-12-19T14:36:31Z",
+   "last_ok": "2026-12-19T14:36:31Z",
    "items": 4,
    "sale_items": 4,
    "seeded": true
@@ -1482,8 +1482,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T13:01:26Z",
-   "last_ok": "2026-12-19T13:01:26Z",
+   "read_at": "2026-12-19T14:36:33Z",
+   "last_ok": "2026-12-19T14:36:33Z",
    "items": 169,
    "sale_items": 114,
    "seeded": true
@@ -1495,8 +1495,8 @@
     0,
     0
    ],
-   "read_at": "2026-12-19T13:01:27Z",
-   "last_ok": "2026-12-19T13:01:27Z",
+   "read_at": "2026-12-19T14:36:33Z",
+   "last_ok": "2026-12-19T14:36:33Z",
    "items": 120,
    "sale_items": 77,
    "seeded": true
@@ -1542,6 +1542,58 @@
    "last_ok": "2026-12-19T13:26:22Z",
    "items": 50,
    "sale_items": 12,
+   "seeded": true
+  },
+  "Nili Lotan": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T14:36:20Z",
+   "last_ok": "2026-12-19T14:36:20Z",
+   "items": 161,
+   "sale_items": 69,
+   "seeded": true
+  },
+  "L'AGENCE": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T14:36:22Z",
+   "last_ok": "2026-12-19T14:36:22Z",
+   "items": 31,
+   "sale_items": 21,
+   "seeded": true
+  },
+  "Mack Weldon": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T14:36:25Z",
+   "last_ok": "2026-12-19T14:36:25Z",
+   "items": 128,
+   "sale_items": 18,
+   "seeded": true
+  },
+  "Coyuchi": {
+   "on": true,
+   "fails": 0,
+   "checks": [
+    0,
+    0
+   ],
+   "read_at": "2026-12-19T14:36:28Z",
+   "last_ok": "2026-12-19T14:36:28Z",
+   "items": 113,
+   "sale_items": 35,
    "seeded": true
   },
   "Nordstrom Rack: Tissot": {
@@ -1680,8 +1732,8 @@
    "on": true,
    "fails": 0,
    "checks": [],
-   "read_at": "2026-12-19T13:01:25Z",
-   "last_ok": "2026-12-19T13:01:25Z",
+   "read_at": "2026-12-19T14:36:32Z",
+   "last_ok": "2026-12-19T14:36:32Z",
    "items": 1,
    "sale_items": 1,
    "seeded": true
@@ -1752,5 +1804,5 @@
    "off_reason": "blocks GitHub's servers (Access Denied on every page)"
   }
  },
- "updated": "2026-12-19T13:43:34Z"
+ "updated": "2026-12-19T14:36:46Z"
 }
