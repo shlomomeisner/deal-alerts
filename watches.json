@@ -4,15 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Hoo",
-   "at": "2026-12-21T10:34:15Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T15:09:01Z",
-   "last": "2026-12-25T17:12:34Z"
-  },
-  {
    "q": "Tab",
    "at": "2026-12-21T11:28:16Z",
    "done": 0,
@@ -121,8 +112,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T14:31:23Z",
-   "last": "2026-12-25T16:17:49Z"
+   "news_at": "2026-12-25T18:42:43Z",
+   "last": "2026-12-25T18:42:43Z"
   },
   {
    "q": "Men’s rud",
@@ -471,7 +462,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T16:22:53Z",
-   "last": "2026-12-25T16:22:53Z"
+   "last": "2026-12-25T18:42:50Z"
   },
   {
    "q": "Moose knu",
@@ -696,7 +687,7 @@
     }
    ],
    "news_at": "2026-12-25T16:22:52Z",
-   "last": "2026-12-25T16:22:52Z"
+   "last": "2026-12-25T18:42:49Z"
   },
   {
    "q": "Clit",
@@ -1419,20 +1410,26 @@
      "exact": true
     },
     {
-     "title": "Deals: 23% Off M5 MacBook Air at $999, AirPods Pro 3 for $149, & More",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fdFUtM05JN3ZXeFpvcHUyUWw5MnliSkpVZmxET2hnNk9ZX2hBVGl2Wmxxd3J1TENrMVIwNWdGUUFKQkNlTGV5S1VDM1R4Tm93NGg2V1loRndCSUgwanVZdm5BUjhKdDZ0M2NVbDhhYzFjQ2JCMlFLQQ?oc=5",
+     "title": "Fitbit Air drops under $90 in first-ever discount",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjdBSnVWbnNRc1Q5bWplTXBlU3ZNQVVXQkxlc2xZYlIxQ0pINHRGLWtSTFNDU3lnTEM2ZDJfSXFrbVlFaGhTZGFfLUdTYVFiY0NubEw1aFc1VHdNcXZOdFVhUXNjcTBsdHBZb2x2bThTTnllTmVUMG51a2hiMjFGUzRNRzE4aExHa3hVcw?oc=5",
      "upcoming": false,
      "exact": true
     },
     {
-     "title": "Aloha Air Cargo offers 30% discount for businesses shipping during the holidays",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVERqXy1mQy02MDgzSGo2VVpSNUVZOVIxcHI4MmszZDJWVm5OVFA2U0tqTW9kX2VUUXFaS1liWnkwSWx0ZDQxblY3Y2xrdGNvVXNHZ0c0S04tMDdGdndFQzR4b1BnUnBiSDBjZlotaWg2bTUxNWs4UFBZMnBqVWpzOWJpU0U1T19nbG9RaE96TjdaNndHNjFENkVVb1gwb2M4amg4TU1UOENFSGNoRXdz?oc=5",
+     "title": "Most affordable M5 MacBook Air back down at $999 Black Friday price ($300 off)",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN3J0elBORUVQRWUwOFpBNV9RWWVTNmpmVFE0UWZNSUMyODd5QmY1REZDWVgyNmNtVWp3Z1JkNnpleEZTbzR4NkMweDlCbWduM1puaUh1anhLRW9XdUFRY2NRb3NuMWNETGRsZ3ppMmtndEdtaWRCdmwxVk1ZcHBDTG05cmdZVFVuRmw3XzItXzlJNEZqbEpJWEF4Z0JNM01zME9kUWxHYWVQOVk?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Amazon’s Winter Sale just dropped the M5 MacBook Air back to its Black Friday price",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcWZTelZNTVdpTy1SbkphdUlvdm9YMnhEc0NEYXRCeTRqd1U4dFMxUGhBX2NfUGxkdGtJV194dThFMkxob3plcTdSYkRUSjhkaFcxQUVkdElMRVJrWS0xMm9qRmtfWkFOWC1FRzd1V3piRlEyWjZIT0duNXpOREJVV1JJdHkxT2pMV0ZNSDdoVmMxdFB1V2VFaUhpOEhGblJ1YVVxcWpEekJLMDZ5aTlwOFlCVVRPcl9JMmNScUJhTk9SdkoxTTh4etIB3AFBVV95cUxQdTJOclQzZHhBb01JeVB5T3hVWENLekxaTVBLVzRDZ3JVbWtSdVF4NlJibWtVT2VlSnBWSFA4QUI3cEJmVHdBM1hycnhDdmhrbU5WX0lDUHhOS2RCRmx1cExxTVl3SmlPUURwNWNSVFcxSDVrNFBYWWxoOTlCaTRYajlwaTJoNXlncnRpM3ZRWUU4Z2NLTk05NmZfX3lZa0lZdGlJeDl3NjhKRG9GUjIyMWE1bnozN0RybnltTGdSQUx6MkdPRE9HWUk0N2l0QWd5czFLVTU4eGtyLXkx?oc=5",
      "upcoming": false,
      "exact": true
     }
    ],
-   "news_at": "2026-12-25T14:35:46Z",
-   "last": "2026-12-25T16:22:55Z"
+   "news_at": "2026-12-25T18:42:52Z",
+   "last": "2026-12-25T18:42:52Z"
   },
   {
    "q": "Wal",
@@ -1566,8 +1563,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T14:31:24Z",
-   "last": "2026-12-25T16:17:51Z"
+   "news_at": "2026-12-25T18:42:44Z",
+   "last": "2026-12-25T18:42:44Z"
   },
   {
    "q": "printer",
@@ -1588,8 +1585,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-25T14:35:42Z",
-   "last": "2026-12-25T16:22:50Z"
+   "news_at": "2026-12-25T18:42:48Z",
+   "last": "2026-12-25T18:42:48Z"
   },
   {
    "q": "Samsonite",
@@ -1968,7 +1965,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T16:17:53Z",
-   "last": "2026-12-25T16:17:53Z"
+   "last": "2026-12-25T18:42:46Z"
   },
   {
    "q": "Golden goose",
@@ -2895,8 +2892,48 @@
    "news": [],
    "news_at": "2026-12-25T18:02:39Z",
    "last": "2026-12-25T18:02:39Z"
+  },
+  {
+   "q": "mens coats size large",
+   "at": "2026-12-25T18:42:37Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "J.Crew Factory Is Selling Its Classic Wool-Blend Car Coat for 75% Off",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tejQxUjVvSWszOFpybjRoMG9sX1lFaEtyR2VSU2g1RGh4aE5KQVg1T0hUOWFJX2wzcjZXQkJUUERaYVFLRGNoM3BBbzhQN1JsSEVlY2E4WFdQOFdWbE5BMURPN203cEFwaWl5blRRMlM2VENvQ3lUWGloWUV6QQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Carhartt’s Insulated Winter Jacket Is on Sale for $100 at Amazon",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXBVWEkyYVFFSm9yT3lXa3g0MjVIeU5DUzlXTjJRT1JsYmQzQzdPcDhfaFJRa2k3b29Sa1dsUjhNYmlHb181TWp2SzM5bDhWQUI2X01qc2t5V3ZzUkV4VG16V0g3Y3JzSVhEVkRvRklhNnhETTJBMHlLTUtSaVVvNG5jbm9vTGR6X3B2M2VoelZheVZNazJleXlvQ3Y0cE43QXBFaGpsWkRzQQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "J.Crew Factory Is Selling Its Stylish Wool-Blend Top Coat for Nearly 70% Off",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fZVBvZHVneWQ3OWZNbVNQNkZ1dU4tbjVCVlhKZEpIMmdveWZUQlVGcDZfeHJjVHF6ZzF1VjZmMURnX2FDeXVEWkJhWHdxNUxNS1VjM2MwMi12WEFjWmtJOHlxcy1kRVg4ZGVja1dyZHMxeWtTeUE4VU4tNkNGUQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Fjallraven’s Insulated Skogso Jacket Is 30% Off at REI",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeTJpaVlINjB0bVlGMklma3V6OFRDR3NpbUhsbl9WclBYZHh0WHh0VlI4ckN4bHJoMWVNbk1EM2dxcnBJR20wQk5YWTJmeGwwUzBua3ctZ0Jmdy1wSlV6WjlGVUdRWUROaklET1NvdzZwUjEtSE5pZXhJblNiVzJzOXNRZU9uY05MVmNsTTBZQWowb2ZpMWEyX3h1eHdHX1Y5VHdZ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "J.Crew Made a Killer Quilted Patch Pocket Jacket with Major Barbour Vibes—It's 30% Off and Comes in 2 Colors",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcHVwVGdqMEdlc3h5Q3Y1aU9kOVZ6QVBHTmE4WDBCMlJodXpUZW1wUnh0QUVRX1lIV2Z6QTdybTNCM3JlZEh4dWg4VTdFcnBScWhQWWhtSUpNSGdHdFVUV2JQVFV1MFdDMW5KSHd5VEtBbHBMQTdEOUJpWExvLW1NU05Vaw?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-25T18:42:41Z",
+   "last": "2026-12-25T18:42:41Z"
   }
  ],
- "auto_i": 162,
- "inbox_since": 1798222762364
+ "auto_i": 174,
+ "inbox_since": 1798224113977
 }
