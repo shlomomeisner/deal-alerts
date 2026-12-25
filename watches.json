@@ -1409,7 +1409,7 @@
     }
    ],
    "news_at": "2026-12-25T05:27:05Z",
-   "last": "2026-12-25T05:27:05Z"
+   "last": "2026-12-25T07:19:31Z"
   },
   {
    "q": "Alexander. McQueen shoes",
@@ -1431,7 +1431,7 @@
     }
    ],
    "news_at": "2026-12-25T05:27:06Z",
-   "last": "2026-12-25T05:27:06Z"
+   "last": "2026-12-25T07:19:32Z"
   },
   {
    "q": "Women’s coa",
@@ -1715,16 +1715,10 @@
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjdBSnVWbnNRc1Q5bWplTXBlU3ZNQVVXQkxlc2xZYlIxQ0pINHRGLWtSTFNDU3lnTEM2ZDJfSXFrbVlFaGhTZGFfLUdTYVFiY0NubEw1aFc1VHdNcXZOdFVhUXNjcTBsdHBZb2x2bThTTnllTmVUMG51a2hiMjFGUzRNRzE4aExHa3hVcw?oc=5",
      "upcoming": false,
      "exact": true
-    },
-    {
-     "title": "Most affordable M5 MacBook Air back down at $999 Black Friday price ($300 off)",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN3J0elBORUVQRWUwOFpBNV9RWWVTNmpmVFE0UWZNSUMyODd5QmY1REZDWVgyNmNtVWp3Z1JkNnpleEZTbzR4NkMweDlCbWduM1puaUh1anhLRW9XdUFRY2NRb3NuMWNETGRsZ3ppMmtndEdtaWRCdmwxVk1ZcHBDTG05cmdZVFVuRmw3XzItXzlJNEZqbEpJWEF4Z0JNM01zME9kUWxHYWVQOVk?oc=5",
-     "upcoming": false,
-     "exact": true
     }
    ],
-   "news_at": "2026-12-25T03:43:35Z",
-   "last": "2026-12-25T05:26:53Z"
+   "news_at": "2026-12-25T07:19:22Z",
+   "last": "2026-12-25T07:19:22Z"
   },
   {
    "q": "Wal",
@@ -1732,8 +1726,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T03:43:37Z",
-   "last": "2026-12-25T05:26:55Z"
+   "news_at": "2026-12-25T07:19:24Z",
+   "last": "2026-12-25T07:19:24Z"
   },
   {
    "q": "Chanel Purse",
@@ -1816,7 +1810,7 @@
     }
    ],
    "news_at": "2026-12-25T05:27:02Z",
-   "last": "2026-12-25T05:27:02Z"
+   "last": "2026-12-25T07:19:29Z"
   },
   {
    "q": "Men’s ao",
@@ -1862,7 +1856,7 @@
     }
    ],
    "news_at": "2026-12-25T05:26:59Z",
-   "last": "2026-12-25T05:26:59Z"
+   "last": "2026-12-25T07:19:27Z"
   },
   {
    "q": "colon",
@@ -2153,17 +2147,24 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T03:43:46Z",
-   "last": "2026-12-25T05:36:34Z"
+   "news_at": "2026-12-25T07:19:33Z",
+   "last": "2026-12-25T07:19:33Z"
   },
   {
    "q": "Altair",
    "at": "2026-12-24T17:34:50Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T03:47:37Z",
-   "last": "2026-12-25T05:36:35Z"
+   "news": [
+    {
+     "title": "Altair 8800 kits went on sale December 19, 1974",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVF80UjF0LVpXUWhLSjFiLTMzQmtZdGxtWnJ0cG5Od3VQOU41aHhnVGN5NUNOWm91bkIxaXkzSGhYTFlIVHlZakZSV1hVU0VHNmVSYnlFNDk4amIwbHJ5QTVZbTFnbktjSXl3LXUwWHVOWGd1bjBxd2F3X0NkOWdfUnRkUllIMEpGUHlSVg?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-25T07:19:34Z",
+   "last": "2026-12-25T07:19:34Z"
   },
   {
    "q": "Altaire",
@@ -2996,6 +2997,6 @@
    "last": "2026-12-25T06:50:32Z"
   }
  ],
- "auto_i": 81,
- "inbox_since": 1798182030873
+ "auto_i": 93,
+ "inbox_since": 1798182815730
 }
