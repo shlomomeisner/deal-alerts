@@ -4,22 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "nu heel",
-   "at": "2026-12-20T23:33:47Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "Bakeless bake sale funds Nu Alpha Gamma’s grant-in-aid",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGpJRHFLYW5NOHlHaFdrRk5XcTkwUXk0LVJFblh0TmNwalJ5ZUp2SHNQQk05eXczV3RwbHRiclFlUE5GOHBvS29scHhMX280cHpMM1BVQ2RnWENyUHIyUE5uTVN6MjM0dWlEZ3RsMlhLbzNJVUR5Qk1VVXR6NlZvX3R3MHUydw?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-25T11:00:30Z",
-   "last": "2026-12-25T11:00:30Z"
-  },
-  {
    "q": "Crea heel",
    "at": "2026-12-20T23:33:47Z",
    "done": 0,
@@ -302,7 +286,7 @@
     }
    ],
    "news_at": "2026-12-25T09:21:56Z",
-   "last": "2026-12-25T09:21:56Z"
+   "last": "2026-12-25T12:01:59Z"
   },
   {
    "q": "Gucci",
@@ -527,15 +511,6 @@
    "last": "2026-12-25T09:52:34Z"
   },
   {
-   "q": "Rud",
-   "at": "2026-12-21T20:08:27Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T09:11:56Z",
-   "last": "2026-12-25T11:00:23Z"
-  },
-  {
    "q": "Sne",
    "at": "2026-12-21T20:08:27Z",
    "done": 0,
@@ -605,7 +580,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T09:21:48Z",
-   "last": "2026-12-25T09:21:48Z"
+   "last": "2026-12-25T12:01:52Z"
   },
   {
    "q": "Stuart weitzman 50",
@@ -771,7 +746,7 @@
     }
    ],
    "news_at": "2026-12-25T09:21:50Z",
-   "last": "2026-12-25T09:21:50Z"
+   "last": "2026-12-25T12:01:54Z"
   },
   {
    "q": "On. C",
@@ -1115,7 +1090,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T09:21:53Z",
-   "last": "2026-12-25T09:21:53Z"
+   "last": "2026-12-25T12:01:56Z"
   },
   {
    "q": "Men’s ho",
@@ -1582,7 +1557,7 @@
     }
    ],
    "news_at": "2026-12-25T09:26:50Z",
-   "last": "2026-12-25T09:26:50Z"
+   "last": "2026-12-25T12:02:03Z"
   },
   {
    "q": "Air",
@@ -1993,7 +1968,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T09:21:57Z",
-   "last": "2026-12-25T09:21:57Z"
+   "last": "2026-12-25T12:01:59Z"
   },
   {
    "q": "FPV Drones",
@@ -2426,7 +2401,7 @@
     }
    ],
    "news_at": "2026-12-25T09:21:59Z",
-   "last": "2026-12-25T09:21:59Z"
+   "last": "2026-12-25T12:02:01Z"
   },
   {
    "q": "Designer ties",
@@ -2852,8 +2827,33 @@
    "news": [],
    "news_at": "2026-12-25T08:39:49Z",
    "last": "2026-12-25T10:35:04Z"
+  },
+  {
+   "q": "Rud",
+   "at": "2026-12-25T12:01:48Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-25T09:11:56Z",
+   "last": "2026-12-25T11:00:23Z"
+  },
+  {
+   "q": "Rudsak Dallas sr",
+   "at": "2026-12-25T12:01:48Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "RUDSAK is Having A VIP Sale on Winter Coats and More",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QTEhnSEJ0YWFySlVBUUVoNHJLblk1M1lrZEdqV0sxUHBCR19BbGZNbG5ObFdBWXh4ZW1hRmk5NkptUElOTjJOM3ptajN4T3dacHJQSWZKSm1pVHdPY0ljTUtUb1ZvSm_SAWxBVV95cUxQNHowLTlGaHFSb05HdFhlRElIOHVKVC1HdENFcFVjbzVuV2FnZDdQU1ZDajNNNmsxOWlySzg2ZGh2SEJ6NWh6M2FWekhobFk1aEZ6emdPcUlXTkVqVGVZQmh4N1NRdkFjQ181RDQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-25T12:01:50Z",
+   "last": "2026-12-25T12:01:50Z"
   }
  ],
- "auto_i": 144,
- "inbox_since": 1798196707842
+ "auto_i": 156,
+ "inbox_since": 1798200084947
 }
