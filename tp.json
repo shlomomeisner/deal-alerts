@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-25T17:02:17Z",
+  "checked": "2026-12-25T19:07:13Z",
   "trips": [
    {
     "depart": "2027-02-20",
@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-25T17:02:17Z",
+  "checked": "2026-12-25T19:07:13Z",
   "trips": [
    {
     "depart": "2027-01-25",
@@ -327,14 +327,14 @@
     "to": "CUN"
    },
    {
-    "depart": "2027-01-26",
-    "return": "2027-02-08",
-    "from": "JFK",
-    "price": 362,
-    "airline": "AM",
+    "depart": "2027-01-16",
+    "return": "2027-01-19",
+    "from": "LGA",
+    "price": 359,
+    "airline": "F9",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2601CUN08021?t=AM18009750001801013520000642JFKMEXCUN18021192001802177100000965CUNMEXJFK_cf32e8e4bb1c7ed8bd859133e0c3729e_29987&search_date=24122026&expected_price_uuid=01a2a714-28ba-8030-67a1-0b58bb00b89f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mnUNC4-BDe42vkB3jfGVMw&expected_price_source=share&expected_price_currency=usd&expected_price=362&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC1601CUN19011?t=AC18001314601800180300000814LGAATLCUN18003942001800435480000688CUNYYZLGA_48821373c97d3fcb0d886447a0bdfd65_29421&search_date=25122026&expected_price_uuid=01a2ae8a-83d9-8030-ea10-4a6dc53a012b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aXG0fBSPdQQYD-LM5cIG3Q&expected_price_source=share&expected_price_currency=usd&expected_price=359&marker=824481",
     "to": "CUN"
    },
    {
@@ -393,6 +393,17 @@
     "to": "CUN"
    },
    {
+    "depart": "2027-01-18",
+    "return": "2027-01-23",
+    "from": "JFK",
+    "price": 451,
+    "airline": "B6",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC1801CUN23011?t=B618002650201800281100000268JFKCUN18007077001800721260000226CUNJFK_1d611b637d71987018102460faf6e57c_36983&search_date=25122026&expected_price_uuid=01a2ae87-9229-8030-e49e-d72271313c8b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kNOuQaXxyfFjxI0dZTil-Q&expected_price_source=share&expected_price_currency=usd&expected_price=451&marker=824481",
+    "to": "CUN"
+   },
+   {
     "depart": "2027-01-27",
     "return": "2027-02-09",
     "from": "EWR",
@@ -435,22 +446,11 @@
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC3012CUN06011?t=UA17986321801798647900000262EWRCUN17992237801799237400000227CUNEWR_922c8c480017bb849739cd7d5ed067f7_40256&search_date=18122026&expected_price_uuid=01a28ac2-d53d-8030-61e9-5910c9ab662e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WJWxBpezuVHpf4VcBLjrvA&expected_price_source=share&expected_price_currency=usd&expected_price=485&marker=824481",
     "to": "CUN"
-   },
-   {
-    "depart": "2027-01-02",
-    "return": "2027-01-09",
-    "from": "EWR",
-    "price": 514,
-    "airline": "UA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0201CUN09011?t=UA17988913801798907100000262EWRCUN17994829801799496600000227CUNEWR_c31ddb2d1530c4882f6d61a117ac13ec_42663&search_date=18122026&expected_price_uuid=01a28a4d-bf5e-8031-2eae-a15dc12ea447&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WJWxBpezuVHpf4VcBLjrvA&expected_price_source=share&expected_price_currency=usd&expected_price=514&marker=824481",
-    "to": "CUN"
    }
   ]
  },
  "panama": {
-  "checked": "2026-12-25T17:02:17Z",
+  "checked": "2026-12-25T19:07:13Z",
   "trips": [
    {
     "depart": "2027-01-31",
@@ -755,7 +755,7 @@
    "place": null
   },
   "gucci": {
-   "checked": "2026-12-25T17:02:17Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "ferag": {
@@ -1433,7 +1433,7 @@
    "place": null
   },
   "men’s rudsak coa": {
-   "checked": "2026-12-25T17:02:17Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "men’s rud": {
@@ -1453,7 +1453,7 @@
    "place": null
   },
   "ties": {
-   "checked": "2026-12-25T17:02:17Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "aiprods": {
@@ -1565,7 +1565,7 @@
    "place": null
   },
   "clit": {
-   "checked": "2026-12-25T17:02:17Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "longchamp": {
@@ -1613,7 +1613,7 @@
    "place": null
   },
   "men’s puf": {
-   "checked": "2026-12-25T17:02:17Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "pra": {
@@ -1681,7 +1681,7 @@
    "place": null
   },
   "pajar coa": {
-   "checked": "2026-12-25T17:02:17Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "wal": {
@@ -1697,15 +1697,15 @@
    "place": null
   },
   "swea": {
-   "checked": "2026-12-25T17:02:17Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "chanel shoes": {
-   "checked": "2026-12-25T15:57:27Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "chanel pu": {
-   "checked": "2026-12-25T15:57:27Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "chanel purse": {
@@ -1785,7 +1785,7 @@
    "place": null
   },
   "drones": {
-   "checked": "2026-12-25T17:02:17Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "altaire": {
@@ -1885,11 +1885,11 @@
    "place": null
   },
   "miken freak ba": {
-   "checked": "2026-12-25T15:57:27Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "miken freak bat": {
-   "checked": "2026-12-25T15:57:27Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "canada": {
@@ -1992,7 +1992,7 @@
    "place": null
   },
   "mah jon": {
-   "checked": "2026-12-25T17:02:17Z",
+   "checked": "2026-12-25T19:07:13Z",
    "place": null
   },
   "moose kn": {
@@ -3022,7 +3022,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-25T17:02:17Z",
+  "checked": "2026-12-25T19:07:13Z",
   "trips": [
    {
     "depart": "2027-01-31",
