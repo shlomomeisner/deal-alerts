@@ -98,8 +98,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T13:38:28Z",
-   "last": "2026-12-25T15:24:20Z"
+   "news_at": "2026-12-25T17:28:40Z",
+   "last": "2026-12-25T17:28:40Z"
   },
   {
    "q": "Hoo",
@@ -161,7 +161,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T15:24:16Z",
-   "last": "2026-12-25T15:24:16Z"
+   "last": "2026-12-25T17:28:35Z"
   },
   {
    "q": "Soccer cleats",
@@ -507,7 +507,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T15:29:15Z",
-   "last": "2026-12-25T15:29:15Z"
+   "last": "2026-12-25T17:28:42Z"
   },
   {
    "q": "Pen",
@@ -750,7 +750,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T15:24:17Z",
-   "last": "2026-12-25T15:24:17Z"
+   "last": "2026-12-25T17:28:36Z"
   },
   {
    "q": "Sts",
@@ -822,7 +822,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T15:24:09Z",
-   "last": "2026-12-25T15:24:09Z"
+   "last": "2026-12-25T17:28:33Z"
   },
   {
    "q": "Rolex",
@@ -857,8 +857,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T13:38:34Z",
-   "last": "2026-12-25T15:29:18Z"
+   "news_at": "2026-12-25T17:28:47Z",
+   "last": "2026-12-25T17:28:47Z"
   },
   {
    "q": "dress sho",
@@ -1752,12 +1752,6 @@
    "watch": false,
    "news": [
     {
-     "title": "For 72 hours: Discount starting at 25% at Israeli hotels through the end of March",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RQnVuampOUUFsVi1lWG10TlBCTXlQNFcxRWJHbnA3d09STnpDLXNZSll3YS1mVVYtanFEVnZXdUYwek1uR2c5eHhFUUVyaU5IMXRURkR3?oc=5",
-     "upcoming": true,
-     "exact": true
-    },
-    {
      "title": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdENETmhTeFlwRTNBNHEwTHhJUnVZckdvM19fc2ZoVXZyZnBKWk1zMDFUajdWM0ducDV6S044VmVOZ0c5TGFVM2FrT1FoaVRuQU5EUFVINGFHVzFZc24tVDBYNXkxMUttdk1kZHZNMFNKdTBqUDVCQW81Y0JHVFc3OEpSVjgyeW54NHRuQzJNM3JUWkFNWXpWZUx1Wk1aeDR0X0RFb1NSMXdXaUs4MDFr0gG0AUFVX3lxTE9jeTVnSlE5TDJzZHFlZjBNQUhDdmlIOGZ0TERDMGhkUEROc0hMaEVudmZ5MHFBOGQ2Qksyd1FReWtWOEJod1dpLUpSRjYyQXp4WnNmVVFmZnpYbFhRcGdZQUk1Qm5xdzVOMWowOHZHLVdpdl9WZEpFS2hGZVlWSkQ5Q1djNGk0UTFaWUU4LV9JV1NKRko4Znk3SnQ0NkVHMjRUb0NaS01ZbVBySFNPYVlzVHB3RA?oc=5",
      "upcoming": false,
@@ -1786,10 +1780,16 @@
      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPcjdvRlF5SzVlQUJlb3Z1SlZ0UzZhbkEtbWE5dkpkYjNXVlVuVlJKbVJxTFM0a3RrX2dzcHJZazZ2dkxXR1VhUzhTWkp4c0c2Zm1Ec255ODZreFNsQ09lZVdMdl9uLVBXcFloS0VSQmNDN0U2cnV0OGJmemNuQnBsbVk5MV80UU1WNm94RlJoRm9EcHJVeW1EOFNsUUcwSEluRWdlVTBCZ0hJSDhrakt3Q2FJRWcwdkJfR3diaXJPMV9jWmE3QkhnWUNzc1FuWFJCQXN3WWVYbzFNdF8ydFhSRVhxdGRtS2JrNnZyRGx2RjVzSGE2Nmc4WWEyMjRVbDNaaHRIYUV3TFhXNThIRTdPMjVrTQ?oc=5",
      "upcoming": false,
      "exact": true
+    },
+    {
+     "title": "Democrats blast Trump for bypassing Congress on $7B Israel arms sale",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDctNUY0Z09mNldGVXZMLUtUTmVWYS04Y3pJbmtUYXZLa3ZwOGxmYmRESUZvR1RkWjgtU1JvUWV0SnJsM041VXlVRnVPbF9EOW1nbmFuUUd5aEdRR0VBelNLTGwyaldkVU1XQ29rcG45cm1ocDd0TVpLbWZKdVNfTjJOamV5VXZ2Zk9QMHg1LU9zTjFOMldJdmdqbDcwT3NEbElMU2hsQ2E?oc=5",
+     "upcoming": false,
+     "exact": true
     }
    ],
-   "news_at": "2026-12-25T13:38:32Z",
-   "last": "2026-12-25T15:29:17Z"
+   "news_at": "2026-12-25T17:28:46Z",
+   "last": "2026-12-25T17:28:46Z"
   },
   {
    "q": "Saint louis",
@@ -2219,8 +2219,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T13:38:33Z",
-   "last": "2026-12-25T15:29:18Z"
+   "news_at": "2026-12-25T17:28:48Z",
+   "last": "2026-12-25T17:28:48Z"
   },
   {
    "q": "Goldengoos",
@@ -2897,6 +2897,6 @@
    "last": "2026-12-25T16:58:51Z"
   }
  ],
- "auto_i": 114,
- "inbox_since": 1798219295691
+ "auto_i": 126,
+ "inbox_since": 1798219495554
 }
