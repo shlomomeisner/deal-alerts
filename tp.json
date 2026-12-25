@@ -964,7 +964,7 @@
    "place": null
   },
   "israel": {
-   "checked": "2026-12-25T04:43:15Z",
+   "checked": "2026-12-25T06:43:19Z",
    "place": "Israel",
    "code": "TLV",
    "trips": [
@@ -1046,14 +1046,14 @@
      "to": "TLV"
     },
     {
-     "depart": "2027-01-27",
-     "return": "2027-02-02",
+     "depart": "2027-01-16",
+     "return": "2027-01-23",
      "from": "EWR",
-     "price": 747,
-     "airline": "TP",
-     "stops": 2,
-     "stops_back": 2,
-     "url": "https://www.aviasales.com/search/NYC2701TLV02021?t=TP18010086001801131000001620EWRLISFCOTLV18015969001801685100001890TLVFCOLISJFK_1b8a0f533cfa06c22a8124fe900c1e8a_62343&search_date=18122026&expected_price_uuid=01a28787-aa5c-8040-245b-5756893d3a14&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6SN1ynhl0iLMdaeiC6a3NQ&expected_price_source=share&expected_price_currency=usd&expected_price=747&marker=824481",
+     "price": 815,
+     "airline": "EK",
+     "stops": 1,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC1601TLV23011?t=EK18001431001800271200001715EWRATHTLV18006816001800738600001370TLVATHEWR_4e295feb66d98b4a487ad23485aaa012_66832&search_date=24122026&expected_price_uuid=01a2aa5d-7395-8030-2e67-6b6eea48a0ab&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=RITBJR4n4iT0XUx4Di-7dw&expected_price_source=share&expected_price_currency=usd&expected_price=815&marker=824481",
      "to": "TLV"
     }
    ]
@@ -1343,7 +1343,7 @@
    "place": null
   },
   "men’s ties": {
-   "checked": "2026-12-25T04:43:15Z",
+   "checked": "2026-12-25T06:43:19Z",
    "place": null
   },
   "hoo": {
@@ -1363,7 +1363,7 @@
    "place": null
   },
   "mias": {
-   "checked": "2026-12-25T04:38:58Z",
+   "checked": "2026-12-25T06:43:19Z",
    "place": null
   },
   "men’s rudsak coa": {
@@ -1403,7 +1403,7 @@
    "place": null
   },
   "stuart weitzman under the knee": {
-   "checked": "2026-12-25T04:43:15Z",
+   "checked": "2026-12-25T06:43:19Z",
    "place": null
   },
   "stuart weitzman 50": {
@@ -1491,11 +1491,11 @@
    "place": null
   },
   "clu": {
-   "checked": "2026-12-25T04:38:58Z",
+   "checked": "2026-12-25T06:43:19Z",
    "place": null
   },
   "cli": {
-   "checked": "2026-12-25T04:38:58Z",
+   "checked": "2026-12-25T06:43:19Z",
    "place": null
   },
   "clit": {
@@ -1507,7 +1507,7 @@
    "place": null
   },
   "skii": {
-   "checked": "2026-12-25T04:43:15Z",
+   "checked": "2026-12-25T06:43:19Z",
    "place": null
   },
   "skiing": {
@@ -1791,7 +1791,7 @@
    "place": null
   },
   "goldenhoo": {
-   "checked": "2026-12-25T04:43:15Z",
+   "checked": "2026-12-25T06:43:19Z",
    "place": null
   },
   "golden goo": {
@@ -1815,7 +1815,7 @@
    "place": null
   },
   "designer ties": {
-   "checked": "2026-12-25T04:43:15Z",
+   "checked": "2026-12-25T06:43:19Z",
    "place": null
   },
   "miken freak ba": {
