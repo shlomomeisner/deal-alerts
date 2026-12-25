@@ -1030,7 +1030,7 @@
    "place": null
   },
   "israel": {
-   "checked": "2026-12-25T17:32:24Z",
+   "checked": "2026-12-25T19:48:59Z",
    "place": "Israel",
    "code": "TLV",
    "trips": [
@@ -1090,17 +1090,6 @@
      "to": "TLV"
     },
     {
-     "depart": "2027-01-27",
-     "return": "2027-02-03",
-     "from": "EWR",
-     "price": 589,
-     "airline": "EK",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC2701TLV03021?t=EK18010935001801221600001715EWRATHTLV18016818001801775400001980TLVATHEWR_211eb2815b5bdd1f158e758a80a1b216_48873&search_date=18122026&expected_price_uuid=01a28a9e-a4d2-8040-a978-e443b8bbd83a&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=x78pEl2QyxrC7PWwiC-0sA&expected_price_source=share&expected_price_currency=usd&expected_price=589&marker=824481",
-     "to": "TLV"
-    },
-    {
      "depart": "2027-02-01",
      "return": "2027-02-11",
      "from": "EWR",
@@ -1120,6 +1109,17 @@
      "stops": 1,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC1901TLV30011?t=EK18004023001800530400001715EWRATHTLV18013362001801429800001980TLVATHEWR_f453765233e0b6637c1f5d84494ae64b_49011&search_date=25122026&expected_price_uuid=01a2ae1c-fafa-8040-abed-7a75895274e4&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=jfs3dQmEvo1zD9lGqsXqWA&expected_price_source=share&expected_price_currency=usd&expected_price=598&marker=824481",
+     "to": "TLV"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-01-30",
+     "from": "EWR",
+     "price": 662,
+     "airline": "EK",
+     "stops": 1,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC2301TLV30011?t=EK18007479001800876000001715EWRATHTLV18013362001801429800001980TLVATHEWR_069a32adb8b2928253e54c15a0226cba_55238&search_date=21122026&expected_price_uuid=01a2966f-580d-8040-6ef3-28f643b4d96f&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=x78pEl2QyxrC7PWwiC-0sA&expected_price_source=share&expected_price_currency=usd&expected_price=662&marker=824481",
      "to": "TLV"
     }
    ]
@@ -1561,7 +1561,7 @@
    "place": null
   },
   "cli": {
-   "checked": "2026-12-25T17:25:43Z",
+   "checked": "2026-12-25T19:48:59Z",
    "place": null
   },
   "clit": {
@@ -1573,7 +1573,7 @@
    "place": null
   },
   "skii": {
-   "checked": "2026-12-25T17:32:24Z",
+   "checked": "2026-12-25T19:48:59Z",
    "place": null
   },
   "skiing": {
@@ -1621,7 +1621,7 @@
    "place": null
   },
   "bac": {
-   "checked": "2026-12-25T17:25:43Z",
+   "checked": "2026-12-25T19:48:59Z",
    "place": null
   },
   "urb": {
@@ -1857,7 +1857,7 @@
    "place": null
   },
   "goldenhoo": {
-   "checked": "2026-12-25T17:32:24Z",
+   "checked": "2026-12-25T19:48:59Z",
    "place": null
   },
   "golden goo": {
@@ -2012,7 +2012,7 @@
    "place": null
   },
   "dji neo": {
-   "checked": "2026-12-25T17:25:43Z",
+   "checked": "2026-12-25T19:48:59Z",
    "place": null
   },
   "d n": {
@@ -2020,7 +2020,7 @@
    "place": null
   },
   "dji. me": {
-   "checked": "2026-12-25T17:25:43Z",
+   "checked": "2026-12-25T19:48:59Z",
    "place": null
   },
   "canada goo": {
