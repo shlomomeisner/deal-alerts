@@ -4,15 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Aritza",
-   "at": "2026-12-21T02:49:38Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T12:48:08Z",
-   "last": "2026-12-25T14:42:37Z"
-  },
-  {
    "q": "Arz",
    "at": "2026-12-21T02:49:38Z",
    "done": 0,
@@ -635,8 +626,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T12:43:24Z",
-   "last": "2026-12-25T14:35:44Z"
+   "news_at": "2026-12-25T16:22:53Z",
+   "last": "2026-12-25T16:22:53Z"
   },
   {
    "q": "Moose knu",
@@ -854,8 +845,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-25T12:43:23Z",
-   "last": "2026-12-25T14:35:43Z"
+   "news_at": "2026-12-25T16:22:52Z",
+   "last": "2026-12-25T16:22:52Z"
   },
   {
    "q": "Clit",
@@ -1598,7 +1589,7 @@
     }
    ],
    "news_at": "2026-12-25T14:35:46Z",
-   "last": "2026-12-25T14:35:46Z"
+   "last": "2026-12-25T16:22:55Z"
   },
   {
    "q": "Wal",
@@ -1607,7 +1598,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T14:35:48Z",
-   "last": "2026-12-25T14:35:48Z"
+   "last": "2026-12-25T16:22:56Z"
   },
   {
    "q": "Chanel Purse",
@@ -1683,8 +1674,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-25T12:43:32Z",
-   "last": "2026-12-25T14:35:53Z"
+   "news_at": "2026-12-25T16:23:02Z",
+   "last": "2026-12-25T16:23:02Z"
   },
   {
    "q": "Men’s ao",
@@ -1723,8 +1714,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T12:43:30Z",
-   "last": "2026-12-25T14:35:51Z"
+   "news_at": "2026-12-25T16:23:00Z",
+   "last": "2026-12-25T16:23:00Z"
   },
   {
    "q": "colon",
@@ -1755,7 +1746,7 @@
     }
    ],
    "news_at": "2026-12-25T14:35:42Z",
-   "last": "2026-12-25T14:35:42Z"
+   "last": "2026-12-25T16:22:50Z"
   },
   {
    "q": "Samsonite",
@@ -2876,8 +2867,30 @@
    ],
    "news_at": "2026-12-25T15:54:22Z",
    "last": "2026-12-25T15:54:22Z"
+  },
+  {
+   "q": "Espresso Machi ea",
+   "at": "2026-12-25T16:22:46Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "De'Longhi's stylish Dedica Maestro Plus espresso machine is 50% off at Amazon",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdXVTd2pYcDZBZjJzMmp5X0VGZUJsd0hqakpQWXdnWmVNd1BFekY2ZmhLN3NtY1hiR3JNU3dyWWJvUHZJaHdGU3JybUlvSG11Uk5qaWN1VFZ4VXQ0MDdpc3gzMTdlby1oWnpzYzJkSm5VcXB1MEI4NXMybm9wUGQwVGo4TmpFelBIdFZxVWpYRWFySFZlQ25welJB?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "No More Starbucks, Breville Drops Its Barista Express Espresso Machine Back to Its Black Friday Low for One Last Chance",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaWJnbTNQTzVlb2xESml1VzV4aHE0MFFEaGh2NmVtQTVDNEpXeWRwSGVCY2g3aGNtX2EzRlc0SUdlRm5uRW9iOWU3UjhRT2VROEExNS1mSXN3b0c4M3R1M0R4UmxjS3lrbC1VLTlHWFhPVTZ5TnAwU2xMODlCWk5WZVhOYkpYRmJyYl83YU9IR1JFM3ZwY0YxTEJTTXMyOXVKTU9kdzZJMV9qalhxOWk1elVQZE02NnBuX015Q3ZzZnZJQ1lEXzlXejZ2dVdlaTlUY2RKZEZZbzRPcnFETnVjV21ocw?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-25T16:22:49Z",
+   "last": "2026-12-25T16:22:49Z"
   }
  ],
- "auto_i": 102,
- "inbox_since": 1798215442857
+ "auto_i": 114,
+ "inbox_since": 1798215682528
 }
