@@ -1509460,9 +1509460,10 @@
   "posted_at": "2026-12-25T16:56:16Z",
   "checked_at": "2026-12-25T16:56:16Z",
   "image": "https://m.media-amazon.com/images/I/61YIspt75tL._AC_SL600_.jpg",
-  "kind": "Wallet",
+  "kind": "Wallet card holder",
   "hand_until": "2026-12-28T22:00:00Z",
-  "taste": -2.61
+  "taste": -2.61,
+  "gender": "men"
  },
  {
   "id": "c9d4d728ec1c8a3f",
@@ -1509482,9 +1509483,10 @@
   "posted_at": "2026-12-25T16:56:16Z",
   "checked_at": "2026-12-25T16:56:16Z",
   "image": "https://m.media-amazon.com/images/I/51S5CsCiGFL._AC_SL600_.jpg",
-  "kind": "Wallet",
+  "kind": "Wallet card holder",
   "hand_until": "2026-12-28T22:00:00Z",
-  "taste": -1.57
+  "taste": -1.57,
+  "gender": "men"
  },
  {
   "id": "a6ede60c0d607df1",
@@ -1509504,9 +1509506,10 @@
   "posted_at": "2026-12-25T16:56:16Z",
   "checked_at": "2026-12-25T16:56:16Z",
   "image": "https://m.media-amazon.com/images/I/61VJVlPQEiL._AC_SL600_.jpg",
-  "kind": "Wallet",
+  "kind": "Wallet card holder",
   "hand_until": "2026-12-28T22:00:00Z",
-  "taste": -1.57
+  "taste": -1.57,
+  "gender": "men"
  },
  {
   "id": "90b4e19160ae2da9",
@@ -1509526,9 +1509529,10 @@
   "posted_at": "2026-12-25T16:56:16Z",
   "checked_at": "2026-12-25T16:56:16Z",
   "image": "https://m.media-amazon.com/images/I/61v9XT6mAkL._AC_SL600_.jpg",
-  "kind": "Wallet",
+  "kind": "Wallet card holder",
   "hand_until": "2026-12-28T22:00:00Z",
-  "taste": -1.57
+  "taste": -1.57,
+  "gender": "men"
  },
  {
   "id": "e88f02d83c5905a1",
@@ -1509548,9 +1509552,10 @@
   "posted_at": "2026-12-25T16:56:16Z",
   "checked_at": "2026-12-25T16:56:16Z",
   "image": "https://m.media-amazon.com/images/I/41oHQLaEHRL._AC_SL600_.jpg",
-  "kind": "Wallet",
+  "kind": "Wallet card holder",
   "hand_until": "2026-12-28T22:00:00Z",
-  "taste": -1.57
+  "taste": -1.57,
+  "gender": "men"
  },
  {
   "id": "0ebf9d8e754d131e",
