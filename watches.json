@@ -4,22 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "nu heel",
-   "at": "2026-12-20T23:33:47Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "Bakeless bake sale funds Nu Alpha Gamma’s grant-in-aid",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGpJRHFLYW5NOHlHaFdrRk5XcTkwUXk0LVJFblh0TmNwalJ5ZUp2SHNQQk05eXczV3RwbHRiclFlUE5GOHBvS29scHhMX280cHpMM1BVQ2RnWENyUHIyUE5uTVN6MjM0dWlEZ3RsMlhLbzNJVUR5Qk1VVXR6NlZvX3R3MHUydw?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-25T11:10:05Z",
-   "last": "2026-12-25T11:10:05Z"
-  },
-  {
    "q": "Crea heel",
    "at": "2026-12-20T23:33:47Z",
    "done": 0,
@@ -521,15 +505,6 @@
    "last": "2026-12-25T09:52:34Z"
   },
   {
-   "q": "Rud",
-   "at": "2026-12-21T20:08:27Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T09:11:56Z",
-   "last": "2026-12-25T11:09:59Z"
-  },
-  {
    "q": "Sne",
    "at": "2026-12-21T20:08:27Z",
    "done": 0,
@@ -553,8 +528,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T07:57:26Z",
-   "last": "2026-12-25T09:32:18Z"
+   "news_at": "2026-12-25T11:26:28Z",
+   "last": "2026-12-25T11:26:28Z"
   },
   {
    "q": "Stuart we",
@@ -562,8 +537,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T07:57:29Z",
-   "last": "2026-12-25T09:32:19Z"
+   "news_at": "2026-12-25T11:26:30Z",
+   "last": "2026-12-25T11:26:30Z"
   },
   {
    "q": "Stuart wei",
@@ -781,7 +756,7 @@
     },
     {
      "title": "US Pitches $6B C-130J Sale to Libya’s Rival Armies, CNN Reports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZjM4TXhRTUc5YzJubHUxYnlhVmFCdXl2N1BKOWRyekdJV0hTajlpVW5ibUtLaHZVdURfX2pNZVlqSVp5SnhtZjVvMkFydTB4ODh6NWtrS0pCZVYwN0xDdjY5X1Qxc011aFBYZHhZOWdiSDl2dHZWQ1NCYm8wMlMya0xBRFpFOHBYLURndUFVVzlSV0Y1QVppblIxMUc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUXZ0b3ZVZS1JT1pvRVVoRnFQVzFvWUFDN3g1WG5VZzgzN2hwYzl0N01zYVRscHRDSHNPNzFDdzBuTTgxZnB2Ri1Ma0pBMEw2c0gwV2QweDdZUl9tdDRuV1FHR0ZwVDFDVlNFMm16ZDduaW14cFRfeTFfTmp2QllZSVBaQ2k3M0pqa3VSWkJoMEdqWWR5NUdzQg?oc=5",
      "upcoming": false,
      "exact": true
     },
@@ -804,8 +779,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-25T07:52:31Z",
-   "last": "2026-12-25T09:32:13Z"
+   "news_at": "2026-12-25T11:26:23Z",
+   "last": "2026-12-25T11:26:23Z"
   },
   {
    "q": "On c",
@@ -1415,7 +1390,7 @@
     }
    ],
    "news_at": "2026-12-25T09:32:12Z",
-   "last": "2026-12-25T09:32:12Z"
+   "last": "2026-12-25T11:26:21Z"
   },
   {
    "q": "Pair coa",
@@ -2329,7 +2304,7 @@
     }
    ],
    "news_at": "2026-12-25T09:32:17Z",
-   "last": "2026-12-25T09:32:17Z"
+   "last": "2026-12-25T11:26:26Z"
   },
   {
    "q": "Goldenhoo",
@@ -2632,7 +2607,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T09:36:45Z",
-   "last": "2026-12-25T09:36:45Z"
+   "last": "2026-12-25T11:26:32Z"
   },
   {
    "q": "Moose kn",
@@ -2680,8 +2655,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T07:52:33Z",
-   "last": "2026-12-25T09:32:14Z"
+   "news_at": "2026-12-25T11:26:24Z",
+   "last": "2026-12-25T11:26:24Z"
   },
   {
    "q": "Drones",
@@ -2840,8 +2815,33 @@
    "news": [],
    "news_at": "2026-12-25T08:39:49Z",
    "last": "2026-12-25T10:35:04Z"
+  },
+  {
+   "q": "Rud",
+   "at": "2026-12-25T11:26:17Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-25T09:11:56Z",
+   "last": "2026-12-25T11:09:59Z"
+  },
+  {
+   "q": "Rudsak Dallas sr",
+   "at": "2026-12-25T11:26:17Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "RUDSAK is Having A VIP Sale on Winter Coats and More",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QTEhnSEJ0YWFySlVBUUVoNHJLblk1M1lrZEdqV0sxUHBCR19BbGZNbG5ObFdBWXh4ZW1hRmk5NkptUElOTjJOM3ptajN4T3dacHJQSWZKSm1pVHdPY0ljTUtUb1ZvSm_SAWxBVV95cUxQNHowLTlGaHFSb05HdFhlRElIOHVKVC1HdENFcFVjbzVuV2FnZDdQU1ZDajNNNmsxOWlySzg2ZGh2SEJ6NWh6M2FWekhobFk1aEZ6emdPcUlXTkVqVGVZQmh4N1NRdkFjQ181RDQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-25T11:26:18Z",
+   "last": "2026-12-25T11:26:18Z"
   }
  ],
- "auto_i": 156,
- "inbox_since": 1798197609310
+ "auto_i": 168,
+ "inbox_since": 1798197970687
 }
