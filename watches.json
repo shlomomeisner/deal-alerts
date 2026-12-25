@@ -226,8 +226,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T04:31:06Z",
-   "last": "2026-12-25T06:15:24Z"
+   "news_at": "2026-12-25T07:57:33Z",
+   "last": "2026-12-25T07:57:33Z"
   },
   {
    "q": "Tab",
@@ -576,8 +576,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T04:26:57Z",
-   "last": "2026-12-25T06:15:17Z"
+   "news_at": "2026-12-25T07:57:26Z",
+   "last": "2026-12-25T07:57:26Z"
   },
   {
    "q": "Stuart we",
@@ -585,8 +585,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T04:26:59Z",
-   "last": "2026-12-25T06:15:19Z"
+   "news_at": "2026-12-25T07:57:29Z",
+   "last": "2026-12-25T07:57:29Z"
   },
   {
    "q": "Stuart wei",
@@ -594,8 +594,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T04:31:13Z",
-   "last": "2026-12-25T06:19:28Z"
+   "news_at": "2026-12-25T07:57:41Z",
+   "last": "2026-12-25T07:57:41Z"
   },
   {
    "q": "Stuart weitzman under",
@@ -1337,7 +1337,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T06:15:23Z",
-   "last": "2026-12-25T06:15:23Z"
+   "last": "2026-12-25T07:57:32Z"
   },
   {
    "q": "Fishman",
@@ -1875,9 +1875,16 @@
    "at": "2026-12-24T03:46:09Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T04:31:11Z",
-   "last": "2026-12-25T06:19:26Z"
+   "news": [
+    {
+     "title": "Traveling for the holidays? This Samsonite backpack is on sale for its lowest price of the season — save 30%.",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzSmhZU1ZYaEIwSmREQWppR1hnRlNIVGhkc0JMNXNUWWd5SldiVUZGMHJOX2FmUG1qREF2Ukk0X1N2dmk3RGkzTUNfRE1IMjVPNkNrOG5qeXp5UzZBWE83eENqRERpZDJ4MkNWOFBLQ1p0Ulhj?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-25T07:57:39Z",
+   "last": "2026-12-25T07:57:39Z"
   },
   {
    "q": "bess",
@@ -2059,8 +2066,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T04:31:09Z",
-   "last": "2026-12-25T06:15:26Z"
+   "news_at": "2026-12-25T07:57:37Z",
+   "last": "2026-12-25T07:57:37Z"
   },
   {
    "q": "Sweatsgi",
@@ -2756,7 +2763,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T06:15:21Z",
-   "last": "2026-12-25T06:15:21Z"
+   "last": "2026-12-25T07:57:30Z"
   },
   {
    "q": "Moose kn",
@@ -2972,6 +2979,6 @@
    "last": "2026-12-25T06:50:32Z"
   }
  ],
- "auto_i": 165,
+ "auto_i": 177,
  "inbox_since": 1798182815730
 }
