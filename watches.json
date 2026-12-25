@@ -225,7 +225,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T20:23:55Z",
-   "last": "2026-12-25T20:23:55Z"
+   "last": "2026-12-25T22:17:15Z"
   },
   {
    "q": "Stuart we",
@@ -234,7 +234,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T20:23:57Z",
-   "last": "2026-12-25T20:23:57Z"
+   "last": "2026-12-25T22:17:17Z"
   },
   {
    "q": "Stuart wei",
@@ -288,7 +288,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T20:23:51Z",
-   "last": "2026-12-25T20:23:51Z"
+   "last": "2026-12-25T22:17:12Z"
   },
   {
    "q": "Pen",
@@ -537,7 +537,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T20:23:48Z",
-   "last": "2026-12-25T20:23:48Z"
+   "last": "2026-12-25T22:17:10Z"
   },
   {
    "q": "Sts",
@@ -978,8 +978,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T18:08:38Z",
-   "last": "2026-12-25T20:28:58Z"
+   "news_at": "2026-12-25T22:17:21Z",
+   "last": "2026-12-25T22:17:21Z"
   },
   {
    "q": "Fishman",
@@ -2021,6 +2021,12 @@
    "watch": true,
    "news": [
     {
+     "title": "Walmart has more than 60 LEGO sets on sale, with prices starting at just $7",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVUwzRHlkYkVIcjkyLWExb0g5SWlFRU1oOFpFZ3lkZjZDVGZMVDNfVmJTUU5kOS1reHAweWVJZFFzN2I1aWpkZ2lwQjc0ajBjREdwSWhwN0w1Um1PS0lTNDMwUHpkaUJma2lPSHlZSGJvOEpOY0c4RDRDUU1GaV9WS0p4V09SVGpWRUdoYldtSVE?oc=5",
+     "upcoming": true,
+     "exact": true
+    },
+    {
      "title": "LEGO Christmas Sale Is Live! Up to 50% Off – 68 Sets Newly Discounted, Including Many Exclusives",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNaWlFVDlmT0NleWRaVWFUdHpIbHhoQWtualB2Rkxkb2JOM0xBY2NxSlhJQUVyaHdtVXBWUFJfSWhBYU5Mdk1ENVVPR0gycDBHVGVhUVJkX3YyNWljNGloVG03MA?oc=5",
      "upcoming": false,
@@ -2049,16 +2055,10 @@
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13d05ReVY1T3ZRTFVRZHlwV3lSOXY3LWNucGpnaW9CZGpndHVHaTdQbjByTWJMb1hEWVNzQVhubjM2UExPOFRUUVFSaG5YWlBzekxCb1BlV2FNZG9sbnV4T3NnZUdyT1RKYS16NmpES3BTMTlFb1ZJXzJiTDB6dw?oc=5",
      "upcoming": false,
      "exact": true
-    },
-    {
-     "title": "LEGO Sets Are Up to 40% Off in New Target Sale — Perfect for Holiday Shopping",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ1dmRlNzSVdOSm1xQ3VCYVc3Qm9ZVEtnWTUzbXY2YVNOQmFLRWpwT1pibFg0Wjdnc25tVHhTMVh6ZV9iUEZJaDRGTGJsYTdXdEFyQW94MndxZERHbnNxR2ZFNXBMMnlGTnhYT2FaNVlKMnhoby01UTVkYUJKVFNWSm53cWJ5NDJVSmZEWl8yajIyVkhaNzdDMF9pclRjazVMN1VCWnVyWEs4TXM?oc=5",
-     "upcoming": false,
-     "exact": true
     }
    ],
-   "news_at": "2026-12-25T18:08:31Z",
-   "last": "2026-12-25T20:23:53Z"
+   "news_at": "2026-12-25T22:17:14Z",
+   "last": "2026-12-25T22:17:14Z"
   },
   {
    "q": "Goldenhoo",
@@ -2345,8 +2345,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T18:08:36Z",
-   "last": "2026-12-25T20:23:59Z"
+   "news_at": "2026-12-25T22:17:19Z",
+   "last": "2026-12-25T22:17:19Z"
   },
   {
    "q": "Moose kn",
@@ -2605,14 +2605,8 @@
      "exact": false
     },
     {
-     "title": "Ninja’s popular DualBrew Pro coffee maker dropped to $150, but the 42% discount disappears tomorrow",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX2VlZ21MVmg3ZVlqUmpxMUJKTkZ3dVZyY24yT1BrYnRLMkhFdUdIODVIVjQ1d1QxdXJhSW81ZHZ2QnRPazF0NmpmNUM4czdObnNZNWU1TmlySVNfc21RNENVYl9sRE05VXIyMmpuUUY2U0RSdThBOUFsMEVXTDlHaTh3UGF3U005LW14MGpzM014cFpZU0otS1UzUHA2cHpPR25kN1FnWENueHNLSFFTT2xxQTJNcVhfZERwMThRVUpZV2g3OWRuTWtnQnpIN3BJRHpBT0lOQ2dNOUo3blVaeHNkdTTSAfgBQVVfeXFMTjhDNUdYUVVuZ2JtemgxQ2owM09mUjVCQWIwWXd2U1pZYmRaQkNRal9WLWRyZG1GTC03aXk5bUhzTy1La0FVY05OcDBiYUpmaTRlSnBwbmNBX3JVdEU1TzUtSExNMXZQalVZNFhQODNJYUs5alI0ckRRZjNVN2tuV2ZnNDBOamZKMVhrYVFNOGNRWE9nSy05aG1rXy1vNlRGU1RPYUxCakxfYkpzR3pTQjBkZ3F5akJUYkFzanBzU29CZGR1T3duclN5dFJvR0VZeDh5RG9zektwaUhybmJQWEZPbjRjVHVTNTRxaHp3RDNPdnk4c3VTbFo?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Ninja Kitchen discount codes for December 2026 – get up to 30% off",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1URHlHV3pIQ25CbW5DUlhPM1ByaFpFeDVqc1piektRQmpXX2lGd05CMUUzX29IUFBTUWp3b2wxRmdjek1zbE5WelJScVlOaEhlWFNEbUw2MFBTYURaQzhXLURqX2lmLXBwcl8zWFprUnBNNTd4Mm9ndw?oc=5",
+     "title": "Ninja’s CREAMi Scoop and Swirl has a last-minute $70 discount at Best Buy, but the deal ends Christmas Eve",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObGZBRmd5UjBJT0RDZlB6bVlJU3N2cU03YTVXSDkwN2sxc2d1Y3JUWjhzWFVkR0lxNHJXeWlYLWlsaXZ1TEtuaVRPYmsyeHY0bEo3YzU5Z091NDJGVVZKemhBZmg0U0F1NW9LV0FkdVBZSlJTeC16UWM1RklhbG5mcERPME5IV3FHNlRMclphZGxkeUxTNGNwTEJIcHpQbWRoX2RHQWl4S2FqMlRmMW5lMzB3TWJDVGx6U2UxYjdkMzIxTmVCMnRPUzI0VVIxam1nNWpVelJJMzE5aFNzQi1CS2Zxdk92ZlpNTkNSaTJuONIBgwJBVV95cUxQTERsSkxDOHNob285dlMwY2g4eHRMbVk4cklvaXhNeEtZRTJaMnNCX3I2bE9ZOWFHQzBoZW13T0lNZXZJREJTVGZMMEpnUEZLVUY4TllVQk9jY3NwaWw4bEh1M0JmMmZmWWV5NVFzdHY1d0VLR3Y1NHNQcVlPa3pucVp5MzZJRmdqSUFUdDJVMFBzdGVsMnlhclVlZ253NzUyYjlQRU95TWRjQURqWk5xd2NCb3drWjRnSVY3UFNJVklBaDRIWUxsZmpDeG95OGIzZlJrZzJtVEVRX096N0lVN0xuQ2Y5N0pJX05qWjVacWgxM183cUk1RHNMMlJHdElScG5Z?oc=5",
      "upcoming": false,
      "exact": false
     },
@@ -2623,14 +2617,20 @@
      "exact": false
     },
     {
-     "title": "Ninja’s new CREAMi soft serve ice cream machine is on sale for $70 off",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeDEyaDBvMmlFWVdUUnBYWWNvT2NfZTFRNl9xLWIyemh4SmxrRE11M2tPMHVUaUJZYmZOaWVvODI2Sm1EYzRIbmxGWXhrdmpuZkdBRE1ramhxVHhfdmt3UmRpNHgySEE1akhZUVFZVW1VMDRnWGNicFhBeUVWZF9yVXBYYkdESUJld2tuX0lrR0ZoX1V4WmNzMW9LdVNqU0k?oc=5",
+     "title": "Ninja Kitchen discount codes for December 2026 – get up to 30% off",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1URHlHV3pIQ25CbW5DUlhPM1ByaFpFeDVqc1piektRQmpXX2lGd05CMUUzX29IUFBTUWp3b2wxRmdjek1zbE5WelJScVlOaEhlWFNEbUw2MFBTYURaQzhXLURqX2lmLXBwcl8zWFprUnBNNTd4Mm9ndw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "The best Amazon deals to shop during Christmas: Score winter sales on top brands like Apple, Ninja, Shark and more for up to 60% off",
+     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNQV9yRjZOdDl1UmVUbEFmeEF3elRqSjBtX0FQMmN2U1g5X25uYkFfYldBTVBSNUJjLTdaME1RNDRrY09PWUYzUms2NWdRVlRReUZqd25Vbjk4Q29xVlA4Rm9na2Q4Y0FaNDhWbnJIRUFaXzZYVjFiY0M1cnpGN2dYVnJDSW5uU2UxcDhqLXNVWXZFR1RCQUlPZ2tYSnFiN0pZNFlSTGtzZXJHbVAtZ0ZnalpfNEVaQWktZHJtT1VURThORnlLak5KSDZHNzc1Wm1EWHVpNDNRMDZSTlc5VU5tZHIyekhHR08xNWhoMnk4NFZQcXhHc1lBMUZvTUUxYVZzNkJ5Wm9nWUZlcnlDZ3dQeXNyQnpaNHRIVXlJN1ZCVEY2N1pF?oc=5",
      "upcoming": false,
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T18:08:41Z",
-   "last": "2026-12-25T20:29:01Z"
+   "news_at": "2026-12-25T22:17:23Z",
+   "last": "2026-12-25T22:17:23Z"
   },
   {
    "q": "Zimmer",
@@ -3069,6 +3069,6 @@
    "last": "2026-12-25T21:56:01Z"
   }
  ],
- "auto_i": 0,
+ "auto_i": 12,
  "inbox_since": 1798232353406
 }
