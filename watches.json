@@ -257,8 +257,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T08:08:43Z",
-   "last": "2026-12-25T09:52:26Z"
+   "news_at": "2026-12-25T11:42:39Z",
+   "last": "2026-12-25T11:42:39Z"
   },
   {
    "q": "Soccer cleats",
@@ -897,8 +897,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T08:08:40Z",
-   "last": "2026-12-25T09:47:33Z"
+   "news_at": "2026-12-25T11:42:36Z",
+   "last": "2026-12-25T11:42:36Z"
   },
   {
    "q": "Clu",
@@ -906,8 +906,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T08:08:41Z",
-   "last": "2026-12-25T09:47:34Z"
+   "news_at": "2026-12-25T11:42:37Z",
+   "last": "2026-12-25T11:42:37Z"
   },
   {
    "q": "Rolex",
@@ -1222,8 +1222,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T08:02:54Z",
-   "last": "2026-12-25T09:47:32Z"
+   "news_at": "2026-12-25T11:42:34Z",
+   "last": "2026-12-25T11:42:34Z"
   },
   {
    "q": "Cor",
@@ -1905,8 +1905,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T08:02:43Z",
-   "last": "2026-12-25T09:47:24Z"
+   "news_at": "2026-12-25T11:42:24Z",
+   "last": "2026-12-25T11:42:24Z"
   },
   {
    "q": "Bath robe",
@@ -2673,8 +2673,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T08:02:46Z",
-   "last": "2026-12-25T09:47:26Z"
+   "news_at": "2026-12-25T11:42:27Z",
+   "last": "2026-12-25T11:42:27Z"
   },
   {
    "q": "D n",
@@ -2687,10 +2687,16 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwemZfbm1SX3lWa0xVZ2NJWndLN3NRT0txbGpkeEtSWjRudXl3aHZTQ2ZKaDhxenZxeElnWWdUdTZ2S0J6WF9QSVBZSng2T2NFMnlwbjl1MXliNDhBQ09JRXZMRFdvcEVIbHRZSVZ2elR3alVCelE?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "Ulta's Holiday Sale Ends in 48 Hours—I'd Buy This, This, and This Before It’s Over",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbUl3UHl1Nm5FZW1Ca1ZneXgxYXFmVzJpc21WLW5kNGI2S09GUjhqYjVNSmloWDk0RTd4QXU0MnpnbF9heThaME91UEFNYktJV3F5dU55bnZ6TGhKT1lUOGR5ZjRLNjN5Si1EU011aWhnbnhEUlNtVVp2bXVEem9DTzd6M0hMOXFEQU1z?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-25T08:02:50Z",
-   "last": "2026-12-25T09:47:28Z"
+   "news_at": "2026-12-25T11:42:30Z",
+   "last": "2026-12-25T11:42:30Z"
   },
   {
    "q": "Dji neo",
@@ -2711,8 +2717,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T08:02:52Z",
-   "last": "2026-12-25T09:47:31Z"
+   "news_at": "2026-12-25T11:42:33Z",
+   "last": "2026-12-25T11:42:33Z"
   },
   {
    "q": "Can",
@@ -2829,6 +2835,6 @@
    "last": "2026-12-25T11:26:18Z"
   }
  ],
- "auto_i": 3,
- "inbox_since": 1798198260727
+ "auto_i": 15,
+ "inbox_since": 1798198875509
 }
