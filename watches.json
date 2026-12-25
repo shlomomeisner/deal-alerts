@@ -206,8 +206,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T17:52:02Z",
-   "last": "2026-12-25T20:08:10Z"
+   "news_at": "2026-12-25T22:42:30Z",
+   "last": "2026-12-25T22:42:30Z"
   },
   {
    "q": "Aiprods",
@@ -216,7 +216,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T20:12:29Z",
-   "last": "2026-12-25T20:12:29Z"
+   "last": "2026-12-25T22:42:31Z"
   },
   {
    "q": "Stu",
@@ -690,8 +690,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T17:45:37Z",
-   "last": "2026-12-25T20:08:03Z"
+   "news_at": "2026-12-25T22:42:22Z",
+   "last": "2026-12-25T22:42:22Z"
   },
   {
    "q": "Und",
@@ -865,8 +865,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-25T17:52:00Z",
-   "last": "2026-12-25T20:08:08Z"
+   "news_at": "2026-12-25T22:42:29Z",
+   "last": "2026-12-25T22:42:29Z"
   },
   {
    "q": "Men’s puf",
@@ -1172,8 +1172,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T17:45:39Z",
-   "last": "2026-12-25T20:08:04Z"
+   "news_at": "2026-12-25T22:42:24Z",
+   "last": "2026-12-25T22:42:24Z"
   },
   {
    "q": "Paj",
@@ -1181,8 +1181,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T17:45:42Z",
-   "last": "2026-12-25T20:08:07Z"
+   "news_at": "2026-12-25T22:42:27Z",
+   "last": "2026-12-25T22:42:27Z"
   },
   {
    "q": "Pajar coa",
@@ -1864,9 +1864,16 @@
    "at": "2026-12-24T19:10:55Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T17:52:06Z",
-   "last": "2026-12-25T20:12:30Z"
+   "news": [
+    {
+     "title": "The valuation of the Golden State Group limited partner sale appears relatively modest when contrasted with the $10.5 billion NBA expansion",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNVTcybXdfU2pidVZtUU1NYUJpVDBDTkVSOUkyS1RWcDFHUWl2dTJPTVVCaUtjM0ZqTVlyVVJ2XzJQUTlUa1ZKSFhpYUItZjhEQml5cmdUTVo0TjNLS3A0RndOVWZrQkVlWHpoQW5ta2VZTTF0bFB6U3NkMjZyZ1laQi1HVGFOX2N2bDFXZ3VOWHJLTG80bDQwNVItdDlDSE13Smp3Z3hFUU1YalZQRHFXR2l4b2R4MjlIQXNxc2hGWjFKdUsxemw5TE9KVmh1eWJEdFp6dlNfcWlNb2RVX3JGLXg3eTU0YVplTkhoR1RxQmxpSVE4a0NzTkp5bUVkWTJ3Q3pxNWhhOHZURktEb0laUjFCbzBCdjZtNXpGRnJSMA?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-25T22:42:34Z",
+   "last": "2026-12-25T22:42:34Z"
   },
   {
    "q": "Fra",
@@ -2633,7 +2640,7 @@
     }
    ],
    "news_at": "2026-12-25T20:08:06Z",
-   "last": "2026-12-25T20:08:06Z"
+   "last": "2026-12-25T22:42:25Z"
   },
   {
    "q": "Espresso Machi ea",
@@ -3038,6 +3045,6 @@
    "last": "2026-12-25T21:56:01Z"
   }
  ],
- "auto_i": 153,
+ "auto_i": 165,
  "inbox_since": 1798232353406
 }
