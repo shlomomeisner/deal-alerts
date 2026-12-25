@@ -4,15 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Mens shi",
-   "at": "2026-12-21T01:56:38Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T15:34:35Z",
-   "last": "2026-12-25T15:34:35Z"
-  },
-  {
    "q": "Aritza",
    "at": "2026-12-21T02:49:38Z",
    "done": 0,
@@ -502,7 +493,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T13:57:34Z",
-   "last": "2026-12-25T13:57:34Z"
+   "last": "2026-12-25T15:44:10Z"
   },
   {
    "q": "Aiprods",
@@ -510,8 +501,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T11:57:16Z",
-   "last": "2026-12-25T13:57:35Z"
+   "news_at": "2026-12-25T15:44:11Z",
+   "last": "2026-12-25T15:44:11Z"
   },
   {
    "q": "Stu",
@@ -565,7 +556,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T14:02:32Z",
-   "last": "2026-12-25T14:02:32Z"
+   "last": "2026-12-25T15:44:17Z"
   },
   {
    "q": "Stuart weitzman 50",
@@ -1156,7 +1147,7 @@
     }
    ],
    "news_at": "2026-12-25T13:57:33Z",
-   "last": "2026-12-25T13:57:33Z"
+   "last": "2026-12-25T15:44:09Z"
   },
   {
    "q": "Men’s puf",
@@ -1448,7 +1439,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T13:57:31Z",
-   "last": "2026-12-25T13:57:31Z"
+   "last": "2026-12-25T15:44:08Z"
   },
   {
    "q": "Pajar coa",
@@ -2134,7 +2125,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T13:57:37Z",
-   "last": "2026-12-25T13:57:37Z"
+   "last": "2026-12-25T15:44:13Z"
   },
   {
    "q": "Fra",
@@ -2821,8 +2812,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T12:01:50Z",
-   "last": "2026-12-25T13:57:38Z"
+   "news_at": "2026-12-25T15:44:15Z",
+   "last": "2026-12-25T15:44:15Z"
   },
   {
    "q": "Ninja coffee machine",
@@ -2869,8 +2860,24 @@
    ],
    "news_at": "2026-12-25T13:57:28Z",
    "last": "2026-12-25T15:39:18Z"
+  },
+  {
+   "q": "Zimmer",
+   "at": "2026-12-25T15:44:04Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Hans Zimmer San Francisco tickets on sale at Chase Center",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2hqQzgzT0R0ZmlLbk9BdURSM2ZYaG5DR0ZURm5oWmZmOExJaUZ0TGZ4QVZ3VzlYUTVENVp5WDZnandzQ3JXSVRmaWJkMW1pU2dyS1ZQX3ZqSm5lZTk5TlpDbWZmYkQtTmRsYXBVR08yOEVWdTQxNG5PTkZYcGtZcGJDN3lpTzJqWFk2cTVOM01oa1ZxVHRpaw?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-25T15:44:06Z",
+   "last": "2026-12-25T15:44:06Z"
   }
  ],
- "auto_i": 18,
- "inbox_since": 1798213133632
+ "auto_i": 30,
+ "inbox_since": 1798213441714
 }
