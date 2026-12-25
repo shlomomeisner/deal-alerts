@@ -71,6 +71,12 @@
    "watch": false,
    "news": [
     {
+     "title": "Fired Maryland Coach Reveals Why Even a Blowout Win Couldn’t Get Alabama’s Staff Off the Hook With Nick Saban",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQR0RHMTh0T2RiSm5KSW5EQmJlY0ZXOHhxc3cxTzh4a0xrekJGSVFzOXFYaDV3eXlUX0RxSjRIQTNYRWstaW9IQW1nWGVIMDQtdHJMLXR0LUt2cEVwM0pHNEwzQm9PdEdiZW5vU0RLZGYwN3lpV1M5RlN6RHJaVTJRUDhKWktDTFFLUzkwUHlfZ29hb2g1LWtzYzlhM1dUbzhNSDAyd25RQkl0aVI2OTNUX1YwQmRYcjd2SDhrbm1UOXdMOWNSWVJNYWV5WWp0ZzUzalpxWUh4bHJpUzd0emh0elNwRk5lSHEwV3FCeTVMWjVOUFRGZGhZZWk3b2NhSnFOaEVVaWtWQTlaQQ?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
      "title": "Precision Label, Inc.’s Sale to Steven Label Group",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGFJUi1ZTUx1cEdWV2lvNE4wbkZWVU43VEpSMzNnZFd1RlJ6ZkU2Qzc1Vm1QMmVGUklVdXFvUzlFdjhXZDhkS0dWOGRWR2hMd0dPdC1Bd3YtZXU4NUFrMXpnbU40T1h3amRTeHYwVlM3NWZOVFJ4Y3RMSmRTS0hsTm1CREdNemF0cGduc0NMcUVHOGpsRXQ2ZA?oc=5",
      "upcoming": false,
@@ -83,20 +89,14 @@
      "exact": false
     },
     {
-     "title": "Türkiye’s S-400 sale to Indonesia finalized at least $1.25B: Turkish media",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXNvQnhTcXl0dzcycUFNWkV0end1NTlXOW1zUXJVQ25IdkNXYk1tVUQxVHFlSnhSWHdVb1RVSTQwbVdrQlItM1NRdXVTazA3eE8wVDdPd0JZMzFBSTZjN3ExcG9VcG8wZ2RKVE1rOUw4YzNiUHhBcTNfS0htY3VXVXRFdkpwQjhKdjdKbVhmWnZtMUFyOWZ4Q1ZBY0pfRWtVbTF3X1lvZzFaSUhNalNkOVBGbFFhdnF6?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
      "title": "HMAC faces $8.6 million foreclosure judgment, potential sheriff’s sale",
      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQLVgyWEtaMGpOT2ZEbFktT0N1Sm1oT2RLWTlLS050b3dBd0ZnRG54MTVIeGR6QmJLU0lxLWQzd0VCWlIzbndNblg4NjdCd0V2akdid29jN1Z4dVN6T1VqeWw5MEZ3VFZpNVIyTzlfSUVEc2h3dnp2NG5rWGJPQ1dWZ0RWODJhY3BKTFFLUUxiM3VDWDhEZjd1b1FKbi1IcmowSEdEYzM3cnlQOURNYUQ3SjZuTTB2SmJFRkN4RzF0RFFkNnJjTTJMWUF0d0U4ZHUwMFdRaXpodXdoZ2U4MEE4YzJQWnNROFdBMVh6Vm9iNkFKSDFzNnppMGQzZUpYUU5LSGV2TWxieXJFTjJ1TzMycng3X1pSTHNjM1NCOWE1YjI?oc=5",
      "upcoming": false,
      "exact": false
     },
     {
-     "title": "solidcore ‘solidays’ event slashes 30% off class packs for current member S",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkVHVUx3bFhqelRrMEEybTNqU1dzT1U4Z01MTHNuOG04QXZvX3BoNDI3RjVHNDUxLTN2RXl0YTZqMWtTcDU3RGFicUVaNExLbDg3VkVEVVp2SHRKTERweGlZcFdjc0tHcWhXaXpjR29HRzE5Tk9XLV9DYXluUTFvQ3dudlktUFpJMXBxeEx5VXdMNWFFa0VpNEw3bkRLdUd0LUNscWZVRTNOcWNEd3pWN1J5VWJNTEQtTlRV?oc=5",
+     "title": "Türkiye’s S-400 sale to Indonesia finalized at least $1.25B: Turkish media",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXNvQnhTcXl0dzcycUFNWkV0end1NTlXOW1zUXJVQ25IdkNXYk1tVUQxVHFlSnhSWHdVb1RVSTQwbVdrQlItM1NRdXVTazA3eE8wVDdPd0JZMzFBSTZjN3ExcG9VcG8wZ2RKVE1rOUw4YzNiUHhBcTNfS0htY3VXVXRFdkpwQjhKdjdKbVhmWnZtMUFyOWZ4Q1ZBY0pfRWtVbTF3X1lvZzFaSUhNalNkOVBGbFFhdnF6?oc=5",
      "upcoming": false,
      "exact": false
     },
@@ -107,8 +107,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T05:21:59Z",
-   "last": "2026-12-25T07:06:59Z"
+   "news_at": "2026-12-25T08:57:05Z",
+   "last": "2026-12-25T08:57:05Z"
   },
   {
    "q": "Women’s winter coa",
@@ -129,20 +129,14 @@
      "exact": false
     },
     {
-     "title": "Türkiye’s S-400 sale to Indonesia finalized at least $1.25B: Turkish media",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXNvQnhTcXl0dzcycUFNWkV0end1NTlXOW1zUXJVQ25IdkNXYk1tVUQxVHFlSnhSWHdVb1RVSTQwbVdrQlItM1NRdXVTazA3eE8wVDdPd0JZMzFBSTZjN3ExcG9VcG8wZ2RKVE1rOUw4YzNiUHhBcTNfS0htY3VXVXRFdkpwQjhKdjdKbVhmWnZtMUFyOWZ4Q1ZBY0pfRWtVbTF3X1lvZzFaSUhNalNkOVBGbFFhdnF6?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
      "title": "HMAC faces $8.6 million foreclosure judgment, potential sheriff’s sale",
      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQLVgyWEtaMGpOT2ZEbFktT0N1Sm1oT2RLWTlLS050b3dBd0ZnRG54MTVIeGR6QmJLU0lxLWQzd0VCWlIzbndNblg4NjdCd0V2akdid29jN1Z4dVN6T1VqeWw5MEZ3VFZpNVIyTzlfSUVEc2h3dnp2NG5rWGJPQ1dWZ0RWODJhY3BKTFFLUUxiM3VDWDhEZjd1b1FKbi1IcmowSEdEYzM3cnlQOURNYUQ3SjZuTTB2SmJFRkN4RzF0RFFkNnJjTTJMWUF0d0U4ZHUwMFdRaXpodXdoZ2U4MEE4YzJQWnNROFdBMVh6Vm9iNkFKSDFzNnppMGQzZUpYUU5LSGV2TWxieXJFTjJ1TzMycng3X1pSTHNjM1NCOWE1YjI?oc=5",
      "upcoming": false,
      "exact": false
     },
     {
-     "title": "solidcore ‘solidays’ event slashes 30% off class packs for current member S",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkVHVUx3bFhqelRrMEEybTNqU1dzT1U4Z01MTHNuOG04QXZvX3BoNDI3RjVHNDUxLTN2RXl0YTZqMWtTcDU3RGFicUVaNExLbDg3VkVEVVp2SHRKTERweGlZcFdjc0tHcWhXaXpjR29HRzE5Tk9XLV9DYXluUTFvQ3dudlktUFpJMXBxeEx5VXdMNWFFa0VpNEw3bkRLdUd0LUNscWZVRTNOcWNEd3pWN1J5VWJNTEQtTlRV?oc=5",
+     "title": "Türkiye’s S-400 sale to Indonesia finalized at least $1.25B: Turkish media",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXNvQnhTcXl0dzcycUFNWkV0end1NTlXOW1zUXJVQ25IdkNXYk1tVUQxVHFlSnhSWHdVb1RVSTQwbVdrQlItM1NRdXVTazA3eE8wVDdPd0JZMzFBSTZjN3ExcG9VcG8wZ2RKVE1rOUw4YzNiUHhBcTNfS0htY3VXVXRFdkpwQjhKdjdKbVhmWnZtMUFyOWZ4Q1ZBY0pfRWtVbTF3X1lvZzFaSUhNalNkOVBGbFFhdnF6?oc=5",
      "upcoming": false,
      "exact": false
     },
@@ -153,8 +147,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T05:22:04Z",
-   "last": "2026-12-25T07:07:03Z"
+   "news_at": "2026-12-25T08:57:09Z",
+   "last": "2026-12-25T08:57:09Z"
   },
   {
    "q": "Coa",
@@ -163,7 +157,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T07:11:54Z",
-   "last": "2026-12-25T07:11:54Z"
+   "last": "2026-12-25T08:57:13Z"
   },
   {
    "q": "Ugh",
@@ -255,7 +249,7 @@
     }
    ],
    "news_at": "2026-12-25T07:06:56Z",
-   "last": "2026-12-25T07:06:56Z"
+   "last": "2026-12-25T08:57:02Z"
   },
   {
    "q": "Tablets",
@@ -1329,7 +1323,7 @@
     }
    ],
    "news_at": "2026-12-25T07:11:52Z",
-   "last": "2026-12-25T07:11:52Z"
+   "last": "2026-12-25T08:57:11Z"
   },
   {
    "q": "bac",
@@ -2222,20 +2216,14 @@
      "exact": false
     },
     {
-     "title": "Türkiye’s S-400 sale to Indonesia finalized at least $1.25B: Turkish media",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXNvQnhTcXl0dzcycUFNWkV0end1NTlXOW1zUXJVQ25IdkNXYk1tVUQxVHFlSnhSWHdVb1RVSTQwbVdrQlItM1NRdXVTazA3eE8wVDdPd0JZMzFBSTZjN3ExcG9VcG8wZ2RKVE1rOUw4YzNiUHhBcTNfS0htY3VXVXRFdkpwQjhKdjdKbVhmWnZtMUFyOWZ4Q1ZBY0pfRWtVbTF3X1lvZzFaSUhNalNkOVBGbFFhdnF6?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
      "title": "HMAC faces $8.6 million foreclosure judgment, potential sheriff’s sale",
      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQLVgyWEtaMGpOT2ZEbFktT0N1Sm1oT2RLWTlLS050b3dBd0ZnRG54MTVIeGR6QmJLU0lxLWQzd0VCWlIzbndNblg4NjdCd0V2akdid29jN1Z4dVN6T1VqeWw5MEZ3VFZpNVIyTzlfSUVEc2h3dnp2NG5rWGJPQ1dWZ0RWODJhY3BKTFFLUUxiM3VDWDhEZjd1b1FKbi1IcmowSEdEYzM3cnlQOURNYUQ3SjZuTTB2SmJFRkN4RzF0RFFkNnJjTTJMWUF0d0U4ZHUwMFdRaXpodXdoZ2U4MEE4YzJQWnNROFdBMVh6Vm9iNkFKSDFzNnppMGQzZUpYUU5LSGV2TWxieXJFTjJ1TzMycng3X1pSTHNjM1NCOWE1YjI?oc=5",
      "upcoming": false,
      "exact": false
     },
     {
-     "title": "solidcore ‘solidays’ event slashes 30% off class packs for current member S",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkVHVUx3bFhqelRrMEEybTNqU1dzT1U4Z01MTHNuOG04QXZvX3BoNDI3RjVHNDUxLTN2RXl0YTZqMWtTcDU3RGFicUVaNExLbDg3VkVEVVp2SHRKTERweGlZcFdjc0tHcWhXaXpjR29HRzE5Tk9XLV9DYXluUTFvQ3dudlktUFpJMXBxeEx5VXdMNWFFa0VpNEw3bkRLdUd0LUNscWZVRTNOcWNEd3pWN1J5VWJNTEQtTlRV?oc=5",
+     "title": "Türkiye’s S-400 sale to Indonesia finalized at least $1.25B: Turkish media",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXNvQnhTcXl0dzcycUFNWkV0end1NTlXOW1zUXJVQ25IdkNXYk1tVUQxVHFlSnhSWHdVb1RVSTQwbVdrQlItM1NRdXVTazA3eE8wVDdPd0JZMzFBSTZjN3ExcG9VcG8wZ2RKVE1rOUw4YzNiUHhBcTNfS0htY3VXVXRFdkpwQjhKdjdKbVhmWnZtMUFyOWZ4Q1ZBY0pfRWtVbTF3X1lvZzFaSUhNalNkOVBGbFFhdnF6?oc=5",
      "upcoming": false,
      "exact": false
     },
@@ -2246,8 +2234,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T05:16:58Z",
-   "last": "2026-12-25T07:06:50Z"
+   "news_at": "2026-12-25T08:56:56Z",
+   "last": "2026-12-25T08:56:56Z"
   },
   {
    "q": "Women’s closed toe gold high heels",
@@ -2268,20 +2256,14 @@
      "exact": false
     },
     {
-     "title": "Türkiye’s S-400 sale to Indonesia finalized at least $1.25B: Turkish media",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXNvQnhTcXl0dzcycUFNWkV0end1NTlXOW1zUXJVQ25IdkNXYk1tVUQxVHFlSnhSWHdVb1RVSTQwbVdrQlItM1NRdXVTazA3eE8wVDdPd0JZMzFBSTZjN3ExcG9VcG8wZ2RKVE1rOUw4YzNiUHhBcTNfS0htY3VXVXRFdkpwQjhKdjdKbVhmWnZtMUFyOWZ4Q1ZBY0pfRWtVbTF3X1lvZzFaSUhNalNkOVBGbFFhdnF6?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
      "title": "HMAC faces $8.6 million foreclosure judgment, potential sheriff’s sale",
      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQLVgyWEtaMGpOT2ZEbFktT0N1Sm1oT2RLWTlLS050b3dBd0ZnRG54MTVIeGR6QmJLU0lxLWQzd0VCWlIzbndNblg4NjdCd0V2akdid29jN1Z4dVN6T1VqeWw5MEZ3VFZpNVIyTzlfSUVEc2h3dnp2NG5rWGJPQ1dWZ0RWODJhY3BKTFFLUUxiM3VDWDhEZjd1b1FKbi1IcmowSEdEYzM3cnlQOURNYUQ3SjZuTTB2SmJFRkN4RzF0RFFkNnJjTTJMWUF0d0U4ZHUwMFdRaXpodXdoZ2U4MEE4YzJQWnNROFdBMVh6Vm9iNkFKSDFzNnppMGQzZUpYUU5LSGV2TWxieXJFTjJ1TzMycng3X1pSTHNjM1NCOWE1YjI?oc=5",
      "upcoming": false,
      "exact": false
     },
     {
-     "title": "solidcore ‘solidays’ event slashes 30% off class packs for current member S",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkVHVUx3bFhqelRrMEEybTNqU1dzT1U4Z01MTHNuOG04QXZvX3BoNDI3RjVHNDUxLTN2RXl0YTZqMWtTcDU3RGFicUVaNExLbDg3VkVEVVp2SHRKTERweGlZcFdjc0tHcWhXaXpjR29HRzE5Tk9XLV9DYXluUTFvQ3dudlktUFpJMXBxeEx5VXdMNWFFa0VpNEw3bkRLdUd0LUNscWZVRTNOcWNEd3pWN1J5VWJNTEQtTlRV?oc=5",
+     "title": "Türkiye’s S-400 sale to Indonesia finalized at least $1.25B: Turkish media",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXNvQnhTcXl0dzcycUFNWkV0end1NTlXOW1zUXJVQ25IdkNXYk1tVUQxVHFlSnhSWHdVb1RVSTQwbVdrQlItM1NRdXVTazA3eE8wVDdPd0JZMzFBSTZjN3ExcG9VcG8wZ2RKVE1rOUw4YzNiUHhBcTNfS0htY3VXVXRFdkpwQjhKdjdKbVhmWnZtMUFyOWZ4Q1ZBY0pfRWtVbTF3X1lvZzFaSUhNalNkOVBGbFFhdnF6?oc=5",
      "upcoming": false,
      "exact": false
     },
@@ -2292,8 +2274,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T05:17:01Z",
-   "last": "2026-12-25T07:06:54Z"
+   "news_at": "2026-12-25T08:57:00Z",
+   "last": "2026-12-25T08:57:00Z"
   },
   {
    "q": "Golden goodw",
@@ -2813,7 +2795,7 @@
     }
    ],
    "news_at": "2026-12-25T07:06:45Z",
-   "last": "2026-12-25T07:06:45Z"
+   "last": "2026-12-25T08:56:53Z"
   },
   {
    "q": "Tods shoes",
@@ -2992,6 +2974,6 @@
    "last": "2026-12-25T08:39:49Z"
   }
  ],
- "auto_i": 177,
+ "auto_i": 0,
  "inbox_since": 1798187500262
 }
