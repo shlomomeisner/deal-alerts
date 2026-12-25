@@ -606,7 +606,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T19:46:47Z",
-   "last": "2026-12-25T19:46:47Z"
+   "last": "2026-12-25T21:36:27Z"
   },
   {
    "q": "Clu",
@@ -650,8 +650,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T17:28:47Z",
-   "last": "2026-12-25T19:46:49Z"
+   "news_at": "2026-12-25T21:36:30Z",
+   "last": "2026-12-25T21:36:30Z"
   },
   {
    "q": "dress sho",
@@ -961,7 +961,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T19:46:45Z",
-   "last": "2026-12-25T19:46:45Z"
+   "last": "2026-12-25T21:36:26Z"
   },
   {
    "q": "Cor",
@@ -1565,20 +1565,20 @@
      "exact": true
     },
     {
-     "title": "Germany approves what is set to be Israel's biggest-ever arms sale",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPcjdvRlF5SzVlQUJlb3Z1SlZ0UzZhbkEtbWE5dkpkYjNXVlVuVlJKbVJxTFM0a3RrX2dzcHJZazZ2dkxXR1VhUzhTWkp4c0c2Zm1Ec255ODZreFNsQ09lZVdMdl9uLVBXcFloS0VSQmNDN0U2cnV0OGJmemNuQnBsbVk5MV80UU1WNm94RlJoRm9EcHJVeW1EOFNsUUcwSEluRWdlVTBCZ0hJSDhrakt3Q2FJRWcwdkJfR3diaXJPMV9jWmE3QkhnWUNzc1FuWFJCQXN3WWVYbzFNdF8ydFhSRVhxdGRtS2JrNnZyRGx2RjVzSGE2Nmc4WWEyMjRVbDNaaHRIYUV3TFhXNThIRTdPMjVrTQ?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
      "title": "Democrats blast Trump for bypassing Congress on $7B Israel arms sale",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDctNUY0Z09mNldGVXZMLUtUTmVWYS04Y3pJbmtUYXZLa3ZwOGxmYmRESUZvR1RkWjgtU1JvUWV0SnJsM041VXlVRnVPbF9EOW1nbmFuUUd5aEdRR0VBelNLTGwyaldkVU1XQ29rcG45cm1ocDd0TVpLbWZKdVNfTjJOamV5VXZ2Zk9QMHg1LU9zTjFOMldJdmdqbDcwT3NEbElMU2hsQ2E?oc=5",
      "upcoming": false,
      "exact": true
+    },
+    {
+     "title": "US senator condemns State Department's 'disregard' for Israel arms sale concerns",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVmRLT2wyVmFXTVJkN0FjcGNQcW14eFZ3eGVzd19wOVFtZ255TGNLNXF6WWFhMEZuOGNRSkh0SDlBR1NncldNRnNMdW5Wejd0aTdwemtvSGp5TXlGb2t6bm1weENVeDVPWkxESE5oTnV5MXlfejVwbllFWVhqU3dkQkhRbERqRGl4TnF4UkVpWmJkSXhiZU5xQWhUZnV4OXgyc0xIaGw1b0wybXVIZmF5ZVZYYzRwMnloV1g2dWFR?oc=5",
+     "upcoming": false,
+     "exact": true
     }
    ],
-   "news_at": "2026-12-25T17:28:46Z",
-   "last": "2026-12-25T19:46:48Z"
+   "news_at": "2026-12-25T21:36:29Z",
+   "last": "2026-12-25T21:36:29Z"
   },
   {
    "q": "Saint louis",
@@ -1996,9 +1996,16 @@
    "at": "2026-12-24T19:26:27Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T17:35:16Z",
-   "last": "2026-12-25T19:51:11Z"
+   "news": [
+    {
+     "title": "The valuation of the Golden State Group limited partner sale appears relatively modest when contrasted with the $10.5 billion NBA expansion",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNVTcybXdfU2pidVZtUU1NYUJpVDBDTkVSOUkyS1RWcDFHUWl2dTJPTVVCaUtjM0ZqTVlyVVJ2XzJQUTlUa1ZKSFhpYUItZjhEQml5cmdUTVo0TjNLS3A0RndOVWZrQkVlWHpoQW5ta2VZTTF0bFB6U3NkMjZyZ1laQi1HVGFOX2N2bDFXZ3VOWHJLTG80bDQwNVItdDlDSE13Smp3Z3hFUU1YalZQRHFXR2l4b2R4MjlIQXNxc2hGWjFKdUsxemw5TE9KVmh1eWJEdFp6dlNfcWlNb2RVX3JGLXg3eTU0YVplTkhoR1RxQmxpSVE4a0NzTkp5bUVkWTJ3Q3pxNWhhOHZURktEb0laUjFCbzBCdjZtNXpGRnJSMA?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-25T21:36:37Z",
+   "last": "2026-12-25T21:36:37Z"
   },
   {
    "q": "Lego",
@@ -2052,8 +2059,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T17:28:48Z",
-   "last": "2026-12-25T19:46:50Z"
+   "news_at": "2026-12-25T21:36:31Z",
+   "last": "2026-12-25T21:36:31Z"
   },
   {
    "q": "Goldengoos",
@@ -2165,8 +2172,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T17:35:13Z",
-   "last": "2026-12-25T19:51:09Z"
+   "news_at": "2026-12-25T21:36:34Z",
+   "last": "2026-12-25T21:36:34Z"
   },
   {
    "q": "Ski helma",
@@ -2468,7 +2475,7 @@
     }
    ],
    "news_at": "2026-12-25T19:46:43Z",
-   "last": "2026-12-25T19:46:43Z"
+   "last": "2026-12-25T21:36:25Z"
   },
   {
    "q": "Can",
@@ -3037,6 +3044,6 @@
    "last": "2026-12-25T19:56:45Z"
   }
  ],
- "auto_i": 24,
+ "auto_i": 36,
  "inbox_since": 1798232353406
 }
