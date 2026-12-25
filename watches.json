@@ -4,70 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Arz",
-   "at": "2026-12-21T02:49:38Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T14:47:19Z",
-   "last": "2026-12-25T16:35:03Z"
-  },
-  {
-   "q": "Aritz",
-   "at": "2026-12-21T02:49:38Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T16:39:42Z",
-   "last": "2026-12-25T16:39:42Z"
-  },
-  {
-   "q": "Women’s win",
-   "at": "2026-12-21T03:40:04Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "Fired Maryland Coach Reveals Why Even a Blowout Win Couldn’t Get Alabama’s Staff Off the Hook With Nick Saban",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQR0RHMTh0T2RiSm5KSW5EQmJlY0ZXOHhxc3cxTzh4a0xrekJGSVFzOXFYaDV3eXlUX0RxSjRIQTNYRWstaW9IQW1nWGVIMDQtdHJMLXR0LUt2cEVwM0pHNEwzQm9PdEdiZW5vU0RLZGYwN3lpV1M5RlN6RHJaVTJRUDhKWktDTFFLUzkwUHlfZ29hb2g1LWtzYzlhM1dUbzhNSDAyd25RQkl0aVI2OTNUX1YwQmRYcjd2SDhrbm1UOXdMOWNSWVJNYWV5WWp0ZzUzalpxWUh4bHJpUzd0emh0elNwRk5lSHEwV3FCeTVMWjVOUFRGZGhZZWk3b2NhSnFOaEVVaWtWQTlaQQ?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Precision Label, Inc.’s Sale to Steven Label Group",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGFJUi1ZTUx1cEdWV2lvNE4wbkZWVU43VEpSMzNnZFd1RlJ6ZkU2Qzc1Vm1QMmVGUklVdXFvUzlFdjhXZDhkS0dWOGRWR2hMd0dPdC1Bd3YtZXU4NUFrMXpnbU40T1h3amRTeHYwVlM3NWZOVFJ4Y3RMSmRTS0hsTm1CREdNemF0cGduc0NMcUVHOGpsRXQ2ZA?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Trump Defends the Sale of D.C.'s Red Cross HQ After Wave of Criticism",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSE94Nm9Fa2dCbnRqYWJBdk9jd1VZSk01OVlmak5MbEo0UnVpQUFFUGFQS0wzbWE1NlhaUjY0dmtKZFNZbVd3b2JZSFdieFk3VWNZdGNBWDJDQnJzOThCVEdpRHFIZFc0RjhlRUNtd25EdUp2Ym4tYm5MMGFmUmNiN2FWVUpWcUg0NzNiaFEwUkcyZTQzd1hkLUVEVzFhSjRuVVU1MVhUQWN1QVVS?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Türkiye’s S-400 sale to Indonesia finalized at least $1.25B: Turkish media",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXNvQnhTcXl0dzcycUFNWkV0end1NTlXOW1zUXJVQ25IdkNXYk1tVUQxVHFlSnhSWHdVb1RVSTQwbVdrQlItM1NRdXVTazA3eE8wVDdPd0JZMzFBSTZjN3ExcG9VcG8wZ2RKVE1rOUw4YzNiUHhBcTNfS0htY3VXVXRFdkpwQjhKdjdKbVhmWnZtMUFyOWZ4Q1ZBY0pfRWtVbTF3X1lvZzFaSUhNalNkOVBGbFFhdnF6?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "HMAC faces $8.6 million foreclosure judgment, potential sheriff’s sale",
-     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQLVgyWEtaMGpOT2ZEbFktT0N1Sm1oT2RLWTlLS050b3dBd0ZnRG54MTVIeGR6QmJLU0lxLWQzd0VCWlIzbndNblg4NjdCd0V2akdid29jN1Z4dVN6T1VqeWw5MEZ3VFZpNVIyTzlfSUVEc2h3dnp2NG5rWGJPQ1dWZ0RWODJhY3BKTFFLUUxiM3VDWDhEZjd1b1FKbi1IcmowSEdEYzM3cnlQOURNYUQ3SjZuTTB2SmJFRkN4RzF0RFFkNnJjTTJMWUF0d0U4ZHUwMFdRaXpodXdoZ2U4MEE4YzJQWnNROFdBMVh6Vm9iNkFKSDFzNnppMGQzZUpYUU5LSGV2TWxieXJFTjJ1TzMycng3X1pSTHNjM1NCOWE1YjI?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Nikon’s Premium Nikkor Z 85mm F1.2 S Gets a $200 Holiday Discount",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVW5GOGlLNVRjemdhTXZXMmxYQ2M3NjlvOG16WFZ2cHRnbEtISXhUU2E3U0VCbjNtS1E0dFJKLWlzSUF4SnN6dm9GNWltTTVQaG5nUGZsVXlFSzBaUFFUdXdmbW5IRmFpOXNxMUxZa2dlQUs0TXlGUjFxM05VdGRVeEhGazIyZThBQk5vQnBsTW8xM3pWaXA2UTZGdmhiQWIxcjZwQ1N3?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-25T16:17:40Z",
-   "last": "2026-12-25T16:17:40Z"
-  },
-  {
    "q": "Women’s winter coa",
    "at": "2026-12-21T03:40:04Z",
    "done": 0,
@@ -317,8 +253,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T13:10:16Z",
-   "last": "2026-12-25T14:57:56Z"
+   "news_at": "2026-12-25T16:59:00Z",
+   "last": "2026-12-25T16:59:00Z"
   },
   {
    "q": "Men’s rudsak coa",
@@ -642,7 +578,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T14:58:00Z",
-   "last": "2026-12-25T14:58:00Z"
+   "last": "2026-12-25T16:59:04Z"
   },
   {
    "q": "Moose knuckles park",
@@ -651,7 +587,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T14:58:02Z",
-   "last": "2026-12-25T14:58:02Z"
+   "last": "2026-12-25T16:59:06Z"
   },
   {
    "q": "Men’s Moose knuckles parka",
@@ -912,8 +848,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T13:10:19Z",
-   "last": "2026-12-25T14:57:58Z"
+   "news_at": "2026-12-25T16:59:02Z",
+   "last": "2026-12-25T16:59:02Z"
   },
   {
    "q": "Skii",
@@ -2497,8 +2433,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T13:10:13Z",
-   "last": "2026-12-25T14:57:54Z"
+   "news_at": "2026-12-25T16:58:57Z",
+   "last": "2026-12-25T16:58:57Z"
   },
   {
    "q": "Canada",
@@ -2895,8 +2831,72 @@
    ],
    "news_at": "2026-12-25T16:46:45Z",
    "last": "2026-12-25T16:46:45Z"
+  },
+  {
+   "q": "ninja coffee",
+   "at": "2026-12-25T16:58:47Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Ninja’s popular DualBrew Pro coffee maker dropped to $150, but the 42% discount disappears tomorrow",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX2VlZ21MVmg3ZVlqUmpxMUJKTkZ3dVZyY24yT1BrYnRLMkhFdUdIODVIVjQ1d1QxdXJhSW81ZHZ2QnRPazF0NmpmNUM4czdObnNZNWU1TmlySVNfc21RNENVYl9sRE05VXIyMmpuUUY2U0RSdThBOUFsMEVXTDlHaTh3UGF3U005LW14MGpzM014cFpZU0otS1UzUHA2cHpPR25kN1FnWENueHNLSFFTT2xxQTJNcVhfZERwMThRVUpZV2g3OWRuTWtnQnpIN3BJRHpBT0lOQ2dNOUo3blVaeHNkdTTSAfgBQVVfeXFMTjhDNUdYUVVuZ2JtemgxQ2owM09mUjVCQWIwWXd2U1pZYmRaQkNRal9WLWRyZG1GTC03aXk5bUhzTy1La0FVY05OcDBiYUpmaTRlSnBwbmNBX3JVdEU1TzUtSExNMXZQalVZNFhQODNJYUs5alI0ckRRZjNVN2tuV2ZnNDBOamZKMVhrYVFNOGNRWE9nSy05aG1rXy1vNlRGU1RPYUxCakxfYkpzR3pTQjBkZ3F5akJUYkFzanBzU29CZGR1T3duclN5dFJvR0VZeDh5RG9zektwaUhybmJQWEZPbjRjVHVTNTRxaHp3RDNPdnk4c3VTbFo?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "The Ninja Pods and Grounds coffee maker is on sale at Amazon for under $100, brewing up easy drinks in time for Christmas",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQU14WkFtSms2amF1MlQwUFV1YTcxWENxM2hOSGFsTWpZMC1lY0JCaXFqNGpBazh5UFBiVWppUEV4TFNxMy1sRGNieHpvaFdmZVE2elZ2aXFmT29fQ0g0bHZzM0x1Tm5WY1BSUHBHMExicDRjTUZhdUloeW53VVlEUnpybXIwbUswTzdNS1k0M1dyUUs3RjhqUkFiY0R4NjZIcmw5Zw?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "The best kitchen upgrades worth shopping this Boxing Day: shop up to 56% off Ninja's air fryers, coffee machines and frozen dessert makers",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdWd2U0FtNk5lQmQ5VzVWakdWQ09BdXl4b2I0UHd2dkNCSkVGN3VqbjI3d3pGMnprUWpET3NGc0NyQjhlaHdrYUxoRDVvNDN6SEY3czY4QWtPX21mNWdNMjVmdzZjLXhPOG8yanJ6c3pkUE16SlVaRmdOWE1wbWVuMktNczkyeGJlSUNZMzNSYm5FTlRBOVlrZmZiR1ZKS3luTXhNSmMwZTNWUWZ3aVZ2YzNKYmZxYmQ4NWlhS2VzVTJ6dERqT2VHeHgxdHhOZWpQUEpHeVpMSkd4ajZ2RXNxTUJmeFI5SzB2YmFiOEpCX2Q0SjVnUTFzYmhUU241Tzc0SlpIcTc2SVJmUmFuekZJckpfcUU?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Amazon’s Super Saturday sale starts today: Score last-minute Christmas deals from Apple, Yeti, Ugg, Ninja, Columbia and more",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdllQaDgxWWFNMnY1ak9yaEY5ak82bURwZFF6dk8xVnNGMERobVBBTkI2ZVg2NE9RQ1ExOGpSbjU4dlZBdm40WVFzbHZQSXEyQmdRNTc4YjdmYnFaT0sxajQwY3VpUl91RTV1ZG1kMTNaTVpCMUNSVHg5NjJYNjFudkVKa0pXYUlZdlNCcWc0ckstdWdtd0hYbTBLeDh0TVVRdkYzeVRFS2htdXYyRHlrWm9nM1ltUml0eWNtd3N4aHZUcHFZXzZOcnVNU0tWLXVrSHNGSUhuNDZYWnlQSHpOMi1PT040ODgwSlFFT1JaUU9iRldQWGlOYzJxS1V2ME00S245eQ?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
+     "title": "Ninja Kitchen discount codes for December 2026 – get up to 30% off",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1URHlHV3pIQ25CbW5DUlhPM1ByaFpFeDVqc1piektRQmpXX2lGd05CMUUzX29IUFBTUWp3b2wxRmdjek1zbE5WelJScVlOaEhlWFNEbUw2MFBTYURaQzhXLURqX2lmLXBwcl8zWFprUnBNNTd4Mm9ndw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Save on Solo Stove, Ninja, Tiki, and More—Fire Pit Deals Up to 50% Off at Amazon",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoY2tDY3lQSnNFc0tORnU4WFZTSXBJRzExOWxQdDQ1V25SMzVJUG1Db1hUN2FfOUVfVk5hYUI3bFpaZkg3djBoOVpNNFNySC15ejBhMnFUel91dWxUay1jWWhYR3oxaEh1ay1NaE90enE?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-25T16:58:51Z",
+   "last": "2026-12-25T16:58:51Z"
+  },
+  {
+   "q": "secrid",
+   "at": "2026-12-25T16:58:47Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-25T16:58:52Z",
+   "last": "2026-12-25T16:58:52Z"
+  },
+  {
+   "q": "moncler men",
+   "at": "2026-12-25T16:58:47Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-25T16:58:54Z",
+   "last": "2026-12-25T16:58:54Z"
   }
  ],
- "auto_i": 54,
- "inbox_since": 1798216743762
+ "auto_i": 66,
+ "inbox_since": 1798217869136
 }
