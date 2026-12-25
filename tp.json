@@ -763,7 +763,7 @@
    "place": null
   },
   "guc": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T18:00:18Z",
    "place": null
   },
   "airpods": {
@@ -1030,7 +1030,7 @@
    "place": null
   },
   "israel": {
-   "checked": "2026-12-25T13:55:13Z",
+   "checked": "2026-12-25T17:32:24Z",
    "place": "Israel",
    "code": "TLV",
    "trips": [
@@ -1043,6 +1043,17 @@
      "stops": 1,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC0202TLV09021?t=EK18016119001801740000001715EWRATHTLV18021504001802207400001370TLVATHEWR_e4b5cbe23074994bfc86b58aac8f4054_44743&search_date=25122026&expected_price_uuid=01a2ab45-5ce4-8040-2ea5-55ae92b3256a&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=M93BjZWCfEBdn0Uotrsy_Q&expected_price_source=share&expected_price_currency=usd&expected_price=546&marker=824481",
+     "to": "TLV"
+    },
+    {
+     "depart": "2027-02-16",
+     "return": "2027-02-25",
+     "from": "EWR",
+     "price": 574,
+     "airline": "EK",
+     "stops": 1,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC1602TLV25021?t=EK18028215001802919300001210EWRATHTLV18035580001803589800000950TLVATHEWR_6e2c555e49c2ed4ab9c3119644a252d0_47054&search_date=25122026&expected_price_uuid=01a2adfc-c1cc-8040-ad0b-863b810ef8b3&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=JKPlgSU6nLGfhKZezOuunQ&expected_price_source=share&expected_price_currency=usd&expected_price=574&marker=824481",
      "to": "TLV"
     },
     {
@@ -1101,25 +1112,14 @@
      "to": "TLV"
     },
     {
-     "depart": "2027-01-23",
+     "depart": "2027-01-19",
      "return": "2027-01-30",
      "from": "EWR",
-     "price": 662,
+     "price": 598,
      "airline": "EK",
      "stops": 1,
      "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC2301TLV30011?t=EK18007479001800876000001715EWRATHTLV18013362001801429800001980TLVATHEWR_069a32adb8b2928253e54c15a0226cba_55238&search_date=21122026&expected_price_uuid=01a2966f-580d-8040-6ef3-28f643b4d96f&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=x78pEl2QyxrC7PWwiC-0sA&expected_price_source=share&expected_price_currency=usd&expected_price=662&marker=824481",
-     "to": "TLV"
-    },
-    {
-     "depart": "2027-01-16",
-     "return": "2027-01-23",
-     "from": "EWR",
-     "price": 815,
-     "airline": "EK",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC1601TLV23011?t=EK18001431001800271200001715EWRATHTLV18006816001800738600001370TLVATHEWR_4e295feb66d98b4a487ad23485aaa012_66832&search_date=24122026&expected_price_uuid=01a2aa5d-7395-8030-2e67-6b6eea48a0ab&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=RITBJR4n4iT0XUx4Di-7dw&expected_price_source=share&expected_price_currency=usd&expected_price=815&marker=824481",
+     "url": "https://www.aviasales.com/search/NYC1901TLV30011?t=EK18004023001800530400001715EWRATHTLV18013362001801429800001980TLVATHEWR_f453765233e0b6637c1f5d84494ae64b_49011&search_date=25122026&expected_price_uuid=01a2ae1c-fafa-8040-abed-7a75895274e4&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=jfs3dQmEvo1zD9lGqsXqWA&expected_price_source=share&expected_price_currency=usd&expected_price=598&marker=824481",
      "to": "TLV"
     }
    ]
@@ -1401,7 +1401,7 @@
    "place": null
   },
   "on clouds": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:54:32Z",
    "place": null
   },
   "ugh": {
@@ -1409,7 +1409,7 @@
    "place": null
   },
   "men’s ties": {
-   "checked": "2026-12-25T13:55:13Z",
+   "checked": "2026-12-25T17:32:24Z",
    "place": null
   },
   "hoo": {
@@ -1425,7 +1425,7 @@
    "place": null
   },
   "soccer cleats": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T18:00:18Z",
    "place": null
   },
   "mias": {
@@ -1445,11 +1445,11 @@
    "place": null
   },
   "gla": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:49:15Z",
    "place": null
   },
   "54 mm round glasses": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:49:15Z",
    "place": null
   },
   "ties": {
@@ -1457,15 +1457,15 @@
    "place": null
   },
   "aiprods": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:54:32Z",
    "place": null
   },
   "sne": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:54:32Z",
    "place": null
   },
   "rud": {
-   "checked": "2026-12-25T13:47:42Z",
+   "checked": "2026-12-25T17:38:24Z",
    "place": null
   },
   "stuart weitzman under the knee": {
@@ -1473,11 +1473,11 @@
    "place": null
   },
   "stuart weitzman 50": {
-   "checked": "2026-12-25T15:51:52Z",
+   "checked": "2026-12-25T17:54:32Z",
    "place": null
   },
   "stuart weitzman 50/50": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:54:32Z",
    "place": null
   },
   "stuart weitzman un": {
@@ -1537,7 +1537,7 @@
    "place": null
   },
   "on. c": {
-   "checked": "2026-12-25T15:57:27Z",
+   "checked": "2026-12-25T18:00:18Z",
    "place": null
   },
   "sui": {
@@ -1573,7 +1573,7 @@
    "place": null
   },
   "skii": {
-   "checked": "2026-12-25T13:55:13Z",
+   "checked": "2026-12-25T17:32:24Z",
    "place": null
   },
   "skiing": {
@@ -1597,7 +1597,7 @@
    "place": null
   },
   "dress sho": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:49:15Z",
    "place": null
   },
   "men’s ho": {
@@ -1605,7 +1605,7 @@
    "place": null
   },
   "men’s hoo": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:54:32Z",
    "place": null
   },
   "men’s puffer winter coa": {
@@ -1617,7 +1617,7 @@
    "place": null
   },
   "pra": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:54:32Z",
    "place": null
   },
   "bac": {
@@ -1625,7 +1625,7 @@
    "place": null
   },
   "urb": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:43:14Z",
    "place": null
   },
   "fishman": {
@@ -1639,21 +1639,21 @@
    "trips": []
   },
   "cor": {
-   "checked": "2026-12-25T13:47:42Z",
+   "checked": "2026-12-25T17:38:24Z",
    "place": null
   },
   "pana": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:49:15Z",
    "place": null
   },
   "pai": {
-   "checked": "2026-12-25T15:51:52Z",
+   "checked": "2026-12-25T17:54:32Z",
    "place": "Pai",
    "code": "PYY",
    "trips": []
   },
   "pair coa": {
-   "checked": "2026-12-25T15:51:52Z",
+   "checked": "2026-12-25T17:54:32Z",
    "place": null
   },
   "women’s cost": {
@@ -1661,7 +1661,7 @@
    "place": null
   },
   "women’s coa": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:43:14Z",
    "place": null
   },
   "alexander. mcqueen shoes": {
@@ -1677,7 +1677,7 @@
    "place": null
   },
   "paj": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:49:15Z",
    "place": null
   },
   "pajar coa": {
@@ -1693,7 +1693,7 @@
    "place": null
   },
   "sweater": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T18:00:18Z",
    "place": null
   },
   "swea": {
@@ -1709,7 +1709,7 @@
    "place": null
   },
   "chanel purse": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:49:15Z",
    "place": null
   },
   "ray bans": {
@@ -1761,7 +1761,7 @@
    "place": null
   },
   "sweatsgi": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T18:00:18Z",
    "place": null
   },
   "prada cologne": {
@@ -1829,7 +1829,7 @@
    "place": null
   },
   "golden goodw": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T17:54:32Z",
    "place": null
   },
   "fra": {
@@ -1837,7 +1837,7 @@
    "place": null
   },
   "golden goode": {
-   "checked": "2026-12-25T15:31:48Z",
+   "checked": "2026-12-25T17:38:24Z",
    "place": null
   },
   "men’s shabbos shoe": {
@@ -1849,15 +1849,15 @@
    "place": null
   },
   "goldengoo": {
-   "checked": "2026-12-25T15:51:52Z",
+   "checked": "2026-12-25T17:54:32Z",
    "place": null
   },
   "goldengoos": {
-   "checked": "2026-12-25T15:51:52Z",
+   "checked": "2026-12-25T17:54:32Z",
    "place": null
   },
   "goldenhoo": {
-   "checked": "2026-12-25T13:55:13Z",
+   "checked": "2026-12-25T17:32:24Z",
    "place": null
   },
   "golden goo": {
@@ -1873,7 +1873,7 @@
    "place": null
   },
   "alexander mcquuens": {
-   "checked": "2026-12-25T15:05:50Z",
+   "checked": "2026-12-25T18:00:18Z",
    "place": null
   },
   "ski helma": {
@@ -1881,7 +1881,7 @@
    "place": null
   },
   "designer ties": {
-   "checked": "2026-12-25T15:31:48Z",
+   "checked": "2026-12-25T17:38:24Z",
    "place": null
   },
   "miken freak ba": {
@@ -2004,7 +2004,7 @@
    "place": null
   },
   "tods shoe": {
-   "checked": "2026-12-25T15:57:27Z",
+   "checked": "2026-12-25T18:00:18Z",
    "place": null
   },
   "tods shoes": {
@@ -2024,11 +2024,11 @@
    "place": null
   },
   "canada goo": {
-   "checked": "2026-12-25T15:36:58Z",
+   "checked": "2026-12-25T17:43:14Z",
    "place": null
   },
   "can": {
-   "checked": "2026-12-25T15:31:48Z",
+   "checked": "2026-12-25T17:38:24Z",
    "place": null
   },
   "rudsak dallas sr": {
@@ -2131,7 +2131,7 @@
    "place": null
   },
   "zimmer": {
-   "checked": "2026-12-25T15:57:27Z",
+   "checked": "2026-12-25T18:00:18Z",
    "place": null
   },
   "espresso machi ea": {
