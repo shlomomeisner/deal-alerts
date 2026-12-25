@@ -2010,7 +2010,7 @@
    "place": null
   },
   "rudsak dallas sr": {
-   "checked": "2026-12-25T11:29:59Z",
+   "checked": "2026-12-25T13:59:37Z",
    "place": "Rudsak Dallas sr",
    "code": "DFW",
    "trips": [
@@ -2034,6 +2034,17 @@
      "stops": 1,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC2701DFW03021?t=F918010419001801062480000403LGAATLDFW18016711801801699320000409DFWATLEWR_b15906d0f3ca6f090ec72463f4710631_10071&search_date=19122026&expected_price_uuid=01a2908a-6b51-8040-2fc4-daa789db61f7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IjvM0qL9CgSCdVhrnZzttg&expected_price_source=share&expected_price_currency=usd&expected_price=121&marker=824481",
+     "to": "DFW"
+    },
+    {
+     "depart": "2027-01-22",
+     "return": "2027-01-26",
+     "from": "LGA",
+     "price": 150,
+     "airline": "F9",
+     "stops": 1,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC2201DFW26011?t=F918006502801800693900000787LGAATLDFW18009610201800997140000542DFWMCOLGA_fda78bc01f4db8d3f2c23edff08d05b1_12310&search_date=25122026&expected_price_uuid=01a2ad68-025d-8040-2320-37e05d65b105&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GhhM-rftv5pOsWzVR81-rg&expected_price_source=share&expected_price_currency=usd&expected_price=150&marker=824481",
      "to": "DFW"
     },
     {
@@ -2090,19 +2101,12 @@
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC3012DFW09011?t=F917986626001798674000000250LGADFW17994740401799523780000769DFWATLLGA_6c654567dfde005bb30699f5ded5ae92_24924&search_date=24122026&expected_price_uuid=01a2a9e7-39c5-8040-211c-0383063c2c06&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pQCC8QiRe4HDaZFsqcZ_AA&expected_price_source=share&expected_price_currency=usd&expected_price=304&marker=824481",
      "to": "DFW"
-    },
-    {
-     "depart": "2027-01-02",
-     "return": "2027-01-06",
-     "from": "EWR",
-     "price": 343,
-     "airline": "F9",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC0201DFW06011?t=F917988696001798913400000790EWRATLDFW17992642801799310600000712DFWATLLGA_90f92677a284c4de8097a3446765ead3_28124&search_date=24122026&expected_price_uuid=01a2a93f-159a-8030-e744-38f71df26277&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oZh03NupxAB0tUFLZegrfQ&expected_price_source=share&expected_price_currency=usd&expected_price=343&marker=824481",
-     "to": "DFW"
     }
    ]
+  },
+  "ninja coffee machine": {
+   "checked": "2026-12-25T13:59:37Z",
+   "place": null
   }
  },
  "israel": {

@@ -4,15 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Crea heel",
-   "at": "2026-12-20T23:33:47Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T13:51:45Z",
-   "last": "2026-12-25T13:51:45Z"
-  },
-  {
    "q": "Mens shi",
    "at": "2026-12-21T01:56:38Z",
    "done": 0,
@@ -516,8 +507,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T10:02:30Z",
-   "last": "2026-12-25T11:57:15Z"
+   "news_at": "2026-12-25T13:57:34Z",
+   "last": "2026-12-25T13:57:34Z"
   },
   {
    "q": "Aiprods",
@@ -526,7 +517,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T11:57:16Z",
-   "last": "2026-12-25T11:57:16Z"
+   "last": "2026-12-25T13:57:35Z"
   },
   {
    "q": "Stu",
@@ -1139,8 +1130,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-25T10:02:28Z",
-   "last": "2026-12-25T11:57:14Z"
+   "news_at": "2026-12-25T13:57:33Z",
+   "last": "2026-12-25T13:57:33Z"
   },
   {
    "q": "Men’s puf",
@@ -1422,8 +1413,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T10:02:25Z",
-   "last": "2026-12-25T11:57:12Z"
+   "news_at": "2026-12-25T13:57:30Z",
+   "last": "2026-12-25T13:57:30Z"
   },
   {
    "q": "Paj",
@@ -1431,8 +1422,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T10:02:26Z",
-   "last": "2026-12-25T11:57:13Z"
+   "news_at": "2026-12-25T13:57:31Z",
+   "last": "2026-12-25T13:57:31Z"
   },
   {
    "q": "Pajar coa",
@@ -2124,8 +2115,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T10:19:00Z",
-   "last": "2026-12-25T11:57:17Z"
+   "news_at": "2026-12-25T13:57:37Z",
+   "last": "2026-12-25T13:57:37Z"
   },
   {
    "q": "Fra",
@@ -2819,9 +2810,55 @@
     }
    ],
    "news_at": "2026-12-25T12:01:50Z",
-   "last": "2026-12-25T12:01:50Z"
+   "last": "2026-12-25T13:57:38Z"
+  },
+  {
+   "q": "Ninja coffee machine",
+   "at": "2026-12-25T13:57:25Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "The best kitchen upgrades worth shopping this Boxing Day: shop up to 56% off Ninja's air fryers, coffee machines and frozen dessert makers",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdWd2U0FtNk5lQmQ5VzVWakdWQ09BdXl4b2I0UHd2dkNCSkVGN3VqbjI3d3pGMnprUWpET3NGc0NyQjhlaHdrYUxoRDVvNDN6SEY3czY4QWtPX21mNWdNMjVmdzZjLXhPOG8yanJ6c3pkUE16SlVaRmdOWE1wbWVuMktNczkyeGJlSUNZMzNSYm5FTlRBOVlrZmZiR1ZKS3luTXhNSmMwZTNWUWZ3aVZ2YzNKYmZxYmQ4NWlhS2VzVTJ6dERqT2VHeHgxdHhOZWpQUEpHeVpMSkd4ajZ2RXNxTUJmeFI5SzB2YmFiOEpCX2Q0SjVnUTFzYmhUU241Tzc0SlpIcTc2SVJmUmFuekZJckpfcUU?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Amazon’s Super Saturday sale starts today: Score last-minute Christmas deals from Apple, Yeti, Ugg, Ninja, Columbia and more",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdllQaDgxWWFNMnY1ak9yaEY5ak82bURwZFF6dk8xVnNGMERobVBBTkI2ZVg2NE9RQ1ExOGpSbjU4dlZBdm40WVFzbHZQSXEyQmdRNTc4YjdmYnFaT0sxajQwY3VpUl91RTV1ZG1kMTNaTVpCMUNSVHg5NjJYNjFudkVKa0pXYUlZdlNCcWc0ckstdWdtd0hYbTBLeDh0TVVRdkYzeVRFS2htdXYyRHlrWm9nM1ltUml0eWNtd3N4aHZUcHFZXzZOcnVNU0tWLXVrSHNGSUhuNDZYWnlQSHpOMi1PT040ODgwSlFFT1JaUU9iRldQWGlOYzJxS1V2ME00S245eQ?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
+     "title": "Ninja’s popular DualBrew Pro coffee maker dropped to $150, but the 42% discount disappears tomorrow",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX2VlZ21MVmg3ZVlqUmpxMUJKTkZ3dVZyY24yT1BrYnRLMkhFdUdIODVIVjQ1d1QxdXJhSW81ZHZ2QnRPazF0NmpmNUM4czdObnNZNWU1TmlySVNfc21RNENVYl9sRE05VXIyMmpuUUY2U0RSdThBOUFsMEVXTDlHaTh3UGF3U005LW14MGpzM014cFpZU0otS1UzUHA2cHpPR25kN1FnWENueHNLSFFTT2xxQTJNcVhfZERwMThRVUpZV2g3OWRuTWtnQnpIN3BJRHpBT0lOQ2dNOUo3blVaeHNkdTTSAfgBQVVfeXFMTjhDNUdYUVVuZ2JtemgxQ2owM09mUjVCQWIwWXd2U1pZYmRaQkNRal9WLWRyZG1GTC03aXk5bUhzTy1La0FVY05OcDBiYUpmaTRlSnBwbmNBX3JVdEU1TzUtSExNMXZQalVZNFhQODNJYUs5alI0ckRRZjNVN2tuV2ZnNDBOamZKMVhrYVFNOGNRWE9nSy05aG1rXy1vNlRGU1RPYUxCakxfYkpzR3pTQjBkZ3F5akJUYkFzanBzU29CZGR1T3duclN5dFJvR0VZeDh5RG9zektwaUhybmJQWEZPbjRjVHVTNTRxaHp3RDNPdnk4c3VTbFo?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Ninja Kitchen discount codes for December 2026 – get up to 30% off",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1URHlHV3pIQ25CbW5DUlhPM1ByaFpFeDVqc1piektRQmpXX2lGd05CMUUzX29IUFBTUWp3b2wxRmdjek1zbE5WelJScVlOaEhlWFNEbUw2MFBTYURaQzhXLURqX2lmLXBwcl8zWFprUnBNNTd4Mm9ndw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Save on Solo Stove, Ninja, Tiki, and More—Fire Pit Deals Up to 50% Off at Amazon",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoY2tDY3lQSnNFc0tORnU4WFZTSXBJRzExOWxQdDQ1V25SMzVJUG1Db1hUN2FfOUVfVk5hYUI3bFpaZkg3djBoOVpNNFNySC15ejBhMnFUel91dWxUay1jWWhYR3oxaEh1ay1NaE90enE?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Ninja’s new CREAMi soft serve ice cream machine is on sale for $70 off",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeDEyaDBvMmlFWVdUUnBYWWNvT2NfZTFRNl9xLWIyemh4SmxrRE11M2tPMHVUaUJZYmZOaWVvODI2Sm1EYzRIbmxGWXhrdmpuZkdBRE1ramhxVHhfdmt3UmRpNHgySEE1akhZUVFZVW1VMDRnWGNicFhBeUVWZF9yVXBYYkdESUJld2tuX0lrR0ZoX1V4WmNzMW9LdVNqU0k?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-25T13:57:28Z",
+   "last": "2026-12-25T13:57:28Z"
   }
  ],
- "auto_i": 87,
- "inbox_since": 1798206085699
+ "auto_i": 99,
+ "inbox_since": 1798207030182
 }
