@@ -19,7 +19,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T12:48:08Z",
-   "last": "2026-12-25T12:48:08Z"
+   "last": "2026-12-25T14:42:37Z"
   },
   {
    "q": "Arz",
@@ -233,8 +233,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-25T10:19:02Z",
-   "last": "2026-12-25T12:53:29Z"
+   "news_at": "2026-12-25T14:42:44Z",
+   "last": "2026-12-25T14:42:44Z"
   },
   {
    "q": "Mias",
@@ -1332,7 +1332,7 @@
     }
    ],
    "news_at": "2026-12-25T12:48:01Z",
-   "last": "2026-12-25T12:48:01Z"
+   "last": "2026-12-25T14:42:33Z"
   },
   {
    "q": "Women’s coa",
@@ -1993,24 +1993,17 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T10:55:15Z",
-   "last": "2026-12-25T12:48:03Z"
+   "news_at": "2026-12-25T14:42:34Z",
+   "last": "2026-12-25T14:42:34Z"
   },
   {
    "q": "Altair",
    "at": "2026-12-24T17:34:50Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "Altair 8800 kits went on sale December 19, 1974",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVF80UjF0LVpXUWhLSjFiLTMzQmtZdGxtWnJ0cG5Od3VQOU41aHhnVGN5NUNOWm91bkIxaXkzSGhYTFlIVHlZakZSV1hVU0VHNmVSYnlFNDk4amIwbHJ5QTVZbTFnbktjSXl3LXUwWHVOWGd1bjBxd2F3X0NkOWdfUnRkUllIMEpGUHlSVg?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-25T10:55:16Z",
-   "last": "2026-12-25T12:48:03Z"
+   "news": [],
+   "news_at": "2026-12-25T14:42:35Z",
+   "last": "2026-12-25T14:42:35Z"
   },
   {
    "q": "Altaire",
@@ -2018,8 +2011,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T10:55:17Z",
-   "last": "2026-12-25T12:48:04Z"
+   "news_at": "2026-12-25T14:42:36Z",
+   "last": "2026-12-25T14:42:36Z"
   },
   {
    "q": "Boggi",
@@ -2193,7 +2186,7 @@
     }
    ],
    "news_at": "2026-12-25T12:48:08Z",
-   "last": "2026-12-25T12:48:08Z"
+   "last": "2026-12-25T14:42:40Z"
   },
   {
    "q": "Men’s shabbos shoe",
@@ -2233,7 +2226,7 @@
     }
    ],
    "news_at": "2026-12-25T12:48:11Z",
-   "last": "2026-12-25T12:48:11Z"
+   "last": "2026-12-25T14:42:42Z"
   },
   {
    "q": "Golden goode",
@@ -2878,6 +2871,6 @@
    "last": "2026-12-25T13:57:28Z"
   }
  ],
- "auto_i": 183,
- "inbox_since": 1798209336228
+ "auto_i": 6,
+ "inbox_since": 1798209746472
 }
