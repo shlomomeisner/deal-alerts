@@ -1,16 +1,16 @@
 {
  "miami": {
-  "checked": "2026-12-25T19:07:13Z",
+  "checked": "2026-12-25T21:09:32Z",
   "trips": [
    {
     "depart": "2027-02-20",
     "return": "2027-02-23",
     "from": "LGA",
-    "price": 106,
+    "price": 93,
     "airline": "F9",
     "stops": 0,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2002MIA23021?t=F918031569001803168840000199LGAMIA18033843001803411360000451MIAATLLGA_baa03fe6be3dcc1ab100e4fe3ff77ebe_8694&search_date=24122026&expected_price_uuid=01a2a86f-ff22-8040-2cc7-491d9680de59&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AnUu6_Ly8MPGRBMQgk6fjw&expected_price_source=share&expected_price_currency=usd&expected_price=106&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC2002MIA23021?t=F918031569001803168840000199LGAMIA18033843001803411360000451MIAATLLGA_baa03fe6be3dcc1ab100e4fe3ff77ebe_7627&search_date=25122026&expected_price_uuid=01a2aeaf-bdfe-8040-a616-7a1932196c78&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AnUu6_Ly8MPGRBMQgk6fjw&expected_price_source=share&expected_price_currency=usd&expected_price=93&marker=824481",
     "to": "MIA"
    },
    {
@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-25T19:07:13Z",
+  "checked": "2026-12-25T21:09:32Z",
   "trips": [
    {
     "depart": "2027-01-25",
@@ -437,20 +437,20 @@
     "to": "CUN"
    },
    {
-    "depart": "2026-12-30",
-    "return": "2027-01-06",
-    "from": "EWR",
-    "price": 485,
-    "airline": "UA",
+    "depart": "2027-01-01",
+    "return": "2027-01-04",
+    "from": "JFK",
+    "price": 515,
+    "airline": "AA",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC3012CUN06011?t=UA17986321801798647900000262EWRCUN17992237801799237400000227CUNEWR_922c8c480017bb849739cd7d5ed067f7_40256&search_date=18122026&expected_price_uuid=01a28ac2-d53d-8030-61e9-5910c9ab662e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WJWxBpezuVHpf4VcBLjrvA&expected_price_source=share&expected_price_currency=usd&expected_price=485&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0101CUN04011?t=AA17988015001798817700000270JFKCUN17990714401799085480000234CUNEWR_8c199ab9ded21194542636978f024026_42229&search_date=24122026&expected_price_uuid=01a2a804-6b13-8040-6f00-4dbe6821b5e6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=USf9ujqIsPa12QcWCSnrMg&expected_price_source=share&expected_price_currency=usd&expected_price=515&marker=824481",
     "to": "CUN"
    }
   ]
  },
  "panama": {
-  "checked": "2026-12-25T19:07:13Z",
+  "checked": "2026-12-25T21:09:32Z",
   "trips": [
    {
     "depart": "2027-01-31",
@@ -1433,7 +1433,7 @@
    "place": null
   },
   "men’s rudsak coa": {
-   "checked": "2026-12-25T19:07:13Z",
+   "checked": "2026-12-25T21:09:32Z",
    "place": null
   },
   "men’s rud": {
@@ -1701,11 +1701,11 @@
    "place": null
   },
   "chanel shoes": {
-   "checked": "2026-12-25T19:07:13Z",
+   "checked": "2026-12-25T21:09:32Z",
    "place": null
   },
   "chanel pu": {
-   "checked": "2026-12-25T19:07:13Z",
+   "checked": "2026-12-25T21:09:32Z",
    "place": null
   },
   "chanel purse": {
@@ -1885,11 +1885,11 @@
    "place": null
   },
   "miken freak ba": {
-   "checked": "2026-12-25T19:07:13Z",
+   "checked": "2026-12-25T21:09:32Z",
    "place": null
   },
   "miken freak bat": {
-   "checked": "2026-12-25T19:07:13Z",
+   "checked": "2026-12-25T21:09:32Z",
    "place": null
   },
   "canada": {
@@ -3046,7 +3046,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-25T19:07:13Z",
+  "checked": "2026-12-25T21:09:32Z",
   "trips": [
    {
     "depart": "2027-01-31",
@@ -3184,11 +3184,11 @@
     "depart": "2027-01-15",
     "return": "2027-01-30",
     "from": "LGA",
-    "price": 115,
+    "price": 121,
     "airline": "F9",
     "stops": 1,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1501MCO30011?t=F918000450601800127980001382LGAATLMCO18013326601801342740000168MCOLGA_5209ef00d52836212dee03ef1a5e620b_9401&search_date=25122026&expected_price_uuid=01a2ad17-5355-8030-e1be-bb5b132ba96e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N45rV4fhSOsUKSfUtPX57A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=115&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC1501MCO30011?t=F918000450601800127980001382LGAATLMCO18013326601801342740000168MCOLGA_5209ef00d52836212dee03ef1a5e620b_9883&search_date=25122026&expected_price_uuid=01a2aed5-eec2-8031-6ea5-214c279e6ff3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N45rV4fhSOsUKSfUtPX57A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=121&marker=824481",
     "to": "MCO"
    },
    {
