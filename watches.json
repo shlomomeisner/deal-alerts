@@ -242,8 +242,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T15:14:22Z",
-   "last": "2026-12-25T17:12:39Z"
+   "news_at": "2026-12-25T19:34:48Z",
+   "last": "2026-12-25T19:34:48Z"
   },
   {
    "q": "Stuart weitzman under",
@@ -251,8 +251,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T15:14:30Z",
-   "last": "2026-12-25T17:17:58Z"
+   "news_at": "2026-12-25T19:34:55Z",
+   "last": "2026-12-25T19:34:55Z"
   },
   {
    "q": "Stuart weitzman un",
@@ -1435,9 +1435,16 @@
    "at": "2026-12-24T03:46:09Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T15:14:20Z",
-   "last": "2026-12-25T17:12:38Z"
+   "news": [
+    {
+     "title": "BÉIS: Shay Mitchell's $210M Sale to Samsonite - Everything-PR",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1YnNjN2EyaHItSDVnczdMUnV0TkFLWDZxNlpCdmpGamUyUGRXMW1OM3hZOF95Z2FoOFZTaGtOWFRjUGcwM0U5Ym5aeGZqQzc4WVhiVjVsNzVqc2gxeEZMdS1EMXI?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-25T19:34:46Z",
+   "last": "2026-12-25T19:34:46Z"
   },
   {
    "q": "bess",
@@ -1598,10 +1605,22 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRHRRRnFydVdMUV9DU1k3ZjREQ0IyTFVRMl9ySVRTZnk3ZlZockxEYlBsOWRBdi02emxGSFRMUnN1b2pLcWEzbEk3cmRZc1JqRHB2SGY3U2djVlNXQXd0S2E5cEVPSlFrQ184ekJqR3ExaklRNkppVWJaRzBObmxwczlkX21KbGxiNFRoSUNmaVZneUloOWxQbmJ5NlA1V3M?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "Sale Sharks vs Bath Rugby - Match Statistics - Gallagher Prem 2027 - 27 Mar, 2027",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fNnlQdncwVVVpYUFPUlpKMGRnbW1TalN5WXg4V0NLSGRtT2hHV1BnTEJUcjhqaEFidE9DaTlOS0ZGc3V2UDJaWUtHemR2WlNQTWVka2NiVUJqNV9fNUNRaFBzNmVxT3FGdmR0ZlktNWVqWm5rMk1oWQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Bath acting legend's £12.5m Cotswolds manor house up for sale",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFNVSVZhemRSRFcxM0k3N1Z0SUNPU0lBZVBjNW9TckN0Z0lwVmxBZ1E3YkpOX2pxYzNKMEF2V3F0c2F3amRTVHRadTZjdlo2M3BQd3FlTDFsTzBsbjVrazBXbUNnYWh2c0ZIdDJsZVFid2Q4eVBaRjAzY1ZZMkhDdHhFalNmOXF6djlveklXWkdaQXZGLVRqaUNWWlZ1aUU?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-25T15:14:18Z",
-   "last": "2026-12-25T17:12:36Z"
+   "news_at": "2026-12-25T19:34:44Z",
+   "last": "2026-12-25T19:34:44Z"
   },
   {
    "q": "Sweatsgi",
@@ -1993,8 +2012,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T15:03:30Z",
-   "last": "2026-12-25T17:12:33Z"
+   "news_at": "2026-12-25T19:34:41Z",
+   "last": "2026-12-25T19:34:41Z"
   },
   {
    "q": "Shabbos show",
@@ -2108,7 +2127,7 @@
     }
    ],
    "news_at": "2026-12-25T17:12:42Z",
-   "last": "2026-12-25T17:12:42Z"
+   "last": "2026-12-25T19:34:50Z"
   },
   {
    "q": "Miken freak bat",
@@ -2260,8 +2279,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T15:14:28Z",
-   "last": "2026-12-25T17:17:55Z"
+   "news_at": "2026-12-25T19:34:53Z",
+   "last": "2026-12-25T19:34:53Z"
   },
   {
    "q": "Start weitzman boots",
@@ -2647,7 +2666,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T17:17:54Z",
-   "last": "2026-12-25T17:17:54Z"
+   "last": "2026-12-25T19:34:51Z"
   },
   {
    "q": "alexander mcquu",
@@ -2920,6 +2939,6 @@
    "last": "2026-12-25T19:10:04Z"
   }
  ],
- "auto_i": 69,
- "inbox_since": 1798226881403
+ "auto_i": 81,
+ "inbox_since": 1798227235690
 }
