@@ -543,7 +543,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-25T17:02:17Z",
+  "checked": "2026-12-25T19:13:11Z",
   "trips": [
    {
     "depart": "2027-01-29",
@@ -619,7 +619,7 @@
     "airline": "B6",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0401SJO06011?t=DM17990961001799149200000945LGAFLLSJO17992345801799274600000607SJOSDQEWR_941814160a94e22620544b98de4267f4_45019&search_date=25122026&expected_price_uuid=01a2ae11-d701-8031-63a4-ee2b0cadb664&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TtTcfb8ExsB1OUoHf1FFig&expected_price_source=share&expected_price_currency=usd&expected_price=549&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0401SJO06011?t=DM17990961001799149200000945LGAFLLSJO17992345801799274600000607SJOSDQEWR_941814160a94e22620544b98de4267f4_45019&search_date=25122026&expected_price_uuid=01a2ae7e-dfcd-8030-267d-88e72210ae82&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TtTcfb8ExsB1OUoHf1FFig&expected_price_source=share&expected_price_currency=usd&expected_price=549&marker=824481",
     "to": "SJO"
    },
    {
@@ -736,11 +736,11 @@
     "depart": "2027-01-04",
     "return": "2027-01-06",
     "from": "EWR",
-    "price": 886,
+    "price": 887,
     "airline": "UA",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0401SJO06011?t=UA17990504401799066520000328EWRSJO17992799401799301600000301SJOJFK_365ea1f6251046bb2fc3deb9315e72fd_72691&search_date=25122026&expected_price_uuid=01a2ae11-d701-8031-63a4-ee2b0cadb664&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mDLXzZ5PwKWZkeM1SJxi1w&expected_price_source=share&expected_price_currency=usd&expected_price=886&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0401SJO06011?t=UA17990504401799066520000328EWRSJO17992799401799301600000301SJOJFK_365ea1f6251046bb2fc3deb9315e72fd_72735&search_date=25122026&expected_price_uuid=01a2ae7e-dfcd-8030-267d-88e72210ae82&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mDLXzZ5PwKWZkeM1SJxi1w&expected_price_source=share&expected_price_currency=usd&expected_price=887&marker=824481",
     "to": "SJO"
    }
   ]
@@ -1861,7 +1861,7 @@
    "place": null
   },
   "golden goo": {
-   "checked": "2026-12-25T16:49:31Z",
+   "checked": "2026-12-25T19:13:11Z",
    "place": null
   },
   "shabbos show": {
@@ -2135,7 +2135,7 @@
    "place": null
   },
   "espresso machi ea": {
-   "checked": "2026-12-25T16:49:31Z",
+   "checked": "2026-12-25T19:13:11Z",
    "place": null
   },
   "moncler men": {
@@ -2168,6 +2168,30 @@
   },
   "mens coats size large": {
    "checked": "2026-12-25T18:46:21Z",
+   "place": null
+  },
+  "loewe loafer": {
+   "checked": "2026-12-25T19:13:11Z",
+   "place": null
+  },
+  "burberry checked cotton shirt men": {
+   "checked": "2026-12-25T19:13:11Z",
+   "place": null
+  },
+  "moncler top handle": {
+   "checked": "2026-12-25T19:13:11Z",
+   "place": null
+  },
+  "versace loafer": {
+   "checked": "2026-12-25T19:13:11Z",
+   "place": null
+  },
+  "ninja air fryer": {
+   "checked": "2026-12-25T19:13:11Z",
+   "place": null
+  },
+  "bose headphones": {
+   "checked": "2026-12-25T19:13:11Z",
    "place": null
   }
  },
