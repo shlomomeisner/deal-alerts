@@ -1764,22 +1764,9 @@
    "at": "2026-12-24T04:06:21Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "Westbridge closes sale of 225-MW solar-BESS project in Alberta",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkxNUlNvdjBzQnBoUXRRcUxrbkhIZUM1Zlk1VTQ0RXh5d25TekppMGFzZENBWVlRS0E2TW9FVkJ0SXhCdHZaY0dESFhpd3FseDh3elhJV0x4bVhTczRVOHk0WVRScTBSLWhEQi1TVkRVMl8tNHFqY2swWTVvbl80QnBEc3lPVXZJdk91VUxCUmpHekt2NzVPd2lpbndLZTM4dXlrdQ?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "WFW advises re.venture on 60 MW German BESS project sale",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0o0Qy1tMWd0Z3ZsYTh1VWhtdUFuTGZTQnhCeWhZOHpKaDhZTFdXTDctVjY5VVNnQlkzVVpCa2hRdVpXT19NblBEVlJyUmlfdlUwbzJlR0QzNXcxc3gyemFHdmlhRlV3NkhzTDdGTFgwLXItQTdic015eHFwSFUxcWNESDJpbF9tUnRV?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-25T08:29:49Z",
-   "last": "2026-12-25T10:23:53Z"
+   "news": [],
+   "news_at": "2026-12-25T12:16:05Z",
+   "last": "2026-12-25T12:16:05Z"
   },
   {
    "q": "bes",
@@ -1787,8 +1774,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T08:34:24Z",
-   "last": "2026-12-25T10:23:54Z"
+   "news_at": "2026-12-25T12:16:06Z",
+   "last": "2026-12-25T12:16:06Z"
   },
   {
    "q": "beds",
@@ -1815,8 +1802,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-25T08:34:26Z",
-   "last": "2026-12-25T10:23:56Z"
+   "news_at": "2026-12-25T12:16:08Z",
+   "last": "2026-12-25T12:16:08Z"
   },
   {
    "q": "Israel",
@@ -1952,7 +1939,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T10:23:47Z",
-   "last": "2026-12-25T10:23:47Z"
+   "last": "2026-12-25T12:15:59Z"
   },
   {
    "q": "FPV Dro",
@@ -1961,7 +1948,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T10:23:48Z",
-   "last": "2026-12-25T10:23:48Z"
+   "last": "2026-12-25T12:16:01Z"
   },
   {
    "q": "Prada col",
@@ -1970,7 +1957,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T10:23:51Z",
-   "last": "2026-12-25T10:23:51Z"
+   "last": "2026-12-25T12:16:02Z"
   },
   {
    "q": "Prada cologne",
@@ -2568,8 +2555,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T08:29:47Z",
-   "last": "2026-12-25T10:23:52Z"
+   "news_at": "2026-12-25T12:16:03Z",
+   "last": "2026-12-25T12:16:03Z"
   },
   {
    "q": "Mah jon",
@@ -2652,7 +2639,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T10:23:44Z",
-   "last": "2026-12-25T10:23:44Z"
+   "last": "2026-12-25T12:15:57Z"
   },
   {
    "q": "Dji. Me",
@@ -2835,6 +2822,6 @@
    "last": "2026-12-25T12:01:50Z"
   }
  ],
- "auto_i": 168,
- "inbox_since": 1798200562660
+ "auto_i": 180,
+ "inbox_since": 1798200942545
 }
