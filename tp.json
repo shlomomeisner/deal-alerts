@@ -1415,11 +1415,11 @@
    "place": null
   },
   "stuart weitzman un": {
-   "checked": "2026-12-25T01:49:12Z",
+   "checked": "2026-12-25T05:14:52Z",
    "place": null
   },
   "stuart weitzman under": {
-   "checked": "2026-12-25T01:49:12Z",
+   "checked": "2026-12-25T05:14:52Z",
    "place": null
   },
   "stuart wei": {
@@ -1487,7 +1487,7 @@
    "place": null
   },
   "rolex": {
-   "checked": "2026-12-25T01:49:12Z",
+   "checked": "2026-12-25T05:14:52Z",
    "place": null
   },
   "clu": {
@@ -1519,15 +1519,15 @@
    "place": null
   },
   "under armour": {
-   "checked": "2026-12-25T01:49:12Z",
+   "checked": "2026-12-25T05:14:52Z",
    "place": null
   },
   "underamour": {
-   "checked": "2026-12-25T01:44:55Z",
+   "checked": "2026-12-25T05:14:52Z",
    "place": null
   },
   "und": {
-   "checked": "2026-12-25T01:44:55Z",
+   "checked": "2026-12-25T05:14:52Z",
    "place": null
   },
   "dress sho": {
@@ -1827,7 +1827,7 @@
    "place": null
   },
   "canada": {
-   "checked": "2026-12-25T01:49:12Z",
+   "checked": "2026-12-25T05:14:52Z",
    "place": "Canada",
    "code": "YTO",
    "trips": [
@@ -1840,17 +1840,6 @@
      "stops": 0,
      "stops_back": 0,
      "url": "https://www.aviasales.com/search/NYC0801YTO11011?t=PD17994309001799437080000103LGAYYZ17996811001799686740000094YYZLGA_86445774871d3cb8851849f9f0996b3f_16728&search_date=24122026&expected_price_uuid=01a2a804-f52b-8031-284f-351f626b5dc4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9ZVSd40oDQYtr930WLmqlA&expected_price_source=share&expected_price_currency=usd&expected_price=204&marker=824481",
-     "to": "YTO"
-    },
-    {
-     "depart": "2027-01-14",
-     "return": "2027-01-21",
-     "from": "LGA",
-     "price": 220,
-     "airline": "PD",
-     "stops": 0,
-     "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC1401YTO21011?t=PD17999190001799925240000104LGAYYZ18005154001800521340000099YYZLGA_7a6aa43a9b78474b781eb521981f41ad_18367&search_date=18122026&expected_price_uuid=01a2874b-86de-8040-62d7-567b6cdf7509&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SULVhVm8Z3LtIJF3eeD04g&expected_price_source=share&expected_price_currency=usd&expected_price=220&marker=824481",
      "to": "YTO"
     },
     {
@@ -1898,17 +1887,6 @@
      "to": "YTO"
     },
     {
-     "depart": "2027-02-12",
-     "return": "2027-02-17",
-     "from": "LGA",
-     "price": 247,
-     "airline": "AC",
-     "stops": 0,
-     "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC1202YTO17021?t=AC18024324001802438520000102LGAYYZ18028770001802882940000099YYZLGA_25e33e863570b7277f55a55c815793b4_20612&search_date=18122026&expected_price_uuid=01a2871a-0a21-8040-2988-a12ecd37efb6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nUiu00VX-BCPhBpsmg7zPQ&expected_price_source=share&expected_price_currency=usd&expected_price=247&marker=824481",
-     "to": "YTO"
-    },
-    {
      "depart": "2027-01-06",
      "return": "2027-01-13",
      "from": "EWR",
@@ -1917,6 +1895,28 @@
      "stops": 0,
      "stops_back": 0,
      "url": "https://www.aviasales.com/search/NYC0601YTO13011?t=UA17992708201799277960000119EWRYYZ17998539001799859540000094YYZLGA_a7ca9dd77173a5febfa2674d2a401c21_21320&search_date=24122026&expected_price_uuid=01a2a7b6-60f6-8031-62b2-82b48dff6990&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NocuMSWAaKOhlfQWvW_cLQ&expected_price_source=share&expected_price_currency=usd&expected_price=260&marker=824481",
+     "to": "YTO"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-05",
+     "from": "LGA",
+     "price": 302,
+     "airline": "PD",
+     "stops": 0,
+     "stops_back": 0,
+     "url": "https://www.aviasales.com/search/NYC0201YTO05011?t=PD17989236001798929780000103LGAYYZ17991627001799168340000094YYZLGA_0e957cb1e3210a47c6988ef35ca00f79_24938&search_date=21122026&expected_price_uuid=01a29aba-b741-8040-a1da-44a89be1645c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TEo8RznZU1skOJEWr7XfLg&expected_price_source=share&expected_price_currency=usd&expected_price=302&marker=824481",
+     "to": "YTO"
+    },
+    {
+     "depart": "2026-12-29",
+     "return": "2027-01-04",
+     "from": "EWR",
+     "price": 313,
+     "airline": "PD",
+     "stops": 1,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC2912YTO04011?t=PD17985657001798581540000264EWRYOWYTZ17990460001799064120000302YTZYOWEWR_f335fbbbebce1b8834f1933e089ee1be_26051&search_date=19122026&expected_price_uuid=01a29037-ec5c-8040-a2bf-2af3cb72525e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7kCg3tSkTzspIM_5NcbD7Q&expected_price_source=share&expected_price_currency=usd&expected_price=313&marker=824481",
      "to": "YTO"
     }
    ]
