@@ -4,15 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Aritza",
-   "at": "2026-12-21T02:49:38Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T12:48:08Z",
-   "last": "2026-12-25T14:42:37Z"
-  },
-  {
    "q": "Arz",
    "at": "2026-12-21T02:49:38Z",
    "done": 0,
@@ -907,7 +898,7 @@
    "watch": true,
    "news": [],
    "news_at": "2026-12-25T14:14:38Z",
-   "last": "2026-12-25T14:14:38Z"
+   "last": "2026-12-25T16:46:53Z"
   },
   {
    "q": "Skiing",
@@ -1503,7 +1494,7 @@
     }
    ],
    "news_at": "2026-12-25T14:14:31Z",
-   "last": "2026-12-25T14:14:31Z"
+   "last": "2026-12-25T16:46:48Z"
   },
   {
    "q": "Swea",
@@ -1668,7 +1659,7 @@
     }
    ],
    "news_at": "2026-12-25T14:14:36Z",
-   "last": "2026-12-25T14:14:36Z"
+   "last": "2026-12-25T16:46:52Z"
   },
   {
    "q": "Flights",
@@ -1973,7 +1964,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T14:14:33Z",
-   "last": "2026-12-25T14:14:33Z"
+   "last": "2026-12-25T16:46:50Z"
   },
   {
    "q": "Coloh",
@@ -1982,7 +1973,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T14:14:33Z",
-   "last": "2026-12-25T14:14:33Z"
+   "last": "2026-12-25T16:46:50Z"
   },
   {
    "q": "Altaor",
@@ -2332,7 +2323,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T14:14:29Z",
-   "last": "2026-12-25T14:14:29Z"
+   "last": "2026-12-25T16:46:47Z"
   },
   {
    "q": "Ale",
@@ -2787,8 +2778,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T12:26:47Z",
-   "last": "2026-12-25T14:14:39Z"
+   "news_at": "2026-12-25T16:46:55Z",
+   "last": "2026-12-25T16:46:55Z"
   },
   {
    "q": "Rud",
@@ -2876,8 +2867,30 @@
    ],
    "news_at": "2026-12-25T15:44:06Z",
    "last": "2026-12-25T15:44:06Z"
+  },
+  {
+   "q": "Espresso Machi ea",
+   "at": "2026-12-25T16:46:43Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "De'Longhi's stylish Dedica Maestro Plus espresso machine is 50% off at Amazon",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdXVTd2pYcDZBZjJzMmp5X0VGZUJsd0hqakpQWXdnWmVNd1BFekY2ZmhLN3NtY1hiR3JNU3dyWWJvUHZJaHdGU3JybUlvSG11Uk5qaWN1VFZ4VXQ0MDdpc3gzMTdlby1oWnpzYzJkSm5VcXB1MEI4NXMybm9wUGQwVGo4TmpFelBIdFZxVWpYRWFySFZlQ25welJB?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "No More Starbucks, Breville Drops Its Barista Express Espresso Machine Back to Its Black Friday Low for One Last Chance",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaWJnbTNQTzVlb2xESml1VzV4aHE0MFFEaGh2NmVtQTVDNEpXeWRwSGVCY2g3aGNtX2EzRlc0SUdlRm5uRW9iOWU3UjhRT2VROEExNS1mSXN3b0c4M3R1M0R4UmxjS3lrbC1VLTlHWFhPVTZ5TnAwU2xMODlCWk5WZVhOYkpYRmJyYl83YU9IR1JFM3ZwY0YxTEJTTXMyOXVKTU9kdzZJMV9qalhxOWk1elVQZE02NnBuX015Q3ZzZnZJQ1lEXzlXejZ2dVdlaTlUY2RKZEZZbzRPcnFETnVjV21ocw?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-25T16:46:45Z",
+   "last": "2026-12-25T16:46:45Z"
   }
  ],
- "auto_i": 42,
- "inbox_since": 1798213758752
+ "auto_i": 54,
+ "inbox_since": 1798216743762
 }
