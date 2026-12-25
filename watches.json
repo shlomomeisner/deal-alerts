@@ -1126,7 +1126,7 @@
     }
    ],
    "news_at": "2026-12-25T16:28:58Z",
-   "last": "2026-12-25T16:28:58Z"
+   "last": "2026-12-25T18:48:54Z"
   },
   {
    "q": "Alexander. McQueen shoes",
@@ -1148,7 +1148,7 @@
     }
    ],
    "news_at": "2026-12-25T16:29:00Z",
-   "last": "2026-12-25T16:29:00Z"
+   "last": "2026-12-25T18:48:55Z"
   },
   {
    "q": "Women’s coa",
@@ -1437,8 +1437,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T14:35:48Z",
-   "last": "2026-12-25T16:22:56Z"
+   "news_at": "2026-12-25T18:48:47Z",
+   "last": "2026-12-25T18:48:47Z"
   },
   {
    "q": "Chanel Purse",
@@ -1515,7 +1515,7 @@
     }
    ],
    "news_at": "2026-12-25T16:23:02Z",
-   "last": "2026-12-25T16:23:02Z"
+   "last": "2026-12-25T18:48:52Z"
   },
   {
    "q": "Men’s ao",
@@ -1555,7 +1555,7 @@
     }
    ],
    "news_at": "2026-12-25T16:23:00Z",
-   "last": "2026-12-25T16:23:00Z"
+   "last": "2026-12-25T18:48:50Z"
   },
   {
    "q": "colon",
@@ -1821,17 +1821,24 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T14:42:34Z",
-   "last": "2026-12-25T16:29:00Z"
+   "news_at": "2026-12-25T18:48:56Z",
+   "last": "2026-12-25T18:48:56Z"
   },
   {
    "q": "Altair",
    "at": "2026-12-24T17:34:50Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T14:42:35Z",
-   "last": "2026-12-25T16:29:01Z"
+   "news": [
+    {
+     "title": "Altair 8800 kits went on sale December 19, 1974",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVF80UjF0LVpXUWhLSjFiLTMzQmtZdGxtWnJ0cG5Od3VQOU41aHhnVGN5NUNOWm91bkIxaXkzSGhYTFlIVHlZakZSV1hVU0VHNmVSYnlFNDk4amIwbHJ5QTVZbTFnbktjSXl3LXUwWHVOWGd1bjBxd2F3X0NkOWdfUnRkUllIMEpGUHlSVg?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-25T18:48:58Z",
+   "last": "2026-12-25T18:48:58Z"
   },
   {
    "q": "Altaire",
@@ -1839,8 +1846,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T14:42:36Z",
-   "last": "2026-12-25T16:29:02Z"
+   "news_at": "2026-12-25T18:48:59Z",
+   "last": "2026-12-25T18:48:59Z"
   },
   {
    "q": "Boggi",
@@ -2934,6 +2941,6 @@
    "last": "2026-12-25T18:42:41Z"
   }
  ],
- "auto_i": 174,
- "inbox_since": 1798224113977
+ "auto_i": 186,
+ "inbox_since": 1798224520329
 }
