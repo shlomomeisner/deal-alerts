@@ -626,8 +626,8 @@
    "done": 0,
    "watch": true,
    "news": [],
-   "news_at": "2026-12-25T14:14:38Z",
-   "last": "2026-12-25T16:46:53Z"
+   "news_at": "2026-12-25T19:16:24Z",
+   "last": "2026-12-25T19:16:24Z"
   },
   {
    "q": "Skiing",
@@ -1340,8 +1340,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T14:14:36Z",
-   "last": "2026-12-25T16:46:52Z"
+   "news_at": "2026-12-25T19:16:22Z",
+   "last": "2026-12-25T19:16:22Z"
   },
   {
    "q": "Flights",
@@ -1645,8 +1645,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T14:14:33Z",
-   "last": "2026-12-25T16:46:50Z"
+   "news_at": "2026-12-25T19:16:18Z",
+   "last": "2026-12-25T19:16:18Z"
   },
   {
    "q": "Coloh",
@@ -1654,8 +1654,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T14:14:33Z",
-   "last": "2026-12-25T16:46:50Z"
+   "news_at": "2026-12-25T19:16:19Z",
+   "last": "2026-12-25T19:16:19Z"
   },
   {
    "q": "Altaor",
@@ -2465,7 +2465,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T16:46:55Z",
-   "last": "2026-12-25T16:46:55Z"
+   "last": "2026-12-25T19:16:25Z"
   },
   {
    "q": "Rud",
@@ -2592,7 +2592,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T16:58:52Z",
-   "last": "2026-12-25T16:58:52Z"
+   "last": "2026-12-25T19:16:28Z"
   },
   {
    "q": "ninja coffee",
@@ -2638,7 +2638,7 @@
     }
    ],
    "news_at": "2026-12-25T16:58:51Z",
-   "last": "2026-12-25T16:58:51Z"
+   "last": "2026-12-25T19:16:28Z"
   },
   {
    "q": "Ale",
@@ -2787,46 +2787,9 @@
    "at": "2026-12-25T19:09:49Z",
    "done": 0,
    "watch": true,
-   "news": [
-    {
-     "title": "AirPods Pro 3 Quietly Return to Their Black Friday Low at 40% Off Just in Time to Go Under the Christmas Tree",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTzMxX3B5S1ZYSHdVZ2t6QndZSkJqSVJMLTQ0UnZDbDRRVGtISEplcnNfWEFGZjdKMWtIZDExcl9IVi1LWkJLQ2hNOF9RWks0RHlUOU1JZmdkNXlkWlc0ZXFOWGQ5Nm8tNnhFdWVQTjJRWTBSZGd0SWtPOTlrbUJ5MHg3RFVDWE5nVUxGc3NreWtyV2Y1WWdVelNKclNJdTd5T05ZUHFqNmM1NmtCcVpraDlsUXB2M0dzdS1nR3hMd2tPTUpNcXVFMC1qb1g4eGJMakJIWnJn?oc=5",
-     "upcoming": true,
-     "exact": true
-    },
-    {
-     "title": "AirPods Pro 3 Deal: $149 on Amazon, 40% Off ($100)",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPam1hNllLejE4QWQ4SFh0TkdzYURxeVdLWWs3UHBXNGZxTW5rMFpiSjV2NEQ1c0tLcnRFOW1tOWxrR184R0hGTnFyR045Q0ZraHBobmpzTGUyWlRQMTZ4LWJXbjZpZE5ZR1d3N0J5WElpbzFHaHdnaklWQjdaLTBvdUw5bXZVS21venloWXVKeVA?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "AirPods Pro 3 Are Still Going for a Steal at 40% Off, but Apple Could Pull the Plug on This Deal at Any Moment",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcmhjSUdubTI1N1hlT0lObXdXT3ZmdVgxVVFQY1VKS2NieE9PSVNoRl9UOUV5ZmRmYzJEZXlXZHF2SnFsMlhwdTBWcWtEUmpQekVlR255dTdtdjVmamZhS3VjWGZBU0pubGVQalNCUnE3X1J1VlNYYlJiOUhuS0JxZDg3bWtFdkxnNElaRU1FWmxwd3lUWVNTbUtZWXpqUUdfYTJBWEs5VTJHdnRWMTd1ZzZkUF9TN2FPa1Z4Rld4UFI4RVFnS01oYkF3WG1qcTcwZ2R3cHZn?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Last-minute shoppers can snag Apple’s luxurious AirPods Max 2 for rare $150 off - but this holiday flash sale won’t last long",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSktRSGRTc1UxYWNoWmdtR0RWUEQ1aVZUODN3OTVtTnVxbHhycHJpREdQdEJXMEt6T2lvNklNZVFFdGR4WjI1dm1oTWNLclFkZjM5MnB4QVJqTC1sYzNoanZ4Y1pua25Ic0I3M3NxLU9ybHl4R1FuckVyaGFaU1NEcnNPVHYzeWZtTVBETlZodUY4NFllS2M4X1hkWFRUaTVNcGQ0SHFFQ1FQRk1TS3poUWZuMmdqZFBEdUtSdGJrQ1RBWXRRdU1KMm1xZHpSZGpWMzhSVDZCbnpRbGZLdDM0MXlxV1ZJMFpENzVoODZrbWVmLWdtMjFIYmtBY3k?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Deals: 23% Off M5 MacBook Air at $999, AirPods Pro 3 for $149, & More",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fdFUtM05JN3ZXeFpvcHUyUWw5MnliSkpVZmxET2hnNk9ZX2hBVGl2Wmxxd3J1TENrMVIwNWdGUUFKQkNlTGV5S1VDM1R4Tm93NGg2V1loRndCSUgwanVZdm5BUjhKdDZ0M2NVbDhhYzFjQ2JCMlFLQQ?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Apple's newest AirPods drop to $100 in rare Christmas sale",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iYTR3bDY4dTllOXFwTWNrUjBjNjZJdVF0c0IyOWRVWXI4NzIyOEJkeWtOa3AteXNhazNiV2dxdk1NeGZWTnE2azFIQWhiX3hfeVlxbWlXcnFaejJfU1pyanRGY3FpUU1O?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-25T14:14:31Z",
-   "last": "2026-12-25T16:46:48Z"
+   "news": [],
+   "news_at": "2026-12-25T19:16:16Z",
+   "last": "2026-12-25T19:16:16Z"
   },
   {
    "q": "bose headphones",
@@ -2957,6 +2920,6 @@
    "last": "2026-12-25T19:10:04Z"
   }
  ],
- "auto_i": 33,
+ "auto_i": 45,
  "inbox_since": 1798225679079
 }
