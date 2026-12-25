@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-25T08:26:42Z",
+  "checked": "2026-12-25T10:32:16Z",
   "trips": [
    {
     "depart": "2027-02-20",
@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-25T08:26:42Z",
+  "checked": "2026-12-25T10:32:16Z",
   "trips": [
    {
     "depart": "2027-01-21",
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-25T08:26:42Z",
+  "checked": "2026-12-25T10:32:16Z",
   "trips": [
    {
     "depart": "2027-01-31",
@@ -543,7 +543,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-25T08:26:42Z",
+  "checked": "2026-12-25T10:32:16Z",
   "trips": [
    {
     "depart": "2027-01-29",
@@ -590,15 +590,15 @@
     "to": "SJO"
    },
    {
-    "depart": "2027-01-13",
-    "return": "2027-01-16",
+    "depart": "2027-01-29",
+    "return": "2027-02-13",
     "from": "JFK",
-    "price": 542,
-    "airline": "AV",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1301SJO16011?t=AV17998194001799866200000840JFKSALSJO18001287001800159600000455SJOSALJFK_aadb62f246d46ecf7c808bfa3a5959ca_44445&search_date=25122026&expected_price_uuid=01a2ac1d-d502-8040-2b0a-5c5405ec0cb3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BYnxiCDaLuMpZQ9vM9OBRw&expected_price_source=share&expected_price_currency=usd&expected_price=542&marker=824481",
-    "to": "SJO"
+    "price": 525,
+    "airline": "B6",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2901LIR13021?t=B618012191401801235700000336JFKLIR18025274401802549400000306LIRJFK_daf73887e325fc3d976f6ba3944f9109_43696&search_date=19122026&expected_price_uuid=01a28bae-91f5-8040-2d63-d2c319d0edfd&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pguxDVo2yMqxRTqD8qcNDg&expected_price_source=share&expected_price_currency=usd&expected_price=525&marker=824481",
+    "to": "LIR"
    },
    {
     "depart": "2027-01-13",
@@ -1367,7 +1367,7 @@
    "place": null
   },
   "arz": {
-   "checked": "2026-12-25T08:26:42Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "aritza": {
@@ -1395,7 +1395,7 @@
    "place": null
   },
   "tablets": {
-   "checked": "2026-12-25T08:26:42Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "tab": {
@@ -1431,15 +1431,15 @@
    "place": null
   },
   "ties": {
-   "checked": "2026-12-25T08:26:42Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "aiprods": {
-   "checked": "2026-12-25T08:26:42Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "sne": {
-   "checked": "2026-12-25T08:26:42Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "rud": {
@@ -1543,11 +1543,11 @@
    "place": null
   },
   "clit": {
-   "checked": "2026-12-25T08:26:42Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "longchamp": {
-   "checked": "2026-12-25T07:09:42Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "skii": {
@@ -1691,7 +1691,7 @@
    "place": null
   },
   "ray bans": {
-   "checked": "2026-12-25T07:09:42Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "men’s ao": {
@@ -1719,7 +1719,7 @@
    "place": null
   },
   "bess": {
-   "checked": "2026-12-25T08:31:54Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "lego": {
@@ -1751,11 +1751,11 @@
    "place": null
   },
   "prada col": {
-   "checked": "2026-12-25T08:31:54Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "fpv dro": {
-   "checked": "2026-12-25T08:31:54Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "fpv drones": {
@@ -1807,7 +1807,7 @@
    "place": null
   },
   "golden goodw": {
-   "checked": "2026-12-25T08:26:42Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "fra": {
@@ -1966,11 +1966,11 @@
    ]
   },
   "new yor": {
-   "checked": "2026-12-25T08:31:54Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "mah jon": {
-   "checked": "2026-12-25T08:26:42Z",
+   "checked": "2026-12-25T10:32:16Z",
    "place": null
   },
   "moose kn": {
@@ -2894,7 +2894,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-25T08:26:42Z",
+  "checked": "2026-12-25T10:32:16Z",
   "trips": [
    {
     "depart": "2027-01-31",
@@ -2963,6 +2963,17 @@
     "to": "MCO"
    },
    {
+    "depart": "2027-01-26",
+    "return": "2027-01-30",
+    "from": "EWR",
+    "price": 93,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2601MCO30011?t=F918009433201800970200000448EWRATLMCO18013326601801342740000168MCOLGA_24ad6fd5ca7e92169a3a5e91551e7a4c_7627&search_date=25122026&expected_price_uuid=01a2ac70-4637-8040-606a-936a52b86897&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KBxg5nUiTtCEsni2WyMkVg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=93&marker=824481",
+    "to": "MCO"
+   },
+   {
     "depart": "2027-02-17",
     "return": "2027-02-24",
     "from": "EWR",
@@ -2971,17 +2982,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1702MCO24021?t=F918028645801802875140000176EWRMCO18035007601803510840000168MCOLGA_e972bdf9ee6906d4828b595d24422148_7871&search_date=24122026&expected_price_uuid=01a2a749-7826-8040-2cfb-bcdde6efd228&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NGl9PNpRc5zHDN10WWUX7A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=95&marker=824481",
-    "to": "MCO"
-   },
-   {
-    "depart": "2027-01-26",
-    "return": "2027-01-30",
-    "from": "EWR",
-    "price": 98,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2601MCO30011?t=F918009630001800973560000176EWRMCO18012951001801338180000718MCOATLLGA_0a90bf62a1269480d8fcffac1866c352_8135&search_date=21122026&expected_price_uuid=01a297eb-1d38-8031-6594-c4757efdb215&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=m_00nJ5Gv6ZfnV_ynzvS1A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=98&marker=824481",
     "to": "MCO"
    },
    {
@@ -3010,11 +3010,11 @@
     "depart": "2027-01-26",
     "return": "2027-01-30",
     "from": "LGA",
-    "price": 108,
-    "airline": "F9",
+    "price": 110,
+    "airline": "B6",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2601MCO30011?t=F918009450001800955680000178LGAMCO18013326601801342740000168MCOLGA_0dc65dcdc20f9a173dfe390a9cdb5cd6_8965&search_date=21122026&expected_price_uuid=01a297eb-1d38-8031-6594-c4757efdb215&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rToDb5DgR4fZuybQAXWi8w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=108&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC2601MCO30011?t=B618009954001801007040000194LGAMCO18013326601801342740000168MCOLGA_2cf864d3556b0d62e16a2c019602525b_9034&search_date=25122026&expected_price_uuid=01a2ac70-4637-8040-606a-936a52b86897&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=88QW-1UMReQf4BXKWxSwzA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=110&marker=824481",
     "to": "MCO"
    },
    {
