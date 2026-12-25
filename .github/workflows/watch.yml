@@ -1,0 +1,73 @@
+name: Deal watcher
+
+# GitHub runs scheduled jobs late and rarely on small repos, so each run stays
+# alive for ~55 minutes and scans every 5 minutes itself. The schedule below
+# just makes sure a new run starts as soon as the last one ends.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write      # lets each run queue the next one (GitHub's own timer only fires a few times a day)
+
+concurrency:
+  group: deal-watcher
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 62
+    steps:
+      - name: Queue the next run
+        # Queued now, it starts the moment this one ends, so scanning never stops.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run watch.yml --repo "$GITHUB_REPOSITORY" --ref main || echo "could not queue the next run; the timer above is the backup"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: for i in 1 2 3; do pip install -q cryptography pywebpush && break; sleep 5; done
+      - name: Scan every 5 minutes for ~55 minutes
+        env:
+          LOCK: ${{ secrets.LOCK }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          TWILIO_SID: ${{ secrets.TWILIO_SID }}
+          TWILIO_TOKEN: ${{ secrets.TWILIO_TOKEN }}
+          TWILIO_FROM: ${{ secrets.TWILIO_FROM }}
+          OWNER_PHONE: ${{ secrets.OWNER_PHONE }}
+          ALERT_KEY: ${{ secrets.ALERT_KEY }}
+          STATSPASS: ${{ secrets.STATSPASS }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN || secrets.TRAVELPAYOUTS }}
+        run: |
+          git config --global user.name "deal-watcher"
+          git config --global user.email "deal-watcher@users.noreply.github.com"
+          # the scanner's own memory, locked, on a branch that always holds one commit
+          S="$RUNNER_TEMP/state"
+          if git fetch -q --depth 1 origin state; then git worktree add -q -B state "$S" FETCH_HEAD
+          else git worktree add -q --detach "$S" && (cd "$S" && git checkout -q --orphan state && git rm -rfq .); fi
+          end=$((SECONDS + 50 * 60))     # stop well before the 62-minute limit so nothing gets cut off
+          while [ $SECONDS -lt $end ]; do
+            start=$SECONDS
+            echo "Scan at $(date -u +%H:%M)"
+            if python watcher.py run . "$S"; then
+              (cd "$S" && git add -A && tree=$(git write-tree) && c=$(git commit-tree "$tree" -m "Update") \
+                && git reset -q --soft "$c" && git push -qf origin state) || echo "memory not saved, will retry next round"
+              for f in deals.json hunted.json status.json watches.json tp.json stats.enc popular.json deals.lite.json hunted.lite.json; do
+                if [ -f $f ]; then git add $f; fi
+              done
+              git add -u
+              if ! git diff --cached --quiet; then
+                git commit -q -m "update seen deals"
+                git pull --rebase -q || { git rebase --abort; git pull --no-rebase -q -X ours; }
+                git push -q || echo "push failed, will retry next round"
+              fi
+            else echo "scan failed, trying again next round"; fi
+            wait=$((300 - (SECONDS - start)))           # next scan 5 minutes after this one started
+            if [ $wait -gt 0 ] && [ $((SECONDS + wait)) -lt $end ]; then sleep $wait; fi
+          done

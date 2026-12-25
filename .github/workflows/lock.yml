@@ -1,0 +1,27 @@
+name: Lock
+# Works out the public half of the lock from the secret in GitHub's own box and saves it as lock.json.
+# Runs by hand, and once a day so a new secret is picked up by itself before the daily reshuffle.
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "11 8 * * *"
+permissions: {contents: write}
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q cryptography || pip install -q cryptography
+      - env:
+          LOCK: ${{ secrets.LOCK }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: |
+          python watcher.py key
+          git add lock.json
+          git diff --cached --quiet && exit 0
+          git -c user.name=lock -c user.email=lock@users.noreply.github.com commit -qm "Update"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
