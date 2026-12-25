@@ -25271,7 +25271,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-25T06:05:51Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "STT"
@@ -25403,7 +25403,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-25T01:39:04Z",
   "tp": {
-   "checked": "2026-12-25T04:15:11Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "PHX"
@@ -34161,7 +34161,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-25T05:55:54Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "HKG"
@@ -34198,6 +34198,16 @@
      "url": "https://www.aviasales.com/search/NYC1003HKG17031?t=AC18046584001804805400001670LGAYULNRTHKG18052803001805363580002108HKGYVRYULLGA_6e744fb9f0f4d76240e7dcb20d53278b_69851&search_date=21122026&expected_price_uuid=01a29aee-0aca-8040-a5a0-35dace3d8f9a&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=p2M99XQGubGtuE65bIUuoA&expected_price_source=share&expected_price_currency=usd&expected_price=845&marker=824481"
     },
     {
+     "depart": "2027-01-14",
+     "return": "2027-01-20",
+     "from": "JFK",
+     "price": 868,
+     "airline": "AA",
+     "stops": 2,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC1401HKG20011?t=PR17999370001800093900001835JFKLAXMNLHKG18004518001800485100001335HKGMNLJFK_b4ff738c99fc0073a2ea753397fccc2c_71163&search_date=25122026&expected_price_uuid=01a2ab8f-cee6-8040-673d-5c9a54f88dc1&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=d_jhK3gPJXNdisfSIm8RHA&expected_price_source=share&expected_price_currency=usd&expected_price=868&marker=824481"
+    },
+    {
      "depart": "2027-01-11",
      "return": "2027-02-26",
      "from": "LGA",
@@ -34218,16 +34228,6 @@
      "url": "https://www.aviasales.com/search/NYC0604HKG20041?t=PR18069768001807092900001215JFKMNLHKG18082290001808263800001300HKGMNLJFK_fb1de577d3528739a8103c14f91fa4ac_73159&search_date=18122026&expected_price_uuid=01a288b2-182b-8030-ecdf-1d2a94d32c2d&static_fare_key=TY%7CP1%7CH1%7CL1_2_30%7CCH0%7CR0%7CTBC1&itinerary_key=tcAsurSVFCTNUK1sdAVdzA&expected_price_source=share&expected_price_currency=usd&expected_price=879&marker=824481"
     },
     {
-     "depart": "2027-02-26",
-     "return": "2027-03-09",
-     "from": "JFK",
-     "price": 888,
-     "airline": "AI",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC2602HKG09031?t=AI18036429001803795300001760JFKDELHKG18045996001804626900001235HKGICNEWR_6f4851484141b00561800da7f35c2ffb_74087&search_date=18122026&expected_price_uuid=01a287e7-d8c4-8031-6847-c1b21235f712&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fKYERohhus5ixscOTE6aGA&expected_price_source=share&expected_price_currency=usd&expected_price=888&marker=824481"
-    },
-    {
      "depart": "2027-01-21",
      "return": "2027-01-28",
      "from": "JFK",
@@ -34238,16 +34238,6 @@
      "url": "https://www.aviasales.com/search/NYC2101HKG28011?t=CX18005388001800644100000975JFKHKG18011286001801137600000930HKGJFK_e378c4ac4ad5f319f784a769d18b69e2_97455&search_date=20122026&expected_price_uuid=01a294cf-44d6-8040-a387-c478d73fe24d&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=FPiuvPFqg0cGDPyZlw4WFg&expected_price_source=share&expected_price_currency=usd&expected_price=1167&marker=824481"
     },
     {
-     "depart": "2027-02-26",
-     "return": "2027-03-09",
-     "from": "JFK",
-     "price": 1205,
-     "airline": "CX",
-     "stops": 0,
-     "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC2602HKG09031?t=CX18036324001803737100000965JFKHKG18045846001804593600000930HKGJFK_2b2a84d1d06b1a1d5ba815d99b68be4e_100535&search_date=18122026&expected_price_uuid=01a287e7-d8c4-8031-6847-c1b21235f712&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=EeN7PU0sJb5wCkCdVSRxyw&expected_price_source=share&expected_price_currency=usd&expected_price=1205&marker=824481"
-    },
-    {
      "depart": "2027-01-04",
      "return": "2027-01-13",
      "from": "JFK",
@@ -34256,6 +34246,16 @@
      "stops": 0,
      "stops_back": 0,
      "url": "https://www.aviasales.com/search/NYC0401HKG13011?t=CX17990700001799175300000975JFKHKG17998326001799841600000930HKGJFK_102cc7b7ba36eac0594261552416537c_104046&search_date=24122026&expected_price_uuid=01a2a79d-4ed7-8031-63f6-6ebc9798801c&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=iuCWiBj5gPss_zearszDvg&expected_price_source=share&expected_price_currency=usd&expected_price=1269&marker=824481"
+    },
+    {
+     "depart": "2027-01-14",
+     "return": "2027-01-20",
+     "from": "JFK",
+     "price": 1276,
+     "airline": "CX",
+     "stops": 0,
+     "stops_back": 0,
+     "url": "https://www.aviasales.com/search/NYC1401HKG20011?t=CX17999340001800039300000975JFKHKG18004374001800446400000930HKGJFK_75da3a049b9a0513a864fb6ef33daebe_104646&search_date=25122026&expected_price_uuid=01a2ab8f-cee6-8040-673d-5c9a54f88dc1&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR1%7CTBC1&itinerary_key=BBt5h1Pj4XTME1pMxR6L0A&expected_price_source=share&expected_price_currency=usd&expected_price=1276&marker=824481"
     },
     {
      "depart": "2027-01-15",
@@ -273747,7 +273747,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=JBL+PartyBox+130+200W+Wireless+Party+Speaker",
   "exact": false,
-  "checked_at": "2026-12-24T22:01:23Z",
+  "checked_at": "2026-12-25T07:03:30Z",
   "taste": -1.04
  },
  {
@@ -390022,7 +390022,7 @@
   "was": 140.0,
   "found_at": "2026-12-20T00:30:23Z",
   "seen_at": "2026-12-25T03:56:46Z",
-  "checked_at": "2026-12-20T00:30:23Z",
+  "checked_at": "2026-12-25T07:00:40Z",
   "image": "https://cdn.shopify.com/s/files/1/0274/3779/3332/files/5099673fda06a2fc7f52559f3ab771dbbc65ca9f.jpg?v=1772128436",
   "gender": "women",
   "kind": "Sandal · BATCH_2026-2-10-MF finalsale|yes Markdown MDW Mules Published SKU|V-NALENA-MNA03 Woven YGroup_nalena",
@@ -390059,7 +390059,7 @@
   "was": 140.0,
   "found_at": "2026-12-20T00:30:23Z",
   "seen_at": "2026-12-25T03:56:46Z",
-  "checked_at": "2026-12-20T00:30:23Z",
+  "checked_at": "2026-12-25T07:00:41Z",
   "image": "https://cdn.shopify.com/s/files/1/0274/3779/3332/files/d0c4c1bd9e7723b53b5cc965443c5164247d5f0a.jpg?v=1772128433",
   "gender": "women",
   "kind": "Sandal · BATCH_2026-2-10-MF finalsale|yes Markdown MDW Metal Mules Published SKU|V-NALENA-MNA01 Woven YGroup_nalena",
@@ -390097,7 +390097,7 @@
   "was": 160.0,
   "found_at": "2026-12-20T00:30:23Z",
   "seen_at": "2026-12-25T03:56:46Z",
-  "checked_at": "2026-12-20T00:30:23Z",
+  "checked_at": "2026-12-25T07:00:41Z",
   "image": "https://cdn.shopify.com/s/files/1/0274/3779/3332/files/5786595ddf120434a8ced31638835863d65c542d.jpg?v=1772038727",
   "gender": "women",
   "kind": "Casual · ballet BATCH_2026-2-10-MF finalsale|yes Luxe Flats Markdown Published SKU|V-GODEA2-LNA02 Woven YGroup_godea",
@@ -390128,7 +390128,7 @@
   "was": 130.0,
   "found_at": "2026-12-20T00:30:23Z",
   "seen_at": "2026-12-25T03:56:46Z",
-  "checked_at": "2026-12-20T00:30:23Z",
+  "checked_at": "2026-12-25T07:00:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0274/3779/3332/files/a80abd18e8e613d4f2e3e0a89b6cd51541d1c795.jpg?v=1772128442",
   "gender": "women",
   "kind": "Sandal · Barely There BATCH_2026-2-10-MF finalsale|yes Markdown MDW Metal Published SKU|V-ESTE-BLK01 Trends_Ankle Wraps YGroup_este",
@@ -390166,7 +390166,7 @@
   "was": 130.0,
   "found_at": "2026-12-20T00:30:23Z",
   "seen_at": "2026-12-25T03:56:46Z",
-  "checked_at": "2026-12-20T00:30:23Z",
+  "checked_at": "2026-12-25T07:00:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0274/3779/3332/files/b8c29614aeaf96b388e64a2aa0bf0f4ace2aae53.jpg?v=1772128433",
   "gender": "women",
   "kind": "Sandal · Barely There BATCH_2026-2-10-MF finalsale|yes Markdown MDW Metal Published SKU|V-ESTE-SIL01 Trends_Ankle Wraps YGroup_este",
@@ -390199,7 +390199,7 @@
   "was": 130.0,
   "found_at": "2026-12-20T00:30:23Z",
   "seen_at": "2026-12-25T03:56:46Z",
-  "checked_at": "2026-12-20T00:30:23Z",
+  "checked_at": "2026-12-25T07:00:44Z",
   "image": "https://cdn.shopify.com/s/files/1/0274/3779/3332/files/2cccce8ad56baf57de4680f62985f86ea485a626.jpg?v=1772128433",
   "gender": "women",
   "kind": "Sandal · Barely There BATCH_2026-2-10-MF finalsale|yes Markdown MDW Metal Published SKU|V-ESTE-MNA01 Trends_Ankle Wraps YGroup_este",
@@ -390234,7 +390234,7 @@
   "was": 160.0,
   "found_at": "2026-12-20T00:30:23Z",
   "seen_at": "2026-12-25T03:56:46Z",
-  "checked_at": "2026-12-20T00:30:23Z",
+  "checked_at": "2026-12-25T07:00:44Z",
   "image": "https://cdn.shopify.com/s/files/1/0274/3779/3332/files/0d468439f9a3351e12b65b6caa3860307b53b3ea.jpg?v=1772207959",
   "gender": "women",
   "kind": "Sandal · Barely There BATCH_2025-12-2-MF finalsale|yes Lowkey Markdown MDW Published SKU|V-GINEVA-GOL01 YGroup_gineva",
@@ -390263,7 +390263,7 @@
   "was": 120.0,
   "found_at": "2026-12-20T00:30:23Z",
   "seen_at": "2026-12-25T03:56:46Z",
-  "checked_at": "2026-12-20T00:30:23Z",
+  "checked_at": "2026-12-25T07:00:45Z",
   "image": "https://cdn.shopify.com/s/files/1/0274/3779/3332/files/efb82a33b8a43d53e38bd7403a05a35feda842f2.jpg?v=1772128440",
   "gender": "women",
   "kind": "Casual · BATCH_2026-2-10-MF finalsale|yes Luxe Flats Markdown Mesh Mules Published SKU|V-LARISSA2-BLK01 YGroup_larissa",
@@ -390297,7 +390297,7 @@
   "was": 140.0,
   "found_at": "2026-12-20T00:30:23Z",
   "seen_at": "2026-12-25T03:56:46Z",
-  "checked_at": "2026-12-20T00:30:23Z",
+  "checked_at": "2026-12-25T07:00:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0274/3779/3332/files/8ad933d3c63539915fc2b9aedda96f153bb86b4a.jpg?v=1772128438",
   "gender": "women",
   "kind": "Casual · BATCH_2026-2-10-MF finalsale|yes Luxe Flats Markdown Published SKU|V-EMILLIA-IVO01 Woven YGroup_emillia",
@@ -515072,7 +515072,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-25T02:27:40Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "JED"
@@ -536889,7 +536889,7 @@
   "store": "Target",
   "similar": "https://www.target.com/s?searchTerm=LEGO+Pok+mon+Iconic+Trainer+Moments+Pok+Ball+72154+%2BFS",
   "exact": false,
-  "checked_at": "2026-12-24T22:01:24Z",
+  "checked_at": "2026-12-25T07:03:30Z",
   "taste": -1.04
  },
  {
@@ -556497,7 +556497,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-24T23:25:06Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "PNH"
@@ -557370,22 +557370,12 @@
   "route_fixed2": true,
   "tried_at": "2026-12-25T05:56:03Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "STI"
    ],
    "trips": [
-    {
-     "depart": "2027-01-15",
-     "return": "2027-01-29",
-     "from": "JFK",
-     "price": 197,
-     "airline": "AA",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC1501STI29011?t=AA18000376801800134940001561JFKMIASTI18012070801801242000000642STIMIALGA_ca8f6b9c499ab0d0759f7cce540b0701_16186&search_date=24122026&expected_price_uuid=01a2a9cc-a358-8040-6d7b-73fa408b693f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1WZWwMhsZZck-86wfgk7rg&expected_price_source=share&expected_price_currency=usd&expected_price=197&marker=824481"
-    },
     {
      "depart": "2027-01-23",
      "return": "2027-01-30",
@@ -557417,6 +557407,16 @@
      "url": "https://www.aviasales.com/search/NYC1801STI01021?t=B618002901001800320340000444JFKFLLSTI18015177601801560600000774STISJUEWR_14d498b897f0a3be8f5ae3033a36c07b_32473&search_date=21122026&expected_price_uuid=01a296d5-bf13-8040-2690-547f2c6b0411&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cuPko__hmTKULvXZHc7y7A&expected_price_source=share&expected_price_currency=usd&expected_price=389&marker=824481"
     },
     {
+     "depart": "2027-01-15",
+     "return": "2027-01-29",
+     "from": "JFK",
+     "price": 401,
+     "airline": "AA",
+     "stops": 1,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC1501STI29011?t=AA18000376801800134940001561JFKMIASTI18012070801801242000000642STIMIALGA_ca8f6b9c499ab0d0759f7cce540b0701_32883&search_date=25122026&expected_price_uuid=01a2abb1-4deb-8040-a5fd-9c3d49d5c403&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1WZWwMhsZZck-86wfgk7rg&expected_price_source=share&expected_price_currency=usd&expected_price=401&marker=824481"
+    },
+    {
      "depart": "2027-02-18",
      "return": "2027-03-01",
      "from": "JFK",
@@ -557435,16 +557435,6 @@
      "stops": 0,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC1601STI24011?t=B618001221001800139500000230JFKSTI18007750801800871140001661STIMIALGA_4ed2a85a751cc5ef9c14f136158d3573_35756&search_date=23122026&expected_price_uuid=01a2a4b7-4763-8040-6c43-7c848d609c75&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=i9Efv9YXPJYqp0Rt6zMjsw&expected_price_source=share&expected_price_currency=usd&expected_price=432&marker=824481"
-    },
-    {
-     "depart": "2027-01-15",
-     "return": "2027-01-29",
-     "from": "EWR",
-     "price": 291,
-     "airline": "UA",
-     "stops": 0,
-     "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC1501STI29011?t=UA18000394801800057060000233EWRSTI18012024001801213500000245STIEWR_f2d7cfc9dea6c3cf61c38504d12fb751_23841&search_date=24122026&expected_price_uuid=01a2a9cc-a358-8040-6d7b-73fa408b693f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ulGFtfgjai4KpbUF-QiMaw&expected_price_source=share&expected_price_currency=usd&expected_price=291&marker=824481"
     },
     {
      "depart": "2027-02-02",
@@ -557495,6 +557485,16 @@
      "stops": 0,
      "stops_back": 0,
      "url": "https://www.aviasales.com/search/NYC2502STI14031?t=B618035693401803586740000230JFKSTI18050028001805016360000226STIJFK_827e7f6ee3e19be32c668fcd97b3defb_32491&search_date=23122026&expected_price_uuid=01a2a18c-fc8d-8040-ac7d-e35ecc48904a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zfmjEoocVVM6vJqOlfHeNg&expected_price_source=share&expected_price_currency=usd&expected_price=393&marker=824481"
+    },
+    {
+     "depart": "2027-01-23",
+     "return": "2027-01-30",
+     "from": "JFK",
+     "price": 393,
+     "airline": "B6",
+     "stops": 0,
+     "stops_back": 0,
+     "url": "https://www.aviasales.com/search/NYC2301STI30011?t=B618007218001800739260000231JFKSTI18012756001801285920000232STIEWR_83cf842ef7005c0f9d5ba6eb7ea0c49d_32493&search_date=23122026&expected_price_uuid=01a2a1b5-7b74-8040-293d-90b856ab54c2&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=he_ywtu4dUWO2GVGqJ_BoA&expected_price_source=share&expected_price_currency=usd&expected_price=393&marker=824481"
     }
    ]
   },
@@ -643330,7 +643330,7 @@
   "exact": false,
   "checked_at": "2026-12-21T00:26:43Z",
   "taste": -2.43,
-  "tried_at": "2026-12-24T22:01:24Z"
+  "tried_at": "2026-12-25T07:03:31Z"
  },
  {
   "id": "c2e486d11f4dd81f",
@@ -677604,7 +677604,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-25T03:49:37Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "OPO"
@@ -678055,7 +678055,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-25T04:38:51Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "PLS"
@@ -682945,7 +682945,7 @@
   "store": "Bestbuy",
   "similar": "https://www.bestbuy.com/site/searchpage.jsp?st=Apple+MacBook+Air+Laptop+w+M5+Chip+13.6+16GB+RAM+512GB+SSD",
   "exact": false,
-  "checked_at": "2026-12-24T22:01:25Z",
+  "checked_at": "2026-12-25T07:03:32Z",
   "taste": -3.35
  },
  {
@@ -683006,7 +683006,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Acer+Aspire+Go+15+Core+3+N355+15.6+Laptop+PC+for",
   "exact": false,
-  "tried_at": "2026-12-24T22:01:25Z",
+  "tried_at": "2026-12-25T07:03:32Z",
   "taste": -2.77,
   "pic_tried": true
  },
@@ -683054,7 +683054,7 @@
   "source_url": "https://slickdeals.net/f/20569647-round-trip-atlanta-houston-or-vice-versa-117-nonstop-airfares-on-delta-air-lines-be-travel-january-february-2027?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "exact": false,
   "similar": "https://www.google.com/travel/flights?q=Flights%20Atlanta%20-%20Houston%20or%20Vice%20Versa",
-  "checked_at": "2026-12-24T22:01:26Z",
+  "checked_at": "2026-12-25T07:03:33Z",
   "taste": -3.84
  },
  {
@@ -685183,7 +685183,7 @@
   "tried_at": "2026-12-24T22:37:43Z",
   "taste": -4.53,
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "SJU"
@@ -685203,11 +685203,11 @@
      "depart": "2027-01-25",
      "return": "2027-02-03",
      "from": "LGA",
-     "price": 154,
+     "price": 153,
      "airline": "F9",
      "stops": 1,
      "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC2501SJU03021?t=F918008691001800899640000449LGAATLSJU18016663201801699320000610SJUATLEWR_45bf380ee04f21241ee36d30a409d1ca_12760&search_date=24122026&expected_price_uuid=01a2a5c1-b435-8040-26b9-66f812d45e38&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4iDRGW5AOQW_xzoJZhCEag&expected_price_source=share&expected_price_currency=usd&expected_price=154&marker=824481"
+     "url": "https://www.aviasales.com/search/NYC2501SJU03021?t=F918008691001800899640000449LGAATLSJU18016663201801699320000610SJUATLEWR_45bf380ee04f21241ee36d30a409d1ca_12559&search_date=25122026&expected_price_uuid=01a2abf3-9094-8040-a65e-e6dae35b073e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4iDRGW5AOQW_xzoJZhCEag&expected_price_source=share&expected_price_currency=usd&expected_price=153&marker=824481"
     },
     {
      "depart": "2027-02-18",
@@ -685270,16 +685270,6 @@
      "url": "https://www.aviasales.com/search/NYC3001SJU03021?t=B618013377601801355760000240EWRSJU18016422001801653120000242SJUJFK_2b6d8c0260ea283db0089f911772b793_18777&search_date=20122026&expected_price_uuid=01a295d5-dc19-8040-a30e-2920f39f7f5b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=v0H-lr2oVmCMMLyJGUobTw&expected_price_source=share&expected_price_currency=usd&expected_price=225&marker=824481"
     },
     {
-     "depart": "2027-01-25",
-     "return": "2027-02-03",
-     "from": "JFK",
-     "price": 225,
-     "airline": "B6",
-     "stops": 0,
-     "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC2501SJU03021?t=UA18009030001800920940000239JFKSJU18016663201801678200000258SJUEWR_ee3dc8dafa9fc52bd6ecb1181ef426a8_18643&search_date=24122026&expected_price_uuid=01a2a5c1-b435-8040-26b9-66f812d45e38&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1vHp0rMHcFlNdRDJpqBGrA&expected_price_source=share&expected_price_currency=usd&expected_price=225&marker=824481"
-    },
-    {
      "depart": "2027-01-18",
      "return": "2027-01-29",
      "from": "EWR",
@@ -685288,6 +685278,16 @@
      "stops": 0,
      "stops_back": 0,
      "url": "https://www.aviasales.com/search/NYC1801SJU29011?t=UA18003009601800318960000240EWRSJU18011883001801200240000259SJUEWR_92b552c9652e2f28b3be13a844693e13_19428&search_date=22122026&expected_price_uuid=01a2a01c-9a6d-8040-6bcb-133fead9400f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=A6Sf34cdcB7zNZrYH7wr8A&expected_price_source=share&expected_price_currency=usd&expected_price=235&marker=824481"
+    },
+    {
+     "depart": "2027-01-25",
+     "return": "2027-02-03",
+     "from": "EWR",
+     "price": 241,
+     "airline": "UA",
+     "stops": 0,
+     "stops_back": 0,
+     "url": "https://www.aviasales.com/search/NYC2501SJU03021?t=UA18009057601800923760000240EWRSJU18016203001801632240000259SJUEWR_431fb856828fa0ae2c3ab913361a5f85_19740&search_date=25122026&expected_price_uuid=01a2abf3-9094-8040-a65e-e6dae35b073e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lsj6qETinL57EGxW2oEnUQ&expected_price_source=share&expected_price_currency=usd&expected_price=241&marker=824481"
     },
     {
      "depart": "2027-01-17",
@@ -685556,7 +685556,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-25T00:33:04Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "PUJ"
@@ -687111,27 +687111,6 @@
   "image": "https://n.nordstrommedia.com/it/d2c8c8c8-e1f6-4384-9ff5-c460006d57e1.jpeg?h=368&w=240&dpr=2",
   "gender": "women",
   "taste": -4.11
- },
- {
-  "id": "3cd011e0cf5893df",
-  "title": "DKNY Jeans Hi Rise Trouser Jeans",
-  "url": "https://www.nordstromrack.com/s/dkny-jeans-hi-rise-trouser-jeans/8993903?color=44444FWAML",
-  "exact": true,
-  "similar": "https://www.google.com/search?tbm=shop&q=DKNY+Jeans+Hi+Rise+Trouser+Jeans",
-  "why": "81% off at Nordstrom Rack",
-  "category": "fashion",
-  "store": "Nordstrom Rack",
-  "store_reader": "Nordstrom Rack",
-  "urgent": false,
-  "hot": true,
-  "pct": 81,
-  "price": 16.86,
-  "was": 89.0,
-  "found_at": "2026-12-22T06:19:10Z",
-  "seen_at": "2026-12-22T06:19:10Z",
-  "checked_at": "2026-12-22T06:19:10Z",
-  "image": "https://n.nordstrommedia.com/it/41d302c7-6360-4c95-9563-47e66ff1fe96.jpeg?h=368&w=240&dpr=2",
-  "taste": -2.37
  },
  {
   "id": "3060b6bd5ef159da",
@@ -701424,7 +701403,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-25T06:05:53Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "DPS"
@@ -701519,7 +701498,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Ace+Hardware+25+Off+single+item+under",
   "exact": false,
-  "checked_at": "2026-12-24T22:01:21Z",
+  "checked_at": "2026-12-25T07:03:27Z",
   "taste": -0.23
  },
  {
@@ -701541,7 +701520,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Sunset+Inn",
   "exact": false,
-  "checked_at": "2026-12-24T22:01:22Z",
+  "checked_at": "2026-12-25T07:03:29Z",
   "taste": -2.69
  },
  {
@@ -705683,7 +705662,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-25T00:28:19Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "PUJ"
@@ -721215,7 +721194,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20FLL&hl=en&gl=us&curr=USD",
   "tried_at": "2026-12-24T23:25:03Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "FLL"
@@ -734265,7 +734244,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20EWR%20to%20ICN&hl=en&gl=us&curr=USD",
   "checked_at": "2026-12-25T04:04:32Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "ICN"
@@ -734418,7 +734397,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20Detroit%20-%20New%20York%20or%20Vice%20Versa",
   "checked_at": "2026-12-25T04:04:32Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "DTT"
@@ -779764,7 +779743,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20GIG&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "GIG"
@@ -779778,7 +779757,7 @@
      "airline": "CM",
      "stops": 1,
      "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC0204GIG09041?t=CM18067101001806764400000845JFKPTYGIG18072870001807373820001507GIGPTYJFK_899ce6dd462830f3ce73276366c9a38a_41657&search_date=25122026&expected_price_uuid=01a2aaa9-e7a3-8031-2244-2186255fedca&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QzkMOyj3uP2-BidpE-B5eg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=508&marker=824481"
+     "url": "https://www.aviasales.com/search/NYC0204GIG09041?t=CM18067101001806764400000845JFKPTYGIG18072870001807373820001507GIGPTYJFK_899ce6dd462830f3ce73276366c9a38a_41657&search_date=25122026&expected_price_uuid=01a2abb1-3fa2-8040-6aac-66bb451bc9d4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QzkMOyj3uP2-BidpE-B5eg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=508&marker=824481"
     },
     {
      "depart": "2027-03-01",
@@ -797200,7 +797179,7 @@
  {
   "id": "0b729dcd088ce1e2",
   "title": "Khloé Kardashian Almost Always 3-Piece Gift Set for $49 + free shipping w/ $35",
-  "url": "https://www.google.com/search?tbm=shop&q=Khlo+Kardashian+Almost+Always+3-Piece+Gift+Set+for",
+  "url": "https://www.dealnews.com/Khlo-Kardashian-Almost-Always-3-Piece-Gift-Set-for-49-free-shipping-w-35/22533573.html?iref=rss",
   "why": "",
   "category": "fragrance",
   "urgent": false,
@@ -797215,13 +797194,12 @@
   "exact": false,
   "tried_at": "2026-12-24T22:37:47Z",
   "taste": -1.04,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "e314fb41b7456ef9",
   "title": "Burberry Hero Eau de Toilette & Eau de Parfum 2-Piece Mini Cologne Gift Set for $29 + free shipping w/ $35",
-  "url": "https://www.google.com/search?tbm=shop&q=Burberry+Hero+Eau+de+Toilette+%26+Eau+de+Parfum+2-Piece+Mini+Cologne+Gift+Set+for",
+  "url": "https://www.dealnews.com/Burberry-Hero-Eau-de-Toilette-Eau-de-Parfum-2-Piece-Mini-Cologne-Gift-Set-for-29-free-shipping-w-35/22533556.html?iref=rss",
   "why": "",
   "category": "fragrance",
   "urgent": false,
@@ -797236,13 +797214,12 @@
   "exact": false,
   "tried_at": "2026-12-24T22:43:18Z",
   "taste": -1.04,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "334d6b35efc0611b",
   "title": "Hisense M7 50M7SR 50\" 4K UHD Smart Roku TV for $200 + free shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=Hisense+M7+50M7SR+50+4K+UHD+Smart+Roku+TV+for",
+  "url": "https://www.dealnews.com/products/Hisense/Hisense-M7-50-M7-SR-50-4-K-UHD-Smart-Roku-TV/575797.html?iref=rss",
   "why": "",
   "category": "tech",
   "urgent": false,
@@ -797257,13 +797234,12 @@
   "exact": false,
   "tried_at": "2026-12-24T22:48:10Z",
   "taste": -1.73,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "6124cc52f148cdc3",
   "title": "Yamaha Deals at Musician's Friend: Up to 30% off + free shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=Yamaha+Deals+at+Musician%27s+Friend+Up+to+30+off+%2B",
+  "url": "https://www.dealnews.com/Yamaha-Deals-at-Musicians-Friend-Up-to-30-off-free-shipping/22533494.html?iref=rss",
   "why": "",
   "category": "tech",
   "urgent": false,
@@ -797279,8 +797255,7 @@
   "exact": false,
   "tried_at": "2026-12-24T22:48:10Z",
   "taste": -0.69,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "f0b0b9bcf5f6df74",
@@ -797328,7 +797303,7 @@
  {
   "id": "59386cc831b6d2e6",
   "title": "Hisense VoyageBoom Portable Bluetooth Speaker for $200 + free shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=Hisense+VoyageBoom+Portable+Bluetooth+Speaker+for",
+  "url": "https://www.dealnews.com/products/Hisense/Hisense-Voyage-Boom-Portable-Bluetooth-Speaker/575805.html?iref=rss",
   "why": "",
   "category": "everything",
   "urgent": false,
@@ -797343,8 +797318,7 @@
   "exact": false,
   "tried_at": "2026-12-24T23:52:36Z",
   "taste": -1.04,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "170bd84add43deb6",
@@ -797398,7 +797372,7 @@
  {
   "id": "79f1c840cf8e5bbb",
   "title": "Amazon Essentials Women's Fine Gauge Ribbed Polo Cardigan Sweater (Various) $5.99 + Free Shipping w/ Prime or $6 Fee per Order",
-  "url": "https://www.google.com/search?q=site%3Awoot.com+Amazon+Essentials+Women%27s+Fine+Gauge+Ribbed+Polo+Cardigan+Sweater",
+  "url": "https://slickdeals.net/f/20581476-amazon-essentials-women-s-fine-gauge-ribbed-polo-cardigan-sweater-various-5-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Similar to your search “Cardigan men”",
   "category": "fashion",
   "urgent": false,
@@ -797414,8 +797388,7 @@
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Amazon+Essentials+Women%27s+Fine+Gauge+Ribbed+Polo+Cardigan+Sweater",
   "exact": false,
   "checked_at": "2026-12-24T23:35:05Z",
-  "taste": -2.89,
-  "link_tried3": true
+  "taste": -2.89
  },
  {
   "id": "4e2297332ac6db1f",
@@ -797441,7 +797414,7 @@
  {
   "id": "4f91a69a48b90115",
   "title": "Marlincare Adults' Rechargeable Sonic Electric Toothbrush w/ 4 Brush Heads & Travel Case (Blue) $17.99 + Free Shipping w/ Prime or $6 Fee per Order",
-  "url": "https://www.google.com/search?q=site%3Awoot.com+Marlincare+Adults%27+Rechargeable+Sonic+Electric+Toothbrush+w+4+Brush+Heads+%26+Trav",
+  "url": "https://slickdeals.net/f/20581359-marlincare-adults-rechargeable-sonic-electric-toothbrush-w-4-brush-heads-travel-case-blue-17-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Found for your search “Travel”",
   "category": "tech",
   "urgent": false,
@@ -797457,8 +797430,7 @@
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Marlincare+Adults%27+Rechargeable+Sonic+Electric+Toothbrush+w+4+Brush+Heads+%26+Trav",
   "exact": false,
   "checked_at": "2026-12-24T23:15:29Z",
-  "taste": -3.08,
-  "link_tried3": true
+  "taste": -3.08
  },
  {
   "id": "cb7b52cbf228eb25",
@@ -797586,7 +797558,7 @@
  {
   "id": "29ca84cd6e9b6578",
   "title": "1-Kg Polymaker ABS Pro 1.75mm 3D Printer Filament (Various Colors) 5 for $25 & More + $6 S&H",
-  "url": "https://www.google.com/search?tbm=shop&q=1-Kg+Polymaker+ABS+Pro+1.75mm+3D+Printer+Filament+5+for",
+  "url": "https://slickdeals.net/f/20580585-1-kg-polymaker-abs-pro-1-75mm-3d-printer-filament-various-colors-5-for-25-more-6-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Found for your search “printer”",
   "category": "everything",
   "urgent": false,
@@ -797602,13 +797574,12 @@
   "similar": "https://www.google.com/search?tbm=shop&q=1-Kg+Polymaker+ABS+Pro+1.75mm+3D+Printer+Filament+5+for",
   "exact": false,
   "checked_at": "2026-12-24T23:34:51Z",
-  "taste": -1.04,
-  "link_tried3": true
+  "taste": -1.04
  },
  {
   "id": "8ea20ea001b46577",
   "title": "UJOY3D 5kg Mixed-Color PLA+ Elite 1.75mm 3D Printer Filament $38.4 + Free Shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=UJOY3D+5kg+Mixed-Color+PLA%2B+Elite+1.75mm+3D+Printer+Filament",
+  "url": "https://slickdeals.net/f/20573784-ujoy3d-5kg-mixed-color-pla-elite-1-75mm-3d-printer-filament-38-4-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Found for your search “printer”",
   "category": "everything",
   "urgent": false,
@@ -797624,13 +797595,12 @@
   "similar": "https://www.google.com/search?tbm=shop&q=UJOY3D+5kg+Mixed-Color+PLA%2B+Elite+1.75mm+3D+Printer+Filament",
   "exact": false,
   "checked_at": "2026-12-24T23:34:51Z",
-  "taste": -1.04,
-  "link_tried3": true
+  "taste": -1.04
  },
  {
   "id": "cb46d3e8b3f22dcd",
   "title": "KINGROON 10kg Mixed-Color PETG 1.75mm 3D Printer Filament 10-Spool Bundle $63.7 + Free Shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=KINGROON+10kg+Mixed-Color+PETG+1.75mm+3D+Printer+Filament+10-Spool+Bundle",
+  "url": "https://slickdeals.net/f/20573763-kingroon-10kg-mixed-color-petg-1-75mm-3d-printer-filament-10-spool-bundle-63-7-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Found for your search “printer”",
   "category": "everything",
   "urgent": false,
@@ -797646,8 +797616,7 @@
   "similar": "https://www.google.com/search?tbm=shop&q=KINGROON+10kg+Mixed-Color+PETG+1.75mm+3D+Printer+Filament+10-Spool+Bundle",
   "exact": false,
   "checked_at": "2026-12-24T23:34:52Z",
-  "taste": -0.23,
-  "link_tried3": true
+  "taste": -0.23
  },
  {
   "id": "a2fa2838064523f9",
@@ -797674,7 +797643,7 @@
  {
   "id": "63d6dff58f7d37e2",
   "title": "FLASHFORGE Creator 5 Pro 4-Extruder Multicolor 3D Printer w/ Heated Chamber $554.9 + Free S/H",
-  "url": "https://www.google.com/search?tbm=shop&q=FLASHFORGE+Creator+5+Pro+4-Extruder+Multicolor+3D+Printer+w+Heated+Chamber",
+  "url": "https://slickdeals.net/f/20573004-flashforge-creator-5-pro-4-extruder-multicolor-3d-printer-w-heated-chamber-554-9-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Found for your search “printer”",
   "category": "everything",
   "urgent": false,
@@ -797690,8 +797659,7 @@
   "similar": "https://www.google.com/search?tbm=shop&q=FLASHFORGE+Creator+5+Pro+4-Extruder+Multicolor+3D+Printer+w+Heated+Chamber",
   "exact": false,
   "checked_at": "2026-12-24T23:34:53Z",
-  "taste": -1.1,
-  "link_tried3": true
+  "taste": -1.1
  },
  {
   "id": "87bd0ac82085e19d",
@@ -825031,28 +824999,6 @@
   "taste": -1.04
  },
  {
-  "id": "f9d258a75584832c",
-  "title": "365 by Whole Foods Market, Organic Spaghetti, 16 Ounce~$1.51 With S&S @ Amazon",
-  "url": "https://www.amazon.com/dp/B074H6G7GX",
-  "why": "Similar to your search “Men’s rudsak coa”",
-  "category": "amazon",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 1.51,
-  "found_at": "2026-12-24T08:25:16Z",
-  "posted_at": "2026-12-24T06:43:04Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/image-pool/products/deal-image-fallback-bb-1.png",
-  "source_url": "https://slickdeals.net/f/20582016-365-by-whole-foods-market-organic-spaghetti-16-ounce-1-51-with-s-s-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=365+by+Whole+Foods+Market+Organic+Spaghetti+16+Ounce",
-  "checked_at": "2026-12-25T04:56:22Z",
-  "taste": -1.04
- },
- {
   "id": "5cfdba03cbe2c4c7",
   "title": "Avia Women's Ottoman Full Zip Bomber Jacket $10 + Free Shipping w/ Walmart+ or on $35+",
   "url": "https://www.walmart.com/search?q=Avia+Women%27s+Ottoman+Full+Zip+Bomber+Jacket",
@@ -825427,7 +825373,7 @@
   "store": "Amazon",
   "exact": true,
   "similar": "https://www.amazon.com/s?k=36-Count+Betty+Crocker+Fruit+Roll-Ups+Mini+Rolls",
-  "checked_at": "2026-12-24T22:01:17Z",
+  "checked_at": "2026-12-25T07:03:23Z",
   "taste": -1.04
  },
  {
@@ -825449,7 +825395,7 @@
   "store": "Amazon",
   "exact": true,
   "similar": "https://www.amazon.com/s?k=4-Pack+11.25-Oz+Nature%27s+Charm+Sweetened+Condensed+Oat+Milk",
-  "checked_at": "2026-12-24T22:01:17Z",
+  "checked_at": "2026-12-25T07:03:24Z",
   "taste": -1.04
  },
  {
@@ -825471,7 +825417,7 @@
   "store": "Amazon",
   "exact": true,
   "similar": "https://www.amazon.com/s?k=2-Pack+Vacplus+Pumice+Stone+Toilet+Bowl+Brush",
-  "checked_at": "2026-12-24T22:01:18Z",
+  "checked_at": "2026-12-25T07:03:24Z",
   "taste": -1.04
  },
  {
@@ -825493,7 +825439,7 @@
   "store": "Lowes",
   "similar": "https://www.lowes.com/search?searchTerm=Kobalt+CASESTACK+Slim+Tool+Box+in+Black+%2B+Free+S+H+Lowe+s",
   "exact": false,
-  "checked_at": "2026-12-24T22:01:18Z",
+  "checked_at": "2026-12-25T07:03:25Z",
   "taste": -2.08
  },
  {
@@ -825515,7 +825461,7 @@
   "store": "Amazon",
   "exact": true,
   "similar": "https://www.amazon.com/s?k=2.2-Oz+Amazon+Fresh+Black+Peppercorn+Grinder",
-  "checked_at": "2026-12-24T22:01:19Z",
+  "checked_at": "2026-12-25T07:03:26Z",
   "taste": -1.04
  },
  {
@@ -825537,7 +825483,7 @@
   "store": "Amazon",
   "exact": true,
   "similar": "https://www.amazon.com/s?k=12-Pack+BODYARMOR+ZERO+Sugar+Electrolyte+Drink",
-  "checked_at": "2026-12-24T22:01:20Z",
+  "checked_at": "2026-12-25T07:03:27Z",
   "taste": -1.04
  },
  {
@@ -825559,7 +825505,7 @@
   "store": "Amazon",
   "exact": true,
   "similar": "https://www.google.com/search?tbm=shop&q=",
-  "checked_at": "2026-12-24T22:01:21Z",
+  "checked_at": "2026-12-25T07:03:28Z",
   "taste": -0.08
  },
  {
@@ -825581,7 +825527,7 @@
   "similar": "https://www.google.com/search?q=site%3Awoot.com+JBL+Flip+7+Portable+Bluetooth+Speaker",
   "exact": false,
   "taste": -0.23,
-  "checked_at": "2026-12-24T22:01:26Z",
+  "checked_at": "2026-12-25T07:03:33Z",
   "link_tried3": true
  },
  {
@@ -825770,7 +825716,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-24T22:33:11Z",
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "ICN"
@@ -869812,7 +869758,7 @@
   "price": 49.9,
   "was": 71.9,
   "found_at": "2026-12-24T15:27:27Z",
-  "seen_at": "2026-12-25T05:03:15Z",
+  "seen_at": "2026-12-25T07:00:35Z",
   "checked_at": "2026-12-24T15:27:27Z",
   "image": "https://cdn.shopify.com/s/files/1/0538/5014/4944/files/H4D-HandPress-coffee-machine.jpg?v=1747969319",
   "kind": "Portable Coffee Machine · Portable Coffee Machine",
@@ -869834,7 +869780,7 @@
   "price": 589.0,
   "was": 739.0,
   "found_at": "2026-12-24T15:27:27Z",
-  "seen_at": "2026-12-25T05:03:15Z",
+  "seen_at": "2026-12-25T07:00:35Z",
   "checked_at": "2026-12-24T15:27:27Z",
   "image": "https://cdn.shopify.com/s/files/1/0538/5014/4944/files/HiBREW-H16-Fully_Automatic-Coffee-with-Grinder.jpg?v=1747705042",
   "colors": [
@@ -869859,7 +869805,7 @@
   "price": 599.0,
   "was": 719.0,
   "found_at": "2026-12-24T15:27:27Z",
-  "seen_at": "2026-12-25T05:03:15Z",
+  "seen_at": "2026-12-25T07:00:35Z",
   "checked_at": "2026-12-24T15:27:27Z",
   "image": "https://cdn.shopify.com/s/files/1/0538/5014/4944/files/H21_d81ff9fa-32c3-4210-9366-5cb99302a1a2.jpg?v=1792058169",
   "colors": [
@@ -869885,7 +869831,7 @@
   "price": 186.0,
   "was": 218.9,
   "found_at": "2026-12-24T15:27:27Z",
-  "seen_at": "2026-12-25T05:03:15Z",
+  "seen_at": "2026-12-25T07:00:35Z",
   "checked_at": "2026-12-24T15:27:27Z",
   "image": "https://cdn.shopify.com/s/files/1/0538/5014/4944/files/H11_01387538-24bb-4e91-b8a1-10c638720e2b.jpg?v=1740038465",
   "colors": [
@@ -869910,7 +869856,7 @@
   "price": 39.0,
   "was": 99.0,
   "found_at": "2026-12-24T15:27:28Z",
-  "seen_at": "2026-12-25T05:03:16Z",
+  "seen_at": "2026-12-25T07:00:36Z",
   "checked_at": "2026-12-24T15:27:28Z",
   "image": "https://cdn.shopify.com/s/files/1/0550/8205/7955/files/TrekGrind.png?v=1747854309",
   "kind": "Grinder · Espresso Machine Espresso Outlet LLC globo-product-options Shopify Collective",
@@ -869932,7 +869878,7 @@
   "price": 399.0,
   "was": 599.0,
   "found_at": "2026-12-24T15:27:28Z",
-  "seen_at": "2026-12-25T05:03:16Z",
+  "seen_at": "2026-12-25T07:00:36Z",
   "checked_at": "2026-12-24T15:27:28Z",
   "image": "https://cdn.shopify.com/s/files/1/0550/8205/7955/files/DF64_Gen_2_black_cup_new_base_b3af45a4-69df-45b8-ad3d-3ccfbcf05154.jpg?v=1737056278",
   "colors": [
@@ -869962,7 +869908,7 @@
   "price": 145.0,
   "was": 199.0,
   "found_at": "2026-12-24T15:27:29Z",
-  "seen_at": "2026-12-25T05:03:16Z",
+  "seen_at": "2026-12-25T07:00:36Z",
   "checked_at": "2026-12-24T15:27:29Z",
   "image": "https://cdn.shopify.com/s/files/1/0550/8205/7955/files/GF643_b0d689c5-e938-4e73-bcea-f04d9fb77074.png?v=1791226631",
   "kind": "Home Coffee Grinder · Espresso Outlet LLC Shopify Collective",
@@ -869984,7 +869930,7 @@
   "price": 449.0,
   "was": 599.0,
   "found_at": "2026-12-24T15:27:29Z",
-  "seen_at": "2026-12-25T05:03:16Z",
+  "seen_at": "2026-12-25T07:00:36Z",
   "checked_at": "2026-12-24T15:27:29Z",
   "image": "https://cdn.shopify.com/s/files/1/0550/8205/7955/files/Legato_15f9860f-8422-486b-8db2-60854ca246f3.jpg?v=1737056513",
   "colors": [
@@ -870013,7 +869959,7 @@
   "price": 1829.0,
   "was": 2399.0,
   "found_at": "2026-12-24T15:27:29Z",
-  "seen_at": "2026-12-25T05:03:16Z",
+  "seen_at": "2026-12-25T07:00:36Z",
   "checked_at": "2026-12-24T15:27:29Z",
   "image": "https://cdn.shopify.com/s/files/1/0550/8205/7955/files/Gallatin_Dual_Boiler_White_Background_b653c685-4a9f-4a76-bb0b-6dbb72fc1845.jpg?v=1772745086",
   "colors": [
@@ -870040,7 +869986,7 @@
   "price": 1149.0,
   "was": 1499.0,
   "found_at": "2026-12-24T15:27:29Z",
-  "seen_at": "2026-12-25T05:03:16Z",
+  "seen_at": "2026-12-25T07:00:36Z",
   "checked_at": "2026-12-24T15:27:29Z",
   "image": "https://cdn.shopify.com/s/files/1/0550/8205/7955/files/Gallatin_2-2.jpg?v=1772745129",
   "colors": [
@@ -870067,7 +870013,7 @@
   "price": 699.0,
   "was": 899.0,
   "found_at": "2026-12-24T15:27:29Z",
-  "seen_at": "2026-12-25T05:03:16Z",
+  "seen_at": "2026-12-25T07:00:36Z",
   "checked_at": "2026-12-24T15:27:29Z",
   "image": "https://cdn.shopify.com/s/files/1/0550/8205/7955/files/DF83V_f9beac01-f1b0-4b27-9a67-6ddf85672497.jpg?v=1737056397",
   "colors": [
@@ -870093,7 +870039,7 @@
   "price": 1499.0,
   "was": 1899.0,
   "found_at": "2026-12-24T15:27:29Z",
-  "seen_at": "2026-12-25T05:03:16Z",
+  "seen_at": "2026-12-25T07:00:36Z",
   "checked_at": "2026-12-24T15:27:29Z",
   "image": "https://cdn.shopify.com/s/files/1/0550/8205/7955/files/Gallatin_Dual_Boiler_White_Background_b653c685-4a9f-4a76-bb0b-6dbb72fc1845.jpg?v=1772745086",
   "colors": [
@@ -870120,7 +870066,7 @@
   "price": 399.0,
   "was": 499.0,
   "found_at": "2026-12-24T15:27:29Z",
-  "seen_at": "2026-12-25T05:03:16Z",
+  "seen_at": "2026-12-25T07:00:36Z",
   "checked_at": "2026-12-24T15:27:29Z",
   "image": "https://cdn.shopify.com/s/files/1/0550/8205/7955/files/CF63.png?v=1779904004",
   "colors": [
@@ -870145,7 +870091,7 @@
   "price": 499.0,
   "was": 599.0,
   "found_at": "2026-12-24T15:27:29Z",
-  "seen_at": "2026-12-25T05:03:16Z",
+  "seen_at": "2026-12-25T07:00:36Z",
   "checked_at": "2026-12-24T15:27:29Z",
   "image": "https://cdn.shopify.com/s/files/1/0550/8205/7955/files/DSC03654_white_3a66e5d9-4056-43cc-8686-cca0e7d68886.jpg?v=1737056327",
   "colors": [
@@ -870171,7 +870117,7 @@
   "price": 499.0,
   "was": 599.0,
   "found_at": "2026-12-24T15:27:29Z",
-  "seen_at": "2026-12-25T05:03:16Z",
+  "seen_at": "2026-12-25T07:00:36Z",
   "checked_at": "2026-12-24T15:27:29Z",
   "image": "https://cdn.shopify.com/s/files/1/0550/8205/7955/files/DF83_Gen_2_Main_Photo.jpg?v=1762373817",
   "colors": [
@@ -870198,7 +870144,7 @@
   "price": 429.0,
   "was": 650.0,
   "found_at": "2026-12-24T15:27:29Z",
-  "seen_at": "2026-12-25T05:03:16Z",
+  "seen_at": "2026-12-25T07:00:37Z",
   "checked_at": "2026-12-24T15:27:29Z",
   "image": "https://cdn.shopify.com/s/files/1/0642/9153/7138/files/Frame_2062152101_e8a8baea-380d-4ddd-90f5-ca1076af7c94.png?v=1792042874",
   "colors": [
@@ -870224,7 +870170,7 @@
   "price": 1699.0,
   "was": 1999.0,
   "found_at": "2026-12-24T15:27:30Z",
-  "seen_at": "2026-12-25T05:03:17Z",
+  "seen_at": "2026-12-25T07:00:38Z",
   "checked_at": "2026-12-24T15:27:30Z",
   "image": "https://cdn.shopify.com/s/files/1/0872/9994/8831/files/Meraki-Black.jpg?v=1796112591",
   "taste": -1.04
@@ -872132,7 +872078,7 @@
   "price": 1799.0,
   "was": 2600.0,
   "found_at": "2026-12-24T16:16:33Z",
-  "seen_at": "2026-12-25T04:58:53Z",
+  "seen_at": "2026-12-25T07:00:27Z",
   "checked_at": "2026-12-24T16:16:33Z",
   "image": "https://cdn.shopify.com/s/files/1/1441/3470/products/jura-piano-black-jura-e6-automatic-espresso-machine-with-p-e-p-2023-release-jl-hufford-super-automatic-espresso-machines-33295936094385.jpg?v=1755782696",
   "colors": [
@@ -872159,7 +872105,7 @@
   "price": 49.95,
   "was": 69.99,
   "found_at": "2026-12-24T16:16:33Z",
-  "seen_at": "2026-12-25T04:58:53Z",
+  "seen_at": "2026-12-25T07:00:27Z",
   "checked_at": "2026-12-24T16:16:33Z",
   "image": "https://cdn.shopify.com/s/files/1/1441/3470/products/capresso-capresso-on-the-go-personal-coffee-maker-jl-hufford-specialty-coffee-makers-1109342912524.jpg?v=1553306137",
   "kind": "Specialty Coffee Makers · Capresso Coffee Makers Google Shopping local 10 Specialty Coffee Makers",
@@ -872181,7 +872127,7 @@
   "price": 1899.0,
   "was": 2600.0,
   "found_at": "2026-12-24T16:16:33Z",
-  "seen_at": "2026-12-25T04:58:53Z",
+  "seen_at": "2026-12-25T07:00:27Z",
   "checked_at": "2026-12-24T16:16:33Z",
   "image": "https://cdn.shopify.com/s/files/1/1441/3470/files/jura-full-metropolitan-black-jura-ena-8-nac-automatic-coffee-machine-2023-release-jl-hufford-super-automatic-espresso-machines-34069494988977.jpg?v=1694798325",
   "colors": [
@@ -872207,7 +872153,7 @@
   "price": 29.95,
   "was": 39.99,
   "found_at": "2026-12-24T16:16:33Z",
-  "seen_at": "2026-12-25T04:58:53Z",
+  "seen_at": "2026-12-25T07:00:27Z",
   "checked_at": "2026-12-24T16:16:33Z",
   "image": "https://cdn.shopify.com/s/files/1/1441/3470/products/capresso-capresso-cool-grind-pro-blade-grinder-jl-hufford-coffee-grinders-1107746357260.jpg?v=1553276867",
   "kind": "Coffee Grinders · Black Friday Deals Capresso Espresso Grinders Google Shopping Grinders local 10",
@@ -872229,7 +872175,7 @@
   "price": 59.95,
   "was": 75.99,
   "found_at": "2026-12-24T16:16:33Z",
-  "seen_at": "2026-12-25T04:58:53Z",
+  "seen_at": "2026-12-25T07:00:27Z",
   "checked_at": "2026-12-24T16:16:33Z",
   "image": "https://cdn.shopify.com/s/files/1/1441/3470/products/capresso-capresso-597-04-grind-select-coffee-burr-grinder-jl-hufford-coffee-grinders-12800103579730.jpg?v=1569600576",
   "kind": "Coffee Grinders · Capresso Coffee Grinders Google Shopping Grinders local 10",
@@ -872251,7 +872197,7 @@
   "price": 2599.0,
   "was": 3200.0,
   "found_at": "2026-12-24T16:16:33Z",
-  "seen_at": "2026-12-25T04:58:53Z",
+  "seen_at": "2026-12-25T07:00:27Z",
   "checked_at": "2026-12-24T16:16:33Z",
   "image": "https://cdn.shopify.com/s/files/1/1441/3470/products/jura-chrome-jura-e8-naa-automatic-espresso-and-coffee-machine-newly-redesigned-2021-jl-hufford-super-automatic-espresso-machines-31016591360177.jpg?v=1638290033",
   "colors": [
@@ -872277,7 +872223,7 @@
   "price": 129.95,
   "was": 159.99,
   "found_at": "2026-12-24T16:16:33Z",
-  "seen_at": "2026-12-25T04:58:53Z",
+  "seen_at": "2026-12-25T07:00:27Z",
   "checked_at": "2026-12-24T16:16:33Z",
   "image": "https://cdn.shopify.com/s/files/1/1441/3470/products/capresso-capresso-ec100-espresso-machine-jl-hufford-pump-espresso-machines-1107018809356.jpg?v=1553306434",
   "kind": "Semi-Automatic Espresso Machines · Capresso Espresso Machines Google Shopping local 10 Semi-Automatic",
@@ -872299,7 +872245,7 @@
   "price": 99.95,
   "was": 119.99,
   "found_at": "2026-12-24T16:16:33Z",
-  "seen_at": "2026-12-25T04:58:53Z",
+  "seen_at": "2026-12-25T07:00:27Z",
   "checked_at": "2026-12-24T16:16:33Z",
   "image": "https://cdn.shopify.com/s/files/1/1441/3470/files/capresso-stainless-finish-capresso-infinity-burr-grinder-jl-hufford-coffee-grinders-1225946250.jpg?v=1772835127",
   "colors": [
@@ -872324,7 +872270,7 @@
   "price": 499.95,
   "was": 699.95,
   "found_at": "2026-12-24T16:16:33Z",
-  "seen_at": "2026-12-25T04:58:54Z",
+  "seen_at": "2026-12-25T07:00:27Z",
   "checked_at": "2026-12-24T16:16:33Z",
   "image": "https://cdn.shopify.com/s/files/1/0615/7785/5151/files/best-beginner-espresso-machine-breville-barista-express.jpg?v=1696603466",
   "colors": [
@@ -872349,7 +872295,7 @@
   "price": 2895.0,
   "was": 3500.0,
   "found_at": "2026-12-24T16:16:38Z",
-  "seen_at": "2026-12-25T04:58:59Z",
+  "seen_at": "2026-12-25T07:00:31Z",
   "checked_at": "2026-12-24T16:16:38Z",
   "image": "https://cdn.shopify.com/s/files/1/0079/0665/6292/files/R58.jpg?v=1788076433",
   "kind": "Espresso Machine · 2yr common carrier Sale two-year-warranty",
@@ -872371,7 +872317,7 @@
   "price": 1100.75,
   "was": 1295.0,
   "found_at": "2026-12-24T16:16:38Z",
-  "seen_at": "2026-12-25T04:58:59Z",
+  "seen_at": "2026-12-25T07:00:31Z",
   "checked_at": "2026-12-24T16:16:38Z",
   "image": "https://cdn.shopify.com/s/files/1/0079/0665/6292/files/ALLGROUND-SENSE-Artic-black.jpg?v=1702562601",
   "colors": [
@@ -872397,7 +872343,7 @@
   "price": 1610.75,
   "was": 1895.0,
   "found_at": "2026-12-24T16:16:39Z",
-  "seen_at": "2026-12-25T04:58:59Z",
+  "seen_at": "2026-12-25T07:00:31Z",
   "checked_at": "2026-12-24T16:16:39Z",
   "image": "https://cdn.shopify.com/s/files/1/0079/0665/6292/products/F64EVO-PRO.jpg?v=1651689365",
   "colors": [
@@ -872421,7 +872367,7 @@
   "price": 1440.7,
   "was": 1695.0,
   "found_at": "2026-12-24T16:16:39Z",
-  "seen_at": "2026-12-25T04:58:59Z",
+  "seen_at": "2026-12-25T07:00:31Z",
   "checked_at": "2026-12-24T16:16:39Z",
   "image": "https://cdn.shopify.com/s/files/1/0079/0665/6292/products/F64-Evo_bbf00f16-b456-47de-b2ad-280594dbe7db.jpg?v=1651689296",
   "colors": [
@@ -872446,7 +872392,7 @@
   "price": 1049.75,
   "was": 1235.0,
   "found_at": "2026-12-24T16:16:39Z",
-  "seen_at": "2026-12-25T04:58:59Z",
+  "seen_at": "2026-12-25T07:00:31Z",
   "checked_at": "2026-12-24T16:16:39Z",
   "image": "https://cdn.shopify.com/s/files/1/0079/0665/6292/products/F4E-NEW.jpg?v=1651689274",
   "colors": [
@@ -872472,7 +872418,7 @@
   "price": 49.99,
   "was": 99.99,
   "found_at": "2026-12-24T16:16:40Z",
-  "seen_at": "2026-12-25T05:03:13Z",
+  "seen_at": "2026-12-25T07:00:34Z",
   "checked_at": "2026-12-24T16:16:40Z",
   "image": "https://cdn.shopify.com/s/files/1/0759/4931/0258/files/9451.webp?v=1796108605",
   "colors": [
@@ -872497,7 +872443,7 @@
   "price": 449.0,
   "was": 899.99,
   "found_at": "2026-12-24T16:16:41Z",
-  "seen_at": "2026-12-25T05:03:13Z",
+  "seen_at": "2026-12-25T07:00:34Z",
   "checked_at": "2026-12-24T16:16:41Z",
   "image": "https://cdn.shopify.com/s/files/1/0759/4931/0258/files/1705_sl_1.png?v=1777078981",
   "colors": [
@@ -872522,7 +872468,7 @@
   "price": 49.99,
   "was": 94.99,
   "found_at": "2026-12-24T16:16:42Z",
-  "seen_at": "2026-12-25T05:03:13Z",
+  "seen_at": "2026-12-25T07:00:34Z",
   "checked_at": "2026-12-24T16:16:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0759/4931/0258/files/9431.webp?v=1796108605",
   "colors": [
@@ -872547,7 +872493,7 @@
   "price": 279.99,
   "was": 499.99,
   "found_at": "2026-12-24T16:16:42Z",
-  "seen_at": "2026-12-25T05:03:13Z",
+  "seen_at": "2026-12-25T07:00:34Z",
   "checked_at": "2026-12-24T16:16:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0759/4931/0258/files/P0002_1.png?v=1777078746",
   "taste": -2.6
@@ -872568,7 +872514,7 @@
   "price": 449.99,
   "was": 799.99,
   "found_at": "2026-12-24T16:16:42Z",
-  "seen_at": "2026-12-25T05:03:13Z",
+  "seen_at": "2026-12-25T07:00:34Z",
   "checked_at": "2026-12-24T16:16:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0759/4931/0258/files/9705_bk_1.png?v=1777078974",
   "colors": [
@@ -872593,7 +872539,7 @@
   "price": 119.99,
   "was": 199.99,
   "found_at": "2026-12-24T16:16:42Z",
-  "seen_at": "2026-12-25T05:03:13Z",
+  "seen_at": "2026-12-25T07:00:34Z",
   "checked_at": "2026-12-24T16:16:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0759/4931/0258/files/5418_1.png?v=1777078520",
   "colors": [
@@ -872618,7 +872564,7 @@
   "price": 139.99,
   "was": 219.99,
   "found_at": "2026-12-24T16:16:42Z",
-  "seen_at": "2026-12-25T05:03:13Z",
+  "seen_at": "2026-12-25T07:00:34Z",
   "checked_at": "2026-12-24T16:16:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0759/4931/0258/files/5418ea_1.png?v=1777078686",
   "colors": [
@@ -872643,7 +872589,7 @@
   "price": 339.99,
   "was": 449.99,
   "found_at": "2026-12-24T16:16:42Z",
-  "seen_at": "2026-12-25T05:03:13Z",
+  "seen_at": "2026-12-25T07:00:34Z",
   "checked_at": "2026-12-24T16:16:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0759/4931/0258/files/5020de_1.png?v=1777078979",
   "colors": [
@@ -872668,7 +872614,7 @@
   "price": 95.99,
   "was": 119.99,
   "found_at": "2026-12-24T16:16:42Z",
-  "seen_at": "2026-12-25T05:03:13Z",
+  "seen_at": "2026-12-25T07:00:34Z",
   "checked_at": "2026-12-24T16:16:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0759/4931/0258/files/5022_1.png?v=1777078532",
   "colors": [
@@ -872693,7 +872639,7 @@
   "price": 169.99,
   "was": 209.99,
   "found_at": "2026-12-24T16:16:42Z",
-  "seen_at": "2026-12-25T05:03:13Z",
+  "seen_at": "2026-12-25T07:00:34Z",
   "checked_at": "2026-12-24T16:16:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0759/4931/0258/files/5030_1.png?v=1777078601",
   "colors": [
@@ -872718,7 +872664,7 @@
   "price": 209.99,
   "was": 249.99,
   "found_at": "2026-12-24T16:16:43Z",
-  "seen_at": "2026-12-25T05:03:14Z",
+  "seen_at": "2026-12-25T07:00:35Z",
   "checked_at": "2026-12-24T16:16:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0624/8729/8290/files/casabrews_ultra_3d8a6fc9-69ad-41df-8558-19b505a73161.jpg?v=1794158615",
   "colors": [
@@ -872743,7 +872689,7 @@
   "price": 109.99,
   "was": 129.99,
   "found_at": "2026-12-24T16:16:43Z",
-  "seen_at": "2026-12-25T05:03:14Z",
+  "seen_at": "2026-12-25T07:00:35Z",
   "checked_at": "2026-12-24T16:16:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0624/8729/8290/files/3700E_casabrews.png?v=1784100598",
   "colors": [
@@ -873915,7 +873861,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20MBJ&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-25T04:09:45Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "MBJ"
@@ -970733,28 +970679,6 @@
   "taste": -2.26
  },
  {
-  "id": "46a3fd377ce61c38",
-  "title": "MASCOMODA Women's Boho Floral V-Neck Sleeveless Maxi Dress w/ Pockets (White Black Flower) from $14.99 + Free Shipping w/ Prime or on $35+",
-  "url": "https://www.amazon.com/dp/B0GFSPD4KZ",
-  "why": "Similar to your search “dress sho”",
-  "category": "fashion",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 35.0,
-  "found_at": "2026-12-24T23:56:04Z",
-  "posted_at": "2026-12-24T06:37:57Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/9/3/0/4/6/1/9/450x450/23053968.thumb",
-  "source_url": "https://slickdeals.net/f/20580528-mascomoda-women-s-boho-floral-v-neck-sleeveless-maxi-dress-w-pockets-white-black-flower-from-14-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=MASCOMODA+Women%27s+Boho+Floral+V-Neck+Sleeveless+Maxi+Dress+w+Pockets+from",
-  "checked_at": "2026-12-24T23:58:07Z",
-  "taste": -3.15
- },
- {
   "id": "29e1762135fdcf43",
   "title": "Snaptain S5C Elite 1080p FPV Drone w/ Remote Controller (Black) $64.99 + Free Shipping",
   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Snaptain+S5C+Elite+1080p+FPV+Drone+w+Remote+Controller",
@@ -972731,72 +972655,6 @@
   "similar": "https://www.amazon.com/s?k=3-Pack+Ficerd+Women%27s+Ribbed+Long+Sleeve+Tunic+Sweaters",
   "checked_at": "2026-12-25T02:27:35Z",
   "taste": -2.37
- },
- {
-  "id": "ad2f56dd0a38056b",
-  "title": "GRACE KARIN Long Cardigans for Women Lightweight Sweaters $12.5",
-  "url": "https://www.amazon.com/dp/B0H2M8LYNX",
-  "why": "Found for your search “Sweater”",
-  "category": "fashion",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 12.5,
-  "found_at": "2026-12-25T02:25:48Z",
-  "posted_at": "2026-12-24T06:07:32Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/23052612.thumb",
-  "source_url": "https://slickdeals.net/f/20580015-grace-karin-long-cardigans-for-women-lightweight-sweaters-12-5?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=GRACE+KARIN+Long+Cardigans+for+Women+Lightweight+Sweaters",
-  "checked_at": "2026-12-25T02:27:35Z",
-  "taste": -2.37
- },
- {
-  "id": "8ca746ecfc16fe3a",
-  "title": "GRACE KARIN Women Lightweight Cardigan Sweaters $10",
-  "url": "https://www.amazon.com/dp/B0H14TH1GV",
-  "why": "Found for your search “Sweater”",
-  "category": "fashion",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 10.0,
-  "found_at": "2026-12-25T02:25:48Z",
-  "posted_at": "2026-12-24T06:06:17Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/23052597.thumb",
-  "source_url": "https://slickdeals.net/f/20580009-grace-karin-women-lightweight-cardigan-sweaters-10?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=GRACE+KARIN+Women+Lightweight+Cardigan+Sweaters",
-  "checked_at": "2026-12-25T02:27:35Z",
-  "taste": -2.37
- },
- {
-  "id": "8f309d6fa4c53091",
-  "title": "GRACE KARIN Navy Cardigan Sweaters $10",
-  "url": "https://www.amazon.com/dp/B0G2YFQYLN",
-  "why": "Found for your search “Sweater”",
-  "category": "fashion",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 10.0,
-  "found_at": "2026-12-25T02:25:48Z",
-  "posted_at": "2026-12-24T06:05:02Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/23052582.thumb",
-  "source_url": "https://slickdeals.net/f/20580003-grace-karin-navy-cardigan-sweaters-10?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=GRACE+KARIN+Navy+Cardigan+Sweaters",
-  "checked_at": "2026-12-25T02:27:36Z",
-  "taste": -3.41
  },
  {
   "id": "e91d410f0d276cfe",
@@ -1017496,7 +1017354,7 @@
    "Black"
   ],
   "kind": "Outerwear · AltTextAdded BF26 BF26FEED FW26Outlet Men's",
-  "taste": -4.8
+  "taste": -4.11
  },
  {
   "id": "2d63222d134de50d",
@@ -1047499,28 +1047357,6 @@
   "gender": "women",
   "kind": "SHIRT · 2504 - RESORT 26 A_LIVE C_SETS C_SHIRTS C_TOPS CLOTHING Collection 20 FINALSALE flag|REDUCED IMPACT RE26D1 SALE",
   "taste": -2.37
- },
- {
-  "id": "1f9a785fb3aca6e1",
-  "title": "Apple iPhone Air, US Version, 256GB, eSIM, Light Gold for AT&T (Renewed) | US Version, eSIM $535.67",
-  "url": "https://www.amazon.com/dp/B0FV5NV72Y",
-  "why": "",
-  "category": "tech",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 535.67,
-  "found_at": "2026-12-25T03:23:38Z",
-  "posted_at": "2026-12-24T06:33:42Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/5/3/1/1/8/8/5/450x450/23052345.thumb",
-  "source_url": "https://slickdeals.net/f/20579913-apple-iphone-air-us-version-256gb-esim-light-gold-for-at-t-renewed-us-version-esim-535-67?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=Apple+iPhone+Air+US+Version+256GB+eSIM+Light+Gold+for+AT%26T+US+Version+eSIM",
-  "checked_at": "2026-12-25T03:25:40Z",
-  "taste": -3.87
  },
  {
   "id": "5f3910355b097b46",
@@ -1206587,28 +1206423,6 @@
   "taste": -2.83
  },
  {
-  "id": "6de8ec67fa8266d4",
-  "title": "Apple MacBook Pro: 14\", M5 Pro, 24GB RAM, 2TB SSD $2499.99",
-  "url": "https://www.apple.com/us/search/Apple%20MacBook%20Pro%2014%20M5%20Pro%2024GB%20RAM%202TB%20SSD",
-  "why": "",
-  "category": "tech",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 2499.99,
-  "found_at": "2026-12-25T05:35:57Z",
-  "posted_at": "2026-12-25T05:17:04Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/2/6/8/0/6/1/2/1/450x450/23069718.thumb",
-  "source_url": "https://slickdeals.net/f/20586159-apple-macbook-pro-14-m5-pro-24gb-ram-2tb-ssd-2499-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Apple",
-  "similar": "https://www.apple.com/us/search/Apple%20MacBook%20Pro%2014%20M5%20Pro%2024GB%20RAM%202TB%20SSD",
-  "exact": false,
-  "checked_at": "2026-12-25T05:38:13Z",
-  "taste": -0.69
- },
- {
   "id": "b17a97b64d43d252",
   "title": "Apple MacBook Neo: 13\", A18 Pro, 8GB RAM, 256GB SSD $629.99",
   "url": "https://www.apple.com/us/search/Apple%20MacBook%20Neo%2013%20A18%20Pro%208GB%20RAM%20256GB%20SSD",
@@ -1208909,28 +1208723,6 @@
   "taste": -2.37
  },
  {
-  "id": "53151cbf237c8461",
-  "title": "DJI Flip Fly More Combo w/ RC 2 Screen Remote Controller $545 & More + Free S&H",
-  "url": "https://www.amazon.com/dp/B0DJ1FKDGP",
-  "why": "",
-  "category": "tech",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 545.0,
-  "found_at": "2026-12-25T06:02:54Z",
-  "posted_at": "2026-12-15T16:53:38Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/2/6/8/0/6/1/2/1/450x450/22903365.thumb",
-  "source_url": "https://slickdeals.net/f/20520420-dji-flip-fly-more-combo-with-rc-2-screen-remote-controller-more-545?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=DJI+Flip+Fly+More+Combo+w+RC+2+Screen+Remote+Controller",
-  "checked_at": "2026-12-25T06:05:34Z",
-  "taste": -1.79
- },
- {
   "id": "b05aa6600272a07f",
   "title": "Samsung Galaxy Watch4 Classic 46mm LTE Smartwatch w/ ECG Monitor & GPS $134.99 + Free Shipping w/ Prime or $6 Fee per Order",
   "url": "https://www.google.com/search?q=site%3Awoot.com+Samsung+Galaxy+Watch4+Classic+46mm+LTE+Smartwatch+w+ECG+Monitor+%26+GPS",
@@ -1208942,7 +1208734,6 @@
   "price": 134.99,
   "found_at": "2026-12-25T06:02:54Z",
   "posted_at": "2026-12-25T05:53:07Z",
-  "link_tried3": true,
   "link_tried4": true,
   "image": "https://slickdeals.net/attachment/1/1/4/9/0/0/1/2/450x450/23069679.thumb",
   "source_url": "https://slickdeals.net/f/20586255-samsung-galaxy-watch4-classic-46mm-lte-smartwatch-w-ecg-monitor-gps-134-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=ht&utm_medium=RSS2",
@@ -1208950,73 +1208741,8 @@
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Samsung+Galaxy+Watch4+Classic+46mm+LTE+Smartwatch+w+ECG+Monitor+%26+GPS",
   "exact": false,
   "checked_at": "2026-12-25T06:05:35Z",
-  "taste": 0.72
- },
- {
-  "id": "1e2ee87bc31592ee",
-  "title": "Billie Eilish Women's Eilish Amber Eau de Parfum (30ml) $28 + Free Shipping w/ Prime or on $35+",
-  "url": "https://www.amazon.com/dp/B0BLTC97QG",
-  "why": "",
-  "category": "fragrance",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 28.0,
-  "found_at": "2026-12-25T06:02:54Z",
-  "posted_at": "2026-12-23T11:43:43Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/1/4/8/5/3/3/0/450x450/23038041.thumb",
-  "source_url": "https://slickdeals.net/f/20574135-billie-eilish-women-s-eilish-amber-eau-de-parfum-30ml-28-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=Billie+Eilish+Women%27s+Eilish+Amber+Eau+de+Parfum",
-  "checked_at": "2026-12-25T06:05:35Z",
-  "taste": -1.04
- },
- {
-  "id": "6d2b45dad8db88c4",
-  "title": "Citizen Men's Sport Casual Eco-Drive Watch (Black Leather Strap/ Stainless/Green Accents) $165.24",
-  "url": "https://www.amazon.com/dp/B01I50XTEU",
-  "why": "",
-  "category": "watches",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 165.24,
-  "found_at": "2026-12-25T06:02:54Z",
-  "posted_at": "2026-12-23T09:39:45Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/23036427.thumb",
-  "source_url": "https://slickdeals.net/f/20573541-citizen-men-s-sport-casual-eco-drive-watch-black-leather-strap-stainless-green-accents-165-24?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=Citizen+Men%27s+Sport+Casual+Eco-Drive+Watch",
-  "checked_at": "2026-12-25T06:05:36Z",
-  "taste": -3.46
- },
- {
-  "id": "77e39d659c856c2c",
-  "title": "44mm Apple Watch SE 3 GPS + Cellular Smartwatch $259.00 + Free Shipping",
-  "url": "https://www.amazon.com/dp/B0HJBB74PY",
-  "why": "",
-  "category": "tech",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 259.0,
-  "found_at": "2026-12-25T06:02:54Z",
-  "posted_at": "2026-12-23T08:29:38Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/1/5/5/7/3/6/2/450x450/23035170.thumb",
-  "source_url": "https://slickdeals.net/f/20573205-44mm-apple-watch-se-3-gps-cellular-smartwatch-259-00-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=44mm+Apple+Watch+SE+3+GPS+%2B+Cellular+Smartwatch",
-  "checked_at": "2026-12-25T06:05:36Z",
-  "taste": -1.73
+  "taste": 0.72,
+  "link_tried3": true
  },
  {
   "id": "f88ed0b95cf84a81",
@@ -1209236,44 +1208962,6 @@
   "taste": -3.97
  },
  {
-  "id": "c5b19a4d2606873c",
-  "title": "Round Trip New York to Osaka Japan $750 Airfares on Philippine Airlines with 2 Free Checked Bags (Select Dates in September 2027)",
-  "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDktMTNqBRIDTllDcgUSA0tJWBoaEgoyMDI3LTA5LTE4agUSA0tJWHIFEgNOWUNAAUgBmAEB&hl=en&gl=us&curr=USD",
-  "why": "",
-  "category": "flights",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 750.0,
-  "found_at": "2026-12-25T06:02:54Z",
-  "posted_at": "2026-12-24T22:59:54Z",
-  "window": "in September 2027",
-  "depart": "2027-09-13",
-  "return": "2027-09-18",
-  "route_fixed2": true,
-  "dates_tried3": true,
-  "dates_tried4": true,
-  "dates_tried5": true,
-  "dates_tried6": true,
-  "source_url": "https://slickdeals.net/f/20584275-round-trip-new-york-to-osaka-japan-750-airfares-on-philippine-airlines-with-2-free-checked-bags-select-dates-in-september-2027?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "fcode": [
-   "NYC",
-   "KIX"
-  ],
-  "exact": true,
-  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20KIX&hl=en&gl=us&curr=USD",
-  "checked_at": "2026-12-25T06:05:37Z",
-  "tp": {
-   "checked": "2026-12-25T06:05:56Z",
-   "route": [
-    "NYC",
-    "KIX"
-   ],
-   "trips": []
-  },
-  "taste": -4.66
- },
- {
   "id": "731afe363920b284",
   "title": "Round Trip New York to Rio de Janeiro Brazil $490 Airfares on COPA Airlines BE (Limited Travel September - November 2027)",
   "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDktMTRqBRIDTllDcgUSA0dJRxoaEgoyMDI3LTA5LTE5agUSA0dJR3IFEgNOWUNAAUgBmAEB&hl=en&gl=us&curr=USD",
@@ -1209434,17 +1209122,469 @@
   "taste": -4.84
  },
  {
-  "id": "606b8a2714061169",
-  "title": "Round Trip Orlando FL - New York or Vice Versa $157 Nonstop Airfares on Major Airlines BE (Travel April - September 2027) Peak Summer",
-  "url": "https://www.google.com/travel/flights?q=Flights%20Orlando%20FL%20-%20New%20York%20or%20Vice%20Versa",
+  "id": "defebdc7d93ff5b0",
+  "title": "Chaps Men's Summit Fair Isle Quarter-Zip Fleece Jacket (Limited Sizes, Various Colors) $10 + Free Shipping w/ Walmart+ or on $35+",
+  "url": "https://www.walmart.com/search?q=Chaps+Men%27s+Summit+Fair+Isle+Quarter-Zip+Fleece+Jacket",
+  "why": "Similar to your search “Men’s Moose knuckles parka”",
+  "category": "fashion",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 10.0,
+  "found_at": "2026-12-25T06:03:56Z",
+  "posted_at": "2026-12-25T06:00:00Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/1/5/9/4/1/5/9/450x450/23070096.thumb",
+  "source_url": "https://slickdeals.net/f/20586288-chaps-men-s-summit-fair-isle-quarter-zip-fleece-jacket-limited-sizes-various-colors-10-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Walmart",
+  "similar": "https://www.walmart.com/search?q=Chaps+Men%27s+Summit+Fair+Isle+Quarter-Zip+Fleece+Jacket",
+  "exact": false,
+  "checked_at": "2026-12-25T06:05:39Z",
+  "taste": -2.37
+ },
+ {
+  "id": "c58efc9fbc9bb106",
+  "title": "65\" Samsung M70H Series 4K Mini LED Smart TV (2026 Model) $361 + Free S&H",
+  "url": "https://www.homedepot.com/s/65%20Samsung%20M70H%20Series%204K%20Mini%20LED%20Smart%20TV",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 361.0,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-24T21:37:27Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/5/9/4/0/2/8/450x450/23070408.thumb",
+  "source_url": "https://slickdeals.net/f/20583720-65-samsung-m70h-series-4k-mini-led-smart-tv-2026-model-360-99-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+  "store": "Homedepot",
+  "similar": "https://www.homedepot.com/s/65%20Samsung%20M70H%20Series%204K%20Mini%20LED%20Smart%20TV",
+  "exact": false,
+  "checked_at": "2026-12-25T07:03:07Z",
+  "taste": -1.73
+ },
+ {
+  "id": "ac5c7abab5f35ab2",
+  "title": "Apple Watch SE 3 GPS Smartwatch: 44mm $209, 40mm $179 + Free S&H",
+  "url": "https://www.amazon.com/dp/B0HJB1CGR3",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 209.0,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-24T20:44:51Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/5/9/4/0/2/8/450x450/23070120.thumb",
+  "source_url": "https://slickdeals.net/f/20583468-apple-watch-se-3-gps-40mm-smartwatch-179-00?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Apple+Watch+SE+3+GPS+Smartwatch+44mm",
+  "checked_at": "2026-12-25T07:03:07Z",
+  "taste": -1.73
+ },
+ {
+  "id": "1095e0f1b651c74f",
+  "title": "Apple MacBook Pro: 14\", M5 Pro, 24GB RAM, 2TB SSD $2499.99",
+  "url": "https://www.apple.com/us/search/Apple%20MacBook%20Pro%2014%20M5%20Pro%2024GB%20RAM%202TB%20SSD",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 2499.99,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-25T06:06:27Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/2/6/8/0/6/1/2/1/450x450/23069718.thumb",
+  "source_url": "https://slickdeals.net/f/20586159-apple-macbook-pro-14-m5-pro-24gb-ram-2tb-ssd-2499-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+  "store": "Apple",
+  "similar": "https://www.apple.com/us/search/Apple%20MacBook%20Pro%2014%20M5%20Pro%2024GB%20RAM%202TB%20SSD",
+  "exact": false,
+  "checked_at": "2026-12-25T07:03:08Z",
+  "taste": -0.69
+ },
+ {
+  "id": "650de73e402a376e",
+  "title": "34\" MSI MPG 341CQR QD-OLED X36 3440x1440 360Hz Curved Gaming Monitor $799.99 + Free Shipping",
+  "url": "https://www.amazon.com/dp/B0GL9NWNTQ",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 799.99,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-21T23:30:09Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/4/8/5/3/3/0/450x450/23011245.thumb",
+  "source_url": "https://slickdeals.net/f/20563560-34-msi-mpg-341cqr-qd-oled-x36-3440x1440-360hz-curved-gaming-monitor-799-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=34+MSI+MPG+341CQR+QD-OLED+X36+3440x1440+360Hz+Curved+Gaming+Monitor",
+  "checked_at": "2026-12-25T07:03:09Z",
+  "taste": -1.79
+ },
+ {
+  "id": "1a3b113b24d0b5fd",
+  "title": "$499: Apple Watch Ultra 3 (GPS+Cellular) 49mm Titanium Case with Black Ocean Band - Black - (2025) & More at Best Buy",
+  "url": "https://slickdeals.net/f/20586336-499-apple-watch-ultra-3-gps-cellular-49mm-titanium-case-with-black-ocean-band-black-2025-more-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 499.0,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-25T06:43:24Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/2/9/8/1/5/7/1/1/450x450/23070174.thumb",
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-25T07:03:09Z",
+  "taste": -1.73
+ },
+ {
+  "id": "da932218251d1128",
+  "title": "$4.99: TP-Link SD Card Reader, High-Speed USB 3.0 to SD & microSD Card Reader at Woot!",
+  "url": "https://slickdeals.net/f/20586405-4-99-tp-link-sd-card-reader-high-speed-usb-3-0-to-sd-microsd-card-reader-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 4.99,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-25T06:57:48Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/2/9/8/1/5/7/1/1/450x450/23070315.thumb",
+  "exact": false,
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-25T07:03:10Z",
+  "taste": -1.73
+ },
+ {
+  "id": "6cb197482da93abe",
+  "title": "Wyze Battery Video Doorbell (1536x1536 HD+, Wire-Free or Wired) $47.48 + Free Shipping",
+  "url": "https://www.amazon.com/dp/B0FNMBRJ54",
+  "why": "",
+  "category": "amazon",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 47.48,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-25T06:47:09Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/6/0/4/2/3/2/7/450x450/23070192.thumb",
+  "source_url": "https://slickdeals.net/f/20586354-wyze-battery-video-doorbell-1536x1536-hd-wire-free-or-wired-47-48-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Wyze+Battery+Video+Doorbell",
+  "checked_at": "2026-12-25T07:03:10Z",
+  "taste": -1.04
+ },
+ {
+  "id": "531d0f29f946ffd5",
+  "title": "Garmin Instinct 3 Solar 50mm Rugged GPS Smartwatch $249.99 + Free Shipping",
+  "url": "https://www.amazon.com/dp/B0DSC47H9Z",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 249.99,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-23T13:11:34Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/5/5/7/3/6/2/450x450/23038836.thumb",
+  "source_url": "https://slickdeals.net/f/20574396-garmin-instinct-3-solar-50mm-rugged-gps-smartwatch-249-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Garmin+Instinct+3+Solar+50mm+Rugged+GPS+Smartwatch",
+  "checked_at": "2026-12-25T07:03:11Z",
+  "taste": -1.73
+ },
+ {
+  "id": "c6fff0f49ce188da",
+  "title": "Citizen Men's Sport Casual Eco-Drive Watch (Black Leather Strap/ Stainless/Green Accents) $165.24",
+  "url": "https://www.amazon.com/dp/B01I50XTEU",
+  "why": "",
+  "category": "watches",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 165.24,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-23T10:13:08Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/23036427.thumb",
+  "source_url": "https://slickdeals.net/f/20573541-citizen-men-s-sport-casual-eco-drive-watch-black-leather-strap-stainless-green-accents-165-24?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Citizen+Men%27s+Sport+Casual+Eco-Drive+Watch",
+  "checked_at": "2026-12-25T07:03:12Z",
+  "taste": -3.46
+ },
+ {
+  "id": "ef4aa5bbb0319dae",
+  "title": "44mm Apple Watch SE 3 GPS + Cellular Smartwatch $259.00 + Free Shipping",
+  "url": "https://www.amazon.com/dp/B0HJBB74PY",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 259.0,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-23T09:03:01Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/5/5/7/3/6/2/450x450/23035170.thumb",
+  "source_url": "https://slickdeals.net/f/20573205-44mm-apple-watch-se-3-gps-cellular-smartwatch-259-00-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=44mm+Apple+Watch+SE+3+GPS+%2B+Cellular+Smartwatch",
+  "checked_at": "2026-12-25T07:03:13Z",
+  "taste": -1.73
+ },
+ {
+  "id": "733a4623bb6501a4",
+  "title": "Apple Watch Ultra 3 49mm (GPS + Cellular) w/ Rugged Titanium $549.00 + Free Shipping",
+  "url": "https://www.amazon.com/dp/B0FQFMC57X",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 549.0,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-22T20:31:42Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/5/5/7/3/6/2/450x450/23026332.thumb",
+  "source_url": "https://slickdeals.net/f/20569605-apple-watch-ultra-3-49mm-gps-cellular-w-rugged-titanium-549-00-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Apple+Watch+Ultra+3+49mm+w+Rugged+Titanium",
+  "checked_at": "2026-12-25T07:03:13Z",
+  "taste": -0.75
+ },
+ {
+  "id": "fe95568f6dc69a1d",
+  "title": "Apple Watch Series 11 GPS + Cellular 42mm Slate Titanium Case w/ Black Sport Band (Renewed) $320.61 + Free Shipping",
+  "url": "https://www.amazon.com/dp/B0G633ZHSN",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 320.61,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-22T11:50:11Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/7/2/2/9/6/4/450x450/23019321.thumb",
+  "source_url": "https://slickdeals.net/f/20567106-apple-watch-series-11-gps-cellular-42mm-slate-titanium-case-w-black-sport-band-renewed-320-61-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Apple+Watch+Series+11+GPS+%2B+Cellular+42mm+Slate+Titanium+Case+w+Black+Sport+Band",
+  "checked_at": "2026-12-25T07:03:14Z",
+  "taste": -2.77
+ },
+ {
+  "id": "c070e9252e968a59",
+  "title": "$1699 Apple 2026 MacBook Air 15-inch Laptop with M5 chip 24GB 1TB",
+  "url": "https://www.amazon.com/dp/B0GR19L8YJ",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 1699.0,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-23T09:18:02Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/2/1/9/3/4/6/6/450x450/23035386.thumb",
+  "source_url": "https://slickdeals.net/f/20573277-1699-apple-2026-macbook-air-15-inch-laptop-with-m5-chip-24gb-1tb?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-25T07:03:15Z",
+  "taste": -2.08
+ },
+ {
+  "id": "0d2e904e92165d85",
+  "title": "$999* | 13.6\" Apple MacBook Air Laptop (2026): M5 10-Core Chip, 16GB RAM, 512GB SSD at Amazon",
+  "url": "https://www.amazon.com/dp/B0GR1JTFP8",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 999.0,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-23T06:29:37Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/6/7/9/8/1/2/450x450/23065518.thumb",
+  "source_url": "https://slickdeals.net/f/20572470-999-13-6-apple-macbook-air-laptop-2026-m5-10-core-chip-16gb-ram-512gb-ssd-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-25T07:03:15Z",
+  "taste": -3.35
+ },
+ {
+  "id": "83dbaa3957813cd5",
+  "title": "Bose QuietComfort Wireless Bluetooth Over-Ear ANC Headphones (Moonlight Grey) $124.90 + Free S&H",
+  "url": "https://www.amazon.com/dp/B0FGYDGJ3H",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 124.9,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-24T16:46:19Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/4/0/4/0/3/4/4/450x450/23059392.thumb",
+  "source_url": "https://slickdeals.net/f/20582325-bose-quietcomfort-wireless-bluetooth-over-ear-anc-headphones-moonlight-grey-124-90-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Bose+QuietComfort+Wireless+Bluetooth+Over-Ear+ANC+Headphones",
+  "checked_at": "2026-12-25T07:03:16Z",
+  "taste": -1.97
+ },
+ {
+  "id": "61e31d8ea6fa2665",
+  "title": "Bose QuietComfort Ultra 2nd Gen Bluetooth Headphones (Black) $299 + Free S&H",
+  "url": "https://www.amazon.com/dp/B0FDKR293G",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 299.0,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-22T08:48:37Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/23017062.thumb",
+  "source_url": "https://slickdeals.net/f/20566236-bose-quietcomfort-ultra-2nd-gen-bluetooth-headphones-black-299-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Bose+QuietComfort+Ultra+2nd+Gen+Bluetooth+Headphones",
+  "checked_at": "2026-12-25T07:03:17Z",
+  "taste": -0.69
+ },
+ {
+  "id": "6bcbb1bf8b47d6c7",
+  "title": "Bose QuietComfort Ultra Bluetooth Headphones (2nd Gen) (White Smoke) $339.00",
+  "url": "https://www.amazon.com/dp/B0FDKRX5G9",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 339.0,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-22T04:53:12Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/23014758.thumb",
+  "source_url": "https://slickdeals.net/f/20565108-bose-quietcomfort-ultra-bluetooth-headphones-2nd-gen-white-smoke-339-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Bose+QuietComfort+Ultra+Bluetooth+Headphones",
+  "checked_at": "2026-12-25T07:03:18Z",
+  "taste": -0.69
+ },
+ {
+  "id": "673581c028000529",
+  "title": "Bose Compact TV Speaker Soundbar $179.00 + Free Shipping",
+  "url": "https://www.amazon.com/dp/B088KRPCQJ",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 179.0,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-21T21:16:47Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/5/5/7/3/6/2/450x450/23009940.thumb",
+  "source_url": "https://slickdeals.net/f/20562921-bose-compact-tv-speaker-soundbar-179-00-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Bose+Compact+TV+Speaker+Soundbar",
+  "checked_at": "2026-12-25T07:03:18Z",
+  "taste": -1.73
+ },
+ {
+  "id": "fcdc9c25395d1dbc",
+  "title": "Round Trip New York to Osaka Japan $750 Airfares on Philippine Airlines with 2 Free Checked Bags (Select Dates in September 2027)",
+  "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDktMTNqBRIDTllDcgUSA0tJWBoaEgoyMDI3LTA5LTE4agUSA0tJWHIFEgNOWUNAAUgBmAEB&hl=en&gl=us&curr=USD",
   "why": "",
   "category": "flights",
   "urgent": false,
   "hot": false,
   "pct": null,
+  "price": 750.0,
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-24T23:33:16Z",
+  "window": "in September 2027",
+  "depart": "2027-09-13",
+  "return": "2027-09-18",
+  "route_fixed2": true,
+  "dates_tried3": true,
+  "dates_tried4": true,
+  "dates_tried5": true,
+  "dates_tried6": true,
+  "source_url": "https://slickdeals.net/f/20584275-round-trip-new-york-to-osaka-japan-750-airfares-on-philippine-airlines-with-2-free-checked-bags-select-dates-in-september-2027?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "fcode": [
+   "NYC",
+   "KIX"
+  ],
+  "exact": true,
+  "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20KIX&hl=en&gl=us&curr=USD",
+  "checked_at": "2026-12-25T07:03:19Z",
+  "tp": {
+   "checked": "2026-12-25T07:03:35Z",
+   "route": [
+    "NYC",
+    "KIX"
+   ],
+   "trips": []
+  },
+  "taste": -4.66
+ },
+ {
+  "id": "1af09d688ead85df",
+  "title": "Round Trip Orlando FL - New York or Vice Versa $157 Nonstop Airfares on Major Airlines BE (Travel April - September 2027) Peak Summer",
+  "url": "https://www.google.com/travel/flights?q=Flights%20Orlando%20FL%20-%20New%20York%20or%20Vice%20Versa",
+  "why": "$157 from NEW YORK",
+  "category": "flights",
+  "urgent": false,
+  "hot": true,
+  "pct": null,
   "price": 157.0,
-  "found_at": "2026-12-25T06:02:54Z",
-  "posted_at": "2026-12-23T10:53:01Z",
+  "found_at": "2026-12-25T07:00:15Z",
+  "posted_at": "2026-12-23T11:26:23Z",
   "window": "April - September 2027",
   "depart": "2027-04-01",
   "return": "2027-04-03",
@@ -1209456,9 +1209596,9 @@
   "source_url": "https://slickdeals.net/f/20573892-round-trip-orlando-fl-new-york-or-vice-versa-157-nonstop-airfares-on-major-airlines-be-travel-april-september-2027-peak-summer?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "exact": false,
   "similar": "https://www.google.com/travel/flights?q=Flights%20Orlando%20FL%20-%20New%20York%20or%20Vice%20Versa",
-  "checked_at": "2026-12-25T06:05:38Z",
+  "checked_at": "2026-12-25T07:03:19Z",
   "tp": {
-   "checked": "2026-12-25T06:05:56Z",
+   "checked": "2026-12-25T07:03:35Z",
    "route": [
     "NYC",
     "MCO"
@@ -1209549,135 +1209689,111 @@
   "taste": -4.88
  },
  {
-  "id": "defebdc7d93ff5b0",
-  "title": "Chaps Men's Summit Fair Isle Quarter-Zip Fleece Jacket (Limited Sizes, Various Colors) $10 + Free Shipping w/ Walmart+ or on $35+",
-  "url": "https://www.walmart.com/search?q=Chaps+Men%27s+Summit+Fair+Isle+Quarter-Zip+Fleece+Jacket",
-  "why": "Similar to your search “Men’s Moose knuckles parka”",
-  "category": "fashion",
+  "id": "1cd1a514543867f9",
+  "title": "J.L. Hufford French Press",
+  "url": "https://www.jlhufford.com/products/j-l-hufford-french-press?variant=21344915521618",
+  "exact": true,
+  "similar": "https://www.jlhufford.com/search?q=J.L.+Hufford+French+Press",
+  "why": "33% off at J.L. Hufford",
+  "category": "home",
+  "store": "J.L. Hufford",
+  "store_reader": "J.L. Hufford",
+  "urgent": false,
+  "hot": true,
+  "pct": 33,
+  "price": 19.95,
+  "was": 29.95,
+  "found_at": "2026-12-25T07:00:26Z",
+  "seen_at": "2026-12-25T07:00:26Z",
+  "checked_at": "2026-12-25T07:00:26Z",
+  "image": "https://cdn.shopify.com/s/files/1/1441/3470/products/j-l-hufford-j-l-hufford-french-press-jl-hufford-french-presses-7063247061074.jpg?v=1553211605",
+  "kind": "French Presses · Black Friday Black Friday Deals Coffee Makers Coupon Father's Day French Presses Google Shopping J.L. Hufford on sale Outdoors",
+  "taste": -1.04
+ },
+ {
+  "id": "cb7c787ccd544557",
+  "title": "Lily Allen \"Alright, Still\" (20th Anniversary Edition Vinyl LP + MP3 Album) $19.80 + Free Shipping w/ Prime or on $35+",
+  "url": "https://www.amazon.com/dp/B0H637N92T",
+  "why": "Similar to your search “Allen edmonds”",
+  "category": "amazon",
   "urgent": false,
   "hot": false,
   "pct": null,
-  "price": 10.0,
-  "found_at": "2026-12-25T06:03:56Z",
-  "posted_at": "2026-12-25T06:00:00Z",
+  "price": 19.8,
+  "found_at": "2026-12-25T07:00:54Z",
+  "posted_at": "2026-12-18T01:35:22Z",
   "link_tried3": true,
   "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/3/1/5/9/4/1/5/9/450x450/23070096.thumb",
-  "source_url": "https://slickdeals.net/f/20586288-chaps-men-s-summit-fair-isle-quarter-zip-fleece-jacket-limited-sizes-various-colors-10-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Walmart",
-  "similar": "https://www.walmart.com/search?q=Chaps+Men%27s+Summit+Fair+Isle+Quarter-Zip+Fleece+Jacket",
+  "image": "https://slickdeals.net/attachment/1/4/8/5/3/3/0/450x450/22941066.thumb",
+  "source_url": "https://slickdeals.net/f/20536560-lily-allen-alright-still-20th-anniversary-edition-vinyl-lp-mp3-album-19-80-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Lily+Allen+Alright+Still",
+  "checked_at": "2026-12-25T07:03:20Z",
+  "taste": -1.04
+ },
+ {
+  "id": "dfbff6456dd11d54",
+  "title": "12-Ft Allen Company Vanish Hunting Blind (Vanish Mossy Oak Infinity) $13.19",
+  "url": "https://www.amazon.com/dp/B07MFRDV2R",
+  "why": "Similar to your search “Allen edmonds”",
+  "category": "amazon",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 13.19,
+  "found_at": "2026-12-25T07:00:54Z",
+  "posted_at": "2026-12-14T01:08:26Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22872012.thumb",
+  "source_url": "https://slickdeals.net/f/20508831-12-ft-allen-company-vanish-hunting-blind-vanish-mossy-oak-infinity-13-19?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=12-Ft+Allen+Company+Vanish+Hunting+Blind",
+  "checked_at": "2026-12-25T07:03:21Z",
+  "taste": -1.04
+ },
+ {
+  "id": "2501e44756e59e09",
+  "title": "$4.99: TP-Link UA430D USB-C & USB-A 3.0 Dual Slot SD/microSD Card Reader at Woot!",
+  "url": "https://slickdeals.net/f/20586423-4-99-tp-link-ua430d-usb-c-usb-a-3-0-dual-slot-sd-microsd-card-reader-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "why": "Found for your search “On c”",
+  "category": "everything",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 4.99,
+  "found_at": "2026-12-25T07:00:59Z",
+  "posted_at": "2026-12-25T07:01:33Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/2/9/8/1/5/7/1/1/450x450/23070390.thumb",
   "exact": false,
-  "checked_at": "2026-12-25T06:05:39Z",
-  "taste": -2.37
- },
- {
-  "id": "1083d02aaf3fd030",
-  "title": "Columbia Women's Kruser Ridge III Softshell Jacket (Cirrus Grey. All Sizes) $39.99 + Free Shipping",
-  "url": "https://www.amazon.com/dp/B0CLR7SFWK",
-  "why": "Similar to your search “Men’s Moose knuckles parka”",
-  "category": "fashion",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 39.99,
-  "found_at": "2026-12-25T06:03:56Z",
-  "posted_at": "2026-12-23T17:12:25Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/3/1/5/9/4/1/5/9/450x450/23042397.thumb",
-  "source_url": "https://slickdeals.net/f/20575710-columbia-women-s-kruser-ridge-iii-softshell-jacket-cirrus-grey-all-sizes-39-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=Columbia+Women%27s+Kruser+Ridge+III+Softshell+Jacket",
-  "checked_at": "2026-12-25T06:05:39Z",
-  "taste": -2.89
- },
- {
-  "id": "905f63e3766ddaed",
-  "title": "$20.94: Amazon Essentials Men's Packable Lightweight Water-Resistant Puffer Jacket (Various Colors/Sizes)",
-  "url": "https://www.amazon.com/dp/B07BN7D3GG",
-  "why": "Similar to your search “Men’s Moose knuckles parka”",
-  "category": "fashion",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 20.94,
-  "found_at": "2026-12-25T06:03:56Z",
-  "posted_at": "2026-12-23T12:35:41Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/8/6/7/1/9/450x450/23038821.thumb",
-  "source_url": "https://slickdeals.net/f/20574384-20-94-amazon-essentials-men-s-packable-lightweight-water-resistant-puffer-jacket-various-colors-sizes?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
   "similar": "https://www.google.com/search?tbm=shop&q=",
-  "checked_at": "2026-12-25T06:05:40Z",
-  "taste": -2.37
- },
- {
-  "id": "833b137c81de2a36",
-  "title": "Fanttik F2 Master Eng Cordless Engraving Pen w/ 20-Piece Bit Set $39.05 + Free Shipping",
-  "url": "https://www.amazon.com/dp/B0G7VB52L5",
-  "why": "Found for your search “Pen”",
-  "category": "amazon",
-  "urgent": false,
-  "hot": false,
-  "pct": 7,
-  "price": 39.05,
-  "found_at": "2026-12-25T06:03:58Z",
-  "posted_at": "2026-12-22T10:51:08Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/2/5/5/9/8/9/2/7/450x450/23018997.thumb",
-  "source_url": "https://slickdeals.net/f/20566983-fanttik-f2-master-eng-cordless-engraving-pen-w-20-piece-bit-set-39-05-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=Fanttik+F2+Master+Eng+Cordless+Engraving+Pen+w+20-Piece+Bit+Set",
-  "checked_at": "2026-12-25T06:05:40Z",
+  "checked_at": "2026-12-25T07:03:22Z",
   "taste": -1.04
  },
  {
-  "id": "be2b110a702089b0",
-  "title": "24-Count Zebra Pen Z-Grip Recycled Retractable Ballpoint Pens (1.0mm, Black Ink) $4.50 + Free Shipping w/ Prime or on orders over $35",
-  "url": "https://www.amazon.com/dp/B0F6VY5LB9",
-  "why": "Found for your search “Pen”",
+  "id": "4c702e28864035fc",
+  "title": "JLab JBuds Talk USB-C Microphone with Cardioid $19.99 + Free S&H w/ Prime at Woot!",
+  "url": "https://www.google.com/search?q=site%3Awoot.com+JLab+JBuds+Talk+USB-C+Microphone+with+Cardioid",
+  "why": "Found for your search “On c”",
   "category": "amazon",
   "urgent": false,
   "hot": false,
   "pct": null,
-  "price": 4.5,
-  "found_at": "2026-12-25T06:03:58Z",
-  "posted_at": "2026-12-22T10:36:06Z",
+  "price": 19.99,
+  "found_at": "2026-12-25T07:00:59Z",
+  "posted_at": "2026-12-25T06:51:32Z",
   "link_tried3": true,
   "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/1/4/1/3/2/6/0/450x450/23018850.thumb",
-  "source_url": "https://slickdeals.net/f/20566911-24-count-zebra-pen-z-grip-recycled-retractable-ballpoint-pens-1-0mm-black-ink-4-50-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=24-Count+Zebra+Pen+Z-Grip+Recycled+Retractable+Ballpoint+Pens",
-  "checked_at": "2026-12-25T06:05:41Z",
+  "image": "https://slickdeals.net/attachment/2/9/8/1/5/7/1/1/450x450/23070234.thumb",
+  "source_url": "https://slickdeals.net/f/20586375-jlab-jbuds-talk-usb-c-microphone-with-cardioid-19-99-free-s-h-w-prime-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?q=site%3Awoot.com+JLab+JBuds+Talk+USB-C+Microphone+with+Cardioid",
+  "exact": false,
+  "checked_at": "2026-12-25T07:03:22Z",
   "taste": -1.04
- },
- {
-  "id": "d1fe91cc36693393",
-  "title": "Fanttik F2 Master Kit Mini Cordless Rotary Tool & Engraving Pen $29.99 + Free Shipping w/ Prime or on $35+",
-  "url": "https://www.amazon.com/dp/B0G7Y2PLDV",
-  "why": "Found for your search “Pen”",
-  "category": "amazon",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 29.99,
-  "found_at": "2026-12-25T06:03:58Z",
-  "posted_at": "2026-12-22T07:00:44Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/3/6/9/5/2/8/450x450/23063838.thumb",
-  "source_url": "https://slickdeals.net/f/20565879-fanttik-f2-master-kit-mini-cordless-rotary-tool-engraving-pen-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.amazon.com/s?k=Fanttik+F2+Master+Kit+Mini+Cordless+Rotary+Tool+%26+Engraving+Pen",
-  "checked_at": "2026-12-25T06:05:42Z",
-  "taste": -1.56
  }
 ]
