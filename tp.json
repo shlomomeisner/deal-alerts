@@ -543,7 +543,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-25T19:13:11Z",
+  "checked": "2026-12-25T21:14:48Z",
   "trips": [
    {
     "depart": "2027-01-29",
@@ -700,6 +700,17 @@
     "to": "SJO"
    },
    {
+    "depart": "2026-12-26",
+    "return": "2026-12-31",
+    "from": "LGA",
+    "price": 737,
+    "airline": "UA",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC2612SJO31121?t=AV17983068001798410720001792LGAIAHSJO17987463001798777200000455SJOSALJFK_af2edd56f85a9471f6a39b335b4901f2_60467&search_date=25122026&expected_price_uuid=01a2aef0-b0e9-8040-2cf0-4dddd14a4b09&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sVtrBdcYe81Du1SOd7uh6Q&expected_price_source=share&expected_price_currency=usd&expected_price=737&marker=824481",
+    "to": "SJO"
+   },
+   {
     "depart": "2027-01-01",
     "return": "2027-01-03",
     "from": "EWR",
@@ -741,6 +752,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0401SJO06011?t=UA17990504401799066520000328EWRSJO17992799401799301600000301SJOJFK_365ea1f6251046bb2fc3deb9315e72fd_72735&search_date=25122026&expected_price_uuid=01a2ae7e-dfcd-8030-267d-88e72210ae82&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mDLXzZ5PwKWZkeM1SJxi1w&expected_price_source=share&expected_price_currency=usd&expected_price=887&marker=824481",
+    "to": "SJO"
+   },
+   {
+    "depart": "2026-12-26",
+    "return": "2026-12-31",
+    "from": "EWR",
+    "price": 1041,
+    "airline": "UA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2612SJO31121?t=UA17982991201798314780000321EWRSJO17987253001798747920000317SJOEWR_56e649204902a5159d81939c2c8800ea_85364&search_date=25122026&expected_price_uuid=01a2aef0-b0e9-8040-2cf0-4dddd14a4b09&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VBg-S-0L_1uB01xwHEgOHg&expected_price_source=share&expected_price_currency=usd&expected_price=1041&marker=824481",
     "to": "SJO"
    }
   ]
@@ -1861,7 +1883,7 @@
    "place": null
   },
   "golden goo": {
-   "checked": "2026-12-25T19:13:11Z",
+   "checked": "2026-12-25T21:14:48Z",
    "place": null
   },
   "shabbos show": {
@@ -2135,7 +2157,7 @@
    "place": null
   },
   "espresso machi ea": {
-   "checked": "2026-12-25T19:13:11Z",
+   "checked": "2026-12-25T21:14:48Z",
    "place": null
   },
   "moncler men": {
