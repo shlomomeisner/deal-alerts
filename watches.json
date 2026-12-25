@@ -71,12 +71,6 @@
    "watch": false,
    "news": [
     {
-     "title": "Kansas women's basketball closes out nonconference play with blowout win over Lindenwood",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZmF6eHlvYkhoSmY3dEU0TU5xOVhJbWMwaDV4RXFMbkgtWVkwV013ckxGd0g3NS13Y0ZoY0ZJb0QyQ0ljZXpuUm4xM0RXV00wWFhDMjM5UWVieU9mM21kNllxSUlJdnFFR0g1dTZIREVzMFcxTmloZnNNTnFhUDdHUnd6NVdST0RNVjd6bjFfQnh2Um5KeUwyUnRLTHlIN0RqNTAzNGZ5YkNoS3BMMVFxTThKWUtWOVJlQUcwUmpyZ09fT1h3SzJRLXQyNmVaODM1Q2ZvNFFwWWctdFRZNGkyNnhDWVBGT1dpWnNzc1BabWZ6Z1kzLTRRNk1ZWQ?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
      "title": "Precision Label, Inc.’s Sale to Steven Label Group",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGFJUi1ZTUx1cEdWV2lvNE4wbkZWVU43VEpSMzNnZFd1RlJ6ZkU2Qzc1Vm1QMmVGUklVdXFvUzlFdjhXZDhkS0dWOGRWR2hMd0dPdC1Bd3YtZXU4NUFrMXpnbU40T1h3amRTeHYwVlM3NWZOVFJ4Y3RMSmRTS0hsTm1CREdNemF0cGduc0NMcUVHOGpsRXQ2ZA?oc=5",
      "upcoming": false,
@@ -105,10 +99,16 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkVHVUx3bFhqelRrMEEybTNqU1dzT1U4Z01MTHNuOG04QXZvX3BoNDI3RjVHNDUxLTN2RXl0YTZqMWtTcDU3RGFicUVaNExLbDg3VkVEVVp2SHRKTERweGlZcFdjc0tHcWhXaXpjR29HRzE5Tk9XLV9DYXluUTFvQ3dudlktUFpJMXBxeEx5VXdMNWFFa0VpNEw3bkRLdUd0LUNscWZVRTNOcWNEd3pWN1J5VWJNTEQtTlRV?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "Nikon’s Premium Nikkor Z 85mm F1.2 S Gets a $200 Holiday Discount",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVW5GOGlLNVRjemdhTXZXMmxYQ2M3NjlvOG16WFZ2cHRnbEtISXhUU2E3U0VCbjNtS1E0dFJKLWlzSUF4SnN6dm9GNWltTTVQaG5nUGZsVXlFSzBaUFFUdXdmbW5IRmFpOXNxMUxZa2dlQUs0TXlGUjFxM05VdGRVeEhGazIyZThBQk5vQnBsTW8xM3pWaXA2UTZGdmhiQWIxcjZwQ1N3?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-25T01:52:10Z",
-   "last": "2026-12-25T03:28:33Z"
+   "news_at": "2026-12-25T05:21:59Z",
+   "last": "2026-12-25T05:21:59Z"
   },
   {
    "q": "Women’s winter coa",
@@ -153,8 +153,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T01:52:14Z",
-   "last": "2026-12-25T03:28:36Z"
+   "news_at": "2026-12-25T05:22:04Z",
+   "last": "2026-12-25T05:22:04Z"
   },
   {
    "q": "Coa",
@@ -163,7 +163,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T03:38:50Z",
-   "last": "2026-12-25T03:38:50Z"
+   "last": "2026-12-25T05:22:08Z"
   },
   {
    "q": "Ugh",
@@ -345,7 +345,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T03:38:52Z",
-   "last": "2026-12-25T03:38:52Z"
+   "last": "2026-12-25T05:22:10Z"
   },
   {
    "q": "Men’s rud",
@@ -1334,7 +1334,7 @@
     }
    ],
    "news_at": "2026-12-25T03:38:49Z",
-   "last": "2026-12-25T03:38:49Z"
+   "last": "2026-12-25T05:22:07Z"
   },
   {
    "q": "bac",
@@ -1870,7 +1870,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T03:38:54Z",
-   "last": "2026-12-25T03:38:54Z"
+   "last": "2026-12-25T05:22:11Z"
   },
   {
    "q": "printer",
@@ -1898,7 +1898,7 @@
     }
    ],
    "news_at": "2026-12-25T03:38:57Z",
-   "last": "2026-12-25T03:38:57Z"
+   "last": "2026-12-25T05:22:15Z"
   },
   {
    "q": "Samsonite",
@@ -2316,8 +2316,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T02:02:52Z",
-   "last": "2026-12-25T03:38:55Z"
+   "news_at": "2026-12-25T05:22:13Z",
+   "last": "2026-12-25T05:22:13Z"
   },
   {
    "q": "Golden goose",
@@ -2995,6 +2995,6 @@
    "last": "2026-12-25T04:49:19Z"
   }
  ],
- "auto_i": 138,
- "inbox_since": 1798175542384
+ "auto_i": 150,
+ "inbox_since": 1798175991451
 }
