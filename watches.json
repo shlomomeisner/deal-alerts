@@ -341,7 +341,7 @@
     }
    ],
    "news_at": "2026-12-25T20:29:14Z",
-   "last": "2026-12-25T20:29:14Z"
+   "last": "2026-12-25T22:21:58Z"
   },
   {
    "q": "Mackage nicholas",
@@ -527,8 +527,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-25T18:14:09Z",
-   "last": "2026-12-25T20:34:48Z"
+   "news_at": "2026-12-25T22:22:00Z",
+   "last": "2026-12-25T22:22:00Z"
   },
   {
    "q": "Suiy",
@@ -617,8 +617,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T18:14:05Z",
-   "last": "2026-12-25T20:29:11Z"
+   "news_at": "2026-12-25T22:21:56Z",
+   "last": "2026-12-25T22:21:56Z"
   },
   {
    "q": "Longchamp",
@@ -698,9 +698,16 @@
    "at": "2026-12-22T12:15:56Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-25T18:08:46Z",
-   "last": "2026-12-25T20:29:06Z"
+   "news": [
+    {
+     "title": "Heinrich und Thomas Mann (1990) by Günther Uecker - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yRmxETVhabjJjOFNiOS1JeVdjLXJjUG9YSkFMaWpHd0NuXzJtQy1TNjhRVVMtdzVhbjBGWWNpOEhLODR2Zm5KUkFxUkJwTXNPYTNrOWhnME1hYzJ3MVh3a28xb1VMRnZ0QkZlVUFXOUh0RjZjRlE4TmxLOA?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-25T22:21:50Z",
+   "last": "2026-12-25T22:21:50Z"
   },
   {
    "q": "Underamour",
@@ -708,8 +715,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T18:13:59Z",
-   "last": "2026-12-25T20:29:07Z"
+   "news_at": "2026-12-25T22:21:51Z",
+   "last": "2026-12-25T22:21:51Z"
   },
   {
    "q": "Under armour",
@@ -754,8 +761,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T18:14:03Z",
-   "last": "2026-12-25T20:29:09Z"
+   "news_at": "2026-12-25T22:21:54Z",
+   "last": "2026-12-25T22:21:54Z"
   },
   {
    "q": "Spy",
@@ -856,7 +863,7 @@
     }
    ],
    "news_at": "2026-12-25T20:29:05Z",
-   "last": "2026-12-25T20:29:05Z"
+   "last": "2026-12-25T22:21:48Z"
   },
   {
    "q": "Pra",
@@ -1594,7 +1601,7 @@
     }
    ],
    "news_at": "2026-12-25T20:34:51Z",
-   "last": "2026-12-25T20:34:51Z"
+   "last": "2026-12-25T22:22:03Z"
   },
   {
    "q": "Flights president week",
@@ -3069,6 +3076,6 @@
    "last": "2026-12-25T21:56:01Z"
   }
  ],
- "auto_i": 12,
+ "auto_i": 24,
  "inbox_since": 1798232353406
 }
