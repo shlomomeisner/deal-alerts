@@ -2384,7 +2384,7 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-25T05:44:12Z",
+  "checked": "2026-12-25T07:44:30Z",
   "trips": [
    {
     "depart": "2027-05-20",
@@ -2400,7 +2400,7 @@
   ]
  },
  "la": {
-  "checked": "2026-12-25T05:44:12Z",
+  "checked": "2026-12-25T07:44:30Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -2625,7 +2625,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-25T05:44:12Z",
+  "checked": "2026-12-25T07:44:30Z",
   "trips": [
    {
     "depart": "2026-12-29",
@@ -2642,11 +2642,11 @@
     "depart": "2027-01-25",
     "return": "2027-02-03",
     "from": "LGA",
-    "price": 154,
+    "price": 153,
     "airline": "F9",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2501SJU03021?t=F918008691001800899640000449LGAATLSJU18016663201801699320000610SJUATLEWR_45bf380ee04f21241ee36d30a409d1ca_12760&search_date=24122026&expected_price_uuid=01a2a5c1-b435-8040-26b9-66f812d45e38&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4iDRGW5AOQW_xzoJZhCEag&expected_price_source=share&expected_price_currency=usd&expected_price=154&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC2501SJU03021?t=F918008691001800899640000449LGAATLSJU18016663201801699320000610SJUATLEWR_45bf380ee04f21241ee36d30a409d1ca_12559&search_date=25122026&expected_price_uuid=01a2abf3-9094-8040-a65e-e6dae35b073e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4iDRGW5AOQW_xzoJZhCEag&expected_price_source=share&expected_price_currency=usd&expected_price=153&marker=824481",
     "to": "SJU"
    },
    {
@@ -2760,17 +2760,6 @@
     "to": "SJU"
    },
    {
-    "depart": "2027-01-25",
-    "return": "2027-02-03",
-    "from": "JFK",
-    "price": 225,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2501SJU03021?t=UA18009030001800920940000239JFKSJU18016663201801678200000258SJUEWR_ee3dc8dafa9fc52bd6ecb1181ef426a8_18643&search_date=24122026&expected_price_uuid=01a2a5c1-b435-8040-26b9-66f812d45e38&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1vHp0rMHcFlNdRDJpqBGrA&expected_price_source=share&expected_price_currency=usd&expected_price=225&marker=824481",
-    "to": "SJU"
-   },
-   {
     "depart": "2027-01-18",
     "return": "2027-01-29",
     "from": "EWR",
@@ -2779,6 +2768,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1801SJU29011?t=UA18003009601800318960000240EWRSJU18011883001801200240000259SJUEWR_92b552c9652e2f28b3be13a844693e13_19428&search_date=22122026&expected_price_uuid=01a2a01c-9a6d-8040-6bcb-133fead9400f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=A6Sf34cdcB7zNZrYH7wr8A&expected_price_source=share&expected_price_currency=usd&expected_price=235&marker=824481",
+    "to": "SJU"
+   },
+   {
+    "depart": "2027-01-25",
+    "return": "2027-02-03",
+    "from": "EWR",
+    "price": 241,
+    "airline": "UA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2501SJU03021?t=UA18009057601800923760000240EWRSJU18016203001801632240000259SJUEWR_431fb856828fa0ae2c3ab913361a5f85_19740&search_date=25122026&expected_price_uuid=01a2abf3-9094-8040-a65e-e6dae35b073e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lsj6qETinL57EGxW2oEnUQ&expected_price_source=share&expected_price_currency=usd&expected_price=241&marker=824481",
     "to": "SJU"
    },
    {
@@ -2833,7 +2833,7 @@
     "airline": "F9",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0201SJU09011?t=F917988860401798903800000236LGASJU17995171801799530140000276SJUEWR_eac0e6fb7b5c3a6a237cb2d604945d4a_21130&search_date=25122026&expected_price_uuid=01a2abb2-bc86-8040-22a6-16f211b82e05&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qOjjUdIjPqYkuZ_y3Kjubw&expected_price_source=share&expected_price_currency=usd&expected_price=258&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0201SJU09011?t=F917988860401798903800000236LGASJU17995171801799530140000276SJUEWR_eac0e6fb7b5c3a6a237cb2d604945d4a_21130&search_date=25122026&expected_price_uuid=01a2abc2-a248-8040-28e1-df7d3fa166df&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qOjjUdIjPqYkuZ_y3Kjubw&expected_price_source=share&expected_price_currency=usd&expected_price=258&marker=824481",
     "to": "SJU"
    },
    {
