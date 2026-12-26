@@ -242,8 +242,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T06:47:44Z",
-   "last": "2026-12-26T08:49:54Z"
+   "news_at": "2026-12-26T11:35:58Z",
+   "last": "2026-12-26T11:35:58Z"
   },
   {
    "q": "Stuart weitzman under",
@@ -341,7 +341,7 @@
     }
    ],
    "news_at": "2026-12-26T08:49:49Z",
-   "last": "2026-12-26T08:49:49Z"
+   "last": "2026-12-26T11:35:50Z"
   },
   {
    "q": "Mackage nicholas",
@@ -609,8 +609,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T06:41:39Z",
-   "last": "2026-12-26T08:49:47Z"
+   "news_at": "2026-12-26T11:35:48Z",
+   "last": "2026-12-26T11:35:48Z"
   },
   {
    "q": "Longchamp",
@@ -1391,9 +1391,22 @@
    "at": "2026-12-24T03:46:09Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-26T06:41:46Z",
-   "last": "2026-12-26T08:49:53Z"
+   "news": [
+    {
+     "title": "Amazon’s After-Christmas Sale Has Samsonite, Travelpro, and More Luggage Up to 49% Off, Starting at $17",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOVRjdXl6OHRZR3Q5aEYzYkNGSVRQM1E4UTNfT3hrMV83bF9Qd1hJYTdPdjZpNWYyNWlyOW01ajdCUWFzYUt5UnlJQ0xaZzgtd0NEbklEWjJ6anhraURVUmF4aTBaQkV3RWhwRV9WZGFXdy1FWXpPY1JZNUg4YVNoR05VOTdUNWF4TjZPdWlZa1VSc2d2Y3pCMjJ3?oc=5",
+     "upcoming": true,
+     "exact": true
+    },
+    {
+     "title": "BÉIS: Shay Mitchell's $210M Sale to Samsonite - Everything-PR",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1YnNjN2EyaHItSDVnczdMUnV0TkFLWDZxNlpCdmpGamUyUGRXMW1OM3hZOF95Z2FoOFZTaGtOWFRjUGcwM0U5Ym5aeGZqQzc4WVhiVjVsNzVqc2gxeEZMdS1EMXI?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-26T11:35:55Z",
+   "last": "2026-12-26T11:35:55Z"
   },
   {
    "q": "bess",
@@ -1555,8 +1568,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-26T06:41:44Z",
-   "last": "2026-12-26T08:49:51Z"
+   "news_at": "2026-12-26T11:35:54Z",
+   "last": "2026-12-26T11:35:54Z"
   },
   {
    "q": "Sweatsgi",
@@ -2096,7 +2109,7 @@
     }
    ],
    "news_at": "2026-12-26T08:49:56Z",
-   "last": "2026-12-26T08:49:56Z"
+   "last": "2026-12-26T11:35:59Z"
   },
   {
    "q": "Miken freak bat",
@@ -2248,8 +2261,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T06:47:49Z",
-   "last": "2026-12-26T08:55:28Z"
+   "news_at": "2026-12-26T11:36:04Z",
+   "last": "2026-12-26T11:36:04Z"
   },
   {
    "q": "Start weitzman boots",
@@ -2571,7 +2584,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T08:55:26Z",
-   "last": "2026-12-26T08:55:26Z"
+   "last": "2026-12-26T11:36:01Z"
   },
   {
    "q": "alexander mcquu",
@@ -2807,6 +2820,6 @@
    "last": "2026-12-26T10:23:05Z"
   }
  ],
- "auto_i": 156,
+ "auto_i": 168,
  "inbox_since": 1798232353406
 }
