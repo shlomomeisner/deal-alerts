@@ -1674,7 +1674,7 @@
    "place": null
   },
   "wal": {
-   "checked": "2026-12-26T04:26:52Z",
+   "checked": "2026-12-26T08:05:55Z",
    "place": null
   },
   "air": {
@@ -1706,7 +1706,7 @@
    "place": null
   },
   "men’s ao": {
-   "checked": "2026-12-26T04:26:52Z",
+   "checked": "2026-12-26T08:05:55Z",
    "place": null
   },
   "printer": {
@@ -2410,7 +2410,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-26T06:01:39Z",
+  "checked": "2026-12-26T08:05:55Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -2569,7 +2569,7 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-26T06:01:39Z",
+  "checked": "2026-12-26T08:05:55Z",
   "trips": [
    {
     "depart": "2027-05-20",
@@ -2585,7 +2585,7 @@
   ]
  },
  "la": {
-  "checked": "2026-12-26T06:01:39Z",
+  "checked": "2026-12-26T08:05:55Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -2698,14 +2698,14 @@
     "to": "LAX"
    },
    {
-    "depart": "2027-02-10",
-    "return": "2027-02-17",
-    "from": "LGA",
-    "price": 236,
-    "airline": "F9",
+    "depart": "2027-01-13",
+    "return": "2027-01-21",
+    "from": "EWR",
+    "price": 238,
+    "airline": "AS",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1002LAX17021?t=F918022515001802293140000874LGAATLLAX18028575601802897940000493LAXDFWLGA_f35b5e8347355f8485a67106f8e22646_19554&search_date=23122026&expected_price_uuid=01a2a3db-8d23-8040-26b0-b45dd1f470a0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=V_Pzwj7bWde5-pSBmzSIZw&expected_price_source=share&expected_price_currency=usd&expected_price=236&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC1301LAX21011?t=AS17998308001799863740000729EWRSEASNA18005579401800600780000534SNASEAEWR_6d53f69a4162fc27b3cf0f734f0210c3_19851&search_date=20122026&expected_price_uuid=01a2940b-cf2b-8031-616b-118addca7415&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3vdJKNP6b3gqKE6sjoyM8A&expected_price_source=share&expected_price_currency=usd&expected_price=238&marker=824481",
     "to": "LAX"
    },
    {
@@ -2810,7 +2810,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-26T06:01:39Z",
+  "checked": "2026-12-26T08:05:55Z",
   "trips": [
    {
     "depart": "2026-12-29",
