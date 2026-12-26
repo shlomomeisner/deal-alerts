@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-26T11:01:16Z",
+  "checked": "2026-12-26T13:05:20Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-26T11:01:16Z",
+  "checked": "2026-12-26T13:05:20Z",
   "trips": [
    {
     "depart": "2027-01-31",
@@ -497,6 +497,28 @@
     "to": "PTY"
    },
    {
+    "depart": "2027-01-31",
+    "return": "2027-02-09",
+    "from": "JFK",
+    "price": 783,
+    "airline": "CM",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC3101PTY09021?t=CM18013620001801381740000329JFKPTY18021592801802177820000309PTYJFK_c95be6bbda1dd1bb1ff9560153795dbc_65169&search_date=20122026&expected_price_uuid=01a29136-74cc-8040-64cb-15de5b995deb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XUcAxN7bKPTlUK-8VZrz4g&expected_price_source=share&expected_price_currency=usd&expected_price=783&marker=824481",
+    "to": "PTY"
+   },
+   {
+    "depart": "2027-01-21",
+    "return": "2027-01-24",
+    "from": "JFK",
+    "price": 818,
+    "airline": "CM",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2101PTY24011?t=CM18004980001800517740000329JFKPTY18008277601800845940000303PTYJFK_534ced5c026999c1386e45db9e97721d_67071&search_date=24122026&expected_price_uuid=01a2a93d-f2ab-8030-af31-5c562b204622&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1gy0X-OX8DcroYyM7he3Kw&expected_price_source=share&expected_price_currency=usd&expected_price=818&marker=824481",
+    "to": "PTY"
+   },
+   {
     "depart": "2026-12-28",
     "return": "2027-01-01",
     "from": "JFK",
@@ -521,7 +543,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-26T11:12:18Z",
+  "checked": "2026-12-26T13:15:16Z",
   "trips": [
    {
     "depart": "2027-02-19",
@@ -752,7 +774,7 @@
    "place": null
   },
   "guc": {
-   "checked": "2026-12-26T09:55:22Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "airpods": {
@@ -1019,7 +1041,7 @@
    "place": null
   },
   "israel": {
-   "checked": "2026-12-26T09:26:49Z",
+   "checked": "2026-12-26T13:00:34Z",
    "place": "Israel",
    "code": "TLV",
    "trips": [
@@ -1386,11 +1408,11 @@
    "place": null
   },
   "canada goose": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:20:21Z",
    "place": null
   },
   "on clouds": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "ugh": {
@@ -1426,7 +1448,7 @@
    "place": null
   },
   "men’s rud": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:20:21Z",
    "place": null
   },
   "mam": {
@@ -1434,15 +1456,15 @@
    "place": null
   },
   "gla": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "54 mm round glasses": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "ties": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:10:29Z",
    "place": null
   },
   "aiprods": {
@@ -1454,11 +1476,11 @@
    "place": null
   },
   "rud": {
-   "checked": "2026-12-26T09:32:05Z",
+   "checked": "2026-12-26T13:05:20Z",
    "place": null
   },
   "stuart weitzman under the knee": {
-   "checked": "2026-12-26T12:04:41Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "stuart weitzman 50": {
@@ -1482,11 +1504,11 @@
    "place": null
   },
   "stuart we": {
-   "checked": "2026-12-26T12:10:31Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "stu": {
-   "checked": "2026-12-26T12:04:41Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "pen": {
@@ -1502,11 +1524,11 @@
    "place": null
   },
   "moose knu": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:20:21Z",
    "place": null
   },
   "moo": {
-   "checked": "2026-12-26T12:10:31Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "mackage nicholas": {
@@ -1518,7 +1540,7 @@
    "place": null
   },
   "allen edmonds": {
-   "checked": "2026-12-26T11:01:16Z",
+   "checked": "2026-12-26T13:05:20Z",
    "place": null
   },
   "on c": {
@@ -1526,7 +1548,7 @@
    "place": null
   },
   "on. c": {
-   "checked": "2026-12-26T12:00:04Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "sui": {
@@ -1534,11 +1556,11 @@
    "place": null
   },
   "sts": {
-   "checked": "2026-12-26T11:01:16Z",
+   "checked": "2026-12-26T13:05:20Z",
    "place": null
   },
   "suiy": {
-   "checked": "2026-12-26T12:04:41Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "rolex": {
@@ -1546,15 +1568,15 @@
    "place": null
   },
   "clu": {
-   "checked": "2026-12-26T12:04:41Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "cli": {
-   "checked": "2026-12-26T09:26:49Z",
+   "checked": "2026-12-26T13:00:34Z",
    "place": null
   },
   "clit": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:10:29Z",
    "place": null
   },
   "longchamp": {
@@ -1562,11 +1584,11 @@
    "place": null
   },
   "skii": {
-   "checked": "2026-12-26T11:07:44Z",
+   "checked": "2026-12-26T13:10:29Z",
    "place": null
   },
   "skiing": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:20:21Z",
    "place": null
   },
   "spy": {
@@ -1574,11 +1596,11 @@
    "place": null
   },
   "under armour": {
-   "checked": "2026-12-26T10:40:44Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "underamour": {
-   "checked": "2026-12-26T10:40:44Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "und": {
@@ -1594,7 +1616,7 @@
    "place": null
   },
   "men’s hoo": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "men’s puffer winter coa": {
@@ -1602,7 +1624,7 @@
    "place": null
   },
   "men’s puf": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:10:29Z",
    "place": null
   },
   "pra": {
@@ -1614,7 +1636,7 @@
    "place": null
   },
   "urb": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "fishman": {
@@ -1628,7 +1650,7 @@
    "trips": []
   },
   "cor": {
-   "checked": "2026-12-26T09:32:05Z",
+   "checked": "2026-12-26T13:05:20Z",
    "place": null
   },
   "pana": {
@@ -1650,7 +1672,7 @@
    "place": null
   },
   "women’s coa": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:15:16Z",
    "place": null
   },
   "alexander. mcqueen shoes": {
@@ -1682,11 +1704,11 @@
    "place": null
   },
   "sweater": {
-   "checked": "2026-12-26T09:55:22Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "swea": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "chanel shoes": {
@@ -1694,11 +1716,11 @@
    "place": null
   },
   "chanel pu": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "chanel purse": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "ray bans": {
@@ -1734,7 +1756,7 @@
    "place": null
   },
   "lego": {
-   "checked": "2026-12-26T12:04:41Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "saint louis": {
@@ -1742,7 +1764,7 @@
    "place": null
   },
   "flights president week": {
-   "checked": "2026-12-26T11:01:16Z",
+   "checked": "2026-12-26T13:05:20Z",
    "place": null
   },
   "bath robe": {
@@ -1750,7 +1772,7 @@
    "place": null
   },
   "sweatsgi": {
-   "checked": "2026-12-26T09:55:22Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "prada cologne": {
@@ -1790,7 +1812,7 @@
    "place": null
   },
   "gol": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:15:16Z",
    "place": null
   },
   "women’s closed toe gold high heels": {
@@ -1810,7 +1832,7 @@
    "place": null
   },
   "golden goose": {
-   "checked": "2026-12-26T11:01:16Z",
+   "checked": "2026-12-26T13:05:20Z",
    "place": null
   },
   "boggi": {
@@ -1826,7 +1848,7 @@
    "place": null
   },
   "golden goode": {
-   "checked": "2026-12-26T09:32:05Z",
+   "checked": "2026-12-26T13:00:34Z",
    "place": null
   },
   "men’s shabbos shoe": {
@@ -1846,7 +1868,7 @@
    "place": null
   },
   "goldenhoo": {
-   "checked": "2026-12-26T11:07:44Z",
+   "checked": "2026-12-26T13:10:29Z",
    "place": null
   },
   "golden goo": {
@@ -1854,7 +1876,7 @@
    "place": null
   },
   "shabbos show": {
-   "checked": "2026-12-26T12:00:04Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "shabbos dress": {
@@ -1862,7 +1884,7 @@
    "place": null
   },
   "alexander mcquuens": {
-   "checked": "2026-12-26T09:55:22Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "ski helma": {
@@ -1870,7 +1892,7 @@
    "place": null
   },
   "designer ties": {
-   "checked": "2026-12-26T09:32:05Z",
+   "checked": "2026-12-26T13:00:34Z",
    "place": null
   },
   "miken freak ba": {
@@ -1981,7 +2003,7 @@
    "place": null
   },
   "mah jon": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:10:29Z",
    "place": null
   },
   "moose kn": {
@@ -1993,7 +2015,7 @@
    "place": null
   },
   "tods shoe": {
-   "checked": "2026-12-26T12:00:04Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "tods shoes": {
@@ -2013,11 +2035,11 @@
    "place": null
   },
   "canada goo": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:15:16Z",
    "place": null
   },
   "can": {
-   "checked": "2026-12-26T09:32:05Z",
+   "checked": "2026-12-26T13:05:20Z",
    "place": null
   },
   "rudsak dallas sr": {
@@ -2128,31 +2150,31 @@
    "place": null
   },
   "moncler men": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:15:16Z",
    "place": null
   },
   "secrid": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:15:16Z",
    "place": null
   },
   "ninja coffee": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:15:16Z",
    "place": null
   },
   "memphisto": {
-   "checked": "2026-12-26T12:04:41Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "men’s wat": {
-   "checked": "2026-12-26T10:00:37Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "alexander mcqueens shoes": {
-   "checked": "2026-12-26T10:00:37Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "alexander mcquu": {
-   "checked": "2026-12-26T12:00:04Z",
+   "checked": "2026-12-26T12:45:13Z",
    "place": null
   },
   "mens coats size large": {
@@ -2168,24 +2190,24 @@
    "place": null
   },
   "moncler top handle": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:15:16Z",
    "place": null
   },
   "versace loafer": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:15:16Z",
    "place": null
   },
   "ninja air fryer": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:05:20Z",
    "place": null
   },
   "bose headphones": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T13:05:20Z",
    "place": null
   }
  },
  "israel": {
-  "checked": "2026-12-26T11:12:18Z",
+  "checked": "2026-12-26T13:15:16Z",
   "trips": [
    {
     "depart": "2027-02-02",
@@ -2410,7 +2432,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-26T10:46:05Z",
+  "checked": "2026-12-26T12:50:39Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -2468,39 +2490,6 @@
     "to": "NAS"
    },
    {
-    "depart": "2027-01-17",
-    "return": "2027-01-26",
-    "from": "JFK",
-    "price": 346,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1701NAS26011?t=B618001773001800189300000200JFKNAS18009681001800979680000193NASEWR_b88b0fa7695ec248e7aef7f65a5f6b47_28689&search_date=24122026&expected_price_uuid=01a2a5e1-821e-8040-a5b9-30cc2f88eefb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZHmexzg_5MLrHtNtNI0zWQ&expected_price_source=share&expected_price_currency=usd&expected_price=346&marker=824481",
-    "to": "NAS"
-   },
-   {
-    "depart": "2027-01-19",
-    "return": "2027-01-26",
-    "from": "JFK",
-    "price": 378,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1901NAS26011?t=B618003501001800362160000201JFKNAS18009714001800982380000183NASJFK_46b8c9c2c66805bb2fa74689004c4854_31384&search_date=21122026&expected_price_uuid=01a2982c-b405-8030-245e-ae81537c6b5c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ml98WdrQEd4iAUFj9dhhzQ&expected_price_source=share&expected_price_currency=usd&expected_price=378&marker=824481",
-    "to": "NAS"
-   },
-   {
-    "depart": "2027-01-18",
-    "return": "2027-01-26",
-    "from": "EWR",
-    "price": 412,
-    "airline": "UA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1801NAS26011?t=UA18002704201800282420000200EWRNAS18009681001800979680000193NASEWR_b2184e0df9a54e22abffcfbe2f672361_34362&search_date=21122026&expected_price_uuid=01a2963d-3278-8031-2146-49735265883f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=muSb2r7MTMx0z1ogSrGVyQ&expected_price_source=share&expected_price_currency=usd&expected_price=412&marker=824481",
-    "to": "NAS"
-   },
-   {
     "depart": "2027-01-02",
     "return": "2027-01-08",
     "from": "LGA",
@@ -2520,28 +2509,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC0301NAS09011?t=AA17989552801798977840000376JFKMIANAS17994953401799521200000431NASDCAJFK_cc6540bb4dc2d73b5d2b4d824cc8b09e_35966&search_date=24122026&expected_price_uuid=01a2a804-23d6-8040-672d-ed1ae4ca097b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TUV35iEtiOJ9u3L3LPSExw&expected_price_source=share&expected_price_currency=usd&expected_price=439&marker=824481",
-    "to": "NAS"
-   },
-   {
-    "depart": "2027-01-03",
-    "return": "2027-01-09",
-    "from": "JFK",
-    "price": 445,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0301NAS09011?t=B617989801201798991760000194JFKNAS17995152001799526780000193NASEWR_7bceb075b211c2bc4028c1c67f22ccf2_36489&search_date=24122026&expected_price_uuid=01a2a804-23d6-8040-672d-ed1ae4ca097b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jdjmfE82-PsshS1_Mmi0Gg&expected_price_source=share&expected_price_currency=usd&expected_price=445&marker=824481",
-    "to": "NAS"
-   },
-   {
-    "depart": "2027-01-02",
-    "return": "2027-01-08",
-    "from": "EWR",
-    "price": 478,
-    "airline": "UA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0201NAS08011?t=UA17988785401798890540000200EWRNAS17994129001799424480000193NASEWR_11e998ba06dddd1f7c6eb363b870b0cb_39195&search_date=24122026&expected_price_uuid=01a2a804-a262-8030-6b3a-bd1698c0d74e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EM6uCaSUqnljtNjDrYJngw&expected_price_source=share&expected_price_currency=usd&expected_price=478&marker=824481",
     "to": "NAS"
    },
    {
@@ -2569,7 +2536,7 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-26T12:15:36Z",
+  "checked": "2026-12-26T12:45:13Z",
   "trips": [
    {
     "depart": "2027-05-20",
@@ -2585,7 +2552,7 @@
   ]
  },
  "la": {
-  "checked": "2026-12-26T12:15:36Z",
+  "checked": "2026-12-26T12:45:13Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -2810,7 +2777,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-26T12:15:36Z",
+  "checked": "2026-12-26T12:45:13Z",
   "trips": [
    {
     "depart": "2026-12-29",
