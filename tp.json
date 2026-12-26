@@ -1063,7 +1063,7 @@
    "place": null
   },
   "israel": {
-   "checked": "2026-12-26T20:27:24Z",
+   "checked": "2026-12-26T23:53:56Z",
    "place": "Israel",
    "code": "TLV",
    "trips": [
@@ -1087,28 +1087,6 @@
      "stops": 1,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC1602TLV25021?t=EK18028215001802919300001210EWRATHTLV18035580001803589800000950TLVATHEWR_6e2c555e49c2ed4ab9c3119644a252d0_47054&search_date=25122026&expected_price_uuid=01a2adfc-c1cc-8040-ad0b-863b810ef8b3&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=JKPlgSU6nLGfhKZezOuunQ&expected_price_source=share&expected_price_currency=usd&expected_price=574&marker=824481",
-     "to": "TLV"
-    },
-    {
-     "depart": "2027-01-20",
-     "return": "2027-02-04",
-     "from": "EWR",
-     "price": 580,
-     "airline": "EK",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC2001TLV04021?t=EK18004887001800616800001715EWRATHTLV18017682001801861800001980TLVATHEWR_1651e765d91625e683e4fe7c6d999b2f_48273&search_date=19122026&expected_price_uuid=01a290b6-2d4c-8040-2075-565008521a06&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=kx7c0ce5tE_6dkFIwRLBPg&expected_price_source=share&expected_price_currency=usd&expected_price=580&marker=824481",
-     "to": "TLV"
-    },
-    {
-     "depart": "2027-02-17",
-     "return": "2027-02-21",
-     "from": "EWR",
-     "price": 583,
-     "airline": "EK",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC1702TLV21021?t=EK18029079001803005700001210EWRATHTLV18032124001803244200000950TLVATHEWR_f1f945662cb0c38bea6b752eab9cf43f_48520&search_date=19122026&expected_price_uuid=01a290b8-3291-8040-61ef-00f4d47ec630&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=ptJ3DM1m1MzBMse8hyJU0A&expected_price_source=share&expected_price_currency=usd&expected_price=583&marker=824481",
      "to": "TLV"
     },
     {
@@ -1142,6 +1120,28 @@
      "stops": 1,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC2301TLV30011?t=EK18007479001800876000001715EWRATHTLV18013362001801429800001980TLVATHEWR_069a32adb8b2928253e54c15a0226cba_55238&search_date=21122026&expected_price_uuid=01a2966f-580d-8040-6ef3-28f643b4d96f&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=x78pEl2QyxrC7PWwiC-0sA&expected_price_source=share&expected_price_currency=usd&expected_price=662&marker=824481",
+     "to": "TLV"
+    },
+    {
+     "depart": "2027-02-03",
+     "return": "2027-02-10",
+     "from": "EWR",
+     "price": 677,
+     "airline": "EK",
+     "stops": 1,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC0302TLV10021?t=EK18016983001801826400001715EWRATHTLV18022866001802380200001980TLVATHEWR_1e95663d16595152f1690569d9eaa832_55403&search_date=26122026&expected_price_uuid=01a2b4c5-95f5-8040-6d04-7c11f06ac92a&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=x78pEl2QyxrC7PWwiC-0sA&expected_price_source=share&expected_price_currency=usd&expected_price=677&marker=824481",
+     "to": "TLV"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-17",
+     "from": "JFK",
+     "price": 698,
+     "airline": "AZ",
+     "stops": 1,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC0401TLV17011?t=AZ17990967001799205000001385JFKFCOTLV18001629001800195300000960TLVFCOJFK_ab01799466efb81ba72e435ac0e42b5b_57117&search_date=26122026&expected_price_uuid=01a2b4c1-aeaa-8040-23e0-29273f134e0d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=t2QZZ-dYWRLrmVj3VTGgKw&expected_price_source=share&expected_price_currency=usd&expected_price=698&marker=824481",
      "to": "TLV"
     },
     {
@@ -1498,7 +1498,7 @@
    "place": null
   },
   "rud": {
-   "checked": "2026-12-26T20:32:29Z",
+   "checked": "2026-12-26T23:53:56Z",
    "place": null
   },
   "stuart weitzman under the knee": {
@@ -1672,7 +1672,7 @@
    "trips": []
   },
   "cor": {
-   "checked": "2026-12-26T20:32:29Z",
+   "checked": "2026-12-26T23:53:56Z",
    "place": null
   },
   "pana": {
@@ -1686,7 +1686,7 @@
    "trips": []
   },
   "pair coa": {
-   "checked": "2026-12-26T20:22:32Z",
+   "checked": "2026-12-26T23:53:56Z",
    "place": null
   },
   "women’s cost": {
@@ -1870,7 +1870,7 @@
    "place": null
   },
   "golden goode": {
-   "checked": "2026-12-26T20:32:29Z",
+   "checked": "2026-12-26T23:53:56Z",
    "place": null
   },
   "men’s shabbos shoe": {
@@ -1914,7 +1914,7 @@
    "place": null
   },
   "designer ties": {
-   "checked": "2026-12-26T20:32:29Z",
+   "checked": "2026-12-26T23:53:56Z",
    "place": null
   },
   "miken freak ba": {
@@ -2061,7 +2061,7 @@
    "place": null
   },
   "can": {
-   "checked": "2026-12-26T20:32:29Z",
+   "checked": "2026-12-26T23:53:56Z",
    "place": null
   },
   "rudsak dallas sr": {
