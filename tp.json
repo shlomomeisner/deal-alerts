@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-26T13:05:20Z",
+  "checked": "2026-12-26T15:06:00Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -437,20 +437,20 @@
     "to": "CUN"
    },
    {
-    "depart": "2027-01-01",
-    "return": "2027-01-04",
+    "depart": "2027-01-06",
+    "return": "2027-01-13",
     "from": "JFK",
-    "price": 515,
-    "airline": "AA",
+    "price": 502,
+    "airline": "AM",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0101CUN04011?t=AA17988015001798817700000270JFKCUN17990714401799085480000234CUNEWR_8c199ab9ded21194542636978f024026_42229&search_date=24122026&expected_price_uuid=01a2a804-6b13-8040-6f00-4dbe6821b5e6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=USf9ujqIsPa12QcWCSnrMg&expected_price_source=share&expected_price_currency=usd&expected_price=515&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0601CUN13011?t=AM17992234801799239500000267JFKCUN17998581001799872080000233CUNJFK_d6ba8713a031a75fa0ade739a37706a3_41070&search_date=26122026&expected_price_uuid=01a2b276-1b19-8040-aad4-d32a1e262c68&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=w7b3Jhh7CETIcuYh8VI2ig&expected_price_source=share&expected_price_currency=usd&expected_price=502&marker=824481",
     "to": "CUN"
    }
   ]
  },
  "panama": {
-  "checked": "2026-12-26T13:05:20Z",
+  "checked": "2026-12-26T15:06:00Z",
   "trips": [
    {
     "depart": "2027-01-31",
@@ -1041,7 +1041,7 @@
    "place": null
   },
   "israel": {
-   "checked": "2026-12-26T13:00:34Z",
+   "checked": "2026-12-26T15:06:00Z",
    "place": "Israel",
    "code": "TLV",
    "trips": [
@@ -1476,7 +1476,7 @@
    "place": null
   },
   "rud": {
-   "checked": "2026-12-26T13:05:20Z",
+   "checked": "2026-12-26T15:06:00Z",
    "place": null
   },
   "stuart weitzman under the knee": {
@@ -1650,7 +1650,7 @@
    "trips": []
   },
   "cor": {
-   "checked": "2026-12-26T13:05:20Z",
+   "checked": "2026-12-26T15:06:00Z",
    "place": null
   },
   "pana": {
@@ -1848,7 +1848,7 @@
    "place": null
   },
   "golden goode": {
-   "checked": "2026-12-26T13:00:34Z",
+   "checked": "2026-12-26T15:06:00Z",
    "place": null
   },
   "men’s shabbos shoe": {
@@ -1892,7 +1892,7 @@
    "place": null
   },
   "designer ties": {
-   "checked": "2026-12-26T13:00:34Z",
+   "checked": "2026-12-26T15:06:00Z",
    "place": null
   },
   "miken freak ba": {
@@ -2039,7 +2039,7 @@
    "place": null
   },
   "can": {
-   "checked": "2026-12-26T13:05:20Z",
+   "checked": "2026-12-26T15:06:00Z",
    "place": null
   },
   "rudsak dallas sr": {
@@ -2198,11 +2198,11 @@
    "place": null
   },
   "ninja air fryer": {
-   "checked": "2026-12-26T13:05:20Z",
+   "checked": "2026-12-26T15:06:00Z",
    "place": null
   },
   "bose headphones": {
-   "checked": "2026-12-26T13:05:20Z",
+   "checked": "2026-12-26T15:06:00Z",
    "place": null
   }
  },
