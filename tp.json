@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-26T21:16:03Z",
+  "checked": "2026-12-26T23:19:22Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-26T21:16:03Z",
+  "checked": "2026-12-26T23:19:22Z",
   "trips": [
    {
     "depart": "2027-01-31",
@@ -800,7 +800,7 @@
    "place": null
   },
   "airpods": {
-   "checked": "2026-12-26T19:56:42Z",
+   "checked": "2026-12-26T23:19:22Z",
    "place": null
   },
   "place to stay in miami jan 1": {
@@ -1230,7 +1230,7 @@
    "place": null
   },
   "bel": {
-   "checked": "2026-12-26T19:56:42Z",
+   "checked": "2026-12-26T23:19:22Z",
    "place": null
   },
   "men’s winter coats": {
@@ -1734,7 +1734,7 @@
    "place": null
   },
   "chanel shoes": {
-   "checked": "2026-12-26T21:16:03Z",
+   "checked": "2026-12-26T23:19:22Z",
    "place": null
   },
   "chanel pu": {
@@ -1922,7 +1922,7 @@
    "place": null
   },
   "miken freak bat": {
-   "checked": "2026-12-26T21:16:03Z",
+   "checked": "2026-12-26T23:19:22Z",
    "place": null
   },
   "canada": {
@@ -2454,7 +2454,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-26T21:16:03Z",
+  "checked": "2026-12-26T23:19:22Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -2613,7 +2613,7 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-26T21:16:03Z",
+  "checked": "2026-12-26T23:19:22Z",
   "trips": [
    {
     "depart": "2027-05-20",
@@ -2629,7 +2629,7 @@
   ]
  },
  "la": {
-  "checked": "2026-12-26T21:16:03Z",
+  "checked": "2026-12-26T23:19:22Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -2841,20 +2841,20 @@
     "to": "LAX"
    },
    {
-    "depart": "2027-01-08",
-    "return": "2027-01-10",
-    "from": "JFK",
+    "depart": "2027-01-21",
+    "return": "2027-01-23",
+    "from": "EWR",
     "price": 309,
-    "airline": "AA",
+    "airline": "AS",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0801LAX10011?t=AA17994311401799442300000366JFKLAX17996238601799654340000328LAXJFK_7c022f3282a9e6807981840963eef57d_25718&search_date=20122026&expected_price_uuid=01a2913e-36f0-8040-6940-00db17017126&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QffWl8UGE7i_E8t6x2zGZA&expected_price_source=share&expected_price_currency=usd&expected_price=309&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC2101LAX23011?t=AS18005561401800568500000386EWRLAX18006903001800720360000321LAXEWR_df17f80b67f96befb1d0ebaa2b5f4bb6_25274&search_date=26122026&expected_price_uuid=01a2b488-44c0-8030-aa03-a7691b1e3229&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vOPjwDqAT98SJLjY-lN8jA&expected_price_source=share&expected_price_currency=usd&expected_price=309&marker=824481",
     "to": "LAX"
    }
   ]
  },
  "caribbean": {
-  "checked": "2026-12-26T21:16:03Z",
+  "checked": "2026-12-26T23:19:22Z",
   "trips": [
    {
     "depart": "2027-01-25",
