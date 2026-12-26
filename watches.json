@@ -276,7 +276,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T02:40:41Z",
-   "last": "2026-12-26T02:40:41Z"
+   "last": "2026-12-26T04:36:14Z"
   },
   {
    "q": "Stuart weitzman 50",
@@ -303,7 +303,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T02:45:28Z",
-   "last": "2026-12-26T02:45:28Z"
+   "last": "2026-12-26T04:36:20Z"
   },
   {
    "q": "Allen edmonds",
@@ -374,7 +374,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T02:40:43Z",
-   "last": "2026-12-26T02:40:43Z"
+   "last": "2026-12-26T04:36:15Z"
   },
   {
    "q": "Men’s Moose knuckles parka",
@@ -420,7 +420,7 @@
     }
    ],
    "news_at": "2026-12-26T02:40:47Z",
-   "last": "2026-12-26T02:40:47Z"
+   "last": "2026-12-26T04:36:18Z"
   },
   {
    "q": "On clouds",
@@ -1150,8 +1150,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-26T00:55:11Z",
-   "last": "2026-12-26T02:45:31Z"
+   "news_at": "2026-12-26T04:36:24Z",
+   "last": "2026-12-26T04:36:24Z"
   },
   {
    "q": "Pair coa",
@@ -1205,7 +1205,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T02:40:37Z",
-   "last": "2026-12-26T02:40:37Z"
+   "last": "2026-12-26T04:36:11Z"
   },
   {
    "q": "Swea",
@@ -2540,9 +2540,16 @@
    "at": "2026-12-25T12:01:48Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-26T00:36:57Z",
-   "last": "2026-12-26T02:40:38Z"
+   "news": [
+    {
+     "title": "RUDSAK is Having A VIP Sale on Winter Coats and More",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QTEhnSEJ0YWFySlVBUUVoNHJLblk1M1lrZEdqV0sxUHBCR19BbGZNbG5ObFdBWXh4ZW1hRmk5NkptUElOTjJOM3ptajN4T3dacHJQSWZKSm1pVHdPY0ljTUtUb1ZvSm_SAWxBVV95cUxQNHowLTlGaHFSb05HdFhlRElIOHVKVC1HdENFcFVjbzVuV2FnZDdQU1ZDajNNNmsxOWlySzg2ZGh2SEJ6NWh6M2FWekhobFk1aEZ6emdPcUlXTkVqVGVZQmh4N1NRdkFjQ181RDQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-26T04:36:12Z",
+   "last": "2026-12-26T04:36:12Z"
   },
   {
    "q": "Ninja coffee machine",
@@ -2889,8 +2896,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-26T00:36:54Z",
-   "last": "2026-12-26T02:40:35Z"
+   "news_at": "2026-12-26T04:36:09Z",
+   "last": "2026-12-26T04:36:09Z"
   },
   {
    "q": "bose headphones",
@@ -3021,6 +3028,6 @@
    "last": "2026-12-26T04:31:00Z"
   }
  ],
- "auto_i": 54,
+ "auto_i": 66,
  "inbox_since": 1798232353406
 }
