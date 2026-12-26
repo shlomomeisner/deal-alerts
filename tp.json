@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-26T06:57:46Z",
+  "checked": "2026-12-26T08:58:25Z",
   "trips": [
    {
     "depart": "2027-02-20",
@@ -28,11 +28,11 @@
     "depart": "2027-02-17",
     "return": "2027-02-24",
     "from": "LGA",
-    "price": 118,
+    "price": 114,
     "airline": "F9",
     "stops": 0,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1702MIA24021?t=F918028977001802909640000199LGAMIA18034707001803497760000451MIAATLLGA_e72ac42c7888c9f4e49ac249d191538d_9653&search_date=26122026&expected_price_uuid=01a2b015-e11e-8040-244b-df014977b4c6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dNWIlTGlG3L44wZ5QxgKdQ&expected_price_source=share&expected_price_currency=usd&expected_price=118&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC1702MIA24021?t=F918028977001802909640000199LGAMIA18034707001803497760000451MIAATLLGA_e72ac42c7888c9f4e49ac249d191538d_9326&search_date=26122026&expected_price_uuid=01a2b161-fa9c-8030-20e5-f5c5cfef1fa7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dNWIlTGlG3L44wZ5QxgKdQ&expected_price_source=share&expected_price_currency=usd&expected_price=114&marker=824481",
     "to": "MIA"
    },
    {
@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-26T06:57:46Z",
+  "checked": "2026-12-26T08:58:25Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-26T06:57:46Z",
+  "checked": "2026-12-26T08:58:25Z",
   "trips": [
    {
     "depart": "2027-01-31",
@@ -1570,7 +1570,7 @@
    "place": null
   },
   "spy": {
-   "checked": "2026-12-26T06:57:46Z",
+   "checked": "2026-12-26T08:58:25Z",
    "place": null
   },
   "under armour": {
@@ -1618,7 +1618,7 @@
    "place": null
   },
   "fishman": {
-   "checked": "2026-12-26T06:57:46Z",
+   "checked": "2026-12-26T08:58:25Z",
    "place": null
   },
   "cordoba": {
@@ -1814,7 +1814,7 @@
    "place": null
   },
   "boggi": {
-   "checked": "2026-12-26T05:15:23Z",
+   "checked": "2026-12-26T08:58:25Z",
    "place": null
   },
   "golden goodw": {
@@ -3035,7 +3035,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-26T06:57:46Z",
+  "checked": "2026-12-26T08:58:25Z",
   "trips": [
    {
     "depart": "2027-01-31",
