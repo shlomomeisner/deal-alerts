@@ -930,8 +930,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T05:11:47Z",
-   "last": "2026-12-26T07:17:05Z"
+   "news_at": "2026-12-26T09:12:50Z",
+   "last": "2026-12-26T09:12:50Z"
   },
   {
    "q": "Cordoba",
@@ -1098,7 +1098,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T07:17:23Z",
-   "last": "2026-12-26T07:17:23Z"
+   "last": "2026-12-26T09:12:51Z"
   },
   {
    "q": "Pai",
@@ -1421,6 +1421,12 @@
    "watch": false,
    "news": [
     {
+     "title": "For 72 hours: Discount starting at 25% at Israeli hotels through the end of March",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RQnVuampOUUFsVi1lWG10TlBCTXlQNFcxRWJHbnA3d09STnpDLXNZSll3YS1mVVYtanFEVnZXdUYwek1uR2c5eHhFUUVyaU5IMXRURkR3?oc=5",
+     "upcoming": true,
+     "exact": true
+    },
+    {
      "title": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdENETmhTeFlwRTNBNHEwTHhJUnVZckdvM19fc2ZoVXZyZnBKWk1zMDFUajdWM0ducDV6S044VmVOZ0c5TGFVM2FrT1FoaVRuQU5EUFVINGFHVzFZc24tVDBYNXkxMUttdk1kZHZNMFNKdTBqUDVCQW81Y0JHVFc3OEpSVjgyeW54NHRuQzJNM3JUWkFNWXpWZUx1Wk1aeDR0X0RFb1NSMXdXaUs4MDFr0gG0AUFVX3lxTE9jeTVnSlE5TDJzZHFlZjBNQUhDdmlIOGZ0TERDMGhkUEROc0hMaEVudmZ5MHFBOGQ2Qksyd1FReWtWOEJod1dpLUpSRjYyQXp4WnNmVVFmZnpYbFhRcGdZQUk1Qm5xdzVOMWowOHZHLVdpdl9WZEpFS2hGZVlWSkQ5Q1djNGk0UTFaWUU4LV9JV1NKRko4Znk3SnQ0NkVHMjRUb0NaS01ZbVBySFNPYVlzVHB3RA?oc=5",
      "upcoming": false,
@@ -1449,16 +1455,10 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN29RQk93UGRVUlluN0NtTUZDMmRqN1Rrakpzalo0M1F0OExUdTY3Mzkwc3dBZDEyUjl3X21oaTFCNGtGdWJWRkRKTGVXbnllZW1TaXd3b0VCaWFfcHZsb1VJNFBvQWdwYlVMd1JJaWdaZUVNV1dBbWlMWWtwVFJyZVln0gGHAUFVX3lxTE0xaTlIbEJZbkpGT3ZyUng1X2k0dHBxaGRwZTFUanlZR1ZEMGVLZUw1TDVQZGhScFJEUVoySTVSME9NTThwZUJLRHVuQlJwMzkwckZONmhEekN6ZjVGZW9DREVZWEpoODNrMWlzVzBHMTVYRnBEN18wWjJZLTR5OW1BeC1QNmNCMA?oc=5",
      "upcoming": false,
      "exact": true
-    },
-    {
-     "title": "US senator condemns State Department's 'disregard' for Israel arms sale concerns",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVmRLT2wyVmFXTVJkN0FjcGNQcW14eFZ3eGVzd19wOVFtZ255TGNLNXF6WWFhMEZuOGNRSkh0SDlBR1NncldNRnNMdW5Wejd0aTdwemtvSGp5TXlGb2t6bm1weENVeDVPWkxESE5oTnV5MXlfejVwbllFWVhqU3dkQkhRbERqRGl4TnF4UkVpWmJkSXhiZU5xQWhUZnV4OXgyc0xIaGw1b0wybXVIZmF5ZVZYYzRwMnloV1g2dWFR?oc=5",
-     "upcoming": false,
-     "exact": true
     }
    ],
-   "news_at": "2026-12-26T05:06:37Z",
-   "last": "2026-12-26T07:11:00Z"
+   "news_at": "2026-12-26T09:12:37Z",
+   "last": "2026-12-26T09:12:37Z"
   },
   {
    "q": "Saint louis",
@@ -1862,9 +1862,16 @@
    "at": "2026-12-24T19:26:27Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-26T05:06:44Z",
-   "last": "2026-12-26T07:11:28Z"
+   "news": [
+    {
+     "title": "The valuation of the Golden State Group limited partner sale appears relatively modest when contrasted with the $10.5 billion NBA expansion",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNVTcybXdfU2pidVZtUU1NYUJpVDBDTkVSOUkyS1RWcDFHUWl2dTJPTVVCaUtjM0ZqTVlyVVJ2XzJQUTlUa1ZKSFhpYUItZjhEQml5cmdUTVo0TjNLS3A0RndOVWZrQkVlWHpoQW5ta2VZTTF0bFB6U3NkMjZyZ1laQi1HVGFOX2N2bDFXZ3VOWHJLTG80bDQwNVItdDlDSE13Smp3Z3hFUU1YalZQRHFXR2l4b2R4MjlIQXNxc2hGWjFKdUsxemw5TE9KVmh1eWJEdFp6dlNfcWlNb2RVX3JGLXg3eTU0YVplTkhoR1RxQmxpSVE4a0NzTkp5bUVkWTJ3Q3pxNWhhOHZURktEb0laUjFCbzBCdjZtNXpGRnJSMA?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-26T09:12:44Z",
+   "last": "2026-12-26T09:12:44Z"
   },
   {
    "q": "Lego",
@@ -1918,8 +1925,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T05:06:38Z",
-   "last": "2026-12-26T07:11:08Z"
+   "news_at": "2026-12-26T09:12:38Z",
+   "last": "2026-12-26T09:12:38Z"
   },
   {
    "q": "Goldengoos",
@@ -2031,8 +2038,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-26T05:06:41Z",
-   "last": "2026-12-26T07:11:19Z"
+   "news_at": "2026-12-26T09:12:41Z",
+   "last": "2026-12-26T09:12:41Z"
   },
   {
    "q": "Ski helma",
@@ -2298,7 +2305,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T07:11:46Z",
-   "last": "2026-12-26T07:11:46Z"
+   "last": "2026-12-26T09:12:45Z"
   },
   {
    "q": "Canada goo",
@@ -2361,8 +2368,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T05:11:45Z",
-   "last": "2026-12-26T07:11:53Z"
+   "news_at": "2026-12-26T09:12:48Z",
+   "last": "2026-12-26T09:12:48Z"
   },
   {
    "q": "Rudsak Dallas sr",
@@ -2771,6 +2778,6 @@
    "last": "2026-12-26T08:28:56Z"
   }
  ],
- "auto_i": 165,
+ "auto_i": 177,
  "inbox_since": 1798232353406
 }
