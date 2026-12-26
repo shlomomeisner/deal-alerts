@@ -983,8 +983,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T01:58:33Z",
-   "last": "2026-12-26T04:48:28Z"
+   "news_at": "2026-12-26T06:36:52Z",
+   "last": "2026-12-26T06:36:52Z"
   },
   {
    "q": "Fishman",
@@ -1475,7 +1475,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T04:42:27Z",
-   "last": "2026-12-26T04:42:27Z"
+   "last": "2026-12-26T06:36:46Z"
   },
   {
    "q": "bes",
@@ -1484,7 +1484,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T04:42:29Z",
-   "last": "2026-12-26T04:42:29Z"
+   "last": "2026-12-26T06:36:47Z"
   },
   {
    "q": "beds",
@@ -1512,7 +1512,7 @@
     }
    ],
    "news_at": "2026-12-26T04:42:31Z",
-   "last": "2026-12-26T04:42:31Z"
+   "last": "2026-12-26T06:36:49Z"
   },
   {
    "q": "Israel",
@@ -1665,8 +1665,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T02:45:38Z",
-   "last": "2026-12-26T04:42:24Z"
+   "news_at": "2026-12-26T06:36:44Z",
+   "last": "2026-12-26T06:36:44Z"
   },
   {
    "q": "Prada cologne",
@@ -2039,8 +2039,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T02:54:53Z",
-   "last": "2026-12-26T04:42:32Z"
+   "news_at": "2026-12-26T06:36:50Z",
+   "last": "2026-12-26T06:36:50Z"
   },
   {
    "q": "Shabbos show",
@@ -2267,7 +2267,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T04:42:25Z",
-   "last": "2026-12-26T04:42:25Z"
+   "last": "2026-12-26T06:36:45Z"
   },
   {
    "q": "Mah jon",
@@ -2558,12 +2558,6 @@
      "exact": true
     },
     {
-     "title": "Amazon’s Super Saturday sale starts today: Score last-minute Christmas deals from Apple, Yeti, Ugg, Ninja, Columbia and more",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdllQaDgxWWFNMnY1ak9yaEY5ak82bURwZFF6dk8xVnNGMERobVBBTkI2ZVg2NE9RQ1ExOGpSbjU4dlZBdm40WVFzbHZQSXEyQmdRNTc4YjdmYnFaT0sxajQwY3VpUl91RTV1ZG1kMTNaTVpCMUNSVHg5NjJYNjFudkVKa0pXYUlZdlNCcWc0ckstdWdtd0hYbTBLeDh0TVVRdkYzeVRFS2htdXYyRHlrWm9nM1ltUml0eWNtd3N4aHZUcHFZXzZOcnVNU0tWLXVrSHNGSUhuNDZYWnlQSHpOMi1PT040ODgwSlFFT1JaUU9iRldQWGlOYzJxS1V2ME00S245eQ?oc=5",
-     "upcoming": true,
-     "exact": false
-    },
-    {
      "title": "Ninja’s popular DualBrew Pro coffee maker dropped to $150, but the 42% discount disappears tomorrow",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX2VlZ21MVmg3ZVlqUmpxMUJKTkZ3dVZyY24yT1BrYnRLMkhFdUdIODVIVjQ1d1QxdXJhSW81ZHZ2QnRPazF0NmpmNUM4czdObnNZNWU1TmlySVNfc21RNENVYl9sRE05VXIyMmpuUUY2U0RSdThBOUFsMEVXTDlHaTh3UGF3U005LW14MGpzM014cFpZU0otS1UzUHA2cHpPR25kN1FnWENueHNLSFFTT2xxQTJNcVhfZERwMThRVUpZV2g3OWRuTWtnQnpIN3BJRHpBT0lOQ2dNOUo3blVaeHNkdTTSAfgBQVVfeXFMTjhDNUdYUVVuZ2JtemgxQ2owM09mUjVCQWIwWXd2U1pZYmRaQkNRal9WLWRyZG1GTC03aXk5bUhzTy1La0FVY05OcDBiYUpmaTRlSnBwbmNBX3JVdEU1TzUtSExNMXZQalVZNFhQODNJYUs5alI0ckRRZjNVN2tuV2ZnNDBOamZKMVhrYVFNOGNRWE9nSy05aG1rXy1vNlRGU1RPYUxCakxfYkpzR3pTQjBkZ3F5akJUYkFzanBzU29CZGR1T3duclN5dFJvR0VZeDh5RG9zektwaUhybmJQWEZPbjRjVHVTNTRxaHp3RDNPdnk4c3VTbFo?oc=5",
      "upcoming": false,
@@ -2586,10 +2580,16 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeDEyaDBvMmlFWVdUUnBYWWNvT2NfZTFRNl9xLWIyemh4SmxrRE11M2tPMHVUaUJZYmZOaWVvODI2Sm1EYzRIbmxGWXhrdmpuZkdBRE1ramhxVHhfdmt3UmRpNHgySEE1akhZUVFZVW1VMDRnWGNicFhBeUVWZF9yVXBYYkdESUJld2tuX0lrR0ZoX1V4WmNzMW9LdVNqU0k?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "I found 5 SharkNinja gifts I'd actually buy, and they're on sale",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVi1XN291V1doQkNnaDhlUEVKVm5vU0JwR3gxUTRjcUlGUGZVdDRocnpRZjBVTnMxUXh3amZOX0NXZ3FPc0IxQUxYcFF0VkNaRHNQT0l6QjBVVHhhR0NuMml3cDlqbjl2aGJlMFoxYVphU3U3dHV3cC1yYlhCVkxwTWVtemV3N0xQbHFFRDZOS3Q5TGxieGRvb3lndHNnbDJ6ZkpTMGEtV3JUdVV6alhCTE1TX05WbldYYV9pOTlRbFhkSmllTkxiRVlNWm03X1U?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-26T01:58:36Z",
-   "last": "2026-12-26T04:48:30Z"
+   "news_at": "2026-12-26T06:36:55Z",
+   "last": "2026-12-26T06:36:55Z"
   },
   {
    "q": "Zimmer",
@@ -3010,6 +3010,6 @@
    "last": "2026-12-26T06:26:13Z"
   }
  ],
- "auto_i": 186,
+ "auto_i": 9,
  "inbox_since": 1798232353406
 }
