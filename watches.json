@@ -709,7 +709,7 @@
     }
    ],
    "news_at": "2026-12-25T22:42:22Z",
-   "last": "2026-12-25T22:42:22Z"
+   "last": "2026-12-26T00:22:52Z"
   },
   {
    "q": "Und",
@@ -1068,8 +1068,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T20:46:11Z",
-   "last": "2026-12-25T22:37:20Z"
+   "news_at": "2026-12-26T00:22:46Z",
+   "last": "2026-12-26T00:22:46Z"
   },
   {
    "q": "Alexander. McQueen shoes",
@@ -1081,7 +1081,7 @@
      "title": "Alexander McQueen’s Iconic Plato’s Atlantis Dress Leads $3.4 Million Sale at Christie’s",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbS1na05TNWY2YVViNzAzak1iOW9Za0lXdlE2a2dkeFU0WmlMamRQaXpuWF9nM25mbGdwS25yazNPSmZFUTJSZGlpdUR5bGtNeTM2YzEzZW1fTllLZmtCc2RkcHdWdVV4blhwNldYX0x1S0Q4dVZOZlE0NWxETExfR1R4RWpWajlCT1VvcDBvWDdwSzlGOElTaXl6bzBSVkhEUG9CUi1UaWxVX0Y5ZTBCZDFR?oc=5",
      "upcoming": false,
-     "exact": false
+     "exact": true
     },
     {
      "title": "Verdigris (2002) by Alexander von Rudloff - For Sale",
@@ -1096,8 +1096,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T20:46:12Z",
-   "last": "2026-12-25T22:37:22Z"
+   "news_at": "2026-12-26T00:22:48Z",
+   "last": "2026-12-26T00:22:48Z"
   },
   {
    "q": "Women’s coa",
@@ -1216,7 +1216,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T22:42:24Z",
-   "last": "2026-12-25T22:42:24Z"
+   "last": "2026-12-26T00:22:53Z"
   },
   {
    "q": "Paj",
@@ -1411,8 +1411,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-25T20:46:08Z",
-   "last": "2026-12-25T22:37:18Z"
+   "news_at": "2026-12-26T00:22:43Z",
+   "last": "2026-12-26T00:22:43Z"
   },
   {
    "q": "Men’s ao",
@@ -1726,7 +1726,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-25T22:37:22Z",
-   "last": "2026-12-25T22:37:22Z"
+   "last": "2026-12-26T00:22:49Z"
   },
   {
    "q": "Altair",
@@ -2075,8 +2075,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T20:51:19Z",
-   "last": "2026-12-25T22:37:23Z"
+   "news_at": "2026-12-26T00:22:49Z",
+   "last": "2026-12-26T00:22:49Z"
   },
   {
    "q": "Goldengoo",
@@ -2084,8 +2084,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T20:51:19Z",
-   "last": "2026-12-25T22:37:24Z"
+   "news_at": "2026-12-26T00:22:50Z",
+   "last": "2026-12-26T00:22:50Z"
   },
   {
    "q": "Shabbos dress",
@@ -3076,6 +3076,6 @@
    "last": "2026-12-25T23:48:16Z"
   }
  ],
- "auto_i": 72,
+ "auto_i": 84,
  "inbox_since": 1798232353406
 }
