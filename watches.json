@@ -618,8 +618,8 @@
    "done": 0,
    "watch": true,
    "news": [],
-   "news_at": "2026-12-26T06:26:10Z",
-   "last": "2026-12-26T08:23:30Z"
+   "news_at": "2026-12-26T10:23:01Z",
+   "last": "2026-12-26T10:23:01Z"
   },
   {
    "q": "Skiing",
@@ -1296,8 +1296,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-26T06:26:08Z",
-   "last": "2026-12-26T08:23:29Z"
+   "news_at": "2026-12-26T10:23:00Z",
+   "last": "2026-12-26T10:23:00Z"
   },
   {
    "q": "Flights",
@@ -1593,8 +1593,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T06:20:49Z",
-   "last": "2026-12-26T08:23:26Z"
+   "news_at": "2026-12-26T10:22:56Z",
+   "last": "2026-12-26T10:22:56Z"
   },
   {
    "q": "Coloh",
@@ -1602,8 +1602,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T06:20:50Z",
-   "last": "2026-12-26T08:23:26Z"
+   "news_at": "2026-12-26T10:22:57Z",
+   "last": "2026-12-26T10:22:57Z"
   },
   {
    "q": "Altaor",
@@ -1996,9 +1996,16 @@
    "at": "2026-12-24T19:46:31Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-26T06:20:47Z",
-   "last": "2026-12-26T08:23:24Z"
+   "news": [
+    {
+     "title": "The valuation of the Golden State Group limited partner sale appears relatively modest when contrasted with the $10.5 billion NBA expansion",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNVTcybXdfU2pidVZtUU1NYUJpVDBDTkVSOUkyS1RWcDFHUWl2dTJPTVVCaUtjM0ZqTVlyVVJ2XzJQUTlUa1ZKSFhpYUItZjhEQml5cmdUTVo0TjNLS3A0RndOVWZrQkVlWHpoQW5ta2VZTTF0bFB6U3NkMjZyZ1laQi1HVGFOX2N2bDFXZ3VOWHJLTG80bDQwNVItdDlDSE13Smp3Z3hFUU1YalZQRHFXR2l4b2R4MjlIQXNxc2hGWjFKdUsxemw5TE9KVmh1eWJEdFp6dlNfcWlNb2RVX3JGLXg3eTU0YVplTkhoR1RxQmxpSVE4a0NzTkp5bUVkWTJ3Q3pxNWhhOHZURktEb0laUjFCbzBCdjZtNXpGRnJSMA?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-26T10:22:54Z",
+   "last": "2026-12-26T10:22:54Z"
   },
   {
    "q": "Alexander mcquuens",
@@ -2484,7 +2491,7 @@
     }
    ],
    "news_at": "2026-12-26T08:23:22Z",
-   "last": "2026-12-26T08:23:22Z"
+   "last": "2026-12-26T10:22:52Z"
   },
   {
    "q": "moncler men",
@@ -2781,7 +2788,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T08:28:54Z",
-   "last": "2026-12-26T08:28:54Z"
+   "last": "2026-12-26T10:23:03Z"
   },
   {
    "q": "loewe loafer",
@@ -2790,9 +2797,9 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T08:28:56Z",
-   "last": "2026-12-26T08:28:56Z"
+   "last": "2026-12-26T10:23:05Z"
   }
  ],
- "auto_i": 108,
+ "auto_i": 120,
  "inbox_since": 1798232353406
 }
