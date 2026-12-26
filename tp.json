@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-26T13:48:28Z",
+  "checked": "2026-12-26T15:55:54Z",
   "trips": [
    {
     "depart": "2027-02-20",
@@ -1468,11 +1468,11 @@
    "place": null
   },
   "aiprods": {
-   "checked": "2026-12-26T13:53:18Z",
+   "checked": "2026-12-26T15:55:54Z",
    "place": null
   },
   "sne": {
-   "checked": "2026-12-26T13:53:18Z",
+   "checked": "2026-12-26T15:55:54Z",
    "place": null
   },
   "rud": {
@@ -1628,7 +1628,7 @@
    "place": null
   },
   "pra": {
-   "checked": "2026-12-26T13:53:18Z",
+   "checked": "2026-12-26T15:55:54Z",
    "place": null
   },
   "bac": {
@@ -1840,7 +1840,7 @@
    "place": null
   },
   "golden goodw": {
-   "checked": "2026-12-26T13:53:18Z",
+   "checked": "2026-12-26T15:55:54Z",
    "place": null
   },
   "fra": {
@@ -3057,7 +3057,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-26T13:48:28Z",
+  "checked": "2026-12-26T15:55:54Z",
   "trips": [
    {
     "depart": "2027-01-31",
@@ -3137,6 +3137,17 @@
     "to": "MCO"
    },
    {
+    "depart": "2027-02-06",
+    "return": "2027-02-08",
+    "from": "EWR",
+    "price": 92,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0602MCO08021?t=F918019134001801923960000176EWRMCO18021102601802120340000168MCOLGA_c5e4ddba8bfe1f59030885de7d3ed4a5_7526&search_date=26122026&expected_price_uuid=01a2b2a3-451d-8040-258a-77f81c6ccf24&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q-b_uPsKtct5elmpnkZzMw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=92&marker=824481",
+    "to": "MCO"
+   },
+   {
     "depart": "2027-01-26",
     "return": "2027-01-30",
     "from": "EWR",
@@ -3181,17 +3192,6 @@
     "to": "MCO"
    },
    {
-    "depart": "2027-02-06",
-    "return": "2027-02-08",
-    "from": "EWR",
-    "price": 112,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0602MCO08021?t=F918019134001801923960000176EWRMCO18020760001802085300000155MCOLGA_0068e76760f0ee0317b9664d5eebfbd9_9124&search_date=25122026&expected_price_uuid=01a2af7e-56b0-8030-a9eb-e5e5cd2766bd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_DYqheyRXoZnjg1jey3pGQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=111&marker=824481",
-    "to": "MCO"
-   },
-   {
     "depart": "2027-01-15",
     "return": "2027-01-30",
     "from": "LGA",
@@ -3200,17 +3200,6 @@
     "stops": 1,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1501MCO30011?t=F918000450601800127980001382LGAATLMCO18013326601801342740000168MCOLGA_5209ef00d52836212dee03ef1a5e620b_9883&search_date=25122026&expected_price_uuid=01a2aed5-eec2-8031-6ea5-214c279e6ff3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N45rV4fhSOsUKSfUtPX57A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=121&marker=824481",
-    "to": "MCO"
-   },
-   {
-    "depart": "2027-01-17",
-    "return": "2027-01-18",
-    "from": "EWR",
-    "price": 123,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1701MCO18011?t=F918002232001800233520000172EWRMCO18002884801800375960001458MCODTWLGA_f78e34a76fa0ead2b0ec8c8462cb35d3_10203&search_date=19122026&expected_price_uuid=01a28eac-783f-8031-2f5e-99c57734d236&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QhOah3rVw0syS01F6Z43bw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=123&marker=824481",
     "to": "MCO"
    },
    {
@@ -3278,6 +3267,17 @@
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC0302FLL10021?t=F918016345201801689000000908EWRATLFLL18022625401802362980001674FLLDTWLGA_16f64f52287a65d7ab0015af1a0f0033_11371&search_date=26122026&expected_price_uuid=01a2b1ce-2579-8040-a27f-e5704ecd32d2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qbq5KiOfp9Sc_ojidOf-Nw&expected_price_source=share&expected_price_currency=usd&expected_price=139&marker=824481",
     "to": "FLL"
+   },
+   {
+    "depart": "2027-01-28",
+    "return": "2027-02-01",
+    "from": "EWR",
+    "price": 142,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC2801MCO01021?t=F918011161201801137900000363EWRATLMCO18014974801801526520000484MCOATLEWR_c26ac22bc66a60e9b9350e458052b554_11753&search_date=24122026&expected_price_uuid=01a2a6d3-c3a7-8040-244a-7ca31be17499&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1FjLv9HVbCp3tdK1HYO7CA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=142&marker=824481",
+    "to": "MCO"
    },
    {
     "depart": "2027-01-25",
