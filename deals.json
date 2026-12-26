@@ -5279,7 +5279,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-26T07:55:09Z",
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "SGN"
@@ -9695,7 +9695,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20CNX&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "CNX"
@@ -9732,7 +9732,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20SMF&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "SMF"
@@ -9780,7 +9780,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20GEO&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "GEO"
@@ -9938,7 +9938,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20CEB&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "CEB"
@@ -10011,7 +10011,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20Alaska%20Air%3A%20Portland%20%E2%80%93%20Newark%20%28and%20vice%20versa%29.",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "PDX"
@@ -10133,7 +10133,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20EWR%20to%20HNL&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "HNL"
@@ -10321,7 +10321,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20MFM&hl=en&gl=us&curr=USD",
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "MFM"
@@ -10707,7 +10707,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20New%20Jersey%20-%20Oahu%20Hawaii%20or%20Vice%20Versa",
   "checked_at": "2026-12-26T04:05:45Z",
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "HNL"
@@ -25185,7 +25185,7 @@
   "route_fixed2": true,
   "tried_at": "2026-12-26T08:16:08Z",
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "PHX"
@@ -25250,16 +25250,6 @@
      "stops": 0,
      "stops_back": 0,
      "url": "https://www.aviasales.com/search/NYC0701PHX10011?t=AA17993124001799325780000343JFKPHX17995666801799591400000292PHXJFK_8af7f8951b21de679198705cbadfbf71_26892&search_date=24122026&expected_price_uuid=01a2a802-8d38-8040-2427-4028f35bf2d0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SImzkJUWGPUZ02_Q2jxA0g&expected_price_source=share&expected_price_currency=usd&expected_price=328&marker=824481"
-    },
-    {
-     "depart": "2027-04-01",
-     "return": "2027-04-04",
-     "from": "JFK",
-     "price": 357,
-     "airline": "AA",
-     "stops": 0,
-     "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC0104PHX04041?t=AA18066077401806617820000348JFKPHX18068767201806904800000288PHXJFK_580b12f0831498b1a739e37adad8ee78_29735&search_date=19122026&expected_price_uuid=01a28dc1-cdc5-8040-23d0-03cd697cbd6c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eHCVMM4OnZgTgwEK17NDDQ&expected_price_source=share&expected_price_currency=usd&expected_price=357&marker=824481"
     },
     {
      "depart": "2027-02-18",
@@ -82899,7 +82889,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Adell.com+Dell+Holiday+Laptop+Deals+Up+to+40+off+%2B",
   "exact": false,
-  "tried_at": "2026-12-26T01:35:39Z",
+  "tried_at": "2026-12-26T11:01:13Z",
   "taste": -1.73,
   "pic_tried": true
  },
@@ -489414,7 +489404,7 @@
   "was": 295.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:39Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/DEBORA_BLACK_0.jpg?v=1771254359",
   "kind": "OUTERWEAR LIGHT JACKET · category__LIGHT JACKETS category__OUTERWEAR collection__ON TREND enable-bis-form friends-family-sale gender__LADIES length__MEDIUM SALE season-code__SS26 spo-cs-disabled spo-default spo-disabled spo-notify-me-disabled SS26_FLOW-2",
   "taste": -2.37,
@@ -489451,7 +489441,7 @@
   "was": 595.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:40Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/CATHERINE-L_BLACK_0.jpg?v=1771254140",
   "kind": "OUTERWEAR LEATHER leather jacket · category__OUTERWEAR collection__ESSENTIAL CORE enable-bis-form friends-family-sale gender__LADIES length__SHORT SALE season-code__FW26 season-code__SS26 spo-cs-disabled spo-default spo-disabled spo-notify-me-disabled SS26_FLOW-2",
   "taste": -2.37,
@@ -489481,7 +489471,7 @@
   "was": 345.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:40Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/ALICIANA_POWDER_0.jpg?v=1737558431",
   "kind": "READY TO WEAR CARDIGANS · category__READY TO WEAR category__SWEATER-CARDIGANS collection__ESSENTIAL CORE collection__UNSPECIFIED enable-bis-form friends-family-sale gender__LADIES length__LONG mothers-day PLUS-SIZE SALE season-code__FW24 season-code__SS24 season-cod",
   "gender": "women",
@@ -489518,7 +489508,7 @@
   "was": 85.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:40Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/JULIA-D_ALMOND-MIST_0.jpg?v=1790347249",
   "kind": "ACCESSORIES GLOVES · category__ACCESSORIES category__ACCESSORIES GLOVES collection__ON TREND enable-bis-form friends-family-sale FW26_FLOW-3 gender__LADIES gift-guide length__UNSPECIFIED SALE season-code__FW26 spo-cs-disabled spo-default spo-disabled spo-notify",
   "gender": "women",
@@ -489550,7 +489540,7 @@
   "was": 95.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:41Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/MCKENZIE_SAGEBRUSH_0.jpg?v=1788960948",
   "kind": "ACCESSORIES HEADWEAR · category__ACCESSORIES collection__ESSENTIAL CORE collection__ON TREND enable-bis-form friends-family-sale FW25_FLOW1 gender__LADIES length__UNSPECIFIED SALE season-code__FW25 season-code__FW26 spo-cs-disabled spo-default spo-disabled spo-no",
   "gender": "women",
@@ -489584,7 +489574,7 @@
   "was": 75.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:41Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/AMALIE-RN_ANTIQUE-ROSE_0.jpg?v=1788958258",
   "kind": "ACCESSORIES HEADWEAR · category__ACCESSORIES collection__ESSENTIAL CORE enable-bis-form friends-family-sale FW26_FLOW-3 gender__LADIES gift-guide length__UNSPECIFIED SALE season-code__FW26 spo-cs-disabled spo-default spo-disabled spo-notify-me-disabled",
   "gender": "women",
@@ -489618,7 +489608,7 @@
   "was": 325.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:41Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/KELANI_ANTIQUE-SAGE-MELANGE_0.jpg?v=1787931675",
   "kind": "READY TO WEAR CARDIGANS · category__READY TO WEAR category__SWEATER-CARDIGANS collection__ON TREND enable-bis-form friends-family-sale FW26_FLOW-2 gender__LADIES gift-guide length__MEDIUM SALE season-code__FW26 spo-cs-disabled spo-default spo-disabled spo-notify-me-",
   "taste": -2.37,
@@ -489656,7 +489646,7 @@
   "was": 495.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:41Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/GENE-MC_ANTIQUE-ROSE_0.jpg?v=1790172340",
   "kind": "OUTERWEAR WOOL bomber · category__OUTERWEAR category__OUTERWEAR WOOL collection__ON TREND enable-bis-form friends-family-sale FW26_FLOW-2 gender__LADIES length__SHORT SALE season-code__FW26 spo-cs-disabled spo-default spo-disabled spo-notify-me-disabled",
   "taste": -2.37,
@@ -489689,7 +489679,7 @@
   "was": 245.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/ANNISTON_ANTIQUE-SAGE-MELANGE_0.jpg?v=1787930870",
   "kind": "READY TO WEAR TOPS · category__READY TO WEAR category__SWEATER-CARDIGANS collection__ON TREND E65_RTW-ACCESSORIES-FOOTWEAR enable-bis-form friends-family-sale FW26_FLOW-2 gender__LADIES gift-guide length__SHORT SALE season-code__FW26 spo-cs-disabled spo-default",
   "taste": -1.57,
@@ -489729,7 +489719,7 @@
   "was": 95.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/MCKENZIE-SPK_ASH-NIGHT-BLUE_0.jpg?v=1790090354",
   "kind": "ACCESSORIES HEADWEAR · category__ACCESSORIES collection__ON TREND E65_ACCESSORIES E65_RTW-ACCESSORIES-FOOTWEAR enable-bis-form friends-family-sale gender__LADIES length__UNSPECIFIED season-code__FW26 spo-cs-disabled spo-default spo-disabled spo-notify-me-disabled",
   "gender": "women",
@@ -489758,7 +489748,7 @@
   "was": 495.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/GENE-SPK_ASH-NIGHT-BLUE_0.jpg?v=1785775453",
   "kind": "OUTERWEAR WOOL bomber · category__OUTERWEAR category__OUTERWEAR WOOL collection__ON TREND enable-bis-form friends-family-sale FW26_FLOW1 gender__LADIES length__SHORT SALE season-code__FW26 spo-cs-disabled spo-default spo-disabled spo-notify-me-disabled",
   "taste": -2.37,
@@ -489790,7 +489780,7 @@
   "was": 445.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/BREE-P_NIGHT-LIME-PLAID_0.jpg?v=1785773690",
   "kind": "OUTERWEAR LIGHT WOOL · category__OUTERWEAR category__OUTERWEAR WOOL collection__ON TREND enable-bis-form friends-family-sale FW26_FLOW1 gender__LADIES gift-guide length__SHORT SALE season-code__FW26 spo-cs-disabled spo-default spo-disabled spo-notify-me-disabled",
   "taste": -2.37,
@@ -489821,7 +489811,7 @@
   "was": 695.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/CAMELIA-U_MIDNIGHT-FOREST_0.jpg?v=1758033660",
   "kind": "OUTERWEAR HEAVY DOWN puffer · BESTSELLERS category__OUTERWEAR category__OUTERWEAR DOWN collection__ESSENTIAL CORE enable-bis-form friends-family-sale FW25_FLOW4 FW26_FLOW-4 gender__LADIES gift-guide length__LONG SALE season-code__FW25 season-code__FW26 spo-cs-disabled s",
   "taste": -3.41,
@@ -489864,7 +489854,7 @@
   "was": 75.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/JAYA-N_ALMOND-MIST_0.jpg?v=1788960131",
   "kind": "ACCESSORIES HEADWEAR · category__ACCESSORIES collection__ESSENTIAL CORE enable-bis-form friends-family-sale FW25_FLOW3 gender__LADIES gg-stocking-stuffers gift-guide length__UNSPECIFIED SALE season-code__FW25 season-code__FW26 season-code__FW27 spo-cs-disabled sp",
   "gender": "women",
@@ -489900,7 +489890,7 @@
   "was": 115.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/CARMEL-L_SAGEBRUSH_0.jpg?v=1788958895",
   "kind": "ACCESSORIES GLOVES · category__ACCESSORIES collection__ESSENTIAL CORE E65_RTW-ACCESSORIES-FOOTWEAR enable-bis-form friends-family-sale FW25_FLOW3 gender__LADIES gg-stocking-stuffers gift-guide length__UNSPECIFIED SALE season-code__FW25 season-code__FW26 season-",
   "gender": "women",
@@ -489930,7 +489920,7 @@
   "was": 395.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:44Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/MIRIAM_BLACK_0.jpg?v=1756413438",
   "kind": "OUTERWEAR HYBRID LIGHT JACKET puffer · category__LIGHT DOWN category__LIGHT JACKETS category__OUTERWEAR category__READY TO WEAR category__SWEATER-CARDIGANS collection__ESSENTIAL CORE collection__ON TREND enable-bis-form friends-family-sale FW25_FLOW2 gender__LADIES gg-cozy-comfo",
   "taste": -2.37,
@@ -489967,7 +489957,7 @@
   "was": 225.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:44Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/JANET_SAGEBRUSH_0.jpg?v=1785775720",
   "kind": "READY TO WEAR TOPS · category__READY TO WEAR category__SWEATER-CARDIGANS collection__ESSENTIAL CORE collection__ON TREND enable-bis-form friends-family-sale FW25_FLOW1 gender__LADIES gg-cozy-comfort gift-guide length__SHORT SALE season-code__FW25 season-code__F",
   "taste": -1.57,
@@ -490000,7 +489990,7 @@
   "was": 595.0,
   "found_at": "2026-12-20T01:00:25Z",
   "seen_at": "2026-12-26T10:42:32Z",
-  "checked_at": "2026-12-20T01:00:25Z",
+  "checked_at": "2026-12-26T10:58:44Z",
   "image": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/JUNE_STONE_0.jpg?v=1726520347",
   "kind": "OUTERWEAR MEDIUM DOWN fleece · BESTSELLERS category__OUTERWEAR category__OUTERWEAR DOWN collection__ESSENTIAL collection__ESSENTIAL CORE enable-bis-form friends-family-sale FW25_FLOW3 gender__LADIES gift-guide length__MEDIUM length__SHORT SALE season-code__FW24 season-co",
   "taste": -3.41,
@@ -540913,7 +540903,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Bose+SoundLink+Max+Portable+Bluetooth+Speaker",
   "exact": false,
-  "checked_at": "2026-12-26T01:35:39Z",
+  "checked_at": "2026-12-26T11:01:14Z",
   "taste": -1.73
  },
  {
@@ -548403,7 +548393,7 @@
   "store": "Link",
   "similar": "https://link.amazon/B01RtUPd7",
   "exact": false,
-  "tried_at": "2026-12-26T01:35:39Z",
+  "tried_at": "2026-12-26T11:01:14Z",
   "taste": -0.69,
   "hue": "",
   "hue_of": "186cb150"
@@ -559951,7 +559941,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Memoket+Gem+AI+Note+Taker+Last-Minute+Christmas+Gift+for",
   "exact": false,
-  "tried_at": "2026-12-26T01:35:39Z",
+  "tried_at": "2026-12-26T11:01:14Z",
   "taste": -1.73,
   "pic_tried": true
  },
@@ -737369,7 +737359,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Adirect.playstation.com+Manhunt+playstation",
   "exact": false,
-  "checked_at": "2026-12-26T01:35:37Z",
+  "checked_at": "2026-12-26T11:01:12Z",
   "taste": -1.73,
   "hue": "blue",
   "hue_of": "17f9485a"
@@ -737392,7 +737382,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Golf+Story+-",
   "exact": false,
-  "checked_at": "2026-12-26T01:35:38Z",
+  "checked_at": "2026-12-26T11:01:13Z",
   "taste": -1.73,
   "hue": "multi",
   "hue_of": "1f36896c"
@@ -737423,7 +737413,7 @@
   ],
   "exact": true,
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20EWR%20to%20ICN&hl=en&gl=us&curr=USD",
-  "checked_at": "2026-12-26T01:35:40Z",
+  "checked_at": "2026-12-26T11:01:14Z",
   "tp": {
    "checked": "2026-12-26T10:46:05Z",
    "route": [
@@ -739101,29 +739091,6 @@
   "taste": -0.23,
   "hue": "grey",
   "hue_of": "18520797"
- },
- {
-  "id": "599f074e0c28e6d6",
-  "title": "Volcom Cyril High-Pile Fleece Quarter-Zip Pullover",
-  "url": "https://www.nordstromrack.com/s/volcom-cyril-sherpa-1-4-zip/9234113?color=44444G3DX4",
-  "exact": true,
-  "similar": "https://www.google.com/search?tbm=shop&q=Volcom+Cyril+High-Pile+Fleece+Quarter-Zip+Pullover",
-  "why": "74% off at Nordstrom Rack",
-  "category": "fashion",
-  "store": "Nordstrom Rack",
-  "store_reader": "Nordstrom Rack",
-  "urgent": false,
-  "hot": true,
-  "pct": 74,
-  "price": 22.47,
-  "was": 88.0,
-  "found_at": "2026-12-23T10:56:35Z",
-  "seen_at": "2026-12-23T10:56:35Z",
-  "checked_at": "2026-12-23T10:56:35Z",
-  "image": "https://n.nordstrommedia.com/it/759f8f5c-8bc2-4911-b4c3-4aee56faf442.jpeg?h=368&w=240&dpr=2",
-  "taste": -2.37,
-  "hue": "black",
-  "hue_of": "1042e147"
  },
  {
   "id": "228d67e4153d71bf",
@@ -767572,7 +767539,7 @@
   "seen_at": "2026-12-26T09:47:44Z",
   "checked_at": "2026-12-23T16:41:44Z",
   "image": "https://n.nordstrommedia.com/it/ec0450c4-0217-49aa-80b9-36fdb6e719c2.jpeg?h=368&w=240&dpr=2",
-  "taste": -4.0,
+  "taste": -3.3,
   "hue": "cream",
   "hue_of": "1dbfb44e"
  },
@@ -831204,7 +831171,7 @@
   "price": 199.99,
   "was": 679.0,
   "found_at": "2026-12-24T14:22:59Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:22:59Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/746108_7024_W_FACTOR_SHELL_Soft_Ochre_01.jpg?v=1763595898",
   "gender": "women",
@@ -831233,7 +831200,7 @@
   "price": 249.99,
   "was": 849.95,
   "found_at": "2026-12-24T14:23:00Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:00Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/115143_0000_W_IMPULSE_104_TI_SKIS_NO_COLOR_01.jpg?v=1763593688",
   "gender": "women",
@@ -831264,7 +831231,7 @@
   "price": 249.99,
   "was": 799.95,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/115141_0000_W_IMPULSE_98_TI_SKIS_NO_COLOR_01.jpg?v=1763593632",
   "gender": "women",
@@ -831296,7 +831263,7 @@
   "price": 79.99,
   "was": 249.0,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/744085_0002_W_Solution_2.0_Jacket_Black_01.jpg?v=1784824103",
   "gender": "women",
@@ -831338,7 +831305,7 @@
   "price": 159.99,
   "was": 449.0,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/745021_9388_W_RECON_LT_SHELL_Aloe_Blackberry_01.jpg?v=1773177921",
   "gender": "women",
@@ -831368,7 +831335,7 @@
   "price": 139.99,
   "was": 379.0,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/743008_5022_M_Dawn_Patrol_Hybrid_Pants_Piton_Purple_01.jpg?v=1760561136",
   "gender": "men",
@@ -831399,7 +831366,7 @@
   "price": 49.99,
   "was": 129.0,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/760005_5016_W_Coefficient_LT_Pants_Blackberry_01.jpg?v=1794003020",
   "gender": "women",
@@ -831432,7 +831399,7 @@
   "price": 169.99,
   "was": 429.0,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/741024_0003_W_Recon_LT_Stretch_Pants_Carbon_01_47f7805f-3ff6-43f3-943d-dea17f2c8e68.jpg?v=1784660703",
   "gender": "women",
@@ -831464,7 +831431,7 @@
   "price": 149.99,
   "was": 379.0,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/741023_0003_M_RECON_LT_STRETCH_PANTS_Carbon_01.jpg?v=1763489733",
   "gender": "men",
@@ -831498,7 +831465,7 @@
   "price": 319.98,
   "was": 799.95,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/115142_0000_IMPULSE_98_TI_SKIS_NO_COLOR_01.jpg?v=1763593711",
   "sizes": [
@@ -831528,7 +831495,7 @@
   "price": 359.98,
   "was": 899.95,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/115146_0000_IMPULSE_PRO_114_TI_SKIS_NO_COLOR_01.jpg?v=1763593666",
   "sizes": [
@@ -831558,7 +831525,7 @@
   "price": 359.98,
   "was": 899.95,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/115145_0000_IMPULSE_112_TI_SKIS_NO_COLOR_01.jpg?v=1763593654",
   "sizes": [
@@ -831589,7 +831556,7 @@
   "price": 99.99,
   "was": 189.95,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/801048_7025_GUIDE_FINGER_GLOVES_Beeswax_01.jpg?v=1742402463",
   "gender": "men",
@@ -831624,7 +831591,7 @@
   "price": 113.97,
   "was": 189.95,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/801049_0002_GUIDE_GLOVES_BLACK_01.jpg?v=1764890044",
   "gender": "men",
@@ -831658,7 +831625,7 @@
   "price": 89.97,
   "was": 149.95,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/801028_7025_CREW_GLOVES_Beeswax_01.jpg?v=1742402561",
   "gender": "men",
@@ -831694,7 +831661,7 @@
   "price": 181.35,
   "was": 279.0,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/744108_0002_W_Access_Down_1.0_Jacket_Black_01.jpg?v=1784826248",
   "gender": "women",
@@ -831732,7 +831699,7 @@
   "price": 127.96,
   "was": 159.95,
   "found_at": "2026-12-24T14:23:01Z",
-  "seen_at": "2026-12-26T08:37:37Z",
+  "seen_at": "2026-12-26T10:58:17Z",
   "checked_at": "2026-12-24T14:23:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/620011_0002_MIPS_Vision_Helmet_Black_01.jpg?v=1787688631",
   "colors": [
@@ -831762,7 +831729,7 @@
   "price": 30.0,
   "was": 60.0,
   "found_at": "2026-12-24T14:23:03Z",
-  "seen_at": "2026-12-26T08:37:38Z",
+  "seen_at": "2026-12-26T10:58:18Z",
   "checked_at": "2026-12-24T14:23:03Z",
   "image": "https://cdn.shopify.com/s/files/1/0864/0810/files/2425_Shaman_Baselayer-Full-Bottom_0014__MG_9871.jpg?v=1728918187",
   "gender": "men",
@@ -831790,7 +831757,7 @@
   "price": 30.0,
   "was": 60.0,
   "found_at": "2026-12-24T14:23:03Z",
-  "seen_at": "2026-12-26T08:37:38Z",
+  "seen_at": "2026-12-26T10:58:18Z",
   "checked_at": "2026-12-24T14:23:03Z",
   "image": "https://cdn.shopify.com/s/files/1/0864/0810/files/2425_CowgirlSkiClub_Pants_0017__MG_1114.jpg?v=1728918229",
   "gender": "women",
@@ -831820,7 +831787,7 @@
   "price": 349.0,
   "was": 699.0,
   "found_at": "2026-12-24T14:23:04Z",
-  "seen_at": "2026-12-26T08:37:38Z",
+  "seen_at": "2026-12-26T10:58:18Z",
   "checked_at": "2026-12-24T14:23:04Z",
   "image": "https://cdn.shopify.com/s/files/1/0864/0810/products/IWOTR22_Snowtrooper_Topsheet_WEB.png?v=1642639286",
   "sizes": [
@@ -831848,7 +831815,7 @@
   "price": 35.0,
   "was": 69.0,
   "found_at": "2026-12-24T14:23:04Z",
-  "seen_at": "2026-12-26T08:37:38Z",
+  "seen_at": "2026-12-26T10:58:18Z",
   "checked_at": "2026-12-24T14:23:04Z",
   "image": "https://cdn.shopify.com/s/files/1/0864/0810/files/2425_Shaman_Baselayer-Top_0007__MG_9920.jpg?v=1728918199",
   "gender": "men",
@@ -831876,7 +831843,7 @@
   "price": 550.0,
   "was": 879.0,
   "found_at": "2026-12-24T14:23:04Z",
-  "seen_at": "2026-12-26T08:37:38Z",
+  "seen_at": "2026-12-26T10:58:18Z",
   "checked_at": "2026-12-24T14:23:04Z",
   "image": "https://cdn.shopify.com/s/files/1/0864/0810/files/2425_Riveter104_wAwards_122b2f6c-b3bf-4978-9cb2-aa592458fe29.png?v=1723144711",
   "gender": "women",
@@ -831904,7 +831871,7 @@
   "price": 550.0,
   "was": 879.0,
   "found_at": "2026-12-24T14:23:04Z",
-  "seen_at": "2026-12-26T08:37:38Z",
+  "seen_at": "2026-12-26T10:58:18Z",
   "checked_at": "2026-12-24T14:23:04Z",
   "image": "https://cdn.shopify.com/s/files/1/0864/0810/files/2425_Riveter95_wAwards_4685a667-5969-40b1-9830-485822fd76dd.png?v=1723144699",
   "gender": "women",
@@ -831932,7 +831899,7 @@
   "price": 550.0,
   "was": 879.0,
   "found_at": "2026-12-24T14:23:04Z",
-  "seen_at": "2026-12-26T08:37:38Z",
+  "seen_at": "2026-12-26T10:58:18Z",
   "checked_at": "2026-12-24T14:23:04Z",
   "image": "https://cdn.shopify.com/s/files/1/0864/0810/files/2425_PioneerX_wAwards_80519f4d-c862-4eee-bacf-c46f93b7e8d8.png?v=1722536027",
   "gender": "men",
@@ -831962,7 +831929,7 @@
   "price": 550.0,
   "was": 829.0,
   "found_at": "2026-12-24T14:23:04Z",
-  "seen_at": "2026-12-26T08:37:38Z",
+  "seen_at": "2026-12-26T10:58:18Z",
   "checked_at": "2026-12-24T14:23:04Z",
   "image": "https://cdn.shopify.com/s/files/1/0864/0810/files/2425_Pioneer96_wAwards_723f40cb-2382-40f1-a12d-97a6d3e3e6c7.png?v=1722518297",
   "gender": "men",
@@ -831991,7 +831958,7 @@
   "price": 550.0,
   "was": 749.0,
   "found_at": "2026-12-24T14:23:04Z",
-  "seen_at": "2026-12-26T08:37:38Z",
+  "seen_at": "2026-12-26T10:58:18Z",
   "checked_at": "2026-12-24T14:23:04Z",
   "image": "https://cdn.shopify.com/s/files/1/0864/0810/files/2425_Riveter85_wAwards_c2ea67e8-0ae1-475d-944e-531231ae590f.png?v=1723144695",
   "gender": "women",
@@ -832019,7 +831986,7 @@
   "price": 199.0,
   "was": 399.0,
   "found_at": "2026-12-24T14:23:05Z",
-  "seen_at": "2026-12-26T08:37:40Z",
+  "seen_at": "2026-12-26T10:58:20Z",
   "checked_at": "2026-12-24T14:23:05Z",
   "image": "https://cdn.shopify.com/s/files/1/0274/7219/files/ALLPLAY_COSMOS_FULL-SKI_7d2d8c9a-daa6-4ae1-916c-f4f5ad2d14e1.png?v=1789578420",
   "kind": "Skis · criteo-exclude dropdown-select exclude-bindings exclude-recommended skis",
@@ -832043,7 +832010,7 @@
   "price": 237.5,
   "was": 475.0,
   "found_at": "2026-12-24T14:23:09Z",
-  "seen_at": "2026-12-26T08:37:42Z",
+  "seen_at": "2026-12-26T10:58:22Z",
   "checked_at": "2026-12-24T14:23:09Z",
   "image": "https://cdn.shopify.com/s/files/1/0242/3141/1792/files/SENDERSTRETCH3LPANT-BLACK-W103DAK0010-BLACK-FRONT.jpg?v=1690220468",
   "gender": "women",
@@ -832072,7 +832039,7 @@
   "price": 48.0,
   "was": 96.0,
   "found_at": "2026-12-24T14:23:09Z",
-  "seen_at": "2026-12-26T08:37:42Z",
+  "seen_at": "2026-12-26T10:58:22Z",
   "checked_at": "2026-12-24T14:23:09Z",
   "image": "https://cdn.shopify.com/s/files/1/0242/3141/1792/files/FREESTYLESNOWBOARDBAG-BLACK-194626560038_10004391_BLACK-52M_MAIN.jpg?v=1723055133",
   "colors": [
@@ -832097,7 +832064,7 @@
   "price": 37.49,
   "was": 110.0,
   "found_at": "2026-12-24T14:23:10Z",
-  "seen_at": "2026-12-26T08:37:43Z",
+  "seen_at": "2026-12-26T10:58:22Z",
   "checked_at": "2026-12-24T14:23:10Z",
   "image": "https://cdn.shopify.com/s/files/1/0898/6576/products/1_Drift.3qtr.main_stone.gray_d0876f38-de8a-4775-b630-056730ec9295.jpg?v=1636738034",
   "sizes": [
@@ -832125,7 +832092,7 @@
   "price": 74.99,
   "was": 124.5,
   "found_at": "2026-12-24T14:23:11Z",
-  "seen_at": "2026-12-26T08:37:43Z",
+  "seen_at": "2026-12-26T10:58:22Z",
   "checked_at": "2026-12-24T14:23:11Z",
   "image": "https://cdn.shopify.com/s/files/1/0898/6576/files/1_Alta.main_white.blue_copy.jpg?v=1762457085",
   "colors": [
@@ -832150,7 +832117,7 @@
   "price": 75.99,
   "was": 110.0,
   "found_at": "2026-12-24T14:23:12Z",
-  "seen_at": "2026-12-26T08:37:43Z",
+  "seen_at": "2026-12-26T10:58:22Z",
   "checked_at": "2026-12-24T14:23:12Z",
   "image": "https://cdn.shopify.com/s/files/1/0898/6576/files/1_hero_-_fixed_C.png?v=1795715153",
   "gender": "men",
@@ -832189,7 +832156,7 @@
   "price": 120.0,
   "was": 160.0,
   "found_at": "2026-12-24T14:23:12Z",
-  "seen_at": "2026-12-26T08:37:43Z",
+  "seen_at": "2026-12-26T10:58:22Z",
   "checked_at": "2026-12-24T14:23:12Z",
   "image": "https://cdn.shopify.com/s/files/1/0898/6576/files/1_MaxfieldE-JackLargeFrameMain3qtr_Charwood.JetBlack_A.jpg?v=1762464752",
   "colors": [
@@ -832214,7 +832181,7 @@
   "price": 99.99,
   "was": 129.99,
   "found_at": "2026-12-24T14:23:12Z",
-  "seen_at": "2026-12-26T08:37:43Z",
+  "seen_at": "2026-12-26T10:58:23Z",
   "checked_at": "2026-12-24T14:23:12Z",
   "image": "https://cdn.shopify.com/s/files/1/0898/6576/products/1_Highline.Main_clean_velvet.jpg?v=1637019193",
   "sizes": [
@@ -832242,7 +832209,7 @@
   "price": 79.99,
   "was": 100.0,
   "found_at": "2026-12-24T14:23:12Z",
-  "seen_at": "2026-12-26T08:37:43Z",
+  "seen_at": "2026-12-26T10:58:23Z",
   "checked_at": "2026-12-24T14:23:12Z",
   "image": "https://cdn.shopify.com/s/files/1/0898/6576/files/1_RocaMedFrameMain3qtr_dusk.jewel.jpg?v=1731473874",
   "colors": [
@@ -832272,7 +832239,7 @@
   "price": 79.99,
   "was": 100.0,
   "found_at": "2026-12-24T14:23:12Z",
-  "seen_at": "2026-12-26T08:37:43Z",
+  "seen_at": "2026-12-26T10:58:23Z",
   "checked_at": "2026-12-24T14:23:12Z",
   "image": "https://cdn.shopify.com/s/files/1/0898/6576/files/1_hero-5_a00f0900-5b2f-472c-a0bb-a1ed6445eaac.png?v=1795095554",
   "colors": [
@@ -832304,7 +832271,7 @@
   "price": 99.99,
   "was": 124.5,
   "found_at": "2026-12-24T14:23:12Z",
-  "seen_at": "2026-12-26T08:37:43Z",
+  "seen_at": "2026-12-26T10:58:23Z",
   "checked_at": "2026-12-24T14:23:12Z",
   "image": "https://cdn.shopify.com/s/files/1/0898/6576/files/1_Alta.main_white.blue_copy.jpg?v=1762457085",
   "colors": [
@@ -832329,7 +832296,7 @@
   "price": 41.99,
   "was": 59.99,
   "found_at": "2026-12-24T14:23:12Z",
-  "seen_at": "2026-12-26T08:37:44Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:12Z",
   "image": "https://cdn.shopify.com/s/files/1/0330/6389/5085/files/PRO_PLUS_Snow_Goggles-White_Frame_Color_Optim._VLT_25_Red_REVO_Lens-801800.webp?v=1794379879",
   "colors": [
@@ -832353,7 +832320,7 @@
   "price": 25.19,
   "was": 35.99,
   "found_at": "2026-12-24T14:23:13Z",
-  "seen_at": "2026-12-26T08:37:44Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:13Z",
   "image": "https://cdn.shopify.com/s/files/1/0330/6389/5085/files/happy-valley-vlt_13.5_unicorn_pink_lens.jpg?v=1761551249",
   "gender": "kids",
@@ -832390,7 +832357,7 @@
   "price": 27.99,
   "was": 39.99,
   "found_at": "2026-12-24T14:23:15Z",
-  "seen_at": "2026-12-26T08:37:44Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:15Z",
   "image": "https://cdn.shopify.com/s/files/1/0330/6389/5085/files/outdoormaster-happy_valley_kids-vlt_54_pink_lens_-01.webp?v=1755759023",
   "gender": "kids",
@@ -832426,7 +832393,7 @@
   "price": 395.99,
   "was": 659.99,
   "found_at": "2026-12-24T14:23:15Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:15Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_W_s_Proto_FR_No_Speckle.webp?v=1786081253",
   "gender": "women",
@@ -832457,7 +832424,7 @@
   "price": 389.99,
   "was": 649.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_W_s_Proto_Type_3_No_Speckle.webp?v=1786081252",
   "gender": "women",
@@ -832489,7 +832456,7 @@
   "price": 359.99,
   "was": 599.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_Infinity_Web.png?v=1765163138",
   "gender": "women",
@@ -832520,7 +832487,7 @@
   "price": 329.99,
   "was": 549.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_Cascade_Web.png?v=1765163138",
   "gender": "women",
@@ -832549,7 +832516,7 @@
   "price": 383.99,
   "was": 639.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_Benchmark_Web.png?v=1765163137",
   "gender": "men",
@@ -832579,7 +832546,7 @@
   "price": 413.99,
   "was": 689.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_Valhalla_Web.png?v=1765163140",
   "gender": "men",
@@ -832609,7 +832576,7 @@
   "price": 401.99,
   "was": 669.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_V-Twin_Web.png?v=1776919392",
   "gender": "men",
@@ -832639,7 +832606,7 @@
   "price": 383.99,
   "was": 639.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_Trooper_Web.png?v=1765163139",
   "gender": "men",
@@ -832669,7 +832636,7 @@
   "price": 413.99,
   "was": 689.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_Nokhu_Web.png?v=1765163139",
   "gender": "men",
@@ -832699,7 +832666,7 @@
   "price": 443.99,
   "was": 739.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_Swift_DT_Update.webp?v=1788454382",
   "gender": "men",
@@ -832728,7 +832695,7 @@
   "price": 461.99,
   "was": 769.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_Proto_Swift_Update.webp?v=1787027347",
   "gender": "men",
@@ -832759,7 +832726,7 @@
   "price": 419.99,
   "was": 699.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_Eclipse_Update.webp?v=1786081252",
   "gender": "men",
@@ -832789,7 +832756,7 @@
   "price": 425.99,
   "was": 709.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_M_s_T3_Ultra_Web.png?v=1765163137",
   "gender": "men",
@@ -832817,7 +832784,7 @@
   "price": 431.99,
   "was": 719.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_Proto_T3_FR_Update.webp?v=1786081253",
   "gender": "men",
@@ -832848,7 +832815,7 @@
   "price": 425.99,
   "was": 709.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_M_s_Proto_T3_Web.png?v=1765163137",
   "gender": "men",
@@ -832878,7 +832845,7 @@
   "price": 401.99,
   "was": 669.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/26.27_Llama_Web.png?v=1765163140",
   "gender": "men",
@@ -832906,7 +832873,7 @@
   "price": 551.99,
   "was": 689.99,
   "found_at": "2026-12-24T14:23:16Z",
-  "seen_at": "2026-12-26T08:37:45Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-24T14:23:16Z",
   "image": "https://cdn.shopify.com/s/files/1/0627/5838/7964/files/25.26_Instagator_Web.png?v=1768617156",
   "gender": "men",
@@ -832936,7 +832903,7 @@
   "price": 140.0,
   "was": 200.0,
   "found_at": "2026-12-24T14:23:17Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:17Z",
   "image": "https://cdn.shopify.com/s/files/1/0996/6872/1971/files/MARSHALL_202.0_SPY_20WKNDRS_20Yeti_20Camo-Happy_20Bronze_20Platinum_20Mirror_20_20Happy_20LL_20Rose-01_b7c363b9-9db3-4863-9a4d-0e51bb5cafb9.jpg?v=1794607586",
   "colors": [
@@ -832961,7 +832928,7 @@
   "price": 98.0,
   "was": 140.0,
   "found_at": "2026-12-24T14:23:18Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:18Z",
   "image": "https://cdn.shopify.com/s/files/1/0996/6872/1971/files/MEGALITH_ESSENTIALS-Happy_20ML_20Rose_20Gold_20Mirror-01_eb21277d-12d2-42c0-aa5d-2ff9e4063e34.jpg?v=1794607586",
   "colors": [
@@ -832986,7 +832953,7 @@
   "price": 105.0,
   "was": 150.0,
   "found_at": "2026-12-24T14:23:18Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:18Z",
   "image": "https://cdn.shopify.com/s/files/1/0996/6872/1971/files/MARSHALL_202.0_White_20IR-Happy_20ML_20Rose_20Silver_20Mirror-01_0c03323f-4051-4263-acb3-40f3626a6671.jpg?v=1794607589",
   "colors": [
@@ -833011,7 +832978,7 @@
   "price": 105.0,
   "was": 150.0,
   "found_at": "2026-12-24T14:23:18Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:18Z",
   "image": "https://cdn.shopify.com/s/files/1/0996/6872/1971/files/MARSHALL_202.0_Warm_20Gray-Happy_20ML_20Rose_20Black_20Mirror-01_24545296-b72a-45e6-91bf-e9fd4e84947a.jpg?v=1794607586",
   "colors": [
@@ -833036,7 +833003,7 @@
   "price": 119.0,
   "was": 170.0,
   "found_at": "2026-12-24T14:23:18Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:18Z",
   "image": "https://cdn.shopify.com/s/files/1/0996/6872/1971/files/MARSHALL_202.0_Creamsicle-ML_20Rose_20Pink_20Mirror-01_cd0ca9f1-fab6-4ee8-917d-c5706e66d93e.jpg?v=1794607584",
   "colors": [
@@ -833061,7 +833028,7 @@
   "price": 105.0,
   "was": 150.0,
   "found_at": "2026-12-24T14:23:18Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:18Z",
   "image": "https://cdn.shopify.com/s/files/1/0996/6872/1971/files/MARSHALL_202.0_Purple-Happy_20ML_20Rose_20Violet_20Mirror-01_84192bfc-f683-4742-b66a-c38c9f3d0d0d.jpg?v=1794607587",
   "colors": [
@@ -833086,7 +833053,7 @@
   "price": 140.0,
   "was": 200.0,
   "found_at": "2026-12-24T14:23:18Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:18Z",
   "image": "https://cdn.shopify.com/s/files/1/0996/6872/1971/files/MARSHALL_202.0_SPY_20Carlson-Happy_20Bronze_20Red_20Mirror_20_20Happy_20LL_20Rose-01_d1a6cd29-cf2e-4883-81e3-981f8bd566c5.jpg?v=1794607585",
   "colors": [
@@ -833111,7 +833078,7 @@
   "price": 119.0,
   "was": 170.0,
   "found_at": "2026-12-24T14:23:18Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:18Z",
   "image": "https://cdn.shopify.com/s/files/1/0996/6872/1971/files/MARSHALL_202.0_Spy_20_20Lucas_20Beaufort-Happy_20Boost_20Black_20Mirror-01_8005f143-5b3e-4770-8eb7-375251c13f5e.jpg?v=1794607585",
   "colors": [
@@ -833136,7 +833103,7 @@
   "price": 48.0,
   "was": 120.0,
   "found_at": "2026-12-24T14:23:18Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:18Z",
   "image": "https://cdn.shopify.com/s/files/1/0809/9676/1749/files/2035_EG3523711BLUC_P_1.jpg?v=1792785908",
   "colors": [
@@ -833161,7 +833128,7 @@
   "price": 48.0,
   "was": 120.0,
   "found_at": "2026-12-24T14:23:19Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:19Z",
   "image": "https://cdn.shopify.com/s/files/1/0809/9676/1749/files/2035_EG3523707PPCH_P_1.jpg?v=1792785992",
   "colors": [
@@ -833186,7 +833153,7 @@
   "price": 64.0,
   "was": 160.0,
   "found_at": "2026-12-24T14:23:19Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:19Z",
   "image": "https://cdn.shopify.com/s/files/1/0809/9676/1749/files/2034_EG3423715COPU_P_1.jpg?v=1792786173",
   "colors": [
@@ -833211,7 +833178,7 @@
   "price": 64.0,
   "was": 160.0,
   "found_at": "2026-12-24T14:23:19Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:19Z",
   "image": "https://cdn.shopify.com/s/files/1/0809/9676/1749/files/2034_EG3423711MOBL_P_1.jpg?v=1792791919",
   "colors": [
@@ -833236,7 +833203,7 @@
   "price": 64.0,
   "was": 160.0,
   "found_at": "2026-12-24T14:23:19Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:19Z",
   "image": "https://cdn.shopify.com/s/files/1/0809/9676/1749/files/2034_EG3423701ATMT_P_1.jpg?v=1792792003",
   "colors": [
@@ -833261,7 +833228,7 @@
   "price": 64.0,
   "was": 160.0,
   "found_at": "2026-12-24T14:23:19Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:19Z",
   "image": "https://cdn.shopify.com/s/files/1/0809/9676/1749/files/EG3222200_FUME_4.jpg?v=1792792144",
   "colors": [
@@ -833286,7 +833253,7 @@
   "price": 259.0,
   "was": 599.0,
   "found_at": "2026-12-24T14:23:20Z",
-  "seen_at": "2026-12-26T08:37:47Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:20Z",
   "image": "https://cdn.shopify.com/s/files/1/1909/3137/files/241014_W25_TREW_DOVETAIL_ROCK_CREEK_BIB_W_STARGAZER_0423.jpg?v=1731358548",
   "gender": "women",
@@ -833317,7 +833284,7 @@
   "price": 289.0,
   "was": 599.0,
   "found_at": "2026-12-24T14:23:21Z",
-  "seen_at": "2026-12-26T08:37:47Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:21Z",
   "image": "https://cdn.shopify.com/s/files/1/1909/3137/files/240102_W24_TREW_W_OPS_BIB_BLK_5543.jpg?v=1706122007",
   "gender": "women",
@@ -833349,7 +833316,7 @@
   "price": 259.0,
   "was": 519.0,
   "found_at": "2026-12-24T14:23:21Z",
-  "seen_at": "2026-12-26T08:37:47Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:21Z",
   "image": "https://cdn.shopify.com/s/files/1/1909/3137/files/240930_W25_TREW_PRIMO_W_CHARIOT_BIB_PINKBERRY_2068.jpg?v=1774287454",
   "gender": "women",
@@ -833380,7 +833347,7 @@
   "price": 329.0,
   "was": 649.0,
   "found_at": "2026-12-24T14:23:21Z",
-  "seen_at": "2026-12-26T08:37:47Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:21Z",
   "image": "https://cdn.shopify.com/s/files/1/1909/3137/files/251023_W26_TREW_PRIMO_W_CHARIOT_BIB_MTN_GOLD_0020.jpg?v=1763405395",
   "gender": "women",
@@ -833423,7 +833390,7 @@
   "price": 329.0,
   "was": 649.0,
   "found_at": "2026-12-24T14:23:21Z",
-  "seen_at": "2026-12-26T08:37:47Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:21Z",
   "image": "https://cdn.shopify.com/s/files/1/1909/3137/files/251023_W26_TREW_PRIMO_M_TREWTH_BIB_MTN_GOLD_3314.jpg?v=1761765237",
   "gender": "men",
@@ -833462,7 +833429,7 @@
   "price": 299.0,
   "was": 549.0,
   "found_at": "2026-12-24T14:23:21Z",
-  "seen_at": "2026-12-26T08:37:47Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:21Z",
   "image": "https://cdn.shopify.com/s/files/1/1909/3137/files/240102_W24_TREW_W_CAPOW_BIB_BLUE_POND_0486.jpg?v=1764794952",
   "gender": "women",
@@ -833503,7 +833470,7 @@
   "price": 289.0,
   "was": 519.0,
   "found_at": "2026-12-24T14:23:21Z",
-  "seen_at": "2026-12-26T08:37:47Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:21Z",
   "image": "https://cdn.shopify.com/s/files/1/1909/3137/products/230315_TREW_SS23_LW_BIBS_BLACK_2551.jpg?v=1743080066",
   "gender": "men",
@@ -833541,7 +833508,7 @@
   "price": 339.0,
   "was": 549.0,
   "found_at": "2026-12-24T14:23:21Z",
-  "seen_at": "2026-12-26T08:37:47Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-24T14:23:21Z",
   "image": "https://cdn.shopify.com/s/files/1/1909/3137/files/240102_W24_TREW_M_CAPOW_BIB_WILLOW_1812.jpg?v=1736275828",
   "gender": "men",
@@ -833579,7 +833546,7 @@
   "price": 227.6,
   "was": 569.0,
   "found_at": "2026-12-24T14:27:52Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:52Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/products/110092_Fucshia_G_F.jpg?v=1747681448",
   "gender": "men",
@@ -833608,7 +833575,7 @@
   "price": 187.6,
   "was": 469.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/210134_Willow_Half_Bib_Timberwolf_F.jpg?v=1746719977",
   "gender": "women",
@@ -833646,7 +833613,7 @@
   "price": 167.6,
   "was": 419.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/110114_Summit_Pant_Blue_Steel_F.jpg?v=1747681529",
   "gender": "men",
@@ -833685,7 +833652,7 @@
   "price": 219.6,
   "was": 549.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/210124_Scarlett_Bib_Light_Khaki_F.jpg?v=1746715246",
   "gender": "women",
@@ -833720,7 +833687,7 @@
   "price": 239.6,
   "was": 599.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/110014_Pyramid_Black_F.jpg?v=1747681526",
   "gender": "men",
@@ -833749,7 +833716,7 @@
   "price": 239.6,
   "was": 599.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/1100994_Nomad_Bib_Honey_F.jpg?v=1747681512",
   "gender": "men",
@@ -833790,7 +833757,7 @@
   "price": 251.6,
   "was": 629.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/210024_Meadow_Jacket_Dark_Teal_F.jpg?v=1746715286",
   "gender": "women",
@@ -833828,7 +833795,7 @@
   "price": 207.6,
   "was": 519.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/110054_Hayden_Jacket_Port_F.jpg?v=1747681501",
   "gender": "men",
@@ -833858,7 +833825,7 @@
   "price": 147.6,
   "was": 369.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/110134_Exhibition_Pant_Dark_Teal_F.jpg?v=1747681497",
   "gender": "men",
@@ -833896,7 +833863,7 @@
   "price": 159.6,
   "was": 399.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/110074_Exhibition_Jacket_Hibiscus_F.jpg?v=1747681494",
   "gender": "men",
@@ -833932,7 +833899,7 @@
   "price": 147.6,
   "was": 369.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/210074_Cloud9_Pant_Lagoon_F.jpg?v=1747681659",
   "gender": "women",
@@ -833969,7 +833936,7 @@
   "price": 159.6,
   "was": 399.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/210064_Cloud9_Jacket_Blue_Steel_F.jpg?v=1747681654",
   "gender": "women",
@@ -834007,7 +833974,7 @@
   "price": 203.6,
   "was": 509.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/110064_Capitol_Pant_Timberwolf_F.jpg?v=1747681491",
   "gender": "men",
@@ -834044,7 +834011,7 @@
   "price": 71.6,
   "was": 179.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/220273_WsBasecampFullZip_StormCloudBlue_F.jpg?v=1747681645",
   "gender": "women",
@@ -834080,7 +834047,7 @@
   "price": 219.6,
   "was": 549.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/210123_ScarlettBib_Moss_F_30f2fc90-634f-4d25-beeb-6c84fc980be3.jpg?v=1747681631",
   "gender": "women",
@@ -834118,7 +834085,7 @@
   "price": 251.6,
   "was": 629.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/210023_MeadowJacket_Charcoal_F.jpg?v=1747681616",
   "gender": "women",
@@ -834157,7 +834124,7 @@
   "price": 203.6,
   "was": 509.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/110063_CapitolPant_Crimson_F.jpg?v=1747681453",
   "gender": "men",
@@ -834186,7 +834153,7 @@
   "price": 309.5,
   "was": 619.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/110095_Nomad_Bib_Haze_F.jpg?v=1760996035",
   "gender": "men",
@@ -834224,7 +834191,7 @@
   "price": 249.5,
   "was": 499.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/products/210142_DuneCamo_G_F.jpg?v=1663281789",
   "gender": "women",
@@ -834253,7 +834220,7 @@
   "price": 284.5,
   "was": 569.0,
   "found_at": "2026-12-24T14:27:53Z",
-  "seen_at": "2026-12-26T08:37:48Z",
+  "seen_at": "2026-12-26T10:58:26Z",
   "checked_at": "2026-12-24T14:27:53Z",
   "image": "https://cdn.shopify.com/s/files/1/0284/9036/7048/files/210014_Bliss_Jacket_Powder_Blue_F.jpg?v=1747681650",
   "gender": "women",
@@ -867896,7 +867863,7 @@
   "price": 200.0,
   "was": 539.95,
   "found_at": "2026-12-24T15:06:42Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:42Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/products/nitro-snow-5-22-0-nitro-dynasty-step-on-boa-womens-snowboard-boots-in-iron-and-wine-2024-24117645181062.jpg?v=1778779501",
   "gender": "women",
@@ -867919,7 +867886,7 @@
   "price": 180.0,
   "was": 399.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/products/nitro-snow-5-0-22-5-nitro-cave-tls-step-on-womens-snowboard-boot-in-black-and-charcoal-2023-22174683627654.jpg?v=1778779373",
   "gender": "women",
@@ -867942,7 +867909,7 @@
   "price": 150.0,
   "was": 299.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "gender": "women",
   "sizes": [
@@ -867970,7 +867937,7 @@
   "price": 190.0,
   "was": 370.0,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/Untitled222.jpg?v=1718902552",
   "gender": "women",
@@ -868001,7 +867968,7 @@
   "price": 150.0,
   "was": 289.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/Untitled6_abefa1ee-d010-4e4a-8a3f-4928435208d7.jpg?v=1714578080",
   "gender": "men",
@@ -868027,7 +867994,7 @@
   "price": 70.0,
   "was": 130.0,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/FullSizeRender_83785578-75cf-4f2f-b4c2-8dd3a5a02a4e.jpg?v=1731437117",
   "gender": "men",
@@ -868053,7 +868020,7 @@
   "price": 140.0,
   "was": 249.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/PHATSTRIPE_JACKET_COCARD_NAVY_2425.jpg?v=1719523903",
   "gender": "men",
@@ -868083,7 +868050,7 @@
   "price": 70.0,
   "was": 120.0,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/FullSizeRender_e07b1a7a-7a9b-4ae3-9ff6-7e244377274e.jpg?v=1731437129",
   "gender": "men",
@@ -868111,7 +868078,7 @@
   "price": 130.0,
   "was": 220.0,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/the-north-face-womens-xs-the-north-face-womens-freedom-insulated-snow-pant-in-tnf-black-2024-24664723357830.png?v=1778778743",
   "gender": "women",
@@ -868137,7 +868104,7 @@
   "price": 174.0,
   "was": 289.0,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/224002772A10Large.png?v=1759692612",
   "gender": "men",
@@ -868168,7 +868135,7 @@
   "price": 227.0,
   "was": 379.0,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/G1352608BLKLarge_6b528385-86cd-409b-b75a-8b70a6b189be.png?v=1759692141",
   "gender": "men",
@@ -868197,7 +868164,7 @@
   "price": 300.0,
   "was": 499.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/N848703001Large.png?v=1743444041",
   "colors": [
@@ -868222,7 +868189,7 @@
   "price": 180.0,
   "was": 299.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/N836525001Large.png?v=1743444105",
   "gender": "women",
@@ -868251,7 +868218,7 @@
   "price": 180.0,
   "was": 299.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/N836521001Large.png?v=1743444154",
   "gender": "men",
@@ -868280,7 +868247,7 @@
   "price": 216.0,
   "was": 359.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/nitro-venture-pro-lace-snowboard-boots-2026.jpg?v=1766612650",
   "colors": [
@@ -868307,7 +868274,7 @@
   "price": 318.0,
   "was": 529.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/N833244001Large_de4f7497-8f9e-4c04-8f20-c894d18de3b6.png?v=1743445252",
   "gender": "women",
@@ -868335,7 +868302,7 @@
   "price": 179.97,
   "was": 299.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/VansMTEHellboundJacket2.0_1600x_967042fd-691b-4e74-93e0-937e6f126d4b.webp?v=1780262385",
   "gender": "men",
@@ -868364,7 +868331,7 @@
   "price": 359.97,
   "was": 599.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/VEDAOneCCLarge.png?v=1742594791",
   "gender": "women",
@@ -868393,7 +868360,7 @@
   "price": 377.97,
   "was": 629.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/JAREDELSTONPROOneCCLarge.png?v=1742595183",
   "sizes": [
@@ -868420,7 +868387,7 @@
   "price": 347.97,
   "was": 579.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/PADREOneCCLarge.png?v=1742595314",
   "sizes": [
@@ -868447,7 +868414,7 @@
   "price": 215.0,
   "was": 359.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/A2608101Large.png?v=1741734835",
   "sizes": [
@@ -868481,7 +868448,7 @@
   "price": 119.97,
   "was": 199.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/aaa_7fadd443-9718-4e1c-b630-b291659161ec.jpg?v=1742424596",
   "gender": "women",
@@ -868507,7 +868474,7 @@
   "price": 359.97,
   "was": 599.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/Y.25.SNM.SDL.XX.TOP_BASE.webp?v=1740608477",
   "sizes": [
@@ -868534,7 +868501,7 @@
   "price": 119.99,
   "was": 199.99,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/SpruceBlackBlackCCDetail.png?v=1714417374",
   "gender": "men",
@@ -868564,7 +868531,7 @@
   "price": 144.0,
   "was": 239.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/848645-001_Scala-TLS_Black-Purple_Product-1-494x600-72f2efa1-06dd-4ea2-8364-420f2f126804.jpg?v=1714417323",
   "gender": "women",
@@ -868595,7 +868562,7 @@
   "price": 299.0,
   "was": 469.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/N848721001Large.png?v=1743444004",
   "colors": [
@@ -868620,7 +868587,7 @@
   "price": 100.0,
   "was": 150.0,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/H1252403BLKLarge.png?v=1714415597",
   "gender": "women",
@@ -868646,7 +868613,7 @@
   "price": 195.96,
   "was": 279.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/product-image-1201431.webp?v=1785617705",
   "gender": "women",
@@ -868675,7 +868642,7 @@
   "price": 167.97,
   "was": 239.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/product-image-1201340.webp?v=1785618103",
   "gender": "women",
@@ -868704,7 +868671,7 @@
   "price": 167.97,
   "was": 239.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/product-image-1201316.webp?v=1785618388",
   "sizes": [
@@ -868732,7 +868699,7 @@
   "price": 244.97,
   "was": 349.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/product-image-1201272.webp?v=1785618767",
   "gender": "women",
@@ -868761,7 +868728,7 @@
   "price": 196.0,
   "was": 279.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/RD2511491872Large.png?v=1742933823",
   "gender": "women",
@@ -868792,7 +868759,7 @@
   "price": 140.0,
   "was": 199.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/ACACIAPLUMIVORYPlumIvoryLarge.png?v=1742594350",
   "gender": "women",
@@ -868818,7 +868785,7 @@
   "price": 129.5,
   "was": 184.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/VN0A4UVUORB1ORBDetail.png?v=1742424245",
   "gender": "kids",
@@ -868841,7 +868808,7 @@
   "price": 161.0,
   "was": 229.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/cccccc_f7263f41-06b8-4274-8fbc-2b52d72e2e33.jpg?v=1742424777",
   "gender": "women",
@@ -868867,7 +868834,7 @@
   "price": 140.0,
   "was": 199.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/o_a4f0fa57-7952-46b7-b02a-b94e8ccadea2.jpg?v=1742423666",
   "sizes": [
@@ -868893,7 +868860,7 @@
   "price": 220.5,
   "was": 314.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/11_59bccd38-c6de-44b5-a2b1-67c585e8e1c1.jpg?v=1742423327",
   "sizes": [
@@ -868918,7 +868885,7 @@
   "price": 300.96,
   "was": 379.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/product-image-1201160.webp?v=1785623178",
   "sizes": [
@@ -868946,7 +868913,7 @@
   "price": 239.0,
   "was": 299.99,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/FL26XWLW_1_600x600_2x_jpg.avif?v=1761155993",
   "sizes": [
@@ -868979,7 +868946,7 @@
   "price": 191.0,
   "was": 239.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/H1352605BLKLarge.png?v=1759691832",
   "gender": "men",
@@ -869008,7 +868975,7 @@
   "price": 199.0,
   "was": 249.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/H1352606BLKLarge.png?v=1759691855",
   "gender": "women",
@@ -869038,7 +869005,7 @@
   "price": 211.0,
   "was": 264.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/G1352608BLKLarge_7fd7191a-b175-4ca8-b927-dc030edc3a77.png?v=1759691758",
   "gender": "men",
@@ -869067,7 +869034,7 @@
   "price": 160.0,
   "was": 200.0,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/224000216BLKLarge.png?v=1759692267",
   "gender": "men",
@@ -869096,7 +869063,7 @@
   "price": 199.0,
   "was": 249.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/shelljcakt.webp?v=1758911811",
   "gender": "men",
@@ -869125,7 +869092,7 @@
   "price": 543.0,
   "was": 679.99,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/F37D0991-8BD8-4263-9B2E-C7BFBAF9818D.png?v=1744224957",
   "sizes": [
@@ -869152,7 +869119,7 @@
   "price": 199.0,
   "was": 249.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/Untitled26_e48452d2-0d51-4f09-8a5d-a7d6a2108298.jpg?v=1743628193",
   "gender": "kids",
@@ -869180,7 +869147,7 @@
   "price": 159.0,
   "was": 199.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/Untitled24_78eccea5-196e-475b-9311-3d425f21d72d.jpg?v=1743624324",
   "gender": "kids",
@@ -869209,7 +869176,7 @@
   "price": 487.0,
   "was": 609.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/N833217001Large.png?v=1743443813",
   "sizes": [
@@ -869236,7 +869203,7 @@
   "price": 343.0,
   "was": 429.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/N848707001Large.png?v=1743444207",
   "colors": [
@@ -869261,7 +869228,7 @@
   "price": 279.0,
   "was": 349.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/N848724001Large_7673637f-1bb2-4575-af33-8e3aeb64ba0d.png?v=1743444464",
   "gender": "women",
@@ -869288,7 +869255,7 @@
   "price": 239.0,
   "was": 299.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/N848725001Large.png?v=1743444514",
   "gender": "women",
@@ -869314,7 +869281,7 @@
   "price": 303.0,
   "was": 379.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/N848723001Large.png?v=1743444598",
   "gender": "women",
@@ -869340,7 +869307,7 @@
   "price": 232.0,
   "was": 289.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/N848719001Large.png?v=1743444668",
   "colors": [
@@ -869365,7 +869332,7 @@
   "price": 279.0,
   "was": 349.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/N833247001Large.png?v=1743445147",
   "gender": "kids",
@@ -869393,7 +869360,7 @@
   "price": 343.0,
   "was": 429.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/Untitled2_d6cff2d0-6339-4b07-8e86-ab7f567a9953.jpg?v=1743020144",
   "sizes": [
@@ -869418,7 +869385,7 @@
   "price": 144.0,
   "was": 179.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/ride-snow-black-s-ride-cl-2-snowboard-binding-womens-2025-25864937898118.jpg?v=1778777425",
   "gender": "women",
@@ -869447,7 +869414,7 @@
   "price": 240.0,
   "was": 299.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/ride-snow-black-s-ride-cl-6-snowboard-binding-womens-2025-25864992194694.webp?v=1778777426",
   "gender": "women",
@@ -869477,7 +869444,7 @@
   "price": 240.0,
   "was": 299.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/ride-snow-black-m-ride-c-6-snowboard-binding-2025-25864917352582.jpg?v=1778777439",
   "sizes": [
@@ -869505,7 +869472,7 @@
   "price": 160.0,
   "was": 200.0,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/IMG-0107.jpg?v=1729275163",
   "sizes": [
@@ -869535,7 +869502,7 @@
   "price": 160.0,
   "was": 199.99,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/arbor-snow-black-and-marshmellow-s-arbor-acacia-snowboard-binding-womens-2025-25800028749958.png?v=1778777690",
   "gender": "women",
@@ -869564,7 +869531,7 @@
   "price": 200.0,
   "was": 249.99,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/arbor-snow-black-and-gold-s-arbor-sequoia-snowboard-binding-womens-2025-25800029438086.png?v=1778777696",
   "gender": "women",
@@ -869593,7 +869560,7 @@
   "price": 423.0,
   "was": 529.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/nitro-snow-m-nitro-vertical-st-splitboard-binding-2026-25789878042758.jpg?v=1778778178",
   "sizes": [
@@ -869620,7 +869587,7 @@
   "price": 232.0,
   "was": 289.95,
   "found_at": "2026-12-24T15:06:43Z",
-  "seen_at": "2026-12-26T08:33:01Z",
+  "seen_at": "2026-12-26T10:58:13Z",
   "checked_at": "2026-12-24T15:06:43Z",
   "image": "https://cdn.shopify.com/s/files/1/0084/1328/2367/files/848638-002_Sentinel-BOA_True-Black_Product-1-497x600-e0dbbcd4-1ae2-4266-896a-95ab4744bfaa.jpg?v=1714417298",
   "sizes": [
@@ -869648,7 +869615,7 @@
   "price": 57.0,
   "was": 95.0,
   "found_at": "2026-12-24T15:06:44Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:44Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/E007402N75155_01_d56222bd-6311-4da3-9e9b-45bfe39e13c2.png?v=1787888586",
   "sizes": [
@@ -869681,7 +869648,7 @@
   "price": 210.0,
   "was": 350.0,
   "found_at": "2026-12-24T15:06:45Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:45Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/mainline-helmet_archive_3Q_0eab9f20-4046-4b2f-9957-75c0b6c6c2c4.png?v=1787786530",
   "sizes": [
@@ -869709,7 +869676,7 @@
   "price": 135.0,
   "was": 225.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/triad-helmet_matteNeonYellowViz_3Q_fbeb9339-8a60-4bde-aa49-65e0005045d3.png?v=1787888591",
   "sizes": [
@@ -869742,7 +869709,7 @@
   "price": 138.0,
   "was": 230.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/payroll-helmet_matteAshRoam_3Q_e2d073b9-a6b6-40aa-a639-362a46414a08.png?v=1787785182",
   "sizes": [
@@ -869777,7 +869744,7 @@
   "price": 180.0,
   "was": 300.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/forefront3-helmet_matteSlate_3Q_a73f040c-fd92-4bce-b0d5-f9a2aeea36d5.png?v=1787783272",
   "sizes": [
@@ -869813,7 +869780,7 @@
   "price": 171.0,
   "was": 285.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/ignite-helmet_matteCenoteStripes_3Q_0e412e86-628c-46e6-817c-e460552cd529.png?v=1787924870",
   "sizes": [
@@ -869843,7 +869810,7 @@
   "price": 90.0,
   "was": 150.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/engage-helmet_matteFennel_3Q_0fc776db-c3de-4e3b-aa60-3d5fe4446b88.png?v=1787888589",
   "sizes": [
@@ -869875,7 +869842,7 @@
   "price": 162.0,
   "was": 270.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/forefront2-helmet-aleck-cs_matteBlack-Topo_3Q_232bfd69-7d88-4fc3-bac0-ab63c940522c.png?v=1779296421",
   "sizes": [
@@ -869905,7 +869872,7 @@
   "price": 180.0,
   "was": 300.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/survey-mips-helmet_matteMidnightNavy-cpEverydayRedMirror_3Q.png?v=1759421502",
   "sizes": [
@@ -869933,7 +869900,7 @@
   "price": 124.8,
   "was": 208.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/preview-goggles_chalkPaperCuts-cpEverydayVioletMirror_3Q.png?v=1763742894",
   "colors": [
@@ -869958,7 +869925,7 @@
   "price": 150.0,
   "was": 250.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/libert-helmet_matteDusk_3Q_83d31de7-a5c0-4928-b13c-5dca12392df8.png?v=1773263268",
   "sizes": [
@@ -869991,7 +869958,7 @@
   "price": 177.0,
   "was": 295.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/io-mag-s-goggles_alpineWhite-cpSunPlatinumMirror_3Q_edb67476-96ec-468b-8ee4-0f959f743685.png?v=1792765639",
   "colors": [
@@ -870002,35 +869969,6 @@
   ],
   "kind": "Goggles · dwo pfs:hidden:recommendation RGroup_iomags Warehouse 26 WH_Sale YGroup_iomags",
   "taste": -2.37
- },
- {
-  "id": "ebec3e1ed559a9d9",
-  "title": "Altus Mips® - Past Season",
-  "url": "https://www.smithoptics.com/products/altus-mips-r-sale?variant=47748988174574",
-  "exact": true,
-  "similar": "https://www.smithoptics.com/search?q=Altus+Mips+-+Past+Season",
-  "why": "40% off at Smith Optics",
-  "category": "fashion",
-  "store": "Smith Optics",
-  "store_reader": "Smith Optics",
-  "urgent": false,
-  "hot": true,
-  "pct": 40,
-  "price": 129.0,
-  "was": 215.0,
-  "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T06:02:59Z",
-  "checked_at": "2026-12-24T15:06:46Z",
-  "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/altus-mips-helmet_matteMidnightNavy_3Q.png?v=1758551508",
-  "sizes": [
-   "S"
-  ],
-  "colors": [
-   "Matte Midnight Navy"
-  ],
-  "kind": "Helmet · dwo included_BFCM pfs:hidden:recommendation RGroup_altusmips YGroup_altusmips",
-  "taste": -1.57,
-  "missing": 1
  },
  {
   "id": "03cc2065a88df35e",
@@ -870048,7 +869986,7 @@
   "price": 159.0,
   "was": 265.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/squad-mag-goggles_blackBrown-cpSunRedMirror_3Q_b2a6b4b8-279e-4e2b-a9d1-c80e095103b3.png?v=1792769669",
   "colors": [
@@ -870081,7 +870019,7 @@
   "price": 213.0,
   "was": 355.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/4d-mag-s-goggles_pacific-cpSunGreenMirror_3Q_a57d3218-9bf7-4f15-b8e2-1c6d86eadbaa.png?v=1792711920",
   "colors": [
@@ -870110,7 +870048,7 @@
   "price": 96.0,
   "was": 160.0,
   "found_at": "2026-12-24T15:06:46Z",
-  "seen_at": "2026-12-26T08:33:02Z",
+  "seen_at": "2026-12-26T10:58:14Z",
   "checked_at": "2026-12-24T15:06:46Z",
   "image": "https://cdn.shopify.com/s/files/1/0751/8073/6750/files/method-helmet_matteMidnightNavy_3Q_28b874ae-b989-49e7-b962-0eb4db1d13a0.png?v=1773376532",
   "sizes": [
@@ -870138,7 +870076,7 @@
   "price": 108.47,
   "was": 154.95,
   "found_at": "2026-12-24T15:06:47Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:47Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/133621CA02_1.webp?v=1787862086",
   "sizes": [
@@ -870171,7 +870109,7 @@
   "price": 69.97,
   "was": 99.95,
   "found_at": "2026-12-24T15:06:48Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:48Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2142916A02_1.webp?v=1787862074",
   "sizes": [
@@ -870199,7 +870137,7 @@
   "price": 171.47,
   "was": 244.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2427411A02_1.webp?v=1794939990",
   "sizes": [
@@ -870238,7 +870176,7 @@
   "price": 185.47,
   "was": 264.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2273416A02_1.webp?v=1787776138",
   "sizes": [
@@ -870273,7 +870211,7 @@
   "price": 206.47,
   "was": 294.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2273315A02_1.webp?v=1787776079",
   "sizes": [
@@ -870306,7 +870244,7 @@
   "price": 108.47,
   "was": 154.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/133621CEYF_1.webp?v=1787775465",
   "sizes": [
@@ -870334,7 +870272,7 @@
   "price": 171.47,
   "was": 244.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2427411E1N_1.webp?v=1787776828",
   "sizes": [
@@ -870363,7 +870301,7 @@
   "price": 171.47,
   "was": 244.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2427411A02_1.webp?v=1794939990",
   "sizes": [
@@ -870391,7 +870329,7 @@
   "price": 171.47,
   "was": 244.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2427411EWV_1.webp?v=1787776832",
   "sizes": [
@@ -870420,7 +870358,7 @@
   "price": 185.47,
   "was": 264.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2273416E1H_1.webp?v=1787776142",
   "sizes": [
@@ -870449,7 +870387,7 @@
   "price": 185.47,
   "was": 264.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2273416E1N_1.webp?v=1787776146",
   "sizes": [
@@ -870477,7 +870415,7 @@
   "price": 206.47,
   "was": 294.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2273315H66_1.webp?v=1787776098",
   "sizes": [
@@ -870505,7 +870443,7 @@
   "price": 171.47,
   "was": 244.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2427411EYF_1.webp?v=1787776837",
   "sizes": [
@@ -870533,7 +870471,7 @@
   "price": 69.97,
   "was": 99.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2142916H66_1.webp?v=1787775692",
   "sizes": [
@@ -870561,7 +870499,7 @@
   "price": 206.47,
   "was": 294.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/2273315EYF_1.webp?v=1787776094",
   "sizes": [
@@ -870589,7 +870527,7 @@
   "price": 171.47,
   "was": 244.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/172471AE1N_1.webp?v=1787775494",
   "sizes": [
@@ -870617,7 +870555,7 @@
   "price": 171.47,
   "was": 244.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/172471AE1H_1.webp?v=1787775489",
   "sizes": [
@@ -870645,7 +870583,7 @@
   "price": 119.96,
   "was": 149.95,
   "found_at": "2026-12-24T15:06:49Z",
-  "seen_at": "2026-12-26T08:33:04Z",
+  "seen_at": "2026-12-26T10:58:15Z",
   "checked_at": "2026-12-24T15:06:49Z",
   "image": "https://cdn.shopify.com/s/files/1/0648/9266/5939/files/133621CE1H_1.webp?v=1787775461",
   "sizes": [
@@ -874038,7 +873976,7 @@
  {
   "id": "1a29d02c16a641b9",
   "title": "Amazon Essentials Men's Cotton Canvas Barn Jacket $9.99 + Free Shipping w/ Prime or $6 Fee per Order",
-  "url": "https://www.google.com/search?q=site%3Awoot.com+Amazon+Essentials+Men%27s+Cotton+Canvas+Barn+Jacket",
+  "url": "https://slickdeals.net/f/20584128-amazon-essentials-men-s-cotton-canvas-barn-jacket-9-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Similar to your search “Men’s winter coats”",
   "category": "fashion",
   "urgent": false,
@@ -874056,8 +873994,7 @@
   "checked_at": "2026-12-26T08:31:19Z",
   "taste": -3.93,
   "hue": "navy",
-  "hue_of": "16fb637b",
-  "link_tried3": true
+  "hue_of": "16fb637b"
  },
  {
   "id": "fdcebaf0d5f41b81",
@@ -874086,7 +874023,7 @@
  {
   "id": "9f8dcea347cd19de",
   "title": "LG Partner: 83\" LG G6 evo AI 4K OLED TV (2026) + Free Mount & Mounting $3150 + Free S&H",
-  "url": "https://www.google.com/search?tbm=shop&q=LG+Partner+83+LG+G6+evo+AI+4K+OLED+TV+%2B+Free+Mount+%26+Mounting",
+  "url": "https://slickdeals.net/f/20582301-lg-partner-83-lg-oled-evo-ai-g6-4k-tv-65-inch-class-lg-gallery-tv-3149-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
   "why": "",
   "category": "tech",
   "urgent": false,
@@ -874104,8 +874041,7 @@
   "checked_at": "2026-12-26T08:36:25Z",
   "taste": -0.69,
   "hue": "multi",
-  "hue_of": "1d00965e",
-  "link_tried3": true
+  "hue_of": "1d00965e"
  },
  {
   "id": "4135a4748d9428f2",
@@ -875208,7 +875144,7 @@
  {
   "id": "29c75b3e8a789f4a",
   "title": "Canon Color imageCLASS MF751Cdw II Wireless All-in-One Color Laser Printer — $399.99 + Free Shipping @ Staples",
-  "url": "https://www.google.com/search?q=site%3Astaples.com+Canon+Color+imageCLASS+MF751Cdw+II+Wireless+All-in-One+Color+Laser+Printer",
+  "url": "https://slickdeals.net/f/20584188-canon-color-imageclass-mf751cdw-ii-wireless-all-in-one-color-laser-printer-399-99-free-shipping-staples?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Found for your search “printer”",
   "category": "tech",
   "urgent": false,
@@ -875226,13 +875162,12 @@
   "checked_at": "2026-12-26T08:36:26Z",
   "taste": -1.73,
   "hue": "blue",
-  "hue_of": "1a715214",
-  "link_tried3": true
+  "hue_of": "1a715214"
  },
  {
   "id": "a0b5e3f2a105849d",
   "title": "InkSonic F1080 14\" DTF Printer $2483",
-  "url": "https://www.google.com/search?tbm=shop&q=InkSonic+F1080+14+DTF+Printer",
+  "url": "https://slickdeals.net/f/20584002-inksonic-f1080-14-dtf-printer-2483?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Found for your search “printer”",
   "category": "everything",
   "urgent": false,
@@ -875249,8 +875184,7 @@
   "exact": false,
   "checked_at": "2026-12-26T08:36:27Z",
   "hue": "grey",
-  "hue_of": "13d1f7e7",
-  "link_tried3": true
+  "hue_of": "13d1f7e7"
  },
  {
   "id": "9ea03d2d831f773f",
@@ -875383,7 +875317,7 @@
  {
   "id": "d42e540318bb5c3c",
   "title": "3-Tier 54\" Bamworld Portable Wooden Greenhouse w/ Clear PE Cover $14.99 + Free Shipping w/ Prime or $6 Fee per Order",
-  "url": "https://www.google.com/search?q=site%3Awoot.com+3-Tier+54+Bamworld+Portable+Wooden+Greenhouse+w+Clear+PE+Cover",
+  "url": "https://slickdeals.net/f/20583987-3-tier-54-bamworld-portable-wooden-greenhouse-w-clear-pe-cover-14-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Similar to your search “54 mm round glasses”",
   "category": "everything",
   "urgent": false,
@@ -875401,8 +875335,7 @@
   "checked_at": "2026-12-26T08:36:36Z",
   "taste": -1.04,
   "hue": "brown",
-  "hue_of": "1b8c1207",
-  "link_tried3": true
+  "hue_of": "1b8c1207"
  },
  {
   "id": "72ec4375e8501011",
@@ -875485,7 +875418,7 @@
  {
   "id": "bd60f2c9ffef1127",
   "title": "JCPenney Holiday Jewelry & Watches Sale: Up to 65% off + 30% off + free shipping w/ $49",
-  "url": "https://www.google.com/search?tbm=shop&q=JCPenney+Holiday+Jewelry+%26+Watches+Up+to+65+off+%2B+30+off+%2B+w",
+  "url": "https://www.dealnews.com/JCPenney-Holiday-Jewelry-Watches-Sale-Up-to-65-off-30-off-free-shipping-w-49/22535595.html?iref=rss",
   "why": "Bulova 65% off",
   "category": "fashion",
   "urgent": false,
@@ -875501,8 +875434,7 @@
   "exact": false,
   "tried_at": "2026-12-26T09:50:48Z",
   "taste": -1.33,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "3daaa8b8bfdc0822",
@@ -920928,7 +920860,7 @@
  {
   "id": "d03ebff3a4cd7b76",
   "title": "Cole Haan Men's Quilted Jacket for $100 + free shipping w/ $99",
-  "url": "https://www.google.com/search?tbm=shop&q=Cole+Haan+Men%27s+Quilted+Jacket+for",
+  "url": "https://www.dealnews.com/Cole-Haan-Mens-Quilted-Jacket-for-100-free-shipping-w-99/22535658.html?iref=rss",
   "why": "",
   "category": "fashion",
   "urgent": false,
@@ -920943,13 +920875,12 @@
   "exact": false,
   "tried_at": "2026-12-26T01:40:33Z",
   "taste": -3.3,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "6dd10d6183716d39",
   "title": "Cole Haan Men's Outerwear Sale: Up to 60% off + free shipping w/ $99",
-  "url": "https://www.google.com/search?tbm=shop&q=Cole+Haan+Men%27s+Outerwear+Up+to+60+off+%2B+w",
+  "url": "https://www.dealnews.com/Cole-Haan-Mens-Outerwear-Sale-Up-to-60-off-free-shipping-w-99/22535656.html?iref=rss",
   "why": "Cole Haan 60% off",
   "category": "fashion",
   "urgent": false,
@@ -920965,13 +920896,12 @@
   "exact": false,
   "tried_at": "2026-12-26T01:40:33Z",
   "taste": -3.07,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "036c6bb1f5c16713",
   "title": "DREO Large Room Smart HEPA Air Purifier w/ PM2.5 Display for $55 + free shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=DREO+Large+Room+Smart+HEPA+Air+Purifier+w+PM2.5+Display+for",
+  "url": "https://www.dealnews.com/DREO-Large-Room-Smart-HEPA-Air-Purifier-w-PM2-5-Display-for-55-free-shipping/22535654.html?iref=rss",
   "why": "",
   "category": "home",
   "urgent": false,
@@ -920986,13 +920916,12 @@
   "exact": false,
   "tried_at": "2026-12-26T01:40:33Z",
   "taste": -2.31,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "45d3dbf1f73e5a8c",
   "title": "Cole Haan Men's Grand Crosscourt Premier Leather Sneakers for $120 + free shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=Cole+Haan+Men%27s+Grand+Crosscourt+Premier+Leather+Sneakers+for",
+  "url": "https://www.dealnews.com/Cole-Haan-Mens-Grand-Crosscourt-Premier-Leather-Sneakers-for-120-free-shipping/22535639.html?iref=rss",
   "why": "",
   "category": "fashion",
   "urgent": false,
@@ -921007,13 +920936,12 @@
   "exact": false,
   "tried_at": "2026-12-26T10:51:50Z",
   "taste": -3.3,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "c10c7a8d5b6e17c2",
   "title": "Cole Haan Sale: Up to 60% off + free shipping w/ $99",
-  "url": "https://www.google.com/search?tbm=shop&q=Cole+Haan+Up+to+60+off+%2B+w",
+  "url": "https://www.dealnews.com/Cole-Haan-Sale-Up-to-60-off-free-shipping-w-99/22535634.html?iref=rss",
   "why": "Cole Haan 60% off",
   "category": "fashion",
   "urgent": false,
@@ -921029,8 +920957,7 @@
   "exact": false,
   "tried_at": "2026-12-26T10:51:51Z",
   "taste": -3.07,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "f1fe9e7897d9b639",
@@ -932688,7 +932615,7 @@
  {
   "id": "90bf0acc09cd45de",
   "title": "ASUS Vivobook 14 Snapdragon X 2 14\" Laptop for $380 + free shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=ASUS+Vivobook+14+Snapdragon+X+2+14+Laptop+for",
+  "url": "https://www.dealnews.com/ASUS-Vivobook-14-Snapdragon-X-2-14-Laptop-for-380-free-shipping/22535694.html?iref=rss",
   "why": "",
   "category": "tech",
   "urgent": false,
@@ -932703,13 +932630,12 @@
   "exact": false,
   "tried_at": "2026-12-26T10:55:35Z",
   "taste": -2.77,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "1fe67b05a4af11a5",
   "title": "T-mobile upto $600 off any condition Trade most plans",
-  "url": "https://www.google.com/search?tbm=shop&q=T-mobile+upto",
+  "url": "https://slickdeals.net/f/20572965-t-mobile-upto-600-off-any-condition-trade-most-plans?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "tech",
   "urgent": false,
@@ -932727,8 +932653,7 @@
   "checked_at": "2026-12-26T10:55:36Z",
   "taste": -1.79,
   "hue": "pink,grey",
-  "hue_of": "163e4318",
-  "link_tried3": true
+  "hue_of": "163e4318"
  },
  {
   "id": "5eb461146357d110",
@@ -932825,7 +932750,7 @@
  {
   "id": "33d91bdc6553e99b",
   "title": "Giftcards.com 15% off $50 GC: Hawaiian Bros, Main Event, Golden Corral + more",
-  "url": "https://www.google.com/search?tbm=shop&q=Giftcards.com+15+off",
+  "url": "https://slickdeals.net/f/20554599-giftcards-com-15-off-50-gc-hawaiian-bros-main-event-golden-corral-more?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Similar to your search “Golden goose”",
   "category": "everything",
   "urgent": false,
@@ -932841,13 +932766,12 @@
   "similar": "https://www.google.com/search?tbm=shop&q=Giftcards.com+15+off",
   "exact": false,
   "taste": -0.23,
-  "checked_at": "2026-12-26T01:40:33Z",
-  "link_tried3": true
+  "checked_at": "2026-12-26T01:40:33Z"
  },
  {
   "id": "40eaf9b7b342d435",
   "title": "Blissy 22 Momme 100% Mulberry Silk Pillowcase w/ Hidden Zipper for $50 + free shipping w/ Prime",
-  "url": "https://www.google.com/search?tbm=shop&q=Blissy+22+Momme+100+Mulberry+Silk+Pillowcase+w+Hidden+Zipper+for",
+  "url": "https://www.dealnews.com/Blissy-22-Momme-100-Mulberry-Silk-Pillowcase-w-Hidden-Zipper-for-50-free-shipping-w-Prime/22535719.html?iref=rss",
   "why": "",
   "category": "amazon",
   "urgent": false,
@@ -932862,8 +932786,7 @@
   "exact": false,
   "tried_at": "2026-12-26T01:40:37Z",
   "taste": -0.23,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "9a236e17a1912c51",
@@ -932973,7 +932896,7 @@
  {
   "id": "1899435576846564",
   "title": "Nickelodeon Hotels & Resorts Punta Cana Up To 80% Off Plus Additional 12% Off Code - Book by January 15, 2027",
-  "url": "https://www.google.com/search?tbm=shop&q=Nickelodeon+Hotels+%26+Resorts+Punta+Cana+Up+To+80+Off+Plus+Additional+12+Off+Code",
+  "url": "https://slickdeals.net/f/20584173-nickelodeon-hotels-resorts-punta-cana-up-to-80-off-plus-additional-12-off-code-book-by-january-15-2027?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "",
   "category": "everything",
   "urgent": false,
@@ -932992,13 +932915,12 @@
   "checked_at": "2026-12-26T10:35:26Z",
   "taste": -1.04,
   "hue": "multi",
-  "hue_of": "1d5bc263",
-  "link_tried3": true
+  "hue_of": "1d5bc263"
  },
  {
   "id": "ef5bd5e05e5cbfe7",
   "title": "Seiko SRPL85 5 Sports SKX Series Divers Automatic Black Dial 100 Meters 42.5mm $289.98",
-  "url": "https://www.google.com/search?tbm=shop&q=Seiko+SRPL85+5+Sports+SKX+Series+Divers+Automatic+Black+Dial+100+Meters+42.5mm",
+  "url": "https://slickdeals.net/f/20584218-seiko-srpl85-5-sports-skx-series-divers-automatic-black-dial-100-meters-42-5mm-289-98?utm_source=rss&utm_content=ht&utm_medium=RSS2",
   "why": "",
   "category": "watches",
   "urgent": false,
@@ -933014,8 +932936,7 @@
   "similar": "https://www.google.com/search?tbm=shop&q=Seiko+SRPL85+5+Sports+SKX+Series+Divers+Automatic+Black+Dial+100+Meters+42.5mm",
   "exact": false,
   "checked_at": "2026-12-26T10:35:29Z",
-  "taste": -4.5,
-  "link_tried3": true
+  "taste": -4.5
  },
  {
   "id": "9eee5ae592b35c2f",
@@ -936563,7 +936484,7 @@
  {
   "id": "0d829c53c4efe34a",
   "title": "Asics Men's Sonicblast Road Running Shoes (Arctic Blue/Grey Blue) $69.99 + Free Shipping on $75+",
-  "url": "https://www.google.com/search?tbm=shop&q=Asics+Men%27s+Sonicblast+Road+Running+Shoes",
+  "url": "https://slickdeals.net/f/20572908-asics-men-s-sonicblast-road-running-shoes-arctic-blue-grey-blue-69-99-free-shipping-on-75?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Similar to your search “Men’s shabbos shoes”",
   "category": "fashion",
   "urgent": false,
@@ -936579,8 +936500,7 @@
   "similar": "https://www.google.com/search?tbm=shop&q=Asics+Men%27s+Sonicblast+Road+Running+Shoes",
   "exact": false,
   "checked_at": "2026-12-26T10:35:35Z",
-  "taste": -2.61,
-  "link_tried3": true
+  "taste": -2.61
  },
  {
   "id": "dd7cebc141e52f4d",
@@ -936609,7 +936529,7 @@
  {
   "id": "ae75e0014de34faf",
   "title": "Avia Women's Retro Runner Sneakers $8, Bubble Bottom Sneakers Size 8 $13.61",
-  "url": "https://www.google.com/search?tbm=shop&q=Avia+Women%27s+Retro+Runner+Sneakers",
+  "url": "https://slickdeals.net/f/20571543-avia-women-s-retro-runner-sneakers-8-bubble-bottom-sneakers-size-8-13-61?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Similar to your search “Men’s shabbos shoes”",
   "category": "fashion",
   "urgent": false,
@@ -936627,8 +936547,7 @@
   "checked_at": "2026-12-26T10:35:36Z",
   "taste": -2.37,
   "hue": "grey,blue",
-  "hue_of": "1c8076f9",
-  "link_tried3": true
+  "hue_of": "1c8076f9"
  },
  {
   "id": "96448bc666688e66",
@@ -947403,7 +947322,7 @@
  {
   "id": "d87721bf287f3f2f",
   "title": "Jabra Engage Link USB-C Control Unit for $10 + free shipping w/ Prime",
-  "url": "https://www.google.com/search?tbm=shop&q=Jabra+Engage+Link+USB-C+Control+Unit+for",
+  "url": "https://www.dealnews.com/Jabra-Engage-Link-USB-C-Control-Unit-for-10-free-shipping-w-Prime/22535795.html?iref=rss",
   "why": "",
   "category": "tech",
   "urgent": false,
@@ -947418,8 +947337,7 @@
   "exact": false,
   "tried_at": "2026-12-26T02:43:12Z",
   "taste": -1.73,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "a2cde5640d2a462d",
@@ -947589,7 +947507,7 @@
  {
   "id": "23749ab4d64c6252",
   "title": "Amazon Essentials Women's V-Neck Empire Waist Short Sleeve Maxi Dress (Green Leaf Print, Jade Green) $6.99 + Free Shipping w/ Prime or $6 Fee per Order",
-  "url": "https://www.google.com/search?q=site%3Awoot.com+Amazon+Essentials+Women%27s+V-Neck+Empire+Waist+Short+Sleeve+Maxi+Dress",
+  "url": "https://slickdeals.net/f/20584161-amazon-essentials-women-s-v-neck-empire-waist-short-sleeve-maxi-dress-green-leaf-print-jade-green-6-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Similar to your search “dress sho”",
   "category": "fashion",
   "urgent": false,
@@ -947605,13 +947523,12 @@
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Amazon+Essentials+Women%27s+V-Neck+Empire+Waist+Short+Sleeve+Maxi+Dress",
   "exact": false,
   "taste": -3.21,
-  "checked_at": "2026-12-26T02:21:55Z",
-  "link_tried3": true
+  "checked_at": "2026-12-26T02:21:55Z"
  },
  {
   "id": "4962a8bd7b66e08a",
   "title": "HOKA Men's Bondi 9 Running Shoes (Various) $119.99 + Free Shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=HOKA+Men%27s+Bondi+9+Running+Shoes",
+  "url": "https://slickdeals.net/f/20573865-hoka-men-s-bondi-9-running-shoes-various-119-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
   "why": "",
   "category": "fashion",
   "urgent": false,
@@ -947629,8 +947546,7 @@
   "checked_at": "2026-12-26T02:21:56Z",
   "taste": -1.57,
   "hue": "grey,white",
-  "hue_of": "160cf782",
-  "link_tried3": true
+  "hue_of": "160cf782"
  },
  {
   "id": "6e79f0d33507a42f",
@@ -947656,7 +947572,7 @@
  {
   "id": "1487fe38786bc452",
   "title": "DREO 1500W Space Heater w/ 70° Oscillation & Remote for $50 + free shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=DREO+1500W+Space+Heater+w+70+Oscillation+%26+Remote+for",
+  "url": "https://www.dealnews.com/DREO-1500-W-Space-Heater-w-70-Oscillation-Remote-for-50-free-shipping/22535820.html?iref=rss",
   "why": "Lectric — 50% off",
   "category": "home",
   "urgent": false,
@@ -947671,8 +947587,7 @@
   "exact": false,
   "tried_at": "2026-12-26T02:26:32Z",
   "taste": -0.23,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "073721e8c31a7900",
@@ -948024,7 +947939,7 @@
  {
   "id": "ee8024dd8431bf79",
   "title": "Men's Jordan Air Jordan 1 Low SE (Black/Tour Yellow/White) - $69.99",
-  "url": "https://www.google.com/search?tbm=shop&q=Men%27s+Jordan+Air+Jordan+1+Low+SE+-",
+  "url": "https://slickdeals.net/f/20584845-men-s-jordan-air-jordan-1-low-se-black-tour-yellow-white-69-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
   "why": "Found for your search “Air”",
   "category": "fashion",
   "urgent": false,
@@ -948040,8 +947955,7 @@
   "similar": "https://www.google.com/search?tbm=shop&q=Men%27s+Jordan+Air+Jordan+1+Low+SE+-",
   "exact": false,
   "checked_at": "2026-12-26T02:57:36Z",
-  "taste": -3.65,
-  "link_tried3": true
+  "taste": -3.65
  },
  {
   "id": "ddedac23aaeb5f7d",
@@ -948124,7 +948038,7 @@
  {
   "id": "60a006ec25a84190",
   "title": "Pursonic Electric Salt & Pepper Grinder Set for $30 + free shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=Pursonic+Electric+Salt+%26+Pepper+Grinder+Set+for",
+  "url": "https://www.dealnews.com/Pursonic-Electric-Salt-Pepper-Grinder-Set-for-30-free-shipping/22535887.html?iref=rss",
   "why": "",
   "category": "fashion",
   "urgent": false,
@@ -948139,8 +948053,7 @@
   "exact": false,
   "tried_at": "2026-12-26T04:21:43Z",
   "taste": -3.41,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "624c948dadc16402",
@@ -948191,7 +948104,7 @@
  {
   "id": "8763eaf058d23e1c",
   "title": "8-Piece Dash Stacks Stacking Cookware Set w/ Electric Burner & Ceramic Nonstick Coating $55 at Woot!",
-  "url": "https://www.google.com/search?q=site%3Awoot.com+8-Piece+Dash+Stacks+Stacking+Cookware+Set+w+Electric+Burner+%26+Ceramic+Nonstick+C",
+  "url": "https://bensbargains.com/bargain/8-piece-dash-stacks-stacking-cookware-set-w-electric-burner-ceramic-nonstick-coating-1108103/#rss",
   "why": "",
   "category": "home",
   "urgent": false,
@@ -948206,8 +948119,7 @@
   "similar": "https://www.google.com/search?q=site%3Awoot.com+8-Piece+Dash+Stacks+Stacking+Cookware+Set+w+Electric+Burner+%26+Ceramic+Nonstick+C",
   "exact": false,
   "tried_at": "2026-12-26T04:56:46Z",
-  "taste": -1.27,
-  "link_tried3": true
+  "taste": -1.27
  },
  {
   "id": "5e94dd35fd5db64a",
@@ -948305,7 +948217,7 @@
  {
   "id": "ae9ab2746b2e5d03",
   "title": "Milwaukee 3-Piece Combination Electricians Pliers Set for $32 + free shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=Milwaukee+3-Piece+Combination+Electricians+Pliers+Set+for",
+  "url": "https://www.dealnews.com/products/Milwaukee/Milwaukee-3-Piece-Combination-Electricians-Pliers-Set/576178.html?iref=rss",
   "why": "",
   "category": "tech",
   "urgent": false,
@@ -948320,13 +948232,12 @@
   "exact": false,
   "tried_at": "2026-12-26T04:21:53Z",
   "taste": -1.73,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "e359632cb942307c",
   "title": "Lauren Ralph Lauren Women's Hooded Water-Resistant A-Line Raincoat for $68 + free shipping",
-  "url": "https://www.google.com/search?tbm=shop&q=Lauren+Ralph+Lauren+Women%27s+Hooded+Water-Resistant+A-Line+Raincoat+for",
+  "url": "https://www.dealnews.com/Lauren-Ralph-Lauren-Womens-Hooded-Water-Resistant-A-Line-Raincoat-for-68-free-shipping/22535837.html?iref=rss",
   "why": "",
   "category": "fashion",
   "urgent": false,
@@ -948341,8 +948252,7 @@
   "exact": false,
   "tried_at": "2026-12-26T04:21:53Z",
   "taste": -1.57,
-  "pic_tried": true,
-  "link_tried3": true
+  "pic_tried": true
  },
  {
   "id": "f6d42c9cbcd758d2",
@@ -1022555,7 +1022465,7 @@
    "Black"
   ],
   "kind": "Outerwear · AltTextAdded BF26 BF26FEED FW26Outlet Men's",
-  "taste": -4.11
+  "taste": -4.8
  },
  {
   "id": "2d63222d134de50d",
@@ -1054381,7 +1054291,7 @@
   "price": 89.0,
   "was": 160.0,
   "found_at": "2026-12-25T03:28:02Z",
-  "seen_at": "2026-12-26T08:37:46Z",
+  "seen_at": "2026-12-26T10:58:25Z",
   "checked_at": "2026-12-25T03:28:02Z",
   "image": "https://cdn.shopify.com/s/files/1/0996/6872/1971/files/BOLSTER_20Matte_20Black_20-_20Bronze_20with_20Silver_20Mirror_20_20LL_20Persimmon_04.jpg?v=1794607536",
   "colors": [
@@ -1275197,7 +1275107,7 @@
   "brand": "Eileen Fisher",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:26Z",
+  "sizes_at": "2026-12-26T10:58:26Z",
   "sizes": [
    "6"
   ],
@@ -1275229,7 +1275139,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:03:26Z",
+  "sizes_at": "2026-12-26T10:58:26Z",
   "sizes": [
    "5"
   ],
@@ -1275261,7 +1275171,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:03:26Z",
+  "sizes_at": "2026-12-26T10:58:26Z",
   "sizes": [
    "5",
    "6.5"
@@ -1275294,7 +1275204,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:03:26Z",
+  "sizes_at": "2026-12-26T10:58:27Z",
   "sizes": [
    "7"
   ],
@@ -1275326,7 +1275236,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:03:26Z",
+  "sizes_at": "2026-12-26T10:58:27Z",
   "sizes": [
    "9",
    "9.5",
@@ -1275361,7 +1275271,7 @@
   "brand": "Calvin Klein",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:26Z",
+  "sizes_at": "2026-12-26T10:58:27Z",
   "sizes": [
    "10"
   ],
@@ -1275393,7 +1275303,7 @@
   "brand": "Marc Fisher LTD",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:27Z",
+  "sizes_at": "2026-12-26T10:58:27Z",
   "sizes": [
    "8.5",
    "9.5"
@@ -1275426,7 +1275336,7 @@
   "brand": "Corral Boots",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:27Z",
+  "sizes_at": "2026-12-26T10:58:27Z",
   "sizes": [
    "5",
    "5.5",
@@ -1275460,7 +1275370,7 @@
   "brand": "Corral Boots",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:03:27Z",
+  "sizes_at": "2026-12-26T10:58:27Z",
   "sizes": [
    "5"
   ],
@@ -1275492,7 +1275402,7 @@
   "brand": "Corral Boots",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:03:27Z",
+  "sizes_at": "2026-12-26T10:58:27Z",
   "sizes": [
    "5"
   ],
@@ -1275524,7 +1275434,7 @@
   "brand": "Corral Boots",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:27Z",
+  "sizes_at": "2026-12-26T10:58:27Z",
   "sizes": [
    "5"
   ],
@@ -1275556,7 +1275466,7 @@
   "brand": "Corral Boots",
   "kind": "Shoes Boots Mid Calf Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:27Z",
+  "sizes_at": "2026-12-26T10:58:28Z",
   "sizes": [
    "5",
    "5.5"
@@ -1275589,7 +1275499,7 @@
   "brand": "Corral Boots",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:27Z",
+  "sizes_at": "2026-12-26T10:58:28Z",
   "sizes": [
    "5",
    "5.5",
@@ -1275623,7 +1275533,7 @@
   "brand": "Corral Boots",
   "kind": "Shoes Boots Over the Knee Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:27Z",
+  "sizes_at": "2026-12-26T10:58:28Z",
   "sizes": [
    "5",
    "5.5",
@@ -1275657,7 +1275567,7 @@
   "brand": "Corral Boots",
   "kind": "Shoes Boots Mid Calf Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:27Z",
+  "sizes_at": "2026-12-26T10:58:28Z",
   "sizes": [
    "5",
    "5.5"
@@ -1275690,7 +1275600,7 @@
   "brand": "Naturalizer",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:03:28Z",
+  "sizes_at": "2026-12-26T10:58:28Z",
   "sizes": [
    "11"
   ],
@@ -1275722,7 +1275632,7 @@
   "brand": "Blondo",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:28Z",
+  "sizes_at": "2026-12-26T10:58:28Z",
   "sizes": [
    "7"
   ],
@@ -1275754,7 +1275664,7 @@
   "brand": "Cole Haan",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -3.3,
-  "sizes_at": "2026-12-26T06:03:28Z",
+  "sizes_at": "2026-12-26T10:58:28Z",
   "sizes": [
    "7",
    "9.5"
@@ -1275787,7 +1275697,7 @@
   "brand": "Cole Haan",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -3.3,
-  "sizes_at": "2026-12-26T06:03:28Z",
+  "sizes_at": "2026-12-26T10:58:28Z",
   "sizes": [
    "5",
    "5.5"
@@ -1275820,7 +1275730,7 @@
   "brand": "Nine West",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:28Z",
+  "sizes_at": "2026-12-26T10:58:29Z",
   "sizes": [
    "6",
    "7",
@@ -1275854,7 +1275764,7 @@
   "brand": "Vince Camuto",
   "kind": "Shoes Loafers",
   "taste": -4.11,
-  "sizes_at": "2026-12-26T06:03:28Z",
+  "sizes_at": "2026-12-26T10:58:29Z",
   "sizes": [
    "5",
    "6.5"
@@ -1275887,7 +1275797,7 @@
   "brand": "Vince Camuto",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.96,
-  "sizes_at": "2026-12-26T06:03:28Z",
+  "sizes_at": "2026-12-26T10:58:29Z",
   "sizes": [
    "7",
    "8"
@@ -1275920,7 +1275830,7 @@
   "brand": "Vince Camuto",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.96,
-  "sizes_at": "2026-12-26T06:03:28Z",
+  "sizes_at": "2026-12-26T10:58:29Z",
   "sizes": [
    "6.5"
   ],
@@ -1275952,7 +1275862,7 @@
   "brand": "Naturalizer",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:29Z",
+  "sizes_at": "2026-12-26T10:58:29Z",
   "sizes": [
    "5",
    "6",
@@ -1275989,7 +1275899,7 @@
   "brand": "Naturalizer",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:29Z",
+  "sizes_at": "2026-12-26T10:58:29Z",
   "sizes": [
    "5.5"
   ],
@@ -1276021,7 +1275931,7 @@
   "brand": "Sam Edelman",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:03:29Z",
+  "sizes_at": "2026-12-26T10:58:29Z",
   "sizes": [
    "6",
    "6.5",
@@ -1276058,7 +1275968,7 @@
   "brand": "Anne Klein",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:03:29Z",
+  "sizes_at": "2026-12-26T10:58:29Z",
   "sizes": [
    "10"
   ],
@@ -1276090,7 +1276000,7 @@
   "brand": "Marc Fisher LTD",
   "kind": "Shoes Boots Chukka Boots",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:03:29Z",
+  "sizes_at": "2026-12-26T10:58:29Z",
   "sizes": [
    "9.5"
   ],
@@ -1276122,7 +1276032,7 @@
   "brand": "Bzees",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:03:29Z",
+  "sizes_at": "2026-12-26T10:58:29Z",
   "sizes": [
    "7"
   ],
@@ -1276154,7 +1276064,7 @@
   "brand": "David Tate",
   "kind": "Shoes Boots Chelsea Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:29Z",
+  "sizes_at": "2026-12-26T10:58:29Z",
   "sizes": [
    "6",
    "11"
@@ -1276187,7 +1276097,7 @@
   "brand": "David Tate",
   "kind": "Shoes Boots Chelsea Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:03:29Z",
+  "sizes_at": "2026-12-26T10:58:29Z",
   "sizes": [
    "6",
    "9.5",
@@ -1276222,7 +1276132,7 @@
   "brand": "Clarks",
   "kind": "Shoes Heels Bootie Heels",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:03:29Z",
+  "sizes_at": "2026-12-26T10:58:30Z",
   "sizes": [
    "6"
   ],
@@ -1276254,7 +1276164,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:09Z",
+  "sizes_at": "2026-12-26T10:58:30Z",
   "sizes": [
    "11"
   ],
@@ -1276286,7 +1276196,7 @@
   "brand": "Seychelles",
   "kind": "Shoes Boots Mid Calf Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:09Z",
+  "sizes_at": "2026-12-26T10:58:30Z",
   "sizes": [
    "9.5"
   ],
@@ -1276318,7 +1276228,7 @@
   "brand": "Seychelles",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:09Z",
+  "sizes_at": "2026-12-26T10:58:30Z",
   "sizes": [
    "6.5"
   ],
@@ -1276350,7 +1276260,7 @@
   "brand": "Sam Edelman",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:10:09Z",
+  "sizes_at": "2026-12-26T10:58:30Z",
   "sizes": [
    "7"
   ],
@@ -1276382,10 +1276292,9 @@
   "brand": "Free People",
   "kind": "Shoes Boots Cowboy Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:09Z",
+  "sizes_at": "2026-12-26T10:58:30Z",
   "sizes": [
-   "6.5",
-   "10"
+   "6.5"
   ],
   "shop_kind": "Shoes Boots Cowboy Boots"
  },
@@ -1276415,7 +1276324,7 @@
   "brand": "Free People",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:09Z",
+  "sizes_at": "2026-12-26T10:58:30Z",
   "sizes": [
    "6.5",
    "8"
@@ -1276448,7 +1276357,7 @@
   "brand": "Kork-Ease",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:09Z",
+  "sizes_at": "2026-12-26T10:58:30Z",
   "sizes": [
    "6",
    "6.5"
@@ -1276481,7 +1276390,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:09Z",
+  "sizes_at": "2026-12-26T10:58:30Z",
   "sizes": [
    "5.5",
    "9.5",
@@ -1276515,7 +1276424,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:09Z",
+  "sizes_at": "2026-12-26T10:58:31Z",
   "sizes": [
    "7.5"
   ],
@@ -1276547,7 +1276456,7 @@
   "brand": "FARM Rio",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:09Z",
+  "sizes_at": "2026-12-26T10:58:31Z",
   "sizes": [
    "5",
    "6",
@@ -1276583,7 +1276492,7 @@
   "brand": "Franco Sarto",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:09Z",
+  "sizes_at": "2026-12-26T10:58:31Z",
   "sizes": [
    "9"
   ],
@@ -1276615,7 +1276524,7 @@
   "brand": "Naturalizer",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:10Z",
+  "sizes_at": "2026-12-26T10:58:31Z",
   "sizes": [
    "7.5"
   ],
@@ -1276647,7 +1276556,7 @@
   "brand": "Pelle Moda",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:10Z",
+  "sizes_at": "2026-12-26T10:58:31Z",
   "sizes": [
    "7.5",
    "8.5",
@@ -1276683,7 +1276592,7 @@
   "brand": "Pelle Moda",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:10Z",
+  "sizes_at": "2026-12-26T10:58:31Z",
   "sizes": [
    "9.5",
    "10"
@@ -1276716,7 +1276625,7 @@
   "brand": "Aerosoles",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:10Z",
+  "sizes_at": "2026-12-26T10:58:31Z",
   "sizes": [
    "11"
   ],
@@ -1276748,7 +1276657,7 @@
   "brand": "Aerosoles",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:10Z",
+  "sizes_at": "2026-12-26T10:58:31Z",
   "sizes": [
    "6"
   ],
@@ -1276782,7 +1276691,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:10Z",
+  "sizes_at": "2026-12-26T10:58:31Z",
   "sizes": [
    "8.5"
   ],
@@ -1276814,7 +1276723,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:10Z",
+  "sizes_at": "2026-12-26T10:58:31Z",
   "sizes": [
    "5",
    "8.5",
@@ -1276848,7 +1276757,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:10Z",
+  "sizes_at": "2026-12-26T10:58:31Z",
   "sizes": [
    "8.5",
    "10.5"
@@ -1276881,7 +1276790,7 @@
   "brand": "Franco Sarto",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:10Z",
+  "sizes_at": "2026-12-26T10:58:32Z",
   "sizes": [
    "6",
    "6.5"
@@ -1276914,7 +1276823,7 @@
   "brand": "Calvin Klein",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:11Z",
+  "sizes_at": "2026-12-26T10:58:32Z",
   "sizes": [
    "9.5"
   ],
@@ -1276946,7 +1276855,7 @@
   "brand": "Calvin Klein",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:11Z",
+  "sizes_at": "2026-12-26T10:58:32Z",
   "sizes": [
    "9.5"
   ],
@@ -1276978,7 +1276887,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:11Z",
+  "sizes_at": "2026-12-26T10:58:32Z",
   "sizes": [
    "6.5"
   ],
@@ -1277010,7 +1276919,7 @@
   "brand": "Trotters",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:11Z",
+  "sizes_at": "2026-12-26T10:58:32Z",
   "sizes": [
    "6"
   ],
@@ -1277042,7 +1276951,7 @@
   "brand": "Vaneli",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:11Z",
+  "sizes_at": "2026-12-26T10:58:32Z",
   "sizes": [
    "6"
   ],
@@ -1277074,7 +1276983,7 @@
   "brand": "Sofft",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:11Z",
+  "sizes_at": "2026-12-26T10:58:32Z",
   "sizes": [
    "9.5",
    "11"
@@ -1277107,7 +1277016,7 @@
   "brand": "La Canadienne",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:11Z",
+  "sizes_at": "2026-12-26T10:58:32Z",
   "sizes": [
    "5.5",
    "6",
@@ -1277144,7 +1277053,7 @@
   "brand": "Cole Haan",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -3.3,
-  "sizes_at": "2026-12-26T06:10:11Z",
+  "sizes_at": "2026-12-26T10:58:33Z",
   "sizes": [
    "6"
   ],
@@ -1277176,7 +1277085,7 @@
   "brand": "Cole Haan",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -3.3,
-  "sizes_at": "2026-12-26T06:10:11Z",
+  "sizes_at": "2026-12-26T10:58:33Z",
   "sizes": [
    "5.5"
   ],
@@ -1277208,7 +1277117,7 @@
   "brand": "Cole Haan",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -3.3,
-  "sizes_at": "2026-12-26T06:10:12Z",
+  "sizes_at": "2026-12-26T10:58:33Z",
   "sizes": [
    "5.5"
   ],
@@ -1277240,7 +1277149,7 @@
   "brand": "Cole Haan",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -3.3,
-  "sizes_at": "2026-12-26T06:10:12Z",
+  "sizes_at": "2026-12-26T10:58:33Z",
   "sizes": [
    "6",
    "9",
@@ -1277274,7 +1277183,7 @@
   "brand": "Cole Haan",
   "kind": "Shoes Boots Chelsea Boots",
   "taste": -3.3,
-  "sizes_at": "2026-12-26T06:10:12Z",
+  "sizes_at": "2026-12-26T10:58:33Z",
   "sizes": [
    "9.5"
   ],
@@ -1277306,7 +1277215,7 @@
   "brand": "Cole Haan",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -3.3,
-  "sizes_at": "2026-12-26T06:10:12Z",
+  "sizes_at": "2026-12-26T10:58:33Z",
   "sizes": [
    "5.5"
   ],
@@ -1277338,7 +1277247,7 @@
   "brand": "Cole Haan",
   "kind": "Shoes Boots Over the Knee Boots",
   "taste": -3.3,
-  "sizes_at": "2026-12-26T06:10:12Z",
+  "sizes_at": "2026-12-26T10:58:33Z",
   "sizes": [
    "6.5"
   ],
@@ -1277370,7 +1277279,7 @@
   "brand": "Josef Seibel",
   "kind": "Shoes Heels Bootie Heels",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:12Z",
+  "sizes_at": "2026-12-26T10:58:33Z",
   "sizes": [
    "5"
   ],
@@ -1277402,7 +1277311,7 @@
   "brand": "Franco Sarto",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:12Z",
+  "sizes_at": "2026-12-26T10:58:33Z",
   "sizes": [
    "6"
   ],
@@ -1277434,7 +1277343,7 @@
   "brand": "Franco Sarto",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:12Z",
+  "sizes_at": "2026-12-26T10:58:33Z",
   "sizes": [
    "6.5",
    "9.5"
@@ -1277467,7 +1277376,7 @@
   "brand": "Dune London",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:13Z",
+  "sizes_at": "2026-12-26T10:58:34Z",
   "sizes": [
    "9"
   ],
@@ -1277499,7 +1277408,7 @@
   "brand": "Lucky Brand",
   "kind": "Shoes Boots Motorcycle Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:13Z",
+  "sizes_at": "2026-12-26T10:58:34Z",
   "sizes": [
    "7",
    "7.5",
@@ -1277533,7 +1277442,7 @@
   "brand": "Lucky Brand",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:13Z",
+  "sizes_at": "2026-12-26T10:58:34Z",
   "sizes": [
    "9.5"
   ],
@@ -1277565,7 +1277474,7 @@
   "brand": "Lucky Brand",
   "kind": "Shoes Boots Motorcycle Boots",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:13Z",
+  "sizes_at": "2026-12-26T10:58:34Z",
   "sizes": [
    "5"
   ],
@@ -1277597,7 +1277506,7 @@
   "brand": "Lucky Brand",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:10:13Z",
+  "sizes_at": "2026-12-26T10:58:34Z",
   "sizes": [
    "6",
    "7.5"
@@ -1277630,7 +1277539,7 @@
   "brand": "Free People",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:13Z",
+  "sizes_at": "2026-12-26T10:58:34Z",
   "sizes": [
    "9.5"
   ],
@@ -1277662,7 +1277571,7 @@
   "brand": "Sam Edelman",
   "kind": "Shoes Boots Chelsea Boots",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:13Z",
+  "sizes_at": "2026-12-26T10:58:34Z",
   "sizes": [
    "5",
    "5.5"
@@ -1277695,7 +1277604,7 @@
   "brand": "Gabor",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:13Z",
+  "sizes_at": "2026-12-26T10:58:34Z",
   "sizes": [
    "6"
   ],
@@ -1277729,7 +1277638,7 @@
   "brand": "Cole Haan",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.78,
-  "sizes_at": "2026-12-26T06:10:13Z",
+  "sizes_at": "2026-12-26T10:58:35Z",
   "sizes": [
    "5",
    "5.5"
@@ -1277762,7 +1277671,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Ankle Boots and Booties",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:13Z",
+  "sizes_at": "2026-12-26T10:58:35Z",
   "sizes": [
    "5.5"
   ],
@@ -1277794,7 +1277703,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:13Z",
+  "sizes_at": "2026-12-26T10:58:35Z",
   "sizes": [
    "6.5"
   ],
@@ -1277826,7 +1277735,7 @@
   "brand": "Stuart Weitzman",
   "kind": "Shoes Boots Knee High Boots",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:14Z",
+  "sizes_at": "2026-12-26T10:58:35Z",
   "sizes": [
    "6.5"
   ],
@@ -1277858,7 +1277767,7 @@
   "brand": "AllSaints",
   "kind": "Clothing Coats & Outerwear Faux Fur and Shearling Coats",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:14Z",
+  "sizes_at": "2026-12-26T10:58:35Z",
   "sizes": [
    "S"
   ],
@@ -1277890,7 +1277799,7 @@
   "brand": "Sanctuary",
   "kind": "Clothing Coats & Outerwear Jackets",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:14Z",
+  "sizes_at": "2026-12-26T10:58:35Z",
   "sizes": [
    "14"
   ],
@@ -1277922,7 +1277831,7 @@
   "brand": "Paige",
   "kind": "Clothing Jeans",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:14Z",
+  "sizes_at": "2026-12-26T10:58:35Z",
   "sizes": [
    "26"
   ],
@@ -1277954,7 +1277863,7 @@
   "brand": "Lilly Pulitzer",
   "kind": "Clothing Sweaters",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:14Z",
+  "sizes_at": "2026-12-26T10:58:35Z",
   "sizes": [
    "XL"
   ],
@@ -1277986,7 +1277895,7 @@
   "brand": "Splendid",
   "kind": "Clothing Sweaters",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:14Z",
+  "sizes_at": "2026-12-26T10:58:36Z",
   "sizes": [
    "XS",
    "XL"
@@ -1278019,7 +1277928,7 @@
   "brand": "525 america",
   "kind": "Clothing Sweaters",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:14Z",
+  "sizes_at": "2026-12-26T10:58:36Z",
   "sizes": [
    "XL"
   ],
@@ -1278051,7 +1277960,7 @@
   "brand": "Tommy Bahama",
   "kind": "Clothing Sweaters",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:15Z",
+  "sizes_at": "2026-12-26T10:58:36Z",
   "sizes": [
    "8"
   ],
@@ -1278083,7 +1277992,7 @@
   "brand": "Faherty",
   "kind": "Clothing Sweaters",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:15Z",
+  "sizes_at": "2026-12-26T10:58:36Z",
   "sizes": [
    "XL"
   ],
@@ -1278115,7 +1278024,7 @@
   "brand": "Lilly Pulitzer",
   "kind": "Clothing Sweaters",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:15Z",
+  "sizes_at": "2026-12-26T10:58:36Z",
   "sizes": [
    "00"
   ],
@@ -1278147,7 +1278056,7 @@
   "brand": "NIC+ZOE",
   "kind": "Clothing Sweaters",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:15Z",
+  "sizes_at": "2026-12-26T10:58:36Z",
   "sizes": [
    "20"
   ],
@@ -1278181,7 +1278090,7 @@
   "brand": "Michael Stars",
   "kind": "Clothing Sweaters",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:15Z",
+  "sizes_at": "2026-12-26T10:58:36Z",
   "sizes": [
    "0"
   ],
@@ -1278213,7 +1278122,7 @@
   "brand": "Lilla P",
   "kind": "Clothing Sweaters",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:15Z",
+  "sizes_at": "2026-12-26T10:58:36Z",
   "sizes": [
    "XL"
   ],
@@ -1278245,7 +1278154,7 @@
   "brand": "Lilla P",
   "kind": "Clothing Sweaters",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:15Z",
+  "sizes_at": "2026-12-26T10:58:36Z",
   "sizes": [
    "XL"
   ],
@@ -1278277,7 +1278186,7 @@
   "brand": "Lilla P",
   "kind": "Clothing Sweaters",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:15Z",
+  "sizes_at": "2026-12-26T10:58:36Z",
   "sizes": [
    "XL"
   ],
@@ -1278309,7 +1278218,7 @@
   "brand": "Splendid",
   "kind": "Clothing Sweaters",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:15Z",
+  "sizes_at": "2026-12-26T10:58:36Z",
   "sizes": [
    "XS",
    "XL"
@@ -1278344,7 +1278253,7 @@
   "brand": "Lauren Ralph Lauren",
   "kind": "Clothing Coats & Outerwear Blazers",
   "taste": -1.57,
-  "sizes_at": "2026-12-26T06:10:15Z",
+  "sizes_at": "2026-12-26T10:58:37Z",
   "shop_kind": "Clothing Coats & Outerwear Blazers"
  },
  {
@@ -1278373,7 +1278282,7 @@
   "brand": "Eileen Fisher",
   "kind": "Clothing Coats & Outerwear Blazers",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:10:16Z",
+  "sizes_at": "2026-12-26T10:58:37Z",
   "sizes": [
    "XS",
    "L"
@@ -1278406,7 +1278315,7 @@
   "brand": "Liverpool Los Angeles",
   "kind": "Clothing Coats & Outerwear Jackets",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:16Z",
+  "sizes_at": "2026-12-26T10:58:37Z",
   "sizes": [
    "XS",
    "XL"
@@ -1278439,7 +1278348,7 @@
   "brand": "7 For All Mankind",
   "kind": "Clothing Coats & Outerwear Vests",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:10:16Z",
+  "sizes_at": "2026-12-26T10:58:37Z",
   "sizes": [
    "0",
    "4",
@@ -1278475,7 +1278384,7 @@
   "brand": "Elliott Lauren",
   "kind": "Clothing Coats & Outerwear Blazers",
   "taste": -3.22,
-  "sizes_at": "2026-12-26T06:10:16Z",
+  "sizes_at": "2026-12-26T10:58:37Z",
   "sizes": [
    "10",
    "12",
@@ -1278509,7 +1278418,7 @@
   "brand": "TravisMathew",
   "kind": "Clothing Coats & Outerwear Jackets",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:16Z",
+  "sizes_at": "2026-12-26T10:58:37Z",
   "sizes": [
    "XXL"
   ],
@@ -1278541,7 +1278450,7 @@
   "brand": "Sanctuary",
   "kind": "Clothing Coats & Outerwear Jackets",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:16Z",
+  "sizes_at": "2026-12-26T10:58:37Z",
   "sizes": [
    "10",
    "14"
@@ -1278574,7 +1278483,7 @@
   "brand": "Eileen Fisher",
   "kind": "Clothing Coats & Outerwear Vests",
   "taste": -3.72,
-  "sizes_at": "2026-12-26T06:10:16Z",
+  "sizes_at": "2026-12-26T10:58:38Z",
   "sizes": [
    "M"
   ],
@@ -1278606,7 +1278515,7 @@
   "brand": "525 america",
   "kind": "Clothing Sweaters",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:16Z",
+  "sizes_at": "2026-12-26T10:58:38Z",
   "sizes": [
    "L",
    "XL"
@@ -1278639,7 +1278548,7 @@
   "brand": "Eileen Fisher",
   "kind": "Clothing Sweaters",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:10:16Z",
+  "sizes_at": "2026-12-26T10:58:38Z",
   "sizes": [
    "XS"
   ],
@@ -1278671,7 +1278580,7 @@
   "brand": "NIC+ZOE",
   "kind": "Clothing Sweaters",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:16Z",
+  "sizes_at": "2026-12-26T10:58:38Z",
   "shop_kind": "Clothing Sweaters"
  },
  {
@@ -1278700,7 +1278609,7 @@
   "brand": "Splendid",
   "kind": "Clothing Sweaters",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:17Z",
+  "sizes_at": "2026-12-26T10:58:38Z",
   "shop_kind": "Clothing Sweaters"
  },
  {
@@ -1278729,7 +1278638,7 @@
   "brand": "Splendid",
   "kind": "Clothing Sweaters",
   "taste": -2.37,
-  "sizes_at": "2026-12-26T06:10:17Z",
+  "sizes_at": "2026-12-26T10:58:38Z",
   "sizes": [
    "XL"
   ],
@@ -1278761,7 +1278670,7 @@
   "brand": "Vince",
   "kind": "Clothing Sweaters",
   "taste": -3.3,
-  "sizes_at": "2026-12-26T06:10:17Z",
+  "sizes_at": "2026-12-26T10:58:38Z",
   "sizes": [
    "L",
    "XL"
@@ -1278796,7 +1278705,7 @@
   "brand": "Lilla P",
   "kind": "Clothing Sweaters",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:10:17Z",
+  "sizes_at": "2026-12-26T10:58:38Z",
   "sizes": [
    "M"
   ],
@@ -1278828,7 +1278737,7 @@
   "brand": "Lilla P",
   "kind": "Clothing Sweaters",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:10:17Z",
+  "sizes_at": "2026-12-26T10:58:38Z",
   "sizes": [
    "XS"
   ],
@@ -1278860,7 +1278769,7 @@
   "brand": "Splendid",
   "kind": "Clothing Sweaters",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:17Z",
+  "sizes_at": "2026-12-26T10:58:38Z",
   "sizes": [
    "S"
   ],
@@ -1278892,7 +1278801,7 @@
   "brand": "Eileen Fisher",
   "kind": "Clothing Sweaters",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:10:17Z",
+  "sizes_at": "2026-12-26T10:58:39Z",
   "sizes": [
    "S",
    "XL"
@@ -1278925,7 +1278834,7 @@
   "brand": "Lilla P",
   "kind": "Clothing Sweaters",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:10:17Z",
+  "sizes_at": "2026-12-26T10:58:39Z",
   "sizes": [
    "XS",
    "S",
@@ -1278963,7 +1278872,7 @@
   "brand": "Splendid",
   "kind": "Clothing Sweaters",
   "taste": -3.41,
-  "sizes_at": "2026-12-26T06:10:17Z",
+  "sizes_at": "2026-12-26T10:58:39Z",
   "sizes": [
    "XS"
   ],
@@ -1278997,7 +1278906,7 @@
   "brand": "UGG",
   "kind": "Clothing Coats & Outerwear Jackets",
   "taste": -1.68,
-  "sizes_at": "2026-12-26T06:10:17Z",
+  "sizes_at": "2026-12-26T10:58:39Z",
   "sizes": [
    "XL"
   ],
@@ -1279029,7 +1278938,7 @@
   "brand": "Eileen Fisher",
   "kind": "Clothing Coats & Outerwear Jackets",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:10:17Z",
+  "sizes_at": "2026-12-26T10:58:39Z",
   "sizes": [
    "L"
   ],
@@ -1279061,7 +1278970,7 @@
   "brand": "NIC+ZOE",
   "kind": "Clothing Sweaters",
   "taste": -0.73,
-  "sizes_at": "2026-12-26T06:10:18Z",
+  "sizes_at": "2026-12-26T10:58:39Z",
   "sizes": [
    "L",
    "XL"
@@ -1279094,7 +1279003,7 @@
   "brand": "Spyder",
   "kind": "Clothing Coats & Outerwear Jackets",
   "taste": -2.61,
-  "sizes_at": "2026-12-26T06:10:18Z",
+  "sizes_at": "2026-12-26T10:58:39Z",
   "sizes": [
    "14"
   ],
@@ -1411478,7 +1411387,7 @@
   "price": 19.0,
   "was": 30.0,
   "found_at": "2026-12-25T09:41:01Z",
-  "seen_at": "2026-12-26T08:37:40Z",
+  "seen_at": "2026-12-26T10:58:20Z",
   "checked_at": "2026-12-25T09:41:01Z",
   "image": "https://cdn.shopify.com/s/files/1/0274/7219/files/J_pom_beanie.png?v=1784756184",
   "kind": "Clothing · Beanies clothing headwear",
@@ -1411502,7 +1411411,7 @@
   "price": 23.73,
   "was": 33.99,
   "found_at": "2026-12-25T09:41:06Z",
-  "seen_at": "2026-12-26T08:37:44Z",
+  "seen_at": "2026-12-26T10:58:24Z",
   "checked_at": "2026-12-25T09:41:06Z",
   "image": "https://cdn.shopify.com/s/files/1/0330/6389/5085/files/classic-white_blue9.49.jpg?v=1761553426",
   "colors": [
@@ -1468131,7 +1468040,7 @@
   "store": "Amazon",
   "exact": true,
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20STT&hl=en&gl=us&curr=USD",
-  "checked_at": "2026-12-26T01:35:36Z",
+  "checked_at": "2026-12-26T11:01:12Z",
   "taste": -4.59,
   "dates_tried3": true,
   "dates_tried4": true,
@@ -1468146,7 +1468055,7 @@
   ],
   "route_fixed2": true,
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "STT"
@@ -1468512,7 +1468421,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Generic+Mini+Retro+Gaming+Console+w+620+Games+for",
   "exact": false,
-  "tried_at": "2026-12-26T01:35:35Z",
+  "tried_at": "2026-12-26T11:01:11Z",
   "taste": -1.73,
   "pic_tried": true,
   "link_tried3": true
@@ -1468533,7 +1468442,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=Insignia+QF+Series+NS55-UQFL26+55+4K+HDR+QLED+UHD+Smart+TV+for",
   "exact": false,
-  "tried_at": "2026-12-26T01:35:35Z",
+  "tried_at": "2026-12-26T11:01:11Z",
   "taste": -1.73,
   "pic_tried": true,
   "link_tried3": true
@@ -1468555,7 +1468464,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Woot+Gadget+Gauntlet+Clearance+Up+to+90+off+%2B+w+Prime",
   "exact": false,
-  "tried_at": "2026-12-26T01:35:36Z",
+  "tried_at": "2026-12-26T11:01:12Z",
   "taste": -0.69,
   "pic_tried": true,
   "link_tried3": true
@@ -1468576,7 +1468485,7 @@
   "store": "Google",
   "similar": "https://www.google.com/search?tbm=shop&q=SteelSeries+Arctis+Nova+Pro+Wireless+Multi-System+Gaming+Headset+for",
   "exact": false,
-  "tried_at": "2026-12-26T01:35:36Z",
+  "tried_at": "2026-12-26T11:01:12Z",
   "taste": -1.73,
   "pic_tried": true,
   "link_tried3": true
@@ -1519207,7 +1519116,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20Orlando%20FL%20-%20New%20York%20or%20Vice%20Versa",
   "checked_at": "2026-12-26T03:19:14Z",
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "MCO"
@@ -1528477,7 +1528386,7 @@
   "similar": "https://www.google.com/travel/flights?q=Flights%20from%20NYC%20to%20BOM&hl=en&gl=us&curr=USD",
   "tried_at": "2026-12-26T05:09:37Z",
   "tp": {
-   "checked": "2026-12-26T08:58:25Z",
+   "checked": "2026-12-26T11:01:16Z",
    "route": [
     "NYC",
     "BOM"
@@ -1674133,30 +1674042,6 @@
   "taste": -2.43
  },
  {
-  "id": "3d0732effaad17d9",
-  "title": "$275* | Bose SoundLink Max Portable Speaker at Amazon",
-  "url": "https://www.amazon.com/dp/B0CVLD42PD",
-  "why": "Similar to your search “bose headphones”",
-  "category": "tech",
-  "urgent": false,
-  "hot": false,
-  "pct": null,
-  "price": 275.0,
-  "found_at": "2026-12-26T07:18:11Z",
-  "posted_at": "2026-12-25T10:55:37Z",
-  "link_tried3": true,
-  "link_tried4": true,
-  "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/23066352.thumb",
-  "source_url": "https://slickdeals.net/f/20584614-275-bose-soundlink-max-portable-speaker-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-  "store": "Amazon",
-  "exact": true,
-  "similar": "https://www.google.com/search?tbm=shop&q=",
-  "checked_at": "2026-12-26T07:21:38Z",
-  "hue": "blue",
-  "hue_of": "1c152203",
-  "taste": -1.73
- },
- {
   "id": "433cee8f474d8dff",
   "title": "TP-Link USB 3.0 Type-A to SD & microSD 3.0 Card Reader $5 + Free S&H w/ Prime",
   "url": "https://www.amazon.com/dp/B0DVCHC3GF",
@@ -1708360,7 +1708245,7 @@
   "pct": null,
   "price": 750.0,
   "found_at": "2026-12-26T10:53:04Z",
-  "posted_at": "2026-12-25T11:59:34Z",
+  "posted_at": "2026-12-25T11:58:57Z",
   "window": "in September 2027",
   "depart": "2027-09-13",
   "return": "2027-09-18",
@@ -1708398,7 +1708283,7 @@
   "pct": null,
   "price": 490.0,
   "found_at": "2026-12-26T10:53:04Z",
-  "posted_at": "2026-12-24T19:29:44Z",
+  "posted_at": "2026-12-24T19:29:06Z",
   "window": "September - November 2027",
   "route_fixed2": true,
   "dates_tried3": true,
@@ -1708558,8 +1708443,7 @@
   "pct": null,
   "price": 79.99,
   "found_at": "2026-12-26T10:53:04Z",
-  "posted_at": "2026-12-26T09:41:50Z",
-  "link_tried3": true,
+  "posted_at": "2026-12-26T09:41:13Z",
   "link_tried4": true,
   "image": "https://slickdeals.net/attachment/2/0/5/3/8/1/8/4/450x450/23081001.thumb",
   "source_url": "https://slickdeals.net/f/20590515-ugg-women-s-quill-ballet-sneaker-high-voltage-blue-black-79-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1708567,6 +1708451,691 @@
   "similar": "https://www.google.com/search?tbm=shop&q=UGG+Women%27s+Quill+Ballet+Sneaker",
   "exact": false,
   "checked_at": "2026-12-26T10:55:34Z",
+  "taste": -0.88,
+  "link_tried3": true
+ },
+ {
+  "id": "8fd22b95a9cd152b",
+  "title": "Auto-Open Mini 360° Ball Head Selfie Stick Tripod for Gopro Dji Insta 360 $14.99",
+  "url": "https://www.amazon.com/dp/B0H6WZTN41",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 14.99,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-25T07:54:47Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/2/1/7/8/3/1/2/4/450x450/23062002.thumb",
+  "source_url": "https://slickdeals.net/f/20583105-auto-open-mini-360-ball-head-selfie-stick-tripod-for-gopro-dji-insta-360-14-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Auto-Open+Mini+360+Ball+Head+Selfie+Stick+Tripod+for+Gopro+Dji+Insta+360",
+  "checked_at": "2026-12-26T11:00:55Z",
+  "hue": "grey,white",
+  "hue_of": "1367be41",
+  "taste": -1.73
+ },
+ {
+  "id": "b16fd6eaced29cf9",
+  "title": "EUMADOVE iPhone 17 Pro Translucent Matte Case (2 Colors) from $2.99",
+  "url": "https://www.amazon.com/dp/B0FHPQ6LB6",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 2.99,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-24T22:28:48Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/2/6/0/8/8/1/4/450x450/23055261.thumb",
+  "source_url": "https://slickdeals.net/f/20580393-eumadove-iphone-17-pro-translucent-matte-case-2-colors-from-2-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=EUMADOVE+iPhone+17+Pro+Translucent+Matte+Case+from",
+  "checked_at": "2026-12-26T11:00:56Z",
+  "hue": "grey,black",
+  "hue_of": "1a9e5cd7",
+  "taste": -1.73
+ },
+ {
+  "id": "daf72cc018670e41",
+  "title": "Apple iPhone Air, US Version, 256GB, eSIM, Light Gold for AT&T (Renewed) | US Version, eSIM $535.67",
+  "url": "https://www.amazon.com/dp/B0FV5NV72Y",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 535.67,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-24T20:48:37Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/5/3/1/1/8/8/5/450x450/23052345.thumb",
+  "source_url": "https://slickdeals.net/f/20579913-apple-iphone-air-us-version-256gb-esim-light-gold-for-at-t-renewed-us-version-esim-535-67?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Apple+iPhone+Air+US+Version+256GB+eSIM+Light+Gold+for+AT%26T+US+Version+eSIM",
+  "checked_at": "2026-12-26T11:00:56Z",
+  "taste": -3.87
+ },
+ {
+  "id": "a30dc0caa9e7a6c7",
+  "title": "$39.95 | Apple iPhone FineWoven Wallet with MagSafe – Black ​​​​​​​ at Amazon",
+  "url": "https://www.amazon.com/dp/B0HJB2PN4W",
+  "why": "",
+  "category": "fashion",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 39.95,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-24T13:17:13Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/23047251.thumb",
+  "source_url": "https://slickdeals.net/f/20577750-39-95-apple-iphone-finewoven-wallet-with-magsafe-black-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-26T11:00:57Z",
+  "taste": -2.37
+ },
+ {
+  "id": "3ee98358fc097d0e",
+  "title": "$44.99* | CRKD Nitro Deck+ Handheld Pro Controller for Nintendo Switch (Black or White) at Amazon",
+  "url": "https://www.amazon.com/dp/B0D8YGPT3G",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 44.99,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-25T08:24:12Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/23062494.thumb",
+  "source_url": "https://slickdeals.net/f/20583246-44-99-crkd-nitro-deck-handheld-pro-controller-for-nintendo-switch-black-or-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-26T11:00:57Z",
+  "taste": -1.73
+ },
+ {
+  "id": "b7c5091c6f2db0ec",
+  "title": "$39.99 | CRKD Nitro Deck+ Handheld Pro Controller for Nintendo Switch & OLED Model (Renegade Raider Fortnite Edition) at Amazon",
+  "url": "https://www.amazon.com/dp/B0DV5LL71D",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 39.99,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-25T05:46:26Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/23059944.thumb",
+  "source_url": "https://slickdeals.net/f/20582490-39-99-crkd-nitro-deck-handheld-pro-controller-for-nintendo-switch-oled-model-renegade-raider-fortnite-edition-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-26T11:00:58Z",
+  "hue": "black",
+  "hue_of": "1cbee953",
+  "taste": -1.73
+ },
+ {
+  "id": "e7b7caedce09bda0",
+  "title": "Dinosoo 2-Pack Wireless Switch Controllers for Nintendo Switch 2/1 Lite/OLED & PC, RGB Bluetooth Gamepad with 6-Axis Gyro, 4 Vibration Motors, Turbo, Macro, Screenshot $18.89",
+  "url": "https://www.amazon.com/dp/B0HF4HZ17P",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 18.89,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-24T21:11:47Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/23052672.thumb",
+  "source_url": "https://slickdeals.net/f/20580024-dinosoo-2-pack-wireless-switch-controllers-for-nintendo-switch-2-1-lite-oled-pc-rgb-bluetooth-gamepad-with-6-axis-gyro-4-vibration-motors-turbo-macro-screenshot-18-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Dinosoo+2-Pack+Wireless+Switch+Controllers+for+Nintendo+Switch+2+1+Lite+OLED+%26+P",
+  "checked_at": "2026-12-26T11:00:59Z",
+  "hue": "black",
+  "hue_of": "14f89ee0",
+  "taste": -1.73
+ },
+ {
+  "id": "c6589bd47eb553b8",
+  "title": "[NEW] $27 | Dyson Wave+Curl Diffuser 2X for Dyson Airwrap Co-anda2x™ Multi-stylers and dryers at Amazon",
+  "url": "https://www.amazon.com/dp/B0H4NSY889",
+  "why": "",
+  "category": "home",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 27.0,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-25T06:47:10Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/23061150.thumb",
+  "source_url": "https://slickdeals.net/f/20582781-new-27-dyson-wave-curl-diffuser-2x-for-dyson-airwrap-co-anda2x-multi-stylers-and-dryers-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.google.com/search?tbm=shop&q=",
+  "checked_at": "2026-12-26T11:00:59Z",
+  "taste": -1.04
+ },
+ {
+  "id": "c2e98e8cf802e22b",
+  "title": "6-in-1 Dyson Airwrap i.d. Multi-Styler (Curly+Coily) $449.99 + Free Shipping",
+  "url": "https://www.amazon.com/dp/B0HDVZRVTQ",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 449.99,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-20T07:44:46Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/4/8/5/3/3/0/450x450/22973904.thumb",
+  "source_url": "https://slickdeals.net/f/20548557-6-in-1-dyson-airwrap-i-d-multi-styler-curly-coily-449-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=6-in-1+Dyson+Airwrap+i.d.+Multi-Styler",
+  "checked_at": "2026-12-26T11:01:00Z",
+  "taste": -2.77
+ },
+ {
+  "id": "383ba24593345114",
+  "title": "Dyson Hot+Cool HF1 Rapid React All Season Heater Fan $299.99 + Free Shipping",
+  "url": "https://www.amazon.com/dp/B0GR1DC5KM",
+  "why": "",
+  "category": "tech",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 299.99,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-19T07:04:41Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/5/5/7/3/6/2/450x450/22954194.thumb",
+  "source_url": "https://slickdeals.net/f/20541465-dyson-hot-cool-hf1-rapid-react-all-season-heater-fan-299-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Dyson+Hot%2BCool+HF1+Rapid+React+All+Season+Heater+Fan",
+  "checked_at": "2026-12-26T11:01:00Z",
+  "hue": "white,grey",
+  "hue_of": "1ce70401",
+  "taste": -1.73
+ },
+ {
+  "id": "2e800e4be56b9e59",
+  "title": "Dyson Gen5outsize Cordless Vacuum, 250AW, 3 Power Modes, Up to 140 Minutes,² XL bin, Illumination Reveals dust, HEPA Filtration, All Floor Types $849.99",
+  "url": "https://www.amazon.com/dp/B0C2JBDYKZ",
+  "why": "",
+  "category": "home",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 849.99,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-18T00:36:31Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/1/1/4/0/3/1/6/450x450/22931793.thumb",
+  "source_url": "https://slickdeals.net/f/20532705-dyson-gen5outsize-cordless-vacuum-250aw-3-power-modes-up-to-140-minutes-xl-bin-illumination-reveals-dust-hepa-filtration-all-floor-types-849-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Dyson+Gen5outsize+Cordless+Vacuum+250AW+3+Power+Modes+Up+to+140+Minutes+XL+bin+I",
+  "checked_at": "2026-12-26T11:01:01Z",
+  "hue": "grey",
+  "hue_of": "10e44240",
+  "taste": -2.14
+ },
+ {
+  "id": "a16bcc9345f3cbc3",
+  "title": "Dyson Purifier Big+Quiet Formaldehyde BP04 Air Purifier (Renewed Premium) | $600 $599.99",
+  "url": "https://www.amazon.com/dp/B0GMKNLJD8",
+  "why": "",
+  "category": "home",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 600.0,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-17T15:21:48Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/3/9/0/5/0/8/7/450x450/22924932.thumb",
+  "source_url": "https://slickdeals.net/f/20530047-dyson-purifier-big-quiet-formaldehyde-bp04-air-purifier-renewed-premium-600-599-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Dyson+Purifier+Big%2BQuiet+Formaldehyde+BP04+Air+Purifier",
+  "checked_at": "2026-12-26T11:01:01Z",
+  "hue": "",
+  "hue_of": "10f1ccd8",
+  "taste": -3.18
+ },
+ {
+  "id": "b984bb66997bc0d0",
+  "title": "UGG Women's Loria Fur Slide - $49.49 + FS",
+  "url": "https://www.google.com/search?tbm=shop&q=UGG+Women%27s+Loria+Fur+Slide+-",
+  "why": "",
+  "category": "fashion",
+  "urgent": false,
+  "hot": false,
+  "pct": 10,
+  "price": 49.49,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-23T22:59:28Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/2/3/8/5/4/6/4/0/450x450/23036835.thumb",
+  "source_url": "https://slickdeals.net/f/20573640-ugg-women-s-loria-fur-slide-49-49-fs?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=UGG+Women%27s+Loria+Fur+Slide+-",
+  "exact": false,
+  "checked_at": "2026-12-26T11:01:02Z",
+  "hue": "brown,cream",
+  "hue_of": "18234a5d",
+  "taste": -1.16
+ },
+ {
+  "id": "21a2bc57e2836386",
+  "title": "UGG Classic Short Posy",
+  "url": "https://www.google.com/search?tbm=shop&q=UGG+Classic+Short+Posy",
+  "why": "",
+  "category": "fashion",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": null,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-22T08:18:34Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/0/8/6/6/1/6/8/450x450/23008929.thumb",
+  "source_url": "https://slickdeals.net/f/20562519-ugg-classic-short-posy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=UGG+Classic+Short+Posy",
+  "exact": false,
+  "checked_at": "2026-12-26T11:01:03Z",
+  "hue": "cream",
+  "hue_of": "15c8f035",
+  "taste": 0.7
+ },
+ {
+  "id": "379ac712506bc3e1",
+  "title": "UGG Women's Tazz Whipstitch Knit Shoes (Charcoal) $64.97 + Free Shipping",
+  "url": "https://www.google.com/search?tbm=shop&q=UGG+Women%27s+Tazz+Whipstitch+Knit+Shoes",
+  "why": "",
+  "category": "fashion",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 64.97,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-21T05:20:46Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/9/1/2/6/8/2/450x450/22990908.thumb",
+  "source_url": "https://slickdeals.net/f/20554767-ugg-women-s-tazz-whipstitch-knit-shoes-charcoal-64-97-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=UGG+Women%27s+Tazz+Whipstitch+Knit+Shoes",
+  "exact": false,
+  "checked_at": "2026-12-26T11:01:03Z",
   "taste": -0.88
+ },
+ {
+  "id": "41f2bdd082c9d611",
+  "title": "Ugg Women's Heritage Lace-Up Slipper Shoes (2 Colors) $69.97 + Free Shipping",
+  "url": "https://www.google.com/search?tbm=shop&q=Ugg+Women%27s+Heritage+Lace-Up+Slipper+Shoes",
+  "why": "",
+  "category": "fashion",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 69.97,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-21T04:50:05Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/9/1/2/6/8/2/450x450/22990461.thumb",
+  "source_url": "https://slickdeals.net/f/20554620-ugg-women-s-heritage-lace-up-slipper-shoes-2-colors-69-97-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Google",
+  "similar": "https://www.google.com/search?tbm=shop&q=Ugg+Women%27s+Heritage+Lace-Up+Slipper+Shoes",
+  "exact": false,
+  "checked_at": "2026-12-26T11:01:04Z",
+  "hue": "brown",
+  "hue_of": "1a2bb1e2",
+  "taste": -0.36
+ },
+ {
+  "id": "6c6532570fbf5687",
+  "title": "UGG Men's Shep Loafer, Dusted Cocoa, for $83.17",
+  "url": "https://www.amazon.com/dp/B0G3KYLX4P",
+  "why": "",
+  "category": "fashion",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 83.17,
+  "found_at": "2026-12-26T10:58:08Z",
+  "posted_at": "2026-12-20T22:48:12Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/9/2/3/2/7/8/3/450x450/22985283.thumb",
+  "source_url": "https://slickdeals.net/f/20552886-ugg-men-s-shep-loafer-dusted-cocoa-for-83-17?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=UGG+Men%27s+Shep+Loafer+Dusted+Cocoa+for",
+  "checked_at": "2026-12-26T11:01:04Z",
+  "taste": 0.16
+ },
+ {
+  "id": "085a4a54984bcc80",
+  "title": "Roca Snow Goggles",
+  "url": "https://www.wildhornoutfitters.com/products/roca-snow-goggles?variant=9423104671780",
+  "exact": true,
+  "similar": "https://www.wildhornoutfitters.com/search?q=Roca+Snow+Goggles",
+  "why": "25% off at Wildhorn",
+  "category": "fashion",
+  "store": "Wildhorn",
+  "store_reader": "Wildhorn",
+  "urgent": false,
+  "hot": true,
+  "pct": 25,
+  "price": 55.99,
+  "was": 74.99,
+  "found_at": "2026-12-26T10:58:22Z",
+  "seen_at": "2026-12-26T10:58:22Z",
+  "checked_at": "2026-12-26T10:58:22Z",
+  "image": "https://cdn.shopify.com/s/files/1/0898/6576/files/1_hero-1_6fd395c2-8038-416d-8dc6-ee7147fc1554.png?v=1794946907",
+  "colors": [
+   "Midnight Blue Blaze",
+   "Arctic White Silver",
+   "Arctic White Blaze",
+   "Arctic White Ice Blue",
+   "Arctic White Sapphire",
+   "Citrus Emerald",
+   "Crimson Silver",
+   "Moab Amber",
+   "Stealth Ice Blue",
+   "Stone Gray Silver"
+  ],
+  "kind": "Ski Goggles · MCF return-group-eyewear snow syncio-hidden winter",
+  "taste": -1.57
+ },
+ {
+  "id": "a7f1ad73f2dbefec",
+  "title": "1.75mm SUNLU 3D Printer Filament: 4kg PETG Filament + 1kg PC Engineering Filament $40 + Free S/H",
+  "url": "https://www.amazon.com/dp/B0D1KBQ9VL",
+  "why": "Found for your search “printer”",
+  "category": "amazon",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 40.0,
+  "found_at": "2026-12-26T10:58:51Z",
+  "posted_at": "2026-12-24T18:08:21Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/9/9/5/4/3/450x450/23050659.thumb",
+  "source_url": "https://slickdeals.net/f/20579145-1-75mm-sunlu-3d-printer-filament-4kg-petg-filament-1kg-pc-engineering-filament-40-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=1.75mm+SUNLU+3D+Printer+Filament+4kg+PETG+Filament+%2B+1kg+PC+Engineering+Filament",
+  "checked_at": "2026-12-26T11:01:05Z",
+  "hue": "blue",
+  "hue_of": "15793ea4",
+  "taste": -1.04
+ },
+ {
+  "id": "abc9dd931b70a509",
+  "title": "Phomemo 2 Inch Label Maker Machine, Bluetooth Label Printer for Home $12.99",
+  "url": "https://www.amazon.com/dp/B0HLK12W76",
+  "why": "Found for your search “printer”",
+  "category": "everything",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 12.99,
+  "found_at": "2026-12-26T10:58:51Z",
+  "posted_at": "2026-12-24T15:59:22Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/2/1/7/8/3/1/2/4/450x450/23049156.thumb",
+  "source_url": "https://slickdeals.net/f/20578527-phomemo-2-inch-label-maker-machine-bluetooth-label-printer-for-home-12-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Phomemo+2+Inch+Label+Maker+Machine+Bluetooth+Label+Printer+for+Home",
+  "checked_at": "2026-12-26T11:01:05Z",
+  "hue": "",
+  "hue_of": "196b5d83",
+  "taste": -2.08
+ },
+ {
+  "id": "bc7b74dd91458b22",
+  "title": "4x 1kg SUNLU PLA 3D Printer Filament (Black) + 1kg PC Engineering Filament $39.98 w/ Prime s/h",
+  "url": "https://www.amazon.com/dp/B0CN119CHL",
+  "why": "Found for your search “printer”",
+  "category": "amazon",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 39.98,
+  "found_at": "2026-12-26T10:58:51Z",
+  "posted_at": "2026-12-24T15:32:27Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/9/9/5/4/3/450x450/23048790.thumb",
+  "source_url": "https://slickdeals.net/f/20578398-4x-1kg-sunlu-pla-3d-printer-filament-black-1kg-pc-engineering-filament-39-98-w-prime-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=4x+1kg+SUNLU+PLA+3D+Printer+Filament+%2B+1kg+PC+Engineering+Filament",
+  "checked_at": "2026-12-26T11:01:06Z",
+  "taste": -1.04
+ },
+ {
+  "id": "ddde78b7ed88e1ab",
+  "title": "4x 1KG Sunlu PLA+ 3D Printer Filament (Black, Grey, Olive Green, Yellow) $34.42 w/ Prime s/h",
+  "url": "https://www.amazon.com/dp/B0F42J3W82",
+  "why": "Found for your search “printer”",
+  "category": "amazon",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 34.42,
+  "found_at": "2026-12-26T10:58:51Z",
+  "posted_at": "2026-12-24T14:32:21Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/9/9/5/4/3/450x450/23048157.thumb",
+  "source_url": "https://slickdeals.net/f/20578110-4x-1kg-sunlu-pla-3d-printer-filament-black-grey-olive-green-yellow-34-42-w-prime-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=4x+1KG+Sunlu+PLA%2B+3D+Printer+Filament",
+  "checked_at": "2026-12-26T11:01:07Z",
+  "taste": -2.08
+ },
+ {
+  "id": "19378ef15319ec1a",
+  "title": "Bisofice Z5 Portable Photo Printer Instant Camera 271 Dpi Resolution with 5 Filters $69.99 at Checkout",
+  "url": "https://www.amazon.com/dp/B0GPVSST8Z",
+  "why": "Found for your search “printer”",
+  "category": "everything",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 69.99,
+  "found_at": "2026-12-26T10:58:51Z",
+  "posted_at": "2026-12-24T06:22:07Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/6/7/9/8/5/450x450/23042559.thumb",
+  "source_url": "https://slickdeals.net/f/20575761-bisofice-z5-portable-photo-printer-instant-camera-271-dpi-resolution-with-5-filters-69-99-at-checkout?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Bisofice+Z5+Portable+Photo+Printer+Instant+Camera+271+Dpi+Resolution+with+5+Filt",
+  "checked_at": "2026-12-26T11:01:08Z",
+  "hue": "",
+  "hue_of": "1e94056b",
+  "taste": -0.23
+ },
+ {
+  "id": "484935c99f27b9dc",
+  "title": "HP Smart Tank 7301 Ink Tank Printer | 2 Years of Ink Included | All-in-One | Low Cost Printing | Cartridge-Free Refillable Ink System | Wireless Printer $270",
+  "url": "https://www.amazon.com/dp/B09CJ2V6WM",
+  "why": "Found for your search “printer”",
+  "category": "everything",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 270.0,
+  "found_at": "2026-12-26T10:58:51Z",
+  "posted_at": "2026-12-24T00:14:36Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/2/6/4/5/0/8/4/6/450x450/23037708.thumb",
+  "source_url": "https://slickdeals.net/f/20574000-hp-smart-tank-7301-ink-tank-printer-2-years-of-ink-included-all-in-one-low-cost-printing-cartridge-free-refillable-ink-system-wireless-printer-270?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=HP+Smart+Tank+7301+Ink+Tank+Printer+2+Years+of+Ink+Included+All-in-One+Low+Cost+",
+  "checked_at": "2026-12-26T11:01:08Z",
+  "hue": "white,grey",
+  "hue_of": "11f11479",
+  "taste": -1.04
+ },
+ {
+  "id": "a10ed21872673bc2",
+  "title": "Omezizy D520BT 4\"x6\" Bluetooth Thermal Shipping Label Printer w/ Built-in Label Holder $54.99 + Free Shipping",
+  "url": "https://www.amazon.com/dp/B0BWQYJWFG",
+  "why": "Found for your search “printer”",
+  "category": "amazon",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 54.99,
+  "found_at": "2026-12-26T10:58:51Z",
+  "posted_at": "2026-12-23T23:47:41Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/23037513.thumb",
+  "source_url": "https://slickdeals.net/f/20573871-omezizy-d520bt-4-x6-bluetooth-thermal-shipping-label-printer-w-built-in-label-holder-54-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Omezizy+D520BT+4+x6+Bluetooth+Thermal+Shipping+Label+Printer+w+Built-in+Label+Ho",
+  "checked_at": "2026-12-26T11:01:09Z",
+  "hue": "grey,black",
+  "hue_of": "1b842fad",
+  "taste": -0.23
+ },
+ {
+  "id": "8cc5c82bed1a6cfd",
+  "title": "ECOSELF Air Purifiers for Home Large Room Up to 1800 Ft², HEPA Air Purifier $59.99",
+  "url": "https://www.amazon.com/dp/B0GXFFC8G5",
+  "why": "Found for your search “Air”",
+  "category": "home",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 59.99,
+  "found_at": "2026-12-26T10:58:55Z",
+  "posted_at": "2026-12-25T15:05:32Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/23067483.thumb",
+  "source_url": "https://slickdeals.net/f/20585169-ecoself-air-purifiers-for-home-large-room-up-to-1800-ft-hepa-air-purifier-59-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=ECOSELF+Air+Purifiers+for+Home+Large+Room+Up+to+1800+Ft+HEPA+Air+Purifier",
+  "checked_at": "2026-12-26T11:01:09Z",
+  "hue": "black,grey",
+  "hue_of": "1b8a079a",
+  "taste": -2.31
+ },
+ {
+  "id": "930810d5f10b2c21",
+  "title": "FAO Schwarz 22\" Adopt-A-Pets Golden Retriever Plush Dog Kids Stuffed Animal - $19.99",
+  "url": "https://www.amazon.com/dp/B0GLP82GDQ",
+  "why": "Similar to your search “Golden goose”",
+  "category": "amazon",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 19.99,
+  "found_at": "2026-12-26T10:58:57Z",
+  "posted_at": "2026-12-22T20:17:57Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/2/3/8/5/4/6/4/0/450x450/23016594.thumb",
+  "source_url": "https://slickdeals.net/f/20565966-fao-schwarz-22-adopt-a-pets-golden-retriever-plush-dog-kids-stuffed-animal-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=FAO+Schwarz+22+Adopt-A-Pets+Golden+Retriever+Plush+Dog+Kids+Stuffed+Animal+-",
+  "checked_at": "2026-12-26T11:01:10Z",
+  "taste": -1.04
+ },
+ {
+  "id": "cb7c787ccd544557",
+  "title": "Lily Allen \"Alright, Still\" (20th Anniversary Edition Vinyl LP + MP3 Album) $19.80 + Free Shipping w/ Prime or on $35+",
+  "url": "https://www.amazon.com/dp/B0H637N92T",
+  "why": "Similar to your search “Allen edmonds”",
+  "category": "amazon",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 19.8,
+  "found_at": "2026-12-26T10:59:01Z",
+  "posted_at": "2026-12-18T14:01:02Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/1/4/8/5/3/3/0/450x450/22941066.thumb",
+  "source_url": "https://slickdeals.net/f/20536560-lily-allen-alright-still-20th-anniversary-edition-vinyl-lp-mp3-album-19-80-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=Lily+Allen+Alright+Still",
+  "checked_at": "2026-12-26T11:01:10Z",
+  "hue": "grey",
+  "hue_of": "1d58554a",
+  "taste": -1.04
+ },
+ {
+  "id": "dfbff6456dd11d54",
+  "title": "12-Ft Allen Company Vanish Hunting Blind (Vanish Mossy Oak Infinity) $13.19",
+  "url": "https://www.amazon.com/dp/B07MFRDV2R",
+  "why": "Similar to your search “Allen edmonds”",
+  "category": "amazon",
+  "urgent": false,
+  "hot": false,
+  "pct": null,
+  "price": 13.19,
+  "found_at": "2026-12-26T10:59:01Z",
+  "posted_at": "2026-12-14T13:34:07Z",
+  "link_tried3": true,
+  "link_tried4": true,
+  "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22872012.thumb",
+  "source_url": "https://slickdeals.net/f/20508831-12-ft-allen-company-vanish-hunting-blind-vanish-mossy-oak-infinity-13-19?utm_source=rss&utm_content=def&utm_medium=RSS2",
+  "store": "Amazon",
+  "exact": true,
+  "similar": "https://www.amazon.com/s?k=12-Ft+Allen+Company+Vanish+Hunting+Blind",
+  "checked_at": "2026-12-26T11:01:11Z",
+  "taste": -1.04
  }
 ]
