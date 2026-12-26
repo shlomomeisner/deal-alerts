@@ -242,8 +242,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T06:47:44Z",
-   "last": "2026-12-26T08:49:54Z"
+   "news_at": "2026-12-26T10:49:31Z",
+   "last": "2026-12-26T10:49:31Z"
   },
   {
    "q": "Stuart weitzman under",
@@ -341,7 +341,7 @@
     }
    ],
    "news_at": "2026-12-26T08:49:49Z",
-   "last": "2026-12-26T08:49:49Z"
+   "last": "2026-12-26T10:49:24Z"
   },
   {
    "q": "Mackage nicholas",
@@ -609,8 +609,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T06:41:39Z",
-   "last": "2026-12-26T08:49:47Z"
+   "news_at": "2026-12-26T10:49:23Z",
+   "last": "2026-12-26T10:49:23Z"
   },
   {
    "q": "Longchamp",
@@ -1391,9 +1391,16 @@
    "at": "2026-12-24T03:46:09Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-26T06:41:46Z",
-   "last": "2026-12-26T08:49:53Z"
+   "news": [
+    {
+     "title": "Amazon’s After-Christmas Sale Has Samsonite, Travelpro, and More Luggage Up to 49% Off, Starting at $17",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOVRjdXl6OHRZR3Q5aEYzYkNGSVRQM1E4UTNfT3hrMV83bF9Qd1hJYTdPdjZpNWYyNWlyOW01ajdCUWFzYUt5UnlJQ0xaZzgtd0NEbklEWjJ6anhraURVUmF4aTBaQkV3RWhwRV9WZGFXdy1FWXpPY1JZNUg4YVNoR05VOTdUNWF4TjZPdWlZa1VSc2d2Y3pCMjJ3?oc=5",
+     "upcoming": true,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-26T10:49:29Z",
+   "last": "2026-12-26T10:49:29Z"
   },
   {
    "q": "bess",
@@ -1555,8 +1562,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-26T06:41:44Z",
-   "last": "2026-12-26T08:49:51Z"
+   "news_at": "2026-12-26T10:49:27Z",
+   "last": "2026-12-26T10:49:27Z"
   },
   {
    "q": "Sweatsgi",
@@ -2096,7 +2103,7 @@
     }
    ],
    "news_at": "2026-12-26T08:49:56Z",
-   "last": "2026-12-26T08:49:56Z"
+   "last": "2026-12-26T10:49:33Z"
   },
   {
    "q": "Miken freak bat",
@@ -2248,8 +2255,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T06:47:49Z",
-   "last": "2026-12-26T08:55:28Z"
+   "news_at": "2026-12-26T10:49:36Z",
+   "last": "2026-12-26T10:49:36Z"
   },
   {
    "q": "Start weitzman boots",
@@ -2571,7 +2578,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T08:55:26Z",
-   "last": "2026-12-26T08:55:26Z"
+   "last": "2026-12-26T10:49:34Z"
   },
   {
    "q": "alexander mcquu",
@@ -2807,6 +2814,6 @@
    "last": "2026-12-26T10:23:05Z"
   }
  ],
- "auto_i": 36,
+ "auto_i": 48,
  "inbox_since": 1798232353406
 }
