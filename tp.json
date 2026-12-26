@@ -1390,7 +1390,7 @@
    "place": null
   },
   "on clouds": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "ugh": {
@@ -1434,11 +1434,11 @@
    "place": null
   },
   "gla": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "54 mm round glasses": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "ties": {
@@ -1574,11 +1574,11 @@
    "place": null
   },
   "under armour": {
-   "checked": "2026-12-26T10:40:44Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "underamour": {
-   "checked": "2026-12-26T10:40:44Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "und": {
@@ -1594,7 +1594,7 @@
    "place": null
   },
   "men’s hoo": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "men’s puffer winter coa": {
@@ -1614,7 +1614,7 @@
    "place": null
   },
   "urb": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "fishman": {
@@ -1686,7 +1686,7 @@
    "place": null
   },
   "swea": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "chanel shoes": {
@@ -1694,11 +1694,11 @@
    "place": null
   },
   "chanel pu": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "chanel purse": {
-   "checked": "2026-12-26T10:46:05Z",
+   "checked": "2026-12-26T12:50:39Z",
    "place": null
   },
   "ray bans": {
@@ -2410,7 +2410,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-26T10:46:05Z",
+  "checked": "2026-12-26T12:50:39Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -2468,39 +2468,6 @@
     "to": "NAS"
    },
    {
-    "depart": "2027-01-17",
-    "return": "2027-01-26",
-    "from": "JFK",
-    "price": 346,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1701NAS26011?t=B618001773001800189300000200JFKNAS18009681001800979680000193NASEWR_b88b0fa7695ec248e7aef7f65a5f6b47_28689&search_date=24122026&expected_price_uuid=01a2a5e1-821e-8040-a5b9-30cc2f88eefb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZHmexzg_5MLrHtNtNI0zWQ&expected_price_source=share&expected_price_currency=usd&expected_price=346&marker=824481",
-    "to": "NAS"
-   },
-   {
-    "depart": "2027-01-19",
-    "return": "2027-01-26",
-    "from": "JFK",
-    "price": 378,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1901NAS26011?t=B618003501001800362160000201JFKNAS18009714001800982380000183NASJFK_46b8c9c2c66805bb2fa74689004c4854_31384&search_date=21122026&expected_price_uuid=01a2982c-b405-8030-245e-ae81537c6b5c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ml98WdrQEd4iAUFj9dhhzQ&expected_price_source=share&expected_price_currency=usd&expected_price=378&marker=824481",
-    "to": "NAS"
-   },
-   {
-    "depart": "2027-01-18",
-    "return": "2027-01-26",
-    "from": "EWR",
-    "price": 412,
-    "airline": "UA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1801NAS26011?t=UA18002704201800282420000200EWRNAS18009681001800979680000193NASEWR_b2184e0df9a54e22abffcfbe2f672361_34362&search_date=21122026&expected_price_uuid=01a2963d-3278-8031-2146-49735265883f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=muSb2r7MTMx0z1ogSrGVyQ&expected_price_source=share&expected_price_currency=usd&expected_price=412&marker=824481",
-    "to": "NAS"
-   },
-   {
     "depart": "2027-01-02",
     "return": "2027-01-08",
     "from": "LGA",
@@ -2520,28 +2487,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC0301NAS09011?t=AA17989552801798977840000376JFKMIANAS17994953401799521200000431NASDCAJFK_cc6540bb4dc2d73b5d2b4d824cc8b09e_35966&search_date=24122026&expected_price_uuid=01a2a804-23d6-8040-672d-ed1ae4ca097b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TUV35iEtiOJ9u3L3LPSExw&expected_price_source=share&expected_price_currency=usd&expected_price=439&marker=824481",
-    "to": "NAS"
-   },
-   {
-    "depart": "2027-01-03",
-    "return": "2027-01-09",
-    "from": "JFK",
-    "price": 445,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0301NAS09011?t=B617989801201798991760000194JFKNAS17995152001799526780000193NASEWR_7bceb075b211c2bc4028c1c67f22ccf2_36489&search_date=24122026&expected_price_uuid=01a2a804-23d6-8040-672d-ed1ae4ca097b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jdjmfE82-PsshS1_Mmi0Gg&expected_price_source=share&expected_price_currency=usd&expected_price=445&marker=824481",
-    "to": "NAS"
-   },
-   {
-    "depart": "2027-01-02",
-    "return": "2027-01-08",
-    "from": "EWR",
-    "price": 478,
-    "airline": "UA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0201NAS08011?t=UA17988785401798890540000200EWRNAS17994129001799424480000193NASEWR_11e998ba06dddd1f7c6eb363b870b0cb_39195&search_date=24122026&expected_price_uuid=01a2a804-a262-8030-6b3a-bd1698c0d74e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EM6uCaSUqnljtNjDrYJngw&expected_price_source=share&expected_price_currency=usd&expected_price=478&marker=824481",
     "to": "NAS"
    },
    {
