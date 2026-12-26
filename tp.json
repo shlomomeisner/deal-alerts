@@ -1063,7 +1063,7 @@
    "place": null
   },
   "israel": {
-   "checked": "2026-12-26T15:06:00Z",
+   "checked": "2026-12-26T18:24:46Z",
    "place": "Israel",
    "code": "TLV",
    "trips": [
@@ -1123,17 +1123,6 @@
      "to": "TLV"
     },
     {
-     "depart": "2027-02-01",
-     "return": "2027-02-11",
-     "from": "EWR",
-     "price": 589,
-     "airline": "EK",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC0102TLV11021?t=EK18015255001801623300001210EWRATHTLV18023232001802380200001370TLVATHEWR_b0feab019a6d3cd2a5014168063baca3_49009&search_date=19122026&expected_price_uuid=01a28f09-8823-8030-6639-677e002a8cd3&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=VL0jCFOQlZeVhU5s4xXRsA&expected_price_source=share&expected_price_currency=usd&expected_price=589&marker=824481",
-     "to": "TLV"
-    },
-    {
      "depart": "2027-01-19",
      "return": "2027-01-30",
      "from": "EWR",
@@ -1153,6 +1142,17 @@
      "stops": 1,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC2301TLV30011?t=EK18007479001800876000001715EWRATHTLV18013362001801429800001980TLVATHEWR_069a32adb8b2928253e54c15a0226cba_55238&search_date=21122026&expected_price_uuid=01a2966f-580d-8040-6ef3-28f643b4d96f&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=x78pEl2QyxrC7PWwiC-0sA&expected_price_source=share&expected_price_currency=usd&expected_price=662&marker=824481",
+     "to": "TLV"
+    },
+    {
+     "depart": "2027-01-19",
+     "return": "2027-01-31",
+     "from": "EWR",
+     "price": 743,
+     "airline": "TP",
+     "stops": 2,
+     "stops_back": 2,
+     "url": "https://www.aviasales.com/search/NYC1901TLV31011?t=TP18003174001800439800001620EWRLISFCOTLV18014241001801581600003045TLVFCOLISEWR_275369ced43d80c41690ac63cb327472_60927&search_date=25122026&expected_price_uuid=01a2ae18-cea8-8040-64db-d1a124fe33c6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PO9rg6LP0vSg1QOBkix7_A&expected_price_source=share&expected_price_currency=usd&expected_price=743&marker=824481",
      "to": "TLV"
     }
    ]
@@ -1478,7 +1478,7 @@
    "place": null
   },
   "gla": {
-   "checked": "2026-12-26T16:21:37Z",
+   "checked": "2026-12-26T18:24:46Z",
    "place": null
   },
   "54 mm round glasses": {
@@ -1730,7 +1730,7 @@
    "place": null
   },
   "swea": {
-   "checked": "2026-12-26T16:21:37Z",
+   "checked": "2026-12-26T18:24:46Z",
    "place": null
   },
   "chanel shoes": {
@@ -1738,11 +1738,11 @@
    "place": null
   },
   "chanel pu": {
-   "checked": "2026-12-26T16:21:37Z",
+   "checked": "2026-12-26T18:24:46Z",
    "place": null
   },
   "chanel purse": {
-   "checked": "2026-12-26T16:21:37Z",
+   "checked": "2026-12-26T18:24:46Z",
    "place": null
   },
   "ray bans": {
