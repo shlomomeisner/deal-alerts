@@ -329,7 +329,7 @@
     }
    ],
    "news_at": "2026-12-26T20:45:46Z",
-   "last": "2026-12-26T20:45:46Z"
+   "last": "2026-12-26T22:34:41Z"
   },
   {
    "q": "Mackage nicholas",
@@ -617,8 +617,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T19:00:44Z",
-   "last": "2026-12-26T20:45:43Z"
+   "news_at": "2026-12-26T22:34:38Z",
+   "last": "2026-12-26T22:34:38Z"
   },
   {
    "q": "Longchamp",
@@ -1525,8 +1525,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-26T19:00:51Z",
-   "last": "2026-12-26T20:51:03Z"
+   "news_at": "2026-12-26T22:34:46Z",
+   "last": "2026-12-26T22:34:46Z"
   },
   {
    "q": "bess",
@@ -1677,14 +1677,20 @@
      "exact": false
     },
     {
+     "title": "Bath and Body Works’ Semi-Annual sale has candles, body care, more starting at $3",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeDdDYlROOTFHdjBWUXgxWnZSVnRPUmxYRy0wZ0ZIeEIwR19OalVQbW1ralJvT1RPZ253b3NDeEM4SEU5YlptS25tZHhYRTdoQVctX1YtQVpwU1hSUTUxSTdFTVpJSWN0STh6bGpmM095U1I4N2E0bzUycG95TEE1OUk1RQ?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
      "title": "When is the Bath & Body Works Semi-Annual Sale? Expected dates for winter 2026",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xcnRPT0lCUkhVRkhEbFRGZnYtQS0wSUdUbVRyVktUaHFrZVg0VTlzak5HNVNHTFdiVk1JeXB5SXRaSFdHYlg4d3EwSVJiaHFDUV9HcC10cmJKVTBKcFBRZUhSU0RSUWhwVHdtT1Bn?oc=5",
      "upcoming": true,
      "exact": false
     },
     {
-     "title": "Is there a Bath & Body Works sale right now?",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzMHFsRld0SW1Xd2NwV1lMZkRQWTBWMHRmVEpmRHZtT0N2U3gwRGQyZm1wXy1YUzBZNTdEMzJ5UUdSekZSLU1neEthQzJycEJfRklvY1AtUm9tWHk0eUE?oc=5",
+     "title": "Bath & Body Works’ Semi-Annual Sale Has $7.99 3-Wick Candles & More Y2K-Level Deals",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEJvZ1NaYnpQY1JBT1JQMnlRNmVzcUx4TzRNbUNPZVVVRzhIaWhLVHpOejNYUU44TnRYWS1sZmYxcElsclU4QUVhSUR5NlRfbXRMbmpIVzhHajI0dENCeGg3MG42QzQya2tUcHZicmJmckpUc2x0N081T2dBVkxCT2dUYXFEdk14bmZFcHN0MHJmb1B3RXk5WVhlZw?oc=5",
      "upcoming": false,
      "exact": false
     },
@@ -1701,8 +1707,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-26T19:00:49Z",
-   "last": "2026-12-26T20:51:02Z"
+   "news_at": "2026-12-26T22:34:44Z",
+   "last": "2026-12-26T22:34:44Z"
   },
   {
    "q": "Sweatsgi",
@@ -2453,8 +2459,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T18:56:03Z",
-   "last": "2026-12-26T20:45:34Z"
+   "news_at": "2026-12-26T22:34:31Z",
+   "last": "2026-12-26T22:34:31Z"
   },
   {
    "q": "Drones",
@@ -2810,7 +2816,7 @@
     }
    ],
    "news_at": "2026-12-26T20:45:36Z",
-   "last": "2026-12-26T20:45:36Z"
+   "last": "2026-12-26T22:34:33Z"
   },
   {
    "q": "alexander mcqueens shoes",
@@ -2832,7 +2838,7 @@
     }
    ],
    "news_at": "2026-12-26T20:45:38Z",
-   "last": "2026-12-26T20:45:38Z"
+   "last": "2026-12-26T22:34:34Z"
   },
   {
    "q": "Men’s wat",
@@ -2878,7 +2884,7 @@
     }
    ],
    "news_at": "2026-12-26T20:45:42Z",
-   "last": "2026-12-26T20:45:42Z"
+   "last": "2026-12-26T22:34:37Z"
   },
   {
    "q": "Memphisto",
@@ -3110,6 +3116,6 @@
    "last": "2026-12-26T21:24:20Z"
   }
  ],
- "auto_i": 150,
+ "auto_i": 162,
  "inbox_since": 1798320619934
 }
