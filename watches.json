@@ -278,8 +278,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T07:18:01Z",
-   "last": "2026-12-26T09:17:47Z"
+   "news_at": "2026-12-26T11:10:01Z",
+   "last": "2026-12-26T11:10:01Z"
   },
   {
    "q": "Stuart weitzman under the knee",
@@ -963,7 +963,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T09:12:50Z",
-   "last": "2026-12-26T09:12:50Z"
+   "last": "2026-12-26T11:09:56Z"
   },
   {
    "q": "Cordoba",
@@ -1129,8 +1129,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T07:17:23Z",
-   "last": "2026-12-26T09:12:51Z"
+   "news_at": "2026-12-26T11:09:58Z",
+   "last": "2026-12-26T11:09:58Z"
   },
   {
    "q": "Pai",
@@ -1138,8 +1138,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T07:17:38Z",
-   "last": "2026-12-26T09:17:46Z"
+   "news_at": "2026-12-26T11:09:59Z",
+   "last": "2026-12-26T11:09:59Z"
   },
   {
    "q": "Pana",
@@ -1994,7 +1994,7 @@
     }
    ],
    "news_at": "2026-12-26T09:12:44Z",
-   "last": "2026-12-26T09:12:44Z"
+   "last": "2026-12-26T11:09:51Z"
   },
   {
    "q": "Lego",
@@ -2163,7 +2163,7 @@
     }
    ],
    "news_at": "2026-12-26T09:12:41Z",
-   "last": "2026-12-26T09:12:41Z"
+   "last": "2026-12-26T11:09:50Z"
   },
   {
    "q": "Ski helma",
@@ -2460,9 +2460,22 @@
    "at": "2026-12-25T04:49:13Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-26T07:11:46Z",
-   "last": "2026-12-26T09:12:45Z"
+   "news": [
+    {
+     "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON09aLUpZZnAtbVQzTW10TjlMWDllckNJQ2tyNkhzR3p1Mk9wUDJaSHBCZVRWRGhFelU4VWhiWGV6dDZZTGRjNEJtVFJYQm1Rblo3QURFWHJmUnJLSGk2TUlJWHpiWXVleVZ5TnVVeHZBdlc4aTJobzJJTDM1ODVXNGtpUzYwMk8xOVFZU0EzaVV1NlNaTl9obURoX3ppUV9wOFE?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXFWTVFCVWlRS0ppYjNCTmhEMVZfX0N1elZQdWZ0UnV1ZHFneFJpN2I5NGJ2ZlV4MHRiNFNWc3ZuVEJJTUJOYThCNFNMZ0hUVlZnSkpjanF1Zm5PQmlaRUdTUGYxaEkwb1pmcXo0YnotN0RPdEJESmhrdzFGbURwMTFvb3VySlQtb3lYSTQ4Y3ZJVlh1VldLbUpDdEtjQjduVnp4RFY1LTNWblN0MlRYVkhSTUjSAboBQVVfeXFMT0E5YVVZelloV1dzN1NnSEh2bmJGRkFoQlVBemlYLTYxSU5YMC1najM3aF84YWJDY3h1NUhfWXJCR1dWNldaT1I5T0JJUU8wR0k1eXBmcmRFT0NMbHVhcWFqaDhKVGJpN3Z4WjE3cC05VW8wY05DR0xsZ0Z0VVlNc280NzFubGNrX3RNNVE2QUhDQ1ZCSkJPOXJPZEM1MkZ0S0dkNnZxRHB0TEtyRVRWLURDZWt2MlFFSlNB?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-26T11:09:54Z",
+   "last": "2026-12-26T11:09:54Z"
   },
   {
    "q": "Canada goo",
@@ -2526,7 +2539,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T09:12:48Z",
-   "last": "2026-12-26T09:12:48Z"
+   "last": "2026-12-26T11:09:55Z"
   },
   {
    "q": "Rudsak Dallas sr",
@@ -2935,6 +2948,6 @@
    "last": "2026-12-26T10:23:05Z"
   }
  ],
- "auto_i": 84,
+ "auto_i": 96,
  "inbox_since": 1798232353406
 }
