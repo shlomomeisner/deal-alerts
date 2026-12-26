@@ -355,8 +355,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T04:03:31Z",
-   "last": "2026-12-26T06:54:48Z"
+   "news_at": "2026-12-26T09:00:42Z",
+   "last": "2026-12-26T09:00:42Z"
   },
   {
    "q": "Moose knu",
@@ -552,7 +552,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T07:01:45Z",
-   "last": "2026-12-26T07:01:45Z"
+   "last": "2026-12-26T09:00:50Z"
   },
   {
    "q": "Sui",
@@ -567,8 +567,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-26T04:08:27Z",
-   "last": "2026-12-26T06:54:56Z"
+   "news_at": "2026-12-26T09:00:44Z",
+   "last": "2026-12-26T09:00:44Z"
   },
   {
    "q": "Clit",
@@ -1207,7 +1207,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T06:55:12Z",
-   "last": "2026-12-26T06:55:12Z"
+   "last": "2026-12-26T09:00:45Z"
   },
   {
    "q": "Wal",
@@ -1357,7 +1357,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T06:54:38Z",
-   "last": "2026-12-26T06:54:38Z"
+   "last": "2026-12-26T09:00:40Z"
   },
   {
    "q": "Samsonite",
@@ -1627,8 +1627,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T04:03:28Z",
-   "last": "2026-12-26T06:54:20Z"
+   "news_at": "2026-12-26T09:00:39Z",
+   "last": "2026-12-26T09:00:39Z"
   },
   {
    "q": "Women Stuart weitzman gold high heels",
@@ -1754,9 +1754,16 @@
    "at": "2026-12-24T19:26:27Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-26T05:00:45Z",
-   "last": "2026-12-26T07:01:28Z"
+   "news": [
+    {
+     "title": "The valuation of the Golden State Group limited partner sale appears relatively modest when contrasted with the $10.5 billion NBA expansion",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNVTcybXdfU2pidVZtUU1NYUJpVDBDTkVSOUkyS1RWcDFHUWl2dTJPTVVCaUtjM0ZqTVlyVVJ2XzJQUTlUa1ZKSFhpYUItZjhEQml5cmdUTVo0TjNLS3A0RndOVWZrQkVlWHpoQW5ta2VZTTF0bFB6U3NkMjZyZ1laQi1HVGFOX2N2bDFXZ3VOWHJLTG80bDQwNVItdDlDSE13Smp3Z3hFUU1YalZQRHFXR2l4b2R4MjlIQXNxc2hGWjFKdUsxemw5TE9KVmh1eWJEdFp6dlNfcWlNb2RVX3JGLXg3eTU0YVplTkhoR1RxQmxpSVE4a0NzTkp5bUVkWTJ3Q3pxNWhhOHZURktEb0laUjFCbzBCdjZtNXpGRnJSMA?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-26T09:00:48Z",
+   "last": "2026-12-26T09:00:48Z"
   },
   {
    "q": "Men’s shabbos shoes",
@@ -2236,8 +2243,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T04:03:26Z",
-   "last": "2026-12-26T06:54:10Z"
+   "news_at": "2026-12-26T09:00:37Z",
+   "last": "2026-12-26T09:00:37Z"
   },
   {
    "q": "Tods shoe",
@@ -2764,6 +2771,6 @@
    "last": "2026-12-26T08:28:56Z"
   }
  ],
- "auto_i": 141,
+ "auto_i": 153,
  "inbox_since": 1798232353406
 }
