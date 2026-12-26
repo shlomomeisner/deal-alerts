@@ -715,7 +715,7 @@
     }
    ],
    "news_at": "2026-12-26T13:50:39Z",
-   "last": "2026-12-26T13:50:39Z"
+   "last": "2026-12-26T15:37:31Z"
   },
   {
    "q": "Und",
@@ -1018,8 +1018,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-26T11:57:34Z",
-   "last": "2026-12-26T13:45:54Z"
+   "news_at": "2026-12-26T15:37:24Z",
+   "last": "2026-12-26T15:37:24Z"
   },
   {
    "q": "Alexander. McQueen shoes",
@@ -1034,8 +1034,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-26T11:57:36Z",
-   "last": "2026-12-26T13:45:55Z"
+   "news_at": "2026-12-26T15:37:26Z",
+   "last": "2026-12-26T15:37:26Z"
   },
   {
    "q": "Women’s coa",
@@ -1154,7 +1154,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T13:50:40Z",
-   "last": "2026-12-26T13:50:40Z"
+   "last": "2026-12-26T15:37:32Z"
   },
   {
    "q": "Paj",
@@ -1380,16 +1380,9 @@
    "at": "2026-12-24T00:02:16Z",
    "done": 0,
    "watch": true,
-   "news": [
-    {
-     "title": "Southwest Flights on Sale to November 5, 2027: When to Book",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaFI3bzBSbWdOSTNJcGlJMURHUUVpV0d5d3dyVGZNUkZrNmJtMi1BVUVJMkFCdkR2cVJKU0o3M1lqMUcwdHpsUlFYMDl3U2gzTXA1MGlYcUo4QjFPTFRIdWxpUV9ZUjg1bDl3Nzh4Ql9RRVZsV1V1TWhWNmw4c2k3RHZTWmxZZEo2?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-26T11:57:31Z",
-   "last": "2026-12-26T13:45:53Z"
+   "news": [],
+   "news_at": "2026-12-26T15:37:21Z",
+   "last": "2026-12-26T15:37:21Z"
   },
   {
    "q": "Men’s ao",
@@ -1720,7 +1713,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T13:45:56Z",
-   "last": "2026-12-26T13:45:56Z"
+   "last": "2026-12-26T15:37:27Z"
   },
   {
    "q": "Altair",
@@ -2069,8 +2062,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T12:02:16Z",
-   "last": "2026-12-26T13:45:57Z"
+   "news_at": "2026-12-26T15:37:28Z",
+   "last": "2026-12-26T15:37:28Z"
   },
   {
    "q": "Goldengoo",
@@ -2078,8 +2071,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T12:02:17Z",
-   "last": "2026-12-26T13:45:57Z"
+   "news_at": "2026-12-26T15:37:29Z",
+   "last": "2026-12-26T15:37:29Z"
   },
   {
    "q": "Shabbos dress",
@@ -3028,6 +3021,6 @@
    "last": "2026-12-26T14:06:28Z"
   }
  ],
- "auto_i": 42,
+ "auto_i": 54,
  "inbox_since": 1798232353406
 }
