@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-26T11:38:47Z",
+  "checked": "2026-12-26T13:48:28Z",
   "trips": [
    {
     "depart": "2027-02-20",
@@ -146,6 +146,17 @@
     "to": "MIA"
    },
    {
+    "depart": "2027-01-26",
+    "return": "2027-02-05",
+    "from": "EWR",
+    "price": 147,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2601MIA05021?t=AA18009504001800962400000200EWRMIA18018379201801849140000187MIAEWR_cb21b2240eae06319ae9a4f59d8ccf5f_12000&search_date=26122026&expected_price_uuid=01a2b254-71e3-8030-6373-151cd057642e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=x9VOQdjbHQbx-3g8eRxXtw&expected_price_source=share&expected_price_currency=usd&expected_price=147&marker=824481",
+    "to": "MIA"
+   },
+   {
     "depart": "2027-01-31",
     "return": "2027-02-03",
     "from": "EWR",
@@ -179,6 +190,17 @@
     "to": "MIA"
    },
    {
+    "depart": "2027-01-25",
+    "return": "2027-02-05",
+    "from": "JFK",
+    "price": 152,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2501MIA05021?t=AA18008568001800868500000195JFKMIA18018142201801825200000183MIAJFK_9336e3d96404c2f403e689ecbd29c228_12390&search_date=26122026&expected_price_uuid=01a2b255-0ba4-8031-292f-f0d625cd67e9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TOxBFdZOaC532MO8H1Usiw&expected_price_source=share&expected_price_currency=usd&expected_price=152&marker=824481",
+    "to": "MIA"
+   },
+   {
     "depart": "2027-01-26",
     "return": "2027-02-09",
     "from": "JFK",
@@ -198,28 +220,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2601MIA10021?t=AA18009989401801011060000202JFKMIA18022462201802257200000183MIAJFK_52dd248c22e444bfc796a65ec038a1c5_12563&search_date=24122026&expected_price_uuid=01a2a714-23a8-8030-a263-8f9ccfd746dc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wm9SBSFlmIvyxmK2dbLmiw&expected_price_source=share&expected_price_currency=usd&expected_price=152&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-01-27",
-    "return": "2027-02-09",
-    "from": "LGA",
-    "price": 152,
-    "airline": "AA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2701MIA09021?t=AA18010548001801067160000206LGAMIA18021636601802174400000179MIALGA_866b36d8729bd4114fac25de81f8d7db_12563&search_date=24122026&expected_price_uuid=01a2a714-1a13-8030-e647-6dd62d622f3b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4TnqvDYcFCpMG1hKkDD7mA&expected_price_source=share&expected_price_currency=usd&expected_price=152&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-01-27",
-    "return": "2027-02-10",
-    "from": "LGA",
-    "price": 152,
-    "airline": "AA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2701MIA10021?t=AA18010289401801041300000206LGAMIA18022500601802260800000179MIALGA_fbce235f7b68f3349d37a9e5d877a535_12563&search_date=24122026&expected_price_uuid=01a2a714-18de-8031-6ad2-4275ea6603d8&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=H7iOwyVUcaoTS0bgKCn8eQ&expected_price_source=share&expected_price_currency=usd&expected_price=152&marker=824481",
     "to": "MIA"
    }
   ]
@@ -1500,7 +1500,7 @@
    "place": null
   },
   "stuart wei": {
-   "checked": "2026-12-26T11:38:47Z",
+   "checked": "2026-12-26T13:48:28Z",
    "place": null
   },
   "stuart we": {
@@ -1536,7 +1536,7 @@
    "place": null
   },
   "allen edmonds boot": {
-   "checked": "2026-12-26T11:38:47Z",
+   "checked": "2026-12-26T13:48:28Z",
    "place": null
   },
   "allen edmonds": {
@@ -1564,7 +1564,7 @@
    "place": null
   },
   "rolex": {
-   "checked": "2026-12-26T11:38:47Z",
+   "checked": "2026-12-26T13:48:28Z",
    "place": null
   },
   "clu": {
@@ -1684,7 +1684,7 @@
    "place": null
   },
   "ale": {
-   "checked": "2026-12-26T11:38:47Z",
+   "checked": "2026-12-26T13:48:28Z",
    "place": null
   },
   "paj": {
@@ -1740,7 +1740,7 @@
    "place": null
   },
   "samsonite": {
-   "checked": "2026-12-26T11:38:47Z",
+   "checked": "2026-12-26T13:48:28Z",
    "place": null
   },
   "beds": {
@@ -1768,7 +1768,7 @@
    "place": null
   },
   "bath robe": {
-   "checked": "2026-12-26T11:38:47Z",
+   "checked": "2026-12-26T13:48:28Z",
    "place": null
   },
   "sweatsgi": {
@@ -1888,7 +1888,7 @@
    "place": null
   },
   "ski helma": {
-   "checked": "2026-12-26T11:38:47Z",
+   "checked": "2026-12-26T13:48:28Z",
    "place": null
   },
   "designer ties": {
@@ -1904,7 +1904,7 @@
    "place": null
   },
   "canada": {
-   "checked": "2026-12-26T11:07:44Z",
+   "checked": "2026-12-26T13:48:28Z",
    "place": "Canada",
    "code": "YTO",
    "trips": [
@@ -1916,7 +1916,7 @@
      "airline": "PD",
      "stops": 0,
      "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC1801YTO21011?t=PD18002934001800299640000104LGAYYZ18005154001800521340000099YYZLGA_9429dec309c1ca9acb3aee591a987a2e_16361&search_date=26122026&expected_price_uuid=01a2b1fe-af20-8031-2f0c-a2abee36631b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6leHx7xdjYVZGqt4wW0AWw&expected_price_source=share&expected_price_currency=usd&expected_price=200&marker=824481",
+     "url": "https://www.aviasales.com/search/NYC1801YTO21011?t=PD18002934001800299640000104LGAYYZ18005562001800562140000099YYZLGA_ccf445e747d5f707922e3af77b34ac46_16361&search_date=26122026&expected_price_uuid=01a2b296-dc8b-8030-ef03-a6e4269bc7ee&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=F8vNiCF2s2PvZfCeNVqI4w&expected_price_source=share&expected_price_currency=usd&expected_price=200&marker=824481",
      "to": "YTO"
     },
     {
@@ -2007,7 +2007,7 @@
    "place": null
   },
   "moose kn": {
-   "checked": "2026-12-26T11:38:47Z",
+   "checked": "2026-12-26T13:48:28Z",
    "place": null
   },
   "start weitzman boots": {
@@ -3002,7 +3002,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-26T11:38:47Z",
+  "checked": "2026-12-26T13:48:28Z",
   "trips": [
    {
     "depart": "2027-01-31",
