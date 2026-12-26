@@ -248,8 +248,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T23:16:56Z",
-   "last": "2026-12-26T01:01:25Z"
+   "news_at": "2026-12-26T02:55:00Z",
+   "last": "2026-12-26T02:55:00Z"
   },
   {
    "q": "Stuart weitzman under",
@@ -1515,8 +1515,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-25T23:12:33Z",
-   "last": "2026-12-26T01:01:23Z"
+   "news_at": "2026-12-26T02:54:58Z",
+   "last": "2026-12-26T02:54:58Z"
   },
   {
    "q": "bess",
@@ -1562,7 +1562,7 @@
     }
    ],
    "news_at": "2026-12-26T01:01:17Z",
-   "last": "2026-12-26T01:01:17Z"
+   "last": "2026-12-26T02:54:51Z"
   },
   {
    "q": "Israel",
@@ -1661,6 +1661,12 @@
      "exact": false
     },
     {
+     "title": "Is there a Bath & Body Works sale right now?",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzMHFsRld0SW1Xd2NwV1lMZkRQWTBWMHRmVEpmRHZtT0N2U3gwRGQyZm1wXy1YUzBZNTdEMzJ5UUdSekZSLU1neEthQzJycEJfRklvY1AtUm9tWHk0eUE?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
      "title": "Bath and Body Works discount codes",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUF3OVFWVk8zbFR5U28xMFVFak5JZEpMZDJYX1lzdUtKajRTQ2xXOVczNDZYZ1dwbjY2OGVhcjB5ZTNEbW9rbmlWZVk4aTlCeHF5Qk5MWXlIc1l1R2ozcTBPN2lkUkhrWXAyaFY1a3ItUUQ3dVRtNXBTUmJzWHhzVDI1YnBUN2kxcnY1bVF1YTk?oc=5",
      "upcoming": false,
@@ -1673,8 +1679,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T23:12:30Z",
-   "last": "2026-12-26T01:01:21Z"
+   "news_at": "2026-12-26T02:54:56Z",
+   "last": "2026-12-26T02:54:56Z"
   },
   {
    "q": "Sweatsgi",
@@ -2090,8 +2096,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T23:12:28Z",
-   "last": "2026-12-26T01:01:19Z"
+   "news_at": "2026-12-26T02:54:53Z",
+   "last": "2026-12-26T02:54:53Z"
   },
   {
    "q": "Shabbos show",
@@ -2199,7 +2205,7 @@
     }
    ],
    "news_at": "2026-12-26T01:01:28Z",
-   "last": "2026-12-26T01:01:28Z"
+   "last": "2026-12-26T02:55:02Z"
   },
   {
    "q": "Miken freak bat",
@@ -2351,8 +2357,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T23:17:01Z",
-   "last": "2026-12-26T01:07:03Z"
+   "news_at": "2026-12-26T02:55:06Z",
+   "last": "2026-12-26T02:55:06Z"
   },
   {
    "q": "Start weitzman boots",
@@ -2725,7 +2731,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T01:07:01Z",
-   "last": "2026-12-26T01:07:01Z"
+   "last": "2026-12-26T02:55:03Z"
   },
   {
    "q": "alexander mcquu",
@@ -3047,6 +3053,6 @@
    "last": "2026-12-26T02:35:24Z"
   }
  ],
- "auto_i": 39,
+ "auto_i": 51,
  "inbox_since": 1798232353406
 }
