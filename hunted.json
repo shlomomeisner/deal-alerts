@@ -1,23 +1,5 @@
 [
  {
-  "id": "202610290500-sony-wh1000xm5-refurb-woot",
-  "category": "tech",
-  "checked_at": "2026-12-26T06:33:27Z",
-  "found_at": "2026-10-29T05:00:00Z",
-  "hot": false,
-  "pct": 60,
-  "price": 139.99,
-  "store": "Woot",
-  "title": "Beats Studio Pro ANC Headphones (Grade A refurb)",
-  "urgent": false,
-  "url": "https://electronics.woot.com/offers/beats-studio-pro-anc-wireless-headphones-grade-a-refurbished-4",
-  "was": 349.95,
-  "why": "Beats Studio Pro for $139.99 refurbished at Woot, 60% under list; deal runs until sold out.",
-  "exact": true,
-  "similar": "https://www.google.com/search?q=site%3Awoot.com+Sony+WH-1000XM5+ANC+Headphones",
-  "taste": -0.93
- },
- {
   "id": "202610290500-beats-studio-buds-plus-refurb-woot",
   "category": "tech",
   "checked_at": "2026-12-25T22:53:20Z",
@@ -33,6 +15,24 @@
   "why": "Beats Studio Buds+ for $69.99 refurbished at Woot, 59% under list.",
   "exact": true,
   "similar": "https://www.google.com/search?q=site%3Awoot.com+Beats+Studio+Buds%2B+ANC+Earbuds",
+  "taste": -0.93
+ },
+ {
+  "id": "202610290500-sony-wh1000xm5-refurb-woot",
+  "category": "tech",
+  "checked_at": "2026-12-26T06:33:27Z",
+  "found_at": "2026-10-29T05:00:00Z",
+  "hot": false,
+  "pct": 60,
+  "price": 139.99,
+  "store": "Woot",
+  "title": "Beats Studio Pro ANC Headphones (Grade A refurb)",
+  "urgent": false,
+  "url": "https://electronics.woot.com/offers/beats-studio-pro-anc-wireless-headphones-grade-a-refurbished-4",
+  "was": 349.95,
+  "why": "Beats Studio Pro for $139.99 refurbished at Woot, 60% under list; deal runs until sold out.",
+  "exact": true,
+  "similar": "https://www.google.com/search?q=site%3Awoot.com+Sony+WH-1000XM5+ANC+Headphones",
   "taste": -0.93
  }
 ]

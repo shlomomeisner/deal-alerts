@@ -347,7 +347,7 @@
     }
    ],
    "news_at": "2026-12-26T04:48:41Z",
-   "last": "2026-12-26T04:48:41Z"
+   "last": "2026-12-26T06:41:41Z"
   },
   {
    "q": "Mackage nicholas",
@@ -610,8 +610,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T02:04:26Z",
-   "last": "2026-12-26T04:48:39Z"
+   "news_at": "2026-12-26T06:41:39Z",
+   "last": "2026-12-26T06:41:39Z"
   },
   {
    "q": "Longchamp",
@@ -692,8 +692,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T01:58:41Z",
-   "last": "2026-12-26T04:48:35Z"
+   "news_at": "2026-12-26T06:41:33Z",
+   "last": "2026-12-26T06:41:33Z"
   },
   {
    "q": "Underamour",
@@ -701,8 +701,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T01:58:42Z",
-   "last": "2026-12-26T04:48:35Z"
+   "news_at": "2026-12-26T06:41:34Z",
+   "last": "2026-12-26T06:41:34Z"
   },
   {
    "q": "Under armour",
@@ -747,8 +747,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-26T01:58:45Z",
-   "last": "2026-12-26T04:48:38Z"
+   "news_at": "2026-12-26T06:41:37Z",
+   "last": "2026-12-26T06:41:37Z"
   },
   {
    "q": "Spy",
@@ -849,7 +849,7 @@
     }
    ],
    "news_at": "2026-12-26T04:48:34Z",
-   "last": "2026-12-26T04:48:34Z"
+   "last": "2026-12-26T06:41:32Z"
   },
   {
    "q": "Pra",
@@ -1457,16 +1457,9 @@
    "at": "2026-12-24T03:46:09Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "BÉIS: Shay Mitchell's $210M Sale to Samsonite - Everything-PR",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1YnNjN2EyaHItSDVnczdMUnV0TkFLWDZxNlpCdmpGamUyUGRXMW1OM3hZOF95Z2FoOFZTaGtOWFRjUGcwM0U5Ym5aeGZqQzc4WVhiVjVsNzVqc2gxeEZMdS1EMXI?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-26T02:54:58Z",
-   "last": "2026-12-26T04:54:39Z"
+   "news": [],
+   "news_at": "2026-12-26T06:41:46Z",
+   "last": "2026-12-26T06:41:46Z"
   },
   {
    "q": "bess",
@@ -1629,8 +1622,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-26T02:54:56Z",
-   "last": "2026-12-26T04:54:38Z"
+   "news_at": "2026-12-26T06:41:44Z",
+   "last": "2026-12-26T06:41:44Z"
   },
   {
    "q": "Sweatsgi",
@@ -3010,6 +3003,6 @@
    "last": "2026-12-26T06:26:13Z"
   }
  ],
- "auto_i": 9,
+ "auto_i": 21,
  "inbox_since": 1798232353406
 }
