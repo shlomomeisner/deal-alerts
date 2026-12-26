@@ -598,8 +598,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T23:26:33Z",
-   "last": "2026-12-26T01:13:44Z"
+   "news_at": "2026-12-26T03:05:53Z",
+   "last": "2026-12-26T03:05:53Z"
   },
   {
    "q": "Clu",
@@ -644,7 +644,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T01:19:34Z",
-   "last": "2026-12-26T01:19:34Z"
+   "last": "2026-12-26T03:05:55Z"
   },
   {
    "q": "dress sho",
@@ -971,8 +971,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-25T23:21:42Z",
-   "last": "2026-12-26T01:13:42Z"
+   "news_at": "2026-12-26T03:05:51Z",
+   "last": "2026-12-26T03:05:51Z"
   },
   {
    "q": "Cor",
@@ -1589,7 +1589,7 @@
     }
    ],
    "news_at": "2026-12-26T01:13:46Z",
-   "last": "2026-12-26T01:13:46Z"
+   "last": "2026-12-26T03:05:55Z"
   },
   {
    "q": "Saint louis",
@@ -2051,7 +2051,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T01:19:35Z",
-   "last": "2026-12-26T01:19:35Z"
+   "last": "2026-12-26T03:05:56Z"
   },
   {
    "q": "Goldengoos",
@@ -2415,8 +2415,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T23:21:34Z",
-   "last": "2026-12-26T01:13:35Z"
+   "news_at": "2026-12-26T03:05:43Z",
+   "last": "2026-12-26T03:05:43Z"
   },
   {
    "q": "D n",
@@ -2429,10 +2429,16 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwemZfbm1SX3lWa0xVZ2NJWndLN3NRT0txbGpkeEtSWjRudXl3aHZTQ2ZKaDhxenZxeElnWWdUdTZ2S0J6WF9QSVBZSng2T2NFMnlwbjl1MXliNDhBQ09JRXZMRFdvcEVIbHRZSVZ2elR3alVCelE?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "Ulta's Holiday Sale Ends in 48 Hours—I'd Buy This, This, and This Before It’s Over",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbUl3UHl1Nm5FZW1Ca1ZneXgxYXFmVzJpc21WLW5kNGI2S09GUjhqYjVNSmloWDk0RTd4QXU0MnpnbF9heThaME91UEFNYktJV3F5dU55bnZ6TGhKT1lUOGR5ZjRLNjN5Si1EU011aWhnbnhEUlNtVVp2bXVEem9DTzd6M0hMOXFEQU1z?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-25T23:21:38Z",
-   "last": "2026-12-26T01:13:38Z"
+   "news_at": "2026-12-26T03:05:47Z",
+   "last": "2026-12-26T03:05:47Z"
   },
   {
    "q": "Dji neo",
@@ -2459,8 +2465,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-25T23:21:40Z",
-   "last": "2026-12-26T01:13:41Z"
+   "news_at": "2026-12-26T03:05:50Z",
+   "last": "2026-12-26T03:05:50Z"
   },
   {
    "q": "Can",
@@ -3034,6 +3040,6 @@
    "last": "2026-12-26T02:35:24Z"
   }
  ],
- "auto_i": 63,
+ "auto_i": 75,
  "inbox_since": 1798232353406
 }
