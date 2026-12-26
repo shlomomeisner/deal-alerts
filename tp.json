@@ -543,8 +543,19 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-26T21:21:22Z",
+  "checked": "2026-12-26T23:24:18Z",
   "trips": [
+   {
+    "depart": "2027-02-28",
+    "return": "2027-03-04",
+    "from": "LGA",
+    "price": 469,
+    "airline": "AA",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC2802SJO04031?t=AA18037944001803818700000465LGACLTSJO18041199001804160340000614SJODFWLGA_64aa48b56b4f890db9d6d1c4013c7635_38354&search_date=26122026&expected_price_uuid=01a2b4a6-77f9-8040-2a21-5a371bc76bd9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=r1W--I1Vl0YPE4Q20f-cNw&expected_price_source=share&expected_price_currency=usd&expected_price=469&marker=824481",
+    "to": "SJO"
+   },
    {
     "depart": "2027-01-27",
     "return": "2027-01-31",
@@ -664,17 +675,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC0401SJO10011?t=AC17990925001799188200001655LGAYYZSJO17995938001799626200000480SJOSALJFK_1899a9979cbdf809bd282d02ff1d77ea_47743&search_date=26122026&expected_price_uuid=01a2b0d1-b2fe-8030-6355-6b128ebf6c2b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W96SRsv2NZOfKwBAX6AGPw&expected_price_source=share&expected_price_currency=usd&expected_price=584&marker=824481",
-    "to": "SJO"
-   },
-   {
-    "depart": "2027-01-03",
-    "return": "2027-01-09",
-    "from": "JFK",
-    "price": 594,
-    "airline": "AA",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0301SJO09011?t=AV17989614001799010720000882JFKMIASJO17995239001799554800000455SJOSALJFK_a1723aedb952cef8dd4c99fdbcde939d_48677&search_date=24122026&expected_price_uuid=01a2a805-5ab0-8030-ec3a-03aed3213acd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=QelJIfa67lVfrSjj9fJK0A&expected_price_source=share&expected_price_currency=usd&expected_price=594&marker=824481",
     "to": "SJO"
    },
    {
@@ -1626,7 +1626,7 @@
    "place": null
   },
   "und": {
-   "checked": "2026-12-26T19:56:42Z",
+   "checked": "2026-12-26T23:24:18Z",
    "place": null
   },
   "dress sho": {
@@ -1634,7 +1634,7 @@
    "place": null
   },
   "men’s ho": {
-   "checked": "2026-12-26T19:56:42Z",
+   "checked": "2026-12-26T23:24:18Z",
    "place": null
   },
   "men’s hoo": {
@@ -1666,7 +1666,7 @@
    "place": null
   },
   "cordoba": {
-   "checked": "2026-12-26T19:56:42Z",
+   "checked": "2026-12-26T23:24:18Z",
    "place": "Cordoba",
    "code": "ODB",
    "trips": []
@@ -2160,7 +2160,7 @@
    ]
   },
   "ninja coffee machine": {
-   "checked": "2026-12-26T19:56:42Z",
+   "checked": "2026-12-26T23:24:18Z",
    "place": null
   },
   "zimmer": {
