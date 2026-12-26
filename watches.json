@@ -645,7 +645,7 @@
    "watch": true,
    "news": [],
    "news_at": "2026-12-26T17:41:56Z",
-   "last": "2026-12-26T17:41:56Z"
+   "last": "2026-12-26T19:37:09Z"
   },
   {
    "q": "Skiing",
@@ -1227,8 +1227,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T16:08:32Z",
-   "last": "2026-12-26T17:47:31Z"
+   "news_at": "2026-12-26T19:37:15Z",
+   "last": "2026-12-26T19:37:15Z"
   },
   {
    "q": "Bel",
@@ -1429,7 +1429,7 @@
     }
    ],
    "news_at": "2026-12-26T17:41:55Z",
-   "last": "2026-12-26T17:41:55Z"
+   "last": "2026-12-26T19:37:07Z"
   },
   {
    "q": "Flights",
@@ -1771,7 +1771,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T17:41:51Z",
-   "last": "2026-12-26T17:41:51Z"
+   "last": "2026-12-26T19:37:04Z"
   },
   {
    "q": "Coloh",
@@ -1780,7 +1780,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T17:41:51Z",
-   "last": "2026-12-26T17:41:51Z"
+   "last": "2026-12-26T19:37:05Z"
   },
   {
    "q": "Altaor",
@@ -2460,9 +2460,16 @@
    "at": "2026-12-25T04:36:27Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-26T16:08:49Z",
-   "last": "2026-12-26T17:47:32Z"
+   "news": [
+    {
+     "title": "FCC Bans Import and Sale of XTRA Cameras and WaveGo Drones",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Pa1M4anlTcmtHaTBGN1ZINkNua0VUenBzLVgtVTczZ25aSlJEcUtXanhDZDFmWWZXZm54TXVJM1pKZXRBTzZPZzlMdVBfLXMtdzAxUnlKamhMSGRud0NMLUE1SldyQ3pWaVhjbXVIZllKWTAyOVAzWGx3?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-26T19:37:17Z",
+   "last": "2026-12-26T19:37:17Z"
   },
   {
    "q": "Dji. Me",
@@ -3040,8 +3047,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T16:07:52Z",
-   "last": "2026-12-26T17:41:58Z"
+   "news_at": "2026-12-26T19:37:12Z",
+   "last": "2026-12-26T19:37:12Z"
   },
   {
    "q": "loewe loafer",
@@ -3049,10 +3056,10 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T16:08:08Z",
-   "last": "2026-12-26T17:42:00Z"
+   "news_at": "2026-12-26T19:37:14Z",
+   "last": "2026-12-26T19:37:14Z"
   }
  ],
- "auto_i": 156,
+ "auto_i": 168,
  "inbox_since": 1798313373810
 }
