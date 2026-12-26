@@ -1379,7 +1379,7 @@
    "place": null
   },
   "on clouds": {
-   "checked": "2026-12-26T01:45:58Z",
+   "checked": "2026-12-26T03:49:51Z",
    "place": null
   },
   "ugh": {
@@ -1423,11 +1423,11 @@
    "place": null
   },
   "gla": {
-   "checked": "2026-12-26T01:45:58Z",
+   "checked": "2026-12-26T03:49:51Z",
    "place": null
   },
   "54 mm round glasses": {
-   "checked": "2026-12-26T01:45:58Z",
+   "checked": "2026-12-26T03:49:51Z",
    "place": null
   },
   "ties": {
@@ -1583,7 +1583,7 @@
    "place": null
   },
   "men’s hoo": {
-   "checked": "2026-12-26T01:45:58Z",
+   "checked": "2026-12-26T03:49:51Z",
    "place": null
   },
   "men’s puffer winter coa": {
@@ -1603,7 +1603,7 @@
    "place": null
   },
   "urb": {
-   "checked": "2026-12-26T01:45:58Z",
+   "checked": "2026-12-26T03:49:51Z",
    "place": null
   },
   "fishman": {
@@ -1675,7 +1675,7 @@
    "place": null
   },
   "swea": {
-   "checked": "2026-12-26T01:45:58Z",
+   "checked": "2026-12-26T03:49:51Z",
    "place": null
   },
   "chanel shoes": {
@@ -1683,11 +1683,11 @@
    "place": null
   },
   "chanel pu": {
-   "checked": "2026-12-26T01:45:58Z",
+   "checked": "2026-12-26T03:49:51Z",
    "place": null
   },
   "chanel purse": {
-   "checked": "2026-12-26T01:45:58Z",
+   "checked": "2026-12-26T03:49:51Z",
    "place": null
   },
   "ray bans": {
@@ -2399,7 +2399,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-26T01:45:58Z",
+  "checked": "2026-12-26T03:49:51Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -2558,7 +2558,7 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-26T01:45:58Z",
+  "checked": "2026-12-26T03:49:51Z",
   "trips": [
    {
     "depart": "2027-05-20",
@@ -2574,7 +2574,7 @@
   ]
  },
  "la": {
-  "checked": "2026-12-26T01:45:58Z",
+  "checked": "2026-12-26T03:49:51Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -2799,7 +2799,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-26T01:45:58Z",
+  "checked": "2026-12-26T03:49:51Z",
   "trips": [
    {
     "depart": "2026-12-29",
@@ -2970,11 +2970,11 @@
     "depart": "2027-02-02",
     "return": "2027-02-11",
     "from": "EWR",
-    "price": 251,
+    "price": 253,
     "airline": "DM",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0202PUJ11021?t=DM18015462001801565340000259EWRPUJ18023766001802388600000260PUJEWR_1994ebcfa5b39e595ffd0c069d58a7c1_20583&search_date=25122026&expected_price_uuid=01a2ae02-d066-8031-66f9-1b6fd635c10d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=v0CO01koRziJAGUOs8oD_Q&expected_price_source=share&expected_price_currency=usd&expected_price=251&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0202PUJ11021?t=DM18015462001801565340000259EWRPUJ18023766001802388600000260PUJEWR_1994ebcfa5b39e595ffd0c069d58a7c1_20693&search_date=26122026&expected_price_uuid=01a2b019-722a-8040-2764-e01543852e9d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=v0CO01koRziJAGUOs8oD_Q&expected_price_source=share&expected_price_currency=usd&expected_price=253&marker=824481",
     "to": "PUJ"
    },
    {
