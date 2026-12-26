@@ -27,6 +27,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run watch.yml --repo "$GITHUB_REPOSITORY" --ref main || echo "could not queue the next run; the timer above is the backup"
       - uses: actions/checkout@v4
+        with:
+          ref: main   # main as it is when this run STARTS: a queued run would otherwise check out main as it was when queued (~50 min old) and its first save would undo the last run's work (Dec 26)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -47,6 +49,7 @@ jobs:
         run: |
           git config --global user.name "deal-watcher"
           git config --global user.email "deal-watcher@users.noreply.github.com"
+          git pull -q --rebase origin main || echo "could not update before the first scan"
           # the scanner's own memory, locked, on a branch that always holds one commit
           S="$RUNNER_TEMP/state"
           if git fetch -q --depth 1 origin state; then git worktree add -q -B state "$S" FETCH_HEAD
