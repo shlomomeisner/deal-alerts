@@ -284,8 +284,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T14:53:59Z",
-   "last": "2026-12-26T16:47:12Z"
+   "news_at": "2026-12-26T18:27:46Z",
+   "last": "2026-12-26T18:27:46Z"
   },
   {
    "q": "Stuart weitzman under the knee",
@@ -1013,7 +1013,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T16:40:03Z",
-   "last": "2026-12-26T16:40:03Z"
+   "last": "2026-12-26T18:27:40Z"
   },
   {
    "q": "Cordoba",
@@ -1179,8 +1179,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T14:53:56Z",
-   "last": "2026-12-26T16:40:04Z"
+   "news_at": "2026-12-26T18:27:42Z",
+   "last": "2026-12-26T18:27:42Z"
   },
   {
    "q": "Pai",
@@ -1188,8 +1188,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T14:53:57Z",
-   "last": "2026-12-26T16:47:11Z"
+   "news_at": "2026-12-26T18:27:44Z",
+   "last": "2026-12-26T18:27:44Z"
   },
   {
    "q": "Pana",
@@ -2036,7 +2036,7 @@
     }
    ],
    "news_at": "2026-12-26T16:39:57Z",
-   "last": "2026-12-26T16:39:57Z"
+   "last": "2026-12-26T18:27:36Z"
   },
   {
    "q": "Lego",
@@ -2205,7 +2205,7 @@
     }
    ],
    "news_at": "2026-12-26T16:39:55Z",
-   "last": "2026-12-26T16:39:55Z"
+   "last": "2026-12-26T18:27:33Z"
   },
   {
    "q": "Ski helma",
@@ -2505,6 +2505,12 @@
    "watch": false,
    "news": [
     {
+     "title": "Red Cross Headquarters Sale: Can Trump's Library Foundation Legally Buy It?",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZNkd5NUJsNlNWZmRDYUhKTVJyaWM4VmdnaDRBSGNKUHVZUDhuNURNY2M1RHl6RG8xa2loN3BickJtZWYwTVFwMnJwRnZSck0xZmE4QXFQRl9CNjZWWUVqd2dLZmd1UXRxX1FYTTBVWXo5dw?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON09aLUpZZnAtbVQzTW10TjlMWDllckNJQ2tyNkhzR3p1Mk9wUDJaSHBCZVRWRGhFelU4VWhiWGV6dDZZTGRjNEJtVFJYQm1Rblo3QURFWHJmUnJLSGk2TUlJWHpiWXVleVZ5TnVVeHZBdlc4aTJobzJJTDM1ODVXNGtpUzYwMk8xOVFZU0EzaVV1NlNaTl9obURoX3ppUV9wOFE?oc=5",
      "upcoming": false,
@@ -2517,8 +2523,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-26T14:48:47Z",
-   "last": "2026-12-26T16:39:59Z"
+   "news_at": "2026-12-26T18:27:38Z",
+   "last": "2026-12-26T18:27:38Z"
   },
   {
    "q": "Canada goo",
@@ -2582,7 +2588,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-26T16:40:01Z",
-   "last": "2026-12-26T16:40:01Z"
+   "last": "2026-12-26T18:27:39Z"
   },
   {
    "q": "Rudsak Dallas sr",
@@ -3022,6 +3028,6 @@
    "last": "2026-12-26T17:42:00Z"
   }
  ],
- "auto_i": 12,
- "inbox_since": 1798232353406
+ "auto_i": 24,
+ "inbox_since": 1798309528354
 }
