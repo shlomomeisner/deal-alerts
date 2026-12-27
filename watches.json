@@ -667,14 +667,20 @@
    "watch": false,
    "news": [
     {
+     "title": "Heinrich und Thomas Mann (1990) by Günther Uecker - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yRmxETVhabjJjOFNiOS1JeVdjLXJjUG9YSkFMaWpHd0NuXzJtQy1TNjhRVVMtdzVhbjBGWWNpOEhLODR2Zm5KUkFxUkJwTXNPYTNrOWhnME1hYzJ3MVh3a28xb1VMRnZ0QkZlVUFXOUh0RjZjRlE4TmxLOA?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
      "title": "Sarnai (2009) by Billy und Hells - For Sale",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81RkZnWnpaeG5FZURJeWFDcGZRX0xPcFE0ZXgxbTdjeUNqczRJbGE1Smt2S2wxN0FBSlpadlN3SmdqOUJvM1VLbVA5X1M0V3RxSmJNYjZnYmh6bDBmZnBiZC1B?oc=5",
      "upcoming": false,
      "exact": true
     }
    ],
-   "news_at": "2026-12-26T21:39:14Z",
-   "last": "2026-12-26T23:21:49Z"
+   "news_at": "2026-12-27T01:07:37Z",
+   "last": "2026-12-27T01:07:37Z"
   },
   {
    "q": "Underamour",
@@ -682,8 +688,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T21:39:15Z",
-   "last": "2026-12-26T23:29:37Z"
+   "news_at": "2026-12-27T01:07:38Z",
+   "last": "2026-12-27T01:07:38Z"
   },
   {
    "q": "Under armour",
@@ -728,8 +734,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-26T21:39:18Z",
-   "last": "2026-12-26T23:29:39Z"
+   "news_at": "2026-12-27T01:07:42Z",
+   "last": "2026-12-27T01:07:42Z"
   },
   {
    "q": "Spy",
@@ -824,7 +830,7 @@
     }
    ],
    "news_at": "2026-12-26T23:21:48Z",
-   "last": "2026-12-26T23:21:48Z"
+   "last": "2026-12-27T01:07:35Z"
   },
   {
    "q": "Pra",
@@ -952,8 +958,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T21:30:18Z",
-   "last": "2026-12-26T23:21:41Z"
+   "news_at": "2026-12-27T01:07:29Z",
+   "last": "2026-12-27T01:07:29Z"
   },
   {
    "q": "Fishman",
@@ -1521,7 +1527,7 @@
     }
    ],
    "news_at": "2026-12-26T23:21:39Z",
-   "last": "2026-12-26T23:21:39Z"
+   "last": "2026-12-27T01:07:26Z"
   },
   {
    "q": "Israel",
@@ -2075,8 +2081,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-26T21:30:17Z",
-   "last": "2026-12-26T23:21:40Z"
+   "news_at": "2026-12-27T01:07:27Z",
+   "last": "2026-12-27T01:07:27Z"
   },
   {
    "q": "Shabbos show",
@@ -2632,8 +2638,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-26T21:30:21Z",
-   "last": "2026-12-26T23:21:43Z"
+   "news_at": "2026-12-27T01:07:33Z",
+   "last": "2026-12-27T01:07:33Z"
   },
   {
    "q": "Zimmer",
@@ -3028,6 +3034,6 @@
    "last": "2026-12-27T00:57:50Z"
   }
  ],
- "auto_i": 96,
- "inbox_since": 1798332894867
+ "auto_i": 108,
+ "inbox_since": 1798333525117
 }
