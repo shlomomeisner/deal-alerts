@@ -36,8 +36,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T06:54:47Z",
-   "last": "2026-12-27T08:33:59Z"
+   "news_at": "2026-12-27T10:29:46Z",
+   "last": "2026-12-27T10:29:46Z"
   },
   {
    "q": "Stuart wei",
@@ -108,8 +108,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T07:00:11Z",
-   "last": "2026-12-27T08:39:00Z"
+   "news_at": "2026-12-27T10:31:07Z",
+   "last": "2026-12-27T10:31:07Z"
   },
   {
    "q": "Allen Edmonds boot",
@@ -348,23 +348,16 @@
     }
    ],
    "news_at": "2026-12-27T08:34:07Z",
-   "last": "2026-12-27T08:34:07Z"
+   "last": "2026-12-27T10:30:58Z"
   },
   {
    "q": "Sui",
    "at": "2026-12-22T03:53:50Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "Azionario sale in rally diffuso, ma allarme Micron pesa sui semiconduttori",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wNkk2bHIwZ0tYS2lSazBzVWh1S3Q4alg5M3BqRnJEcGxFWWdnTWlTOWRMSWg0alhLSnkyZk1oU0tORF8tVzJkQjNjbjhiYjI1c0NfeG9ValFfajdxWWUtZE02U1ptd2c0NkRPY0hSOU5NZmxIaXJsdg?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-27T06:54:50Z",
-   "last": "2026-12-27T08:34:02Z"
+   "news": [],
+   "news_at": "2026-12-27T10:30:09Z",
+   "last": "2026-12-27T10:30:09Z"
   },
   {
    "q": "Clit",
@@ -1072,7 +1065,7 @@
     }
    ],
    "news_at": "2026-12-27T08:34:03Z",
-   "last": "2026-12-27T08:34:03Z"
+   "last": "2026-12-27T10:30:20Z"
   },
   {
    "q": "Wal",
@@ -1386,7 +1379,7 @@
    "watch": true,
    "news": [],
    "news_at": "2026-12-27T08:39:02Z",
-   "last": "2026-12-27T08:39:02Z"
+   "last": "2026-12-27T10:31:16Z"
   },
   {
    "q": "Bath robe",
@@ -1590,16 +1583,9 @@
    "at": "2026-12-24T19:26:27Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "The valuation of the Golden State Group limited partner sale appears relatively modest when contrasted with the $10.5 billion NBA expansion",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNVTcybXdfU2pidVZtUU1NYUJpVDBDTkVSOUkyS1RWcDFHUWl2dTJPTVVCaUtjM0ZqTVlyVVJ2XzJQUTlUa1ZKSFhpYUItZjhEQml5cmdUTVo0TjNLS3A0RndOVWZrQkVlWHpoQW5ta2VZTTF0bFB6U3NkMjZyZ1laQi1HVGFOX2N2bDFXZ3VOWHJLTG80bDQwNVItdDlDSE13Smp3Z3hFUU1YalZQRHFXR2l4b2R4MjlIQXNxc2hGWjFKdUsxemw5TE9KVmh1eWJEdFp6dlNfcWlNb2RVX3JGLXg3eTU0YVplTkhoR1RxQmxpSVE4a0NzTkp5bUVkWTJ3Q3pxNWhhOHZURktEb0laUjFCbzBCdjZtNXpGRnJSMA?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-27T07:00:07Z",
-   "last": "2026-12-27T08:34:06Z"
+   "news": [],
+   "news_at": "2026-12-27T10:30:49Z",
+   "last": "2026-12-27T10:30:49Z"
   },
   {
    "q": "Men’s shabbos shoes",
@@ -2067,7 +2053,7 @@
     }
    ],
    "news_at": "2026-12-27T08:34:01Z",
-   "last": "2026-12-27T08:34:01Z"
+   "last": "2026-12-27T10:29:56Z"
   },
   {
    "q": "Moose kn",
@@ -2746,6 +2732,6 @@
    "last": "2026-12-27T08:53:00Z"
   }
  ],
- "auto_i": 126,
- "inbox_since": 1798366849617
+ "auto_i": 138,
+ "inbox_since": 1798367353160
 }
