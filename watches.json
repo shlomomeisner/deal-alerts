@@ -480,7 +480,7 @@
     }
    ],
    "news_at": "2026-12-27T07:57:52Z",
-   "last": "2026-12-27T07:57:52Z"
+   "last": "2026-12-27T09:34:19Z"
   },
   {
    "q": "Und",
@@ -814,14 +814,20 @@
    "watch": false,
    "news": [
     {
+     "title": "Alexander McQueen’s Iconic Plato’s Atlantis Dress Leads $3.4 Million Sale at Christie’s",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbS1na05TNWY2YVViNzAzak1iOW9Za0lXdlE2a2dkeFU0WmlMamRQaXpuWF9nM25mbGdwS25yazNPSmZFUTJSZGlpdUR5bGtNeTM2YzEzZW1fTllLZmtCc2RkcHdWdVV4blhwNldYX0x1S0Q4dVZOZlE0NWxETExfR1R4RWpWajlCT1VvcDBvWDdwSzlGOElTaXl6bzBSVkhEUG9CUi1UaWxVX0Y5ZTBCZDFR?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
      "title": "Verdigris (2002) by Alexander von Rudloff - For Sale",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UUkJzZmRlc3d3RGpnTHFldGJmckNheDdabjcyN0ZWTHN4TkpRQXdxUUlCbktTV243aGFWY004NzJldVIxMTN0TV9QdDlubDdUTjIxenRJZEV2Si1CUm1PdUx2X01OSTdQQ2VtX2Rn?oc=5",
      "upcoming": false,
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T06:10:50Z",
-   "last": "2026-12-27T07:53:06Z"
+   "news_at": "2026-12-27T09:34:13Z",
+   "last": "2026-12-27T09:34:13Z"
   },
   {
    "q": "Alexander. McQueen shoes",
@@ -842,8 +848,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T06:10:52Z",
-   "last": "2026-12-27T07:53:07Z"
+   "news_at": "2026-12-27T09:34:14Z",
+   "last": "2026-12-27T09:34:14Z"
   },
   {
    "q": "Women’s coa",
@@ -962,7 +968,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T07:57:53Z",
-   "last": "2026-12-27T07:57:53Z"
+   "last": "2026-12-27T09:34:20Z"
   },
   {
    "q": "Paj",
@@ -1546,7 +1552,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T07:53:08Z",
-   "last": "2026-12-27T07:53:08Z"
+   "last": "2026-12-27T09:34:15Z"
   },
   {
    "q": "Altair",
@@ -1889,8 +1895,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T06:16:30Z",
-   "last": "2026-12-27T07:53:09Z"
+   "news_at": "2026-12-27T09:34:16Z",
+   "last": "2026-12-27T09:34:16Z"
   },
   {
    "q": "Goldengoo",
@@ -1898,8 +1904,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T06:16:31Z",
-   "last": "2026-12-27T07:53:09Z"
+   "news_at": "2026-12-27T09:34:17Z",
+   "last": "2026-12-27T09:34:17Z"
   },
   {
    "q": "Shabbos dress",
@@ -2895,9 +2901,16 @@
    "at": "2026-12-27T02:34:22Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-27T06:10:47Z",
-   "last": "2026-12-27T07:53:05Z"
+   "news": [
+    {
+     "title": "Southwest Flights on Sale to November 5, 2027: When to Book",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaFI3bzBSbWdOSTNJcGlJMURHUUVpV0d5d3dyVGZNUkZrNmJtMi1BVUVJMkFCdkR2cVJKU0o3M1lqMUcwdHpsUlFYMDl3U2gzTXA1MGlYcUo4QjFPTFRIdWxpUV9ZUjg1bDl3Nzh4Ql9RRVZsV1V1TWhWNmw4c2k3RHZTWmxZZEo2?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-27T09:34:10Z",
+   "last": "2026-12-27T09:34:10Z"
   },
   {
    "q": "CameThe a",
@@ -2909,6 +2922,6 @@
    "last": "2026-12-27T08:53:00Z"
   }
  ],
- "auto_i": 30,
+ "auto_i": 42,
  "inbox_since": 1798363508445
 }
