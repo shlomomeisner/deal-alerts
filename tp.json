@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-27T00:05:05Z",
+  "checked": "2026-12-27T02:07:18Z",
   "trips": [
    {
     "depart": "2027-02-20",
@@ -11,6 +11,17 @@
     "stops": 0,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2002MIA23021?t=F918031569001803168840000199LGAMIA18033843001803411360000451MIAATLLGA_baa03fe6be3dcc1ab100e4fe3ff77ebe_7608&search_date=26122026&expected_price_uuid=01a2b373-120b-8040-a32b-665fdfd9aadb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AnUu6_Ly8MPGRBMQgk6fjw&expected_price_source=share&expected_price_currency=usd&expected_price=93&marker=824481",
+    "to": "MIA"
+   },
+   {
+    "depart": "2027-02-18",
+    "return": "2027-02-24",
+    "from": "LGA",
+    "price": 100,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC1802MIA24021?t=F918029841001802996040000199LGAMIA18034707001803497760000451MIAATLLGA_990db882257990b4d3337ce201457566_8181&search_date=27122026&expected_price_uuid=01a2b53c-7d85-8040-69f1-e0e6b1659de5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GWK4U8x4cwQtYSF5hJQP2Q&expected_price_source=share&expected_price_currency=usd&expected_price=100&marker=824481",
     "to": "MIA"
    },
    {
@@ -110,17 +121,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2601MIA27011?t=F918009433201800971100000463EWRATLMIA18010497001801078980000488MIAATLLGA_0044bdfef08f3b4e1c597fb2d0fe9dbc_11178&search_date=22122026&expected_price_uuid=01a2a005-ee93-8031-6b5e-3ddf6dd6aa13&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wSa3G8Ca7SSnrGdw_wfY2Q&expected_price_source=share&expected_price_currency=usd&expected_price=135&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-02-23",
-    "return": "2027-02-26",
-    "from": "LGA",
-    "price": 135,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2302MIA26021?t=F918034155001803427440000199LGAMIA18036650401803717060000867FLLATLLGA_246a751fd4cb04574b136b57d5f34498_11258&search_date=20122026&expected_price_uuid=01a29555-1ddb-8030-e155-a67d723dd1e7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pzWmHt-qYyOeJRRkTAzjTg&expected_price_source=share&expected_price_currency=usd&expected_price=135&marker=824481",
     "to": "MIA"
    },
    {
@@ -1486,7 +1486,7 @@
    "place": null
   },
   "ties": {
-   "checked": "2026-12-27T00:05:05Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "aiprods": {
@@ -1510,7 +1510,7 @@
    "place": null
   },
   "stuart weitzman 50/50": {
-   "checked": "2026-12-26T22:37:59Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "stuart weitzman un": {
@@ -1534,15 +1534,15 @@
    "place": null
   },
   "pen": {
-   "checked": "2026-12-26T22:37:59Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "men’s moose knuckles parka": {
-   "checked": "2026-12-26T22:37:59Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "moose knuckles park": {
-   "checked": "2026-12-26T22:37:59Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "moose knu": {
@@ -1598,7 +1598,7 @@
    "place": null
   },
   "clit": {
-   "checked": "2026-12-27T00:05:05Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "longchamp": {
@@ -1646,7 +1646,7 @@
    "place": null
   },
   "men’s puf": {
-   "checked": "2026-12-27T00:05:05Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "pra": {
@@ -1690,11 +1690,11 @@
    "place": null
   },
   "women’s cost": {
-   "checked": "2026-12-26T22:37:59Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "women’s coa": {
-   "checked": "2026-12-27T00:05:05Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "alexander. mcqueen shoes": {
@@ -1810,11 +1810,11 @@
    "place": null
   },
   "fpv dro": {
-   "checked": "2026-12-26T22:43:33Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "fpv drones": {
-   "checked": "2026-12-26T22:43:33Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "drones": {
@@ -2025,7 +2025,7 @@
    "place": null
   },
   "mah jon": {
-   "checked": "2026-12-27T00:05:05Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "moose kn": {
@@ -2057,7 +2057,7 @@
    "place": null
   },
   "canada goo": {
-   "checked": "2026-12-27T00:05:05Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "can": {
@@ -2212,11 +2212,11 @@
    "place": null
   },
   "moncler top handle": {
-   "checked": "2026-12-27T00:05:05Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "versace loafer": {
-   "checked": "2026-12-27T00:05:05Z",
+   "checked": "2026-12-27T02:07:18Z",
    "place": null
   },
   "ninja air fryer": {
@@ -3095,7 +3095,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-27T00:05:05Z",
+  "checked": "2026-12-27T02:07:18Z",
   "trips": [
    {
     "depart": "2027-01-16",
@@ -3131,17 +3131,6 @@
     "to": "MCO"
    },
    {
-    "depart": "2027-02-26",
-    "return": "2027-03-01",
-    "from": "LGA",
-    "price": 65,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2602MCO01031?t=F918036234001803634080000178LGAMCO18039327601803942840000168MCOLGA_3290683b3606511d3317b8601ff97dc3_5284&search_date=25122026&expected_price_uuid=01a2af83-1ff9-8030-a585-701c5bb59c21&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-val6VMw1dlA1UKP1ORJUQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=65&marker=824481",
-    "to": "MCO"
-   },
-   {
     "depart": "2027-01-18",
     "return": "2027-01-21",
     "from": "LGA",
@@ -3172,6 +3161,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1601MCO21011?t=F918001368001800147120000172EWRMCO18005565601800566940000173MCOEWR_a4e1cbd990b79e5891029247396aef4b_5953&search_date=22122026&expected_price_uuid=01a29f3b-78ea-8040-a5e6-d7a8f39c1500&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vuImIKYhnxqpwEeQdFyDkQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=72&marker=824481",
+    "to": "MCO"
+   },
+   {
+    "depart": "2027-02-26",
+    "return": "2027-03-01",
+    "from": "LGA",
+    "price": 72,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2602MCO01031?t=F918036234001803634080000178LGAMCO18039327601803942840000168MCOLGA_3290683b3606511d3317b8601ff97dc3_5890&search_date=27122026&expected_price_uuid=01a2b532-962d-8040-a4da-1bfda301f400&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-val6VMw1dlA1UKP1ORJUQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=72&marker=824481",
     "to": "MCO"
    },
    {
