@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-27T08:20:41Z",
+  "checked": "2026-12-27T10:26:52Z",
   "trips": [
    {
     "depart": "2027-02-20",
@@ -201,6 +201,17 @@
     "to": "MIA"
    },
    {
+    "depart": "2027-02-25",
+    "return": "2027-03-03",
+    "from": "EWR",
+    "price": 151,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2502MIA03031?t=AA18035797201803591300000193EWRMIA18040873801804098540000186MIALGA_3fd632c92cd1d4c15b0fdcfa8b305e82_12347&search_date=27122026&expected_price_uuid=01a2b6b2-740d-8040-62d5-8266ea8bafd0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=geUejyc7b0uYWHhwUPFlPA&expected_price_source=share&expected_price_currency=usd&expected_price=151&marker=824481",
+    "to": "MIA"
+   },
+   {
     "depart": "2027-01-26",
     "return": "2027-02-02",
     "from": "LGA",
@@ -209,17 +220,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2601MIA02021?t=AA18009684001800980760000206LGAMIA18015822001801592940000179MIALGA_e9e1b3d058ea2dc1a507f9d898bd5b38_12534&search_date=24122026&expected_price_uuid=01a2a78b-757e-8030-60ae-9cd58e184a7e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pTq-71hdYiIquTP_WyQNZQ&expected_price_source=share&expected_price_currency=usd&expected_price=151&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-01-25",
-    "return": "2027-02-05",
-    "from": "EWR",
-    "price": 152,
-    "airline": "AA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2501MIA05021?t=AA18008796001800891540000199EWRMIA18018379201801849140000187MIAEWR_0577390caf17f1b73eeb47f6a037997f_12396&search_date=26122026&expected_price_uuid=01a2b423-3ab9-8031-668e-de1799f6f7b3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UzM9cPqTZU9KGYm9YTdV2g&expected_price_source=share&expected_price_currency=usd&expected_price=152&marker=824481",
     "to": "MIA"
    }
   ]
@@ -1412,7 +1412,7 @@
    "place": null
   },
   "on clouds": {
-   "checked": "2026-12-27T08:26:19Z",
+   "checked": "2026-12-27T10:26:52Z",
    "place": null
   },
   "ugh": {
@@ -1480,7 +1480,7 @@
    "place": null
   },
   "stuart weitzman under the knee": {
-   "checked": "2026-12-27T07:08:14Z",
+   "checked": "2026-12-27T10:26:52Z",
    "place": null
   },
   "stuart weitzman 50": {
@@ -1492,7 +1492,7 @@
    "place": null
   },
   "stuart weitzman un": {
-   "checked": "2026-12-27T06:52:20Z",
+   "checked": "2026-12-27T10:26:52Z",
    "place": null
   },
   "stuart weitzman under": {
@@ -1560,7 +1560,7 @@
    "place": null
   },
   "suiy": {
-   "checked": "2026-12-27T07:08:14Z",
+   "checked": "2026-12-27T10:26:52Z",
    "place": null
   },
   "rolex": {
@@ -1568,7 +1568,7 @@
    "place": null
   },
   "clu": {
-   "checked": "2026-12-27T07:08:14Z",
+   "checked": "2026-12-27T10:26:52Z",
    "place": null
   },
   "cli": {
@@ -1596,11 +1596,11 @@
    "place": null
   },
   "under armour": {
-   "checked": "2026-12-27T08:26:19Z",
+   "checked": "2026-12-27T10:26:52Z",
    "place": null
   },
   "underamour": {
-   "checked": "2026-12-27T08:26:19Z",
+   "checked": "2026-12-27T10:26:52Z",
    "place": null
   },
   "und": {
@@ -1708,7 +1708,7 @@
    "place": null
   },
   "swea": {
-   "checked": "2026-12-27T08:26:19Z",
+   "checked": "2026-12-27T10:26:52Z",
    "place": null
   },
   "chanel shoes": {
@@ -1716,11 +1716,11 @@
    "place": null
   },
   "chanel pu": {
-   "checked": "2026-12-27T08:26:19Z",
+   "checked": "2026-12-27T10:26:52Z",
    "place": null
   },
   "chanel purse": {
-   "checked": "2026-12-27T08:26:19Z",
+   "checked": "2026-12-27T10:26:52Z",
    "place": null
   },
   "ray bans": {
@@ -2162,7 +2162,7 @@
    "place": null
   },
   "memphisto": {
-   "checked": "2026-12-27T07:02:55Z",
+   "checked": "2026-12-27T10:26:52Z",
    "place": null
   },
   "men’s wat": {
@@ -2206,7 +2206,7 @@
    "place": null
   },
   "cof": {
-   "checked": "2026-12-27T06:57:06Z",
+   "checked": "2026-12-27T10:26:52Z",
    "place": null
   },
   "bugatchi duffle": {
@@ -3081,7 +3081,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-27T08:20:41Z",
+  "checked": "2026-12-27T10:26:52Z",
   "trips": [
    {
     "depart": "2027-01-16",
