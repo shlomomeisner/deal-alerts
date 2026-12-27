@@ -739,8 +739,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T07:11:12Z",
-   "last": "2026-12-27T08:47:38Z"
+   "news_at": "2026-12-27T10:42:02Z",
+   "last": "2026-12-27T10:42:02Z"
   },
   {
    "q": "Cordoba",
@@ -912,7 +912,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T08:47:40Z",
-   "last": "2026-12-27T08:47:40Z"
+   "last": "2026-12-27T10:42:03Z"
   },
   {
    "q": "Pai",
@@ -921,7 +921,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T08:52:47Z",
-   "last": "2026-12-27T08:52:47Z"
+   "last": "2026-12-27T10:42:05Z"
   },
   {
    "q": "Pana",
@@ -1692,8 +1692,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T07:05:49Z",
-   "last": "2026-12-27T08:47:33Z"
+   "news_at": "2026-12-27T10:41:57Z",
+   "last": "2026-12-27T10:41:57Z"
   },
   {
    "q": "Lego",
@@ -1837,12 +1837,6 @@
      "exact": false
     },
     {
-     "title": "Amazon’s Secret Designer Sale Has Oprah’s Go-To Denim Brand and More Chic Winter Staples Up to 65% Off",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtelFxOFdpZGpkZ3NhVU5DajNpMVdUOGxwSjVMRmFVZmRDQldqb0pRYnJWU1pvSUFTZHJZZmUzS3RnLVVUcnl5TDlPVEgzM3p3a0FYcHhwOER5ckRYWWdFckZxNHBLM0NaUTVFbzlmUkFwT1NNY3R6Vg?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
      "title": "PHOTOS: 7,000 alleged designer fakes seized from Gwinnett discount store - WSB-TV",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00YXM4OWtsSGVrM21tSWlybTVRdTJYbU9qSDBoSEk4MWtXY2VnQVJMamVHWlF0eEVTYzZYOXFVa2lmaHBOczZTekUxa3Q4aS1wRkRZaXRmODIyZzVIaVZYR2lrWW5mNzJkNFVmWmVRSEl1VEdEclUxdjN2bkNmbG8?oc=5",
      "upcoming": false,
@@ -1865,10 +1859,16 @@
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jdWxRTGxlVjcxblhuVUluNGZoa1VJSzV6UjFSMHhWZTdGbmhYakd5QmwtRmdZRlJSSGRoeXpISmNaeVVrcVJ5RjJzWkVuaDhrVFRWS3FBN282YlgtMVBxam9ZMFJfc2VMUGxHeHZMN0JGTTg?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "PSA: Macy’s End-of-Year Sale Is Hiding 500+ Designer Fashion Deals — Shop Coach, Ralph Lauren and More",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQTdpcnd0SHpyRlRUaHkzLThFaVlid1BiSFRPYWU2cVhqZVRhUHRCUEc1WnFSbTAtcGJEdzlOODZVUHo2dlg5VDd2WmVZMHJqN2JObU91WFVBelVJdEQ1MjdPb3YyMmk5TUpkTzlPOWxjc3cyajBjZm9vV20zRVFLcGctQzk4WDQwVWI1QVFOTHZyU094?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-27T07:05:46Z",
-   "last": "2026-12-27T08:47:31Z"
+   "news_at": "2026-12-27T10:41:54Z",
+   "last": "2026-12-27T10:41:54Z"
   },
   {
    "q": "Ski helma",
@@ -2181,7 +2181,7 @@
     }
    ],
    "news_at": "2026-12-27T08:47:35Z",
-   "last": "2026-12-27T08:47:35Z"
+   "last": "2026-12-27T10:41:59Z"
   },
   {
    "q": "Canada goo",
@@ -2244,8 +2244,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T07:05:52Z",
-   "last": "2026-12-27T08:47:37Z"
+   "news_at": "2026-12-27T10:42:00Z",
+   "last": "2026-12-27T10:42:00Z"
   },
   {
    "q": "Rudsak Dallas sr",
@@ -2704,7 +2704,7 @@
     }
    ],
    "news_at": "2026-12-27T08:52:49Z",
-   "last": "2026-12-27T08:52:49Z"
+   "last": "2026-12-27T10:42:07Z"
   },
   {
    "q": "Flights from jfk to Tlv",
@@ -2732,6 +2732,6 @@
    "last": "2026-12-27T08:53:00Z"
   }
  ],
- "auto_i": 150,
+ "auto_i": 162,
  "inbox_since": 1798367514672
 }
