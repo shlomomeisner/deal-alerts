@@ -4,15 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Sne",
-   "at": "2026-12-21T20:08:27Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-27T15:35:30Z",
-   "last": "2026-12-27T15:35:30Z"
-  },
-  {
    "q": "Aiprods",
    "at": "2026-12-21T20:08:27Z",
    "done": 0,
@@ -792,8 +783,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T12:06:39Z",
-   "last": "2026-12-27T14:00:07Z"
+   "news_at": "2026-12-27T16:04:08Z",
+   "last": "2026-12-27T16:04:08Z"
   },
   {
    "q": "Fishman",
@@ -1324,7 +1315,7 @@
     }
    ],
    "news_at": "2026-12-27T13:59:59Z",
-   "last": "2026-12-27T13:59:59Z"
+   "last": "2026-12-27T16:04:01Z"
   },
   {
    "q": "bes",
@@ -1333,7 +1324,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T14:00:01Z",
-   "last": "2026-12-27T14:00:01Z"
+   "last": "2026-12-27T16:04:03Z"
   },
   {
    "q": "beds",
@@ -1361,7 +1352,7 @@
     }
    ],
    "news_at": "2026-12-27T14:00:04Z",
-   "last": "2026-12-27T14:00:04Z"
+   "last": "2026-12-27T16:04:05Z"
   },
   {
    "q": "Israel",
@@ -1920,8 +1911,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T12:06:37Z",
-   "last": "2026-12-27T14:00:05Z"
+   "news_at": "2026-12-27T16:04:06Z",
+   "last": "2026-12-27T16:04:06Z"
   },
   {
    "q": "Shabbos show",
@@ -2161,7 +2152,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T13:59:58Z",
-   "last": "2026-12-27T13:59:58Z"
+   "last": "2026-12-27T16:04:00Z"
   },
   {
    "q": "Mah jon",
@@ -2465,8 +2456,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T12:06:42Z",
-   "last": "2026-12-27T14:06:28Z"
+   "news_at": "2026-12-27T16:04:11Z",
+   "last": "2026-12-27T16:04:11Z"
   },
   {
    "q": "Zimmer",
@@ -2975,8 +2966,24 @@
    "news": [],
    "news_at": "2026-12-27T14:43:23Z",
    "last": "2026-12-27T14:43:23Z"
+  },
+  {
+   "q": "Gymshark puffer",
+   "at": "2026-12-27T16:03:56Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "SaleSpy: Take A Peek At the Gymshark Warehouse Sale",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWFKR2R2YmpzRF9xYmcyOW5zanVubC12bEZhelBSTnN2VWhFZ20tQXgwTlJKYUJ1MEpiZjNpaG5vNVhKU1c2aE5mcWlidFlXWDlaZ3JxSlg4VFBoR01VbWgxRUVYcnhxeFJ3bV9XX1l0T0QtemZCUEIxZU9PeEJzaWRxSm5PZkpnanI5b2hMX1dqdUdX?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-27T16:03:59Z",
+   "last": "2026-12-27T16:03:59Z"
   }
  ],
- "auto_i": 6,
- "inbox_since": 1798386931293
+ "auto_i": 18,
+ "inbox_since": 1798387429288
 }
