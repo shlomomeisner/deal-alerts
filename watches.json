@@ -10,7 +10,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T11:43:18Z",
-   "last": "2026-12-27T11:43:18Z"
+   "last": "2026-12-27T13:33:21Z"
   },
   {
    "q": "Aiprods",
@@ -473,7 +473,7 @@
     }
    ],
    "news_at": "2026-12-27T11:36:10Z",
-   "last": "2026-12-27T11:36:10Z"
+   "last": "2026-12-27T13:33:14Z"
   },
   {
    "q": "Und",
@@ -630,7 +630,7 @@
     }
    ],
    "news_at": "2026-12-27T11:43:15Z",
-   "last": "2026-12-27T11:43:15Z"
+   "last": "2026-12-27T13:33:20Z"
   },
   {
    "q": "Men’s puf",
@@ -900,7 +900,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T11:36:11Z",
-   "last": "2026-12-27T11:36:11Z"
+   "last": "2026-12-27T13:33:16Z"
   },
   {
    "q": "Paj",
@@ -909,7 +909,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T11:36:14Z",
-   "last": "2026-12-27T11:36:14Z"
+   "last": "2026-12-27T13:33:18Z"
   },
   {
    "q": "Pajar coa",
@@ -1714,8 +1714,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T09:34:16Z",
-   "last": "2026-12-27T11:36:06Z"
+   "news_at": "2026-12-27T13:33:11Z",
+   "last": "2026-12-27T13:33:11Z"
   },
   {
    "q": "Goldengoo",
@@ -1723,8 +1723,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T09:34:17Z",
-   "last": "2026-12-27T11:36:07Z"
+   "news_at": "2026-12-27T13:33:12Z",
+   "last": "2026-12-27T13:33:12Z"
   },
   {
    "q": "Shabbos dress",
@@ -2265,9 +2265,22 @@
    "at": "2026-12-25T15:54:20Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-27T09:41:28Z",
-   "last": "2026-12-27T11:36:12Z"
+   "news": [
+    {
+     "title": "Hans Zimmer Chicago tickets on sale at United Center",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb0l6R2JZOXZnaHRwSGxuRV90aXBoR0hxdEVxMVlQQkpfcUt0M1hUaGNsM0kzTkM3cFVxdWtqTUlwWFl6a0dSbUY5VUJabkRzSG5LVmNoMjFEQ1lVWFIzeVpjdGhSZmRNbFVKX1RPa1V2cVFfVkl0MGV1QjMtNlM5TnZWa1JUSVphVHBjTEFDaGRkQQ?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Hans Zimmer Los Angeles tickets on sale at Crypto.com Arena",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeVZTVFU0MnU4dWxTYVV6RzloX1ZTTDRPX1RldWhCM0NqRlBzM1FybzYzM1BLTjFfSktQejhBU2ZLWENoRE9QcnlzTzRZaFVFWVFfLWNoaC1DZldZTDJEdDhINW00akJTYVpwTTlYZHM1TzllaVdMdk1QQkhJQ0ZndVlWaEstcmx0V1QyMndqQ2NUM2hkMHRNb09XOA?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-27T13:33:17Z",
+   "last": "2026-12-27T13:33:17Z"
   },
   {
    "q": "Espresso Machi ea",
@@ -2700,6 +2713,6 @@
    "last": "2026-12-27T12:47:45Z"
   }
  ],
- "auto_i": 108,
- "inbox_since": 1798377685686
+ "auto_i": 120,
+ "inbox_since": 1798378350081
 }
