@@ -682,8 +682,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T15:44:23Z",
-   "last": "2026-12-27T17:53:17Z"
+   "news_at": "2026-12-27T19:46:13Z",
+   "last": "2026-12-27T19:46:13Z"
   },
   {
    "q": "bac",
@@ -1180,8 +1180,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T15:50:09Z",
-   "last": "2026-12-27T17:58:45Z"
+   "news_at": "2026-12-27T19:46:18Z",
+   "last": "2026-12-27T19:46:18Z"
   },
   {
    "q": "printer",
@@ -1515,7 +1515,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T17:53:03Z",
-   "last": "2026-12-27T17:53:03Z"
+   "last": "2026-12-27T19:45:59Z"
   },
   {
    "q": "Women’s closed toe fold high heels",
@@ -1561,7 +1561,7 @@
     }
    ],
    "news_at": "2026-12-27T17:53:10Z",
-   "last": "2026-12-27T17:53:10Z"
+   "last": "2026-12-27T19:46:06Z"
   },
   {
    "q": "Women’s closed toe gold high heels",
@@ -1607,7 +1607,7 @@
     }
    ],
    "news_at": "2026-12-27T17:53:14Z",
-   "last": "2026-12-27T17:53:14Z"
+   "last": "2026-12-27T19:46:09Z"
   },
   {
    "q": "Golden goodw",
@@ -1632,7 +1632,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T17:58:47Z",
-   "last": "2026-12-27T17:58:47Z"
+   "last": "2026-12-27T19:46:20Z"
   },
   {
    "q": "Golden goose",
@@ -2144,16 +2144,10 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52YXFkTnlaaXhaLXRVaXRSWlhna2xZZVFWcHVLLWx5enNJQ2ZoUzhNZERhRFRjQUVNUVB6dFl6eWhlbEhRa1lkY3pPNlBYU0hpeE1fV3NHWjhHUkRGTG45NVd1QkFKWEdVdnN6MA?oc=5",
      "upcoming": true,
      "exact": false
-    },
-    {
-     "title": "The Point-Of-Sale Migration Is Coming: Start Evaluating Now",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSjNlVF9RSUw1WFdNQ0dkMlRHd1J3ZXdONFpHeUJyZVAtbmwzeW1PaExEcmU4cXRJSjJmaGwydnFnOEtqTlViclJVVC1JYWhlUHRmcGZTdGZxb3JfOThzMGIyUnVzTFpsa0x1bjYwcjlGSHMwdVdRc2FTZkZxekE5RFhrMjhGVVVNQXlVdlcwbWcxUUp0cTkzWmpteTkwaHM?oc=5",
-     "upcoming": true,
-     "exact": false
     }
    ],
-   "news_at": "2026-12-27T15:44:13Z",
-   "last": "2026-12-27T17:53:05Z"
+   "news_at": "2026-12-27T19:46:02Z",
+   "last": "2026-12-27T19:46:02Z"
   },
   {
    "q": "Tods shoes",
@@ -2617,6 +2611,12 @@
    "watch": false,
    "news": [
     {
+     "title": "Fjallraven’s Insulated Skogso Jacket Is 30% Off at REI",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeTJpaVlINjB0bVlGMklma3V6OFRDR3NpbUhsbl9WclBYZHh0WHh0VlI4ckN4bHJoMWVNbk1EM2dxcnBJR20wQk5YWTJmeGwwUzBua3ctZ0Jmdy1wSlV6WjlGVUdRWUROaklET1NvdzZwUjEtSE5pZXhJblNiVzJzOXNRZU9uY05MVmNsTTBZQWowb2ZpMWEyX3h1eHdHX1Y5VHdZ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
      "title": "Nordstrom Rack Is Selling a $599 Wool Coat for 75% Off, and It Looks Designer",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcndfa1lZWWh4Q2d1ZUhxZFpJNzMtVk44LVhXLWtoWkd4OGpvenpiV0o1cTJfZkFVdHk0Nm5mUTRwTXlNOUpVdnRqdDB4Q2FIaTlrS1FHaW5YLWlzcXpfbV9mQmdBZlFpbnhnSHAycUZqNWNXemNvTE4zR0EtdmdyMnBwSW1felJiNFo0MzJ3?oc=5",
      "upcoming": false,
@@ -2625,12 +2625,6 @@
     {
      "title": "Walmart’s $48 Waterproof Winter Coat Is ‘Designed for Extreme Cold’ and on Sale for 32% Off",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMEd3b3RHN2N5d3pBMHpzVEpJMkp2blRxOWJGWnlyY0ZmQUQ1bW11OVc4NlNNSlhkUnRSUFhKeHZyUXpKOWFvcUZJNjBhQ3lBVk9RNHNzc25uTjkyaFZfWVFJZVFYZzYzTklMdjFoVndudF9rM1JCWHRXWGJRVXRqa1BxRVQwRFFTajlNYk9SaURUZXZBRHc?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Fjallraven’s Insulated Skogso Jacket Is 30% Off at REI",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeTJpaVlINjB0bVlGMklma3V6OFRDR3NpbUhsbl9WclBYZHh0WHh0VlI4ckN4bHJoMWVNbk1EM2dxcnBJR20wQk5YWTJmeGwwUzBua3ctZ0Jmdy1wSlV6WjlGVUdRWUROaklET1NvdzZwUjEtSE5pZXhJblNiVzJzOXNRZU9uY05MVmNsTTBZQWowb2ZpMWEyX3h1eHdHX1Y5VHdZ?oc=5",
      "upcoming": false,
      "exact": false
     },
@@ -2647,14 +2641,14 @@
      "exact": false
     },
     {
-     "title": "PSA: Lululemon’s Winter Sale Has Markdowns on Jackets, Joggers, Bags and More, from $9",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZR0RaOUc3SWR2RE1uUFBKc3Z5NjNoWUppMjVmVVBoTDhSTlB5ZGhELWRUNUR5dWFoMW81X3F6VXdGd1hweUwxNXh4WmhHellQaTBRX3lqQXlGWXBCbmRJckVITXZlejNvYmluWF8zZw?oc=5",
+     "title": "Barbour’s Quilted Corden Jacket Is 35% Off at Nordstrom",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ3pIVmR6b1RMMEdXNmpGOWVqSzZGYzBVclh3cklPNWhlWmRhTUFUSm9GYXZxa3pTcVBIQzQ5bDQ4ekxiM2JyVE1iQUtXUmNSbWIyZWt0bHZ2QTlGXzk2ZFh6emF6SXQ3UEdDZ2xtQ0RqQXA3TFZveWpGLUl3VFB1dnFtMW8xcEVx?oc=5",
      "upcoming": false,
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T15:50:07Z",
-   "last": "2026-12-27T17:53:19Z"
+   "news_at": "2026-12-27T19:46:17Z",
+   "last": "2026-12-27T19:46:17Z"
   },
   {
    "q": "AirPods",
@@ -2985,6 +2979,6 @@
    "last": "2026-12-27T18:41:03Z"
   }
  ],
- "auto_i": 48,
- "inbox_since": 1798400385247
+ "auto_i": 60,
+ "inbox_since": 1798400737946
 }
