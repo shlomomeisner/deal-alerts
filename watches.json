@@ -531,8 +531,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T02:20:40Z",
-   "last": "2026-12-27T04:06:08Z"
+   "news_at": "2026-12-27T06:04:49Z",
+   "last": "2026-12-27T06:04:49Z"
   },
   {
    "q": "Men’s hoo",
@@ -725,7 +725,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T04:06:10Z",
-   "last": "2026-12-27T04:06:10Z"
+   "last": "2026-12-27T06:04:51Z"
   },
   {
    "q": "Urb",
@@ -1159,8 +1159,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-27T02:26:09Z",
-   "last": "2026-12-27T04:14:11Z"
+   "news_at": "2026-12-27T06:04:56Z",
+   "last": "2026-12-27T06:04:56Z"
   },
   {
    "q": "Samsonite",
@@ -1286,10 +1286,16 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbEtWcEVXOXEyUm5Pc0c0LW1DY1BWZjNrZElMQUNlSXRMeXB4Zk9pVWcwanZkV1Qydk5Rd3pOeDAwZ0MwSzlfT1B1OElMWWNBUnR5ZzVjSGJ6V0FBN2VnZkU2ZWtkUkE3aDlIUnNJM0p5OEFuTUU5R0szU0dtMzY3dE1jM0xuVXdLcUhMZkNVbE5jMEhsYUx1RTFhUnBBOFo4cEdwX1lieUxHQnRqU0tubHNkZ0JrNmM?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "Saint Levant tickets on sale in Chicago",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT00wMF80Y3FVdlJ0ZDRsaGMyZXJpdHI2SG5BeGFGbjhqall2ZVRvd2l3MThIU0xpMXB4S2t0MkRSQUEzTzB2NGZKNEtpdTJ4MEdSRW4xSEpwbW45cG1GcTRkblM5RnA2OWk5YjRiR2tXV251bjcyM1VUWjFuRGlTQg?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-27T02:20:36Z",
-   "last": "2026-12-27T04:06:03Z"
+   "news_at": "2026-12-27T06:04:45Z",
+   "last": "2026-12-27T06:04:45Z"
   },
   {
    "q": "Flights president week",
@@ -1434,7 +1440,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T04:06:06Z",
-   "last": "2026-12-27T04:06:06Z"
+   "last": "2026-12-27T06:04:47Z"
   },
   {
    "q": "Women Stuart weitzman",
@@ -1443,7 +1449,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T04:14:10Z",
-   "last": "2026-12-27T04:14:10Z"
+   "last": "2026-12-27T06:04:54Z"
   },
   {
    "q": "Women Stuart weitzman gold high heels",
@@ -1988,7 +1994,7 @@
     }
    ],
    "news_at": "2026-12-27T04:06:05Z",
-   "last": "2026-12-27T04:06:05Z"
+   "last": "2026-12-27T06:04:47Z"
   },
   {
    "q": "New yor",
@@ -2069,7 +2075,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T04:06:11Z",
-   "last": "2026-12-27T04:06:11Z"
+   "last": "2026-12-27T06:04:52Z"
   },
   {
    "q": "Tods shoe",
@@ -2762,6 +2768,6 @@
    "last": "2026-12-27T04:14:22Z"
   }
  ],
- "auto_i": 129,
- "inbox_since": 1798350834056
+ "auto_i": 141,
+ "inbox_since": 1798351352005
 }
