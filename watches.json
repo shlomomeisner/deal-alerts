@@ -409,8 +409,8 @@
    "done": 0,
    "watch": true,
    "news": [],
-   "news_at": "2026-12-27T04:38:32Z",
-   "last": "2026-12-27T06:34:24Z"
+   "news_at": "2026-12-27T08:13:23Z",
+   "last": "2026-12-27T08:13:23Z"
   },
   {
    "q": "Skiing",
@@ -968,16 +968,23 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T06:34:30Z",
-   "last": "2026-12-27T06:34:30Z"
+   "last": "2026-12-27T08:13:28Z"
   },
   {
    "q": "Bel",
    "at": "2026-12-23T11:25:46Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-27T04:45:56Z",
-   "last": "2026-12-27T06:39:38Z"
+   "news": [
+    {
+     "title": "Éclosion de L'heure Bleue (2026) by François Bel - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZSS01WFNvZGpEdEU2UWV1VjZwdzIxSWpfVzF2OVZQUDNZYTdJcTA0dUdnYmdXSHhUUG5jV3UtM0w0eWVGOWdMa3diWmgtNlBEaVpQVDdvSVJzU0NnUklLMnJHMVE3c1RpNThqVEpIWEZZSTNMZ1E?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-27T08:13:32Z",
+   "last": "2026-12-27T08:13:32Z"
   },
   {
    "q": "Swea",
@@ -1493,8 +1500,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T04:45:58Z",
-   "last": "2026-12-27T06:39:39Z"
+   "news_at": "2026-12-27T08:13:34Z",
+   "last": "2026-12-27T08:13:34Z"
   },
   {
    "q": "Prada cologne",
@@ -2220,7 +2227,7 @@
     }
    ],
    "news_at": "2026-12-27T06:34:32Z",
-   "last": "2026-12-27T06:34:32Z"
+   "last": "2026-12-27T08:13:29Z"
   },
   {
    "q": "Dji. Me",
@@ -2662,7 +2669,7 @@
     }
    ],
    "news_at": "2026-12-27T06:34:34Z",
-   "last": "2026-12-27T06:34:34Z"
+   "last": "2026-12-27T08:13:31Z"
   },
   {
    "q": "bose headphones",
@@ -2781,7 +2788,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T06:34:27Z",
-   "last": "2026-12-27T06:34:27Z"
+   "last": "2026-12-27T08:13:25Z"
   },
   {
    "q": "loewe loafer",
@@ -2790,7 +2797,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T06:34:29Z",
-   "last": "2026-12-27T06:34:29Z"
+   "last": "2026-12-27T08:13:27Z"
   },
   {
    "q": "Cof",
@@ -2872,6 +2879,6 @@
    "last": "2026-12-27T07:15:59Z"
   }
  ],
- "auto_i": 39,
- "inbox_since": 1798358893866
+ "auto_i": 51,
+ "inbox_since": 1798359078198
 }
