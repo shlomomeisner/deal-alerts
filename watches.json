@@ -19,7 +19,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T17:25:16Z",
-   "last": "2026-12-27T17:25:16Z"
+   "last": "2026-12-27T19:21:31Z"
   },
   {
    "q": "Stuart weitzman under",
@@ -247,6 +247,12 @@
    "watch": false,
    "news": [
     {
+     "title": "C-130J Sale to Libya: US Pitches $6B Deal, CNN Reports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX0VLSmZUOGJXN3JtOURxTjUxOVExRWJyZ1kwN3hRT09uRzdEOVBiWEJqNllEM0x2T0NGZUw1STUwMENYbWxBS3dyVmNLci1lQ1JneDBMdWM0a3hPb0Q5NjJIWUpDcjVjVnl5WjdlRUlDazRVV1FMdEtCY1RGWUdfMTdiS1RfckxMMmZEZXBFanFFXzJFV0hTc1BKSnY?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
      "title": "Notice of Sale C",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaGdNamg4azJNUGd6MklZdmxjNDZ2bVR4dGZISXg1bVJUX0JydkZMNjZ0SFplMmxuQU51aUpqbW9ITWdReUY1U3BmOWZNdV85enJpVkYtTEdyS1ZSaFBSWUsxZ3BUNHdFUXBmeF9CVGt0bjFIV0ljWnFOZFBfUlRZTTdoMlRnYWM0eUhMSWxGQnFNU3ZqbW9ZMHFGLVdDa2p1OGFHalJSaEFnaG9VajBIbDdn?oc=5",
      "upcoming": false,
@@ -255,12 +261,6 @@
     {
      "title": "Westbridge Confirms C$15.255 Million Received on Closing of Red Willow Sale",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUUNISXBmTTVIY21rLUV3RzhicnY0NllBelVvWXRhbFNwUnhYT19vSjVTdXFnNEhONTN3empUQVZoOGFyR2ZXNW40ZjFoZzJReVdoYUJYWHBuLUQyX0lQU1pIUmhqTFhEWjBiVzJlaWlsbm9YS3ZrcHVJNmZXZkZHcVVtU3NVenpBYjBCLUV3Q0Y0LTN4LUx0bEk4SkRKb2EyX0E5TVh5VkxoTmVaeEstR0pnQy1Na3g5QVd3QVdyWlE2Z3FkRXY5ZXZHeVQ3Mkk?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "US Pitches $6B C-130J Sale to Libya’s Rival Armies, CNN Reports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0h2c182X2tlUXdBT2REVHZqT1Vpc21OTmVCSms5M25xYUdfSElSSEc5MHQyTWhfVlpjbWk4aXR4MTFsLVVRZ1VadVp5clNlYTBtMEJKcFY3RkdlZXFTRk5NaVdRc1hYRWk3QUliNURHTnBCOUtfdFlHcllTZjE1X0lRTHZwZzVhTFRLMGVERDB1RUlxd1NLMnNPRG0?oc=5",
      "upcoming": false,
      "exact": true
     },
@@ -283,8 +283,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-27T15:14:28Z",
-   "last": "2026-12-27T17:25:23Z"
+   "news_at": "2026-12-27T19:21:40Z",
+   "last": "2026-12-27T19:21:40Z"
   },
   {
    "q": "Suiy",
@@ -1352,7 +1352,7 @@
     }
    ],
    "news_at": "2026-12-27T17:25:26Z",
-   "last": "2026-12-27T17:25:26Z"
+   "last": "2026-12-27T19:21:43Z"
   },
   {
    "q": "Flights president week",
@@ -1496,8 +1496,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T15:14:32Z",
-   "last": "2026-12-27T17:33:40Z"
+   "news_at": "2026-12-27T19:21:44Z",
+   "last": "2026-12-27T19:21:44Z"
   },
   {
    "q": "Women Stuart weitzman",
@@ -1964,8 +1964,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T15:14:22Z",
-   "last": "2026-12-27T17:25:18Z"
+   "news_at": "2026-12-27T19:21:34Z",
+   "last": "2026-12-27T19:21:34Z"
   },
   {
    "q": "Miken freak bat",
@@ -2044,12 +2044,6 @@
      "exact": true
     },
     {
-     "title": "Amazon Canada's Boxing Day sale is live — and we spotted tons of epic Apple deals, including iPads and AirPods, starting under $100",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNElMbFdUXzJUVlNMMzFwNVJ6OEpDWkU4TXlZUjh4WHhWYV96RXFCaTFiZUhCc1JVNFFFN3hiVlJEQ0g0VF9hX2plQVFaOUJ5cllQQVZnZ3JJRjF2SldBanZSSGRYclcyRkg0bDluWmVrM1Q5MzNNb3BjQTA3cnU5QmF6N05mOVNRRXphVmpmX01NaFdraXBQOTV4SFlJRUxvaVR3VldwcGVlbGhpQUhvV2h1ZjZBQVdwVGQyTTJrNGx3SzI4UjZTa3FQaHFRaTJWRHNoTTZRT3RjTzhwTG91a1FFRFVIZURTX3lGaUk2SVpvV1NBSG45M1E0cDc?oc=5",
-     "upcoming": true,
-     "exact": true
-    },
-    {
      "title": "US approves possible sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkF0X3hWRUR5SWVoVldrZndYZGdtWHE3Sl9OR0ppSXJmVHY0ZE40QnRYRnBYMk40S1Vja2Q1b1V2aTk3RnpHNkpwR3h1Y0pjdjBFVEF6Mm9wQjd0bHBJSnhKSjkzeVhJRW1COGV6bGxqc3FZM01Ja0tPNUs4eGlNRGRqX1Z6cTZtNzhUZzJuN2owRnZzRXBWc3hmeF9HNVJJRGNmazc2TWs3Sl9uNHUxcw?oc=5",
      "upcoming": false,
@@ -2062,20 +2056,26 @@
      "exact": true
     },
     {
+     "title": "Canada eyes 16 Black Hawks for special forces as US approves possible $1.3B sale",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYlBsVkVlbjNwRU9STjltSWlBeWhlcTNUWG9zWGU5WEgtbFBST2QyVWJEQktpU3NJS2pJX1Bfay1oeG9ZZ012bHdGUkplYi1ZSlJHY0VMOFlJZS13TUpNdXVNQnA0OVdWVzZJNnEwbGxNbzBIeW9tMnF2SWFRRGdVd2E0em5yYWl2aF8zTXhtbnNxdDgwQkNsME9lbUpqeXBGZDJ3MWtaMEtSaUMxYlZzSDAyb1HSAboBQVVfeXFMT0lkVFN2bXhSM1pFYjZjQ0NNci1qU2w1RDk2Y0l1RVc3XzM4OWh3T2dMYlJxeUVQQzdjRkM3Tnp3QzEtLXRicW9PbXg5TGhUZ3lQaWdMZkFMU2M5SzZKRHBSUU1hcTlRclV0Z1NhRm9CZlRSaEdYSmJFaG9yRWlYUE41R0F2UmZ2aGZpaVd1SUdjclR5MTBtNWtCRExwQXRnTjJIT3BXbDRDTUJqQ0JuUExsZHRFZ0JwUHpn?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
      "title": "U.S. clears sale of 16 Black Hawk helicopters to Canada",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDRDb1ZkX0FDaVJsOVFmSDcyYndqaWFEMzlweEVXRnVadk1FZGsxYkI3YVU0NmZuTVU2bkpzTHRQVmNOMUpJNzBnYjR5bDh6LUlKRG55cFFuSl9ELWZBVXZpQUhUeVpJSnFIV2FPVXg0UHh0V3hBb2g3M2Z2VlJUMXh2NzI5NFHSAYwBQVVfeXFMTTN2em0xVF9GWVhmVTNvcFJUSHkxS2gtT25lekZEWmEyR1pmWGRmWW5HQ3BkWldsZjVVZzFlUEE1Z2V0ck1DbDdMYldXem85SENnUDhDYzNJM0pIX3FDTHBfSE5QMm9nQXRvby0xbDJCYmxZT1lxUEVYRmxYQkpjU0hRZXluSjg4anhLUWQ?oc=5",
      "upcoming": false,
      "exact": true
     },
     {
-     "title": "Canada eyes 16 Black Hawks for special forces as US approves possible $1.3B sale",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYlBsVkVlbjNwRU9STjltSWlBeWhlcTNUWG9zWGU5WEgtbFBST2QyVWJEQktpU3NJS2pJX1Bfay1oeG9ZZ012bHdGUkplYi1ZSlJHY0VMOFlJZS13TUpNdXVNQnA0OVdWVzZJNnEwbGxNbzBIeW9tMnF2SWFRRGdVd2E0em5yYWl2aF8zTXhtbnNxdDgwQkNsME9lbUpqeXBGZDJ3MWtaMEtSaUMxYlZzSDAyb1HSAboBQVVfeXFMT0lkVFN2bXhSM1pFYjZjQ0NNci1qU2w1RDk2Y0l1RVc3XzM4OWh3T2dMYlJxeUVQQzdjRkM3Tnp3QzEtLXRicW9PbXg5TGhUZ3lQaWdMZkFMU2M5SzZKRHBSUU1hcTlRclV0Z1NhRm9CZlRSaEdYSmJFaG9yRWlYUE41R0F2UmZ2aGZpaVd1SUdjclR5MTBtNWtCRExwQXRnTjJIT3BXbDRDTUJqQ0JuUExsZHRFZ0JwUHpn?oc=5",
+     "title": "US approves sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWTdZWktRTUEzbldxLVNxSXptTHVfNjVwY2pwNWpiNGhwM1ZPSVl3ZXpRNWJIV2hEbS1vVVFfQmtiMXJhc3VpUllZWUljWjVXdUowM3FrNGZfck1mMHJzck1ndlBsbl9IMlRReTRVNi1hS1lWUm5WeGpQekFoWUlvTEpLOFUzcnRBSXVMc3ljSzE4WmQ1QnB3YUM1V3Bfd2RKN0pGYmtZUjJnNWJIVGJOcFJuZw?oc=5",
      "upcoming": false,
      "exact": true
     }
    ],
-   "news_at": "2026-12-27T15:20:49Z",
-   "last": "2026-12-27T17:33:42Z"
+   "news_at": "2026-12-27T19:21:46Z",
+   "last": "2026-12-27T19:21:46Z"
   },
   {
    "q": "New yor",
@@ -2131,7 +2131,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T17:25:21Z",
-   "last": "2026-12-27T17:25:21Z"
+   "last": "2026-12-27T19:21:38Z"
   },
   {
    "q": "Start weitzman boots",
@@ -2897,8 +2897,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T15:14:24Z",
-   "last": "2026-12-27T17:25:19Z"
+   "news_at": "2026-12-27T19:21:36Z",
+   "last": "2026-12-27T19:21:36Z"
   },
   {
    "q": "Alexander mcq",
@@ -2985,6 +2985,6 @@
    "last": "2026-12-27T18:41:03Z"
   }
  ],
- "auto_i": 0,
- "inbox_since": 1798398770484
+ "auto_i": 12,
+ "inbox_since": 1798399248448
 }
