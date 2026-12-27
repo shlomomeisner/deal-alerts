@@ -1868,7 +1868,7 @@
    "place": null
   },
   "goldenhoo": {
-   "checked": "2026-12-27T20:47:24Z",
+   "checked": "2026-12-27T22:49:20Z",
    "place": null
   },
   "golden goo": {
@@ -3093,7 +3093,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-27T20:47:24Z",
+  "checked": "2026-12-27T22:49:20Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -3109,12 +3109,12 @@
    {
     "depart": "2027-01-18",
     "return": "2027-01-21",
-    "from": "LGA",
-    "price": 70,
+    "from": "EWR",
+    "price": 69,
     "airline": "F9",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1801MCO21011?t=F918002538001800264480000178LGAMCO18005565601800566940000173MCOEWR_f32d19d4c3b6e29a7e5beec2f77dc0f9_5727&search_date=26122026&expected_price_uuid=01a2b3ec-e00a-8040-22b7-efbc22ce2f5f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DR_bSlp2OjGTQ6k4U-EbOA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=70&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC1801MCO21011?t=F918003096001800319920000172EWRMCO18005550601800565140000168MCOLGA_e5508c1d2bd1a56715beae041da76cc6_5674&search_date=27122026&expected_price_uuid=01a2b94f-c871-8030-e259-7938f2cf682c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=r_EXtDcGHvTyJ4zXyvAFwQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=69&marker=824481",
     "to": "MCO"
    },
    {
@@ -3357,6 +3357,17 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/HPN1601PBI18011?t=MX18001287001800208080001323HPNRDUDJT18003007201800392400001528DJTRDUHPN_04fa3f4006b2eedd0c0a7b77501e87f8_29436&search_date=27122026&expected_price_uuid=01a2b8ab-20d3-8040-60f3-f44b5dba825d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-qHsNc1y1uFJ6-fp-3jYPg&expected_price_source=share&expected_price_currency=usd&expected_price=360&marker=824481",
+    "to": "PBI"
+   },
+   {
+    "depart": "2027-01-15",
+    "return": "2027-01-18",
+    "from": "HPN",
+    "price": 463,
+    "airline": "MX",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/HPN1501PBI18011?t=MX18000423001800124260001366HPNRDUDJT18003007201800392400001528DJTRDUHPN_d91c5dc95cf0acc7113a8f27f5abdf47_37992&search_date=27122026&expected_price_uuid=01a2b9a4-a8ff-8040-6438-3d6c5b685e9d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=e6Ijlj8x9P-DU22xcdMv7w&expected_price_source=share&expected_price_currency=usd&expected_price=463&marker=824481",
     "to": "PBI"
    }
   ]
