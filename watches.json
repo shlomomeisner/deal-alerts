@@ -749,7 +749,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T12:06:39Z",
-   "last": "2026-12-27T12:06:39Z"
+   "last": "2026-12-27T14:00:07Z"
   },
   {
    "q": "Fishman",
@@ -934,7 +934,7 @@
     }
    ],
    "news_at": "2026-12-27T12:00:04Z",
-   "last": "2026-12-27T12:00:04Z"
+   "last": "2026-12-27T13:59:54Z"
   },
   {
    "q": "Swea",
@@ -1241,9 +1241,16 @@
    "at": "2026-12-24T04:06:21Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-27T10:04:20Z",
-   "last": "2026-12-27T12:00:09Z"
+   "news": [
+    {
+     "title": "WFW advises re.venture on 60 MW German BESS project sale",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0o0Qy1tMWd0Z3ZsYTh1VWhtdUFuTGZTQnhCeWhZOHpKaDhZTFdXTDctVjY5VVNnQlkzVVpCa2hRdVpXT19NblBEVlJyUmlfdlUwbzJlR0QzNXcxc3gyemFHdmlhRlV3NkhzTDdGTFgwLXItQTdic015eHFwSFUxcWNESDJpbF9tUnRV?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-27T13:59:59Z",
+   "last": "2026-12-27T13:59:59Z"
   },
   {
    "q": "bes",
@@ -1251,17 +1258,36 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T10:09:45Z",
-   "last": "2026-12-27T12:00:10Z"
+   "news_at": "2026-12-27T14:00:01Z",
+   "last": "2026-12-27T14:00:01Z"
   },
   {
    "q": "beds",
    "at": "2026-12-24T04:06:21Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-27T10:10:02Z",
-   "last": "2026-12-27T12:00:11Z"
+   "news": [
+    {
+     "title": "Saatva Mattress Sale: Get $350 Off Editor-Tested Beds For The Holidays",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHE0Z293UE1HNFNSRkpUVDY2UDExWmE5RWFld0hlVVItQ2l1UW9BTU9OVnB3YkFwbFpMY2lSZ2dDUk5KZ1RWUlNrTVpIeUVTNDFmZjBvV3c3cjlfblVUa2hwWE9KRC1aZnljNk95ekE4cmVaU2hHOGhPbVo0X0dTNE5GZnpEbE02WmdvNWVB?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Avocado Mattress Discount Codes: Save Up To $1,740 On Organic Beds",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcjZveEVaZ1V1MjB0cGhMVUVWOHp0ODBXUE9SY0lpY1B6S1pZVGhHQXRNV1V5ZW5ZYTRXYUVvWjk5TEVxVHBteERPblJlekRGZ1BsMjVDNDN3eEE4VTQ4RDRNdW1ncTQ1UTBiS29BemJTRE9kRWRMTm1VWVdCLV9IRXdiam5nSDk5Zzc2WERnYmdXRFBMTjFnVA?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Casper Coupons And Promo Codes: Editor-Loved Beds Are Up To 25% Off",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT2Q1Wm92VDVtNTZoMlkyRHNYRGNmM25EdnZ2M2VLV1ZwTUg2Yi1ManlscG9tX0htNS00TDFocFItWjluQ3FTejFBcVpsYktCLUd4ekF2Ync3SHQzTmQ2YTJ0UTE5b2IwU0xoTkEzSzlDclN5OFY4N25aQUR6SUZkNkd3?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-27T14:00:04Z",
+   "last": "2026-12-27T14:00:04Z"
   },
   {
    "q": "Israel",
@@ -1426,7 +1452,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T12:00:06Z",
-   "last": "2026-12-27T12:00:06Z"
+   "last": "2026-12-27T13:59:56Z"
   },
   {
    "q": "Prada cologne",
@@ -1814,7 +1840,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T12:06:37Z",
-   "last": "2026-12-27T12:06:37Z"
+   "last": "2026-12-27T14:00:05Z"
   },
   {
    "q": "Shabbos show",
@@ -2053,8 +2079,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T10:04:00Z",
-   "last": "2026-12-27T12:00:07Z"
+   "news_at": "2026-12-27T13:59:58Z",
+   "last": "2026-12-27T13:59:58Z"
   },
   {
    "q": "Mah jon",
@@ -2838,6 +2864,6 @@
    "last": "2026-12-27T12:47:45Z"
   }
  ],
- "auto_i": 156,
- "inbox_since": 1798379139610
+ "auto_i": 168,
+ "inbox_since": 1798379955315
 }
