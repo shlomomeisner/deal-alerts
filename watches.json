@@ -127,7 +127,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T11:29:10Z",
-   "last": "2026-12-27T11:29:10Z"
+   "last": "2026-12-27T13:26:20Z"
   },
   {
    "q": "Moose knu",
@@ -788,8 +788,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T09:34:13Z",
-   "last": "2026-12-27T11:29:20Z"
+   "news_at": "2026-12-27T13:26:33Z",
+   "last": "2026-12-27T13:26:33Z"
   },
   {
    "q": "Alexander. McQueen shoes",
@@ -810,8 +810,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T09:34:14Z",
-   "last": "2026-12-27T11:36:05Z"
+   "news_at": "2026-12-27T13:26:35Z",
+   "last": "2026-12-27T13:26:35Z"
   },
   {
    "q": "Women’s coa",
@@ -1044,7 +1044,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T11:29:12Z",
-   "last": "2026-12-27T11:29:12Z"
+   "last": "2026-12-27T13:26:22Z"
   },
   {
    "q": "Chanel Purse",
@@ -1127,8 +1127,8 @@
    "done": 0,
    "watch": true,
    "news": [],
-   "news_at": "2026-12-27T09:29:42Z",
-   "last": "2026-12-27T11:29:16Z"
+   "news_at": "2026-12-27T13:26:28Z",
+   "last": "2026-12-27T13:26:28Z"
   },
   {
    "q": "Men’s ao",
@@ -1173,8 +1173,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T09:29:40Z",
-   "last": "2026-12-27T11:29:14Z"
+   "news_at": "2026-12-27T13:26:25Z",
+   "last": "2026-12-27T13:26:25Z"
   },
   {
    "q": "colon",
@@ -1446,7 +1446,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T11:36:06Z",
-   "last": "2026-12-27T11:36:06Z"
+   "last": "2026-12-27T13:26:36Z"
   },
   {
    "q": "Altair",
@@ -2686,16 +2686,9 @@
    "at": "2026-12-27T02:34:22Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "Southwest Flights on Sale to November 5, 2027: When to Book",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaFI3bzBSbWdOSTNJcGlJMURHUUVpV0d5d3dyVGZNUkZrNmJtMi1BVUVJMkFCdkR2cVJKU0o3M1lqMUcwdHpsUlFYMDl3U2gzTXA1MGlYcUo4QjFPTFRIdWxpUV9ZUjg1bDl3Nzh4Ql9RRVZsV1V1TWhWNmw4c2k3RHZTWmxZZEo2?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-27T09:34:10Z",
-   "last": "2026-12-27T11:29:18Z"
+   "news": [],
+   "news_at": "2026-12-27T13:26:31Z",
+   "last": "2026-12-27T13:26:31Z"
   },
   {
    "q": "CameThe a",
@@ -2707,6 +2700,6 @@
    "last": "2026-12-27T12:47:45Z"
   }
  ],
- "auto_i": 96,
- "inbox_since": 1798377543200
+ "auto_i": 108,
+ "inbox_since": 1798377685686
 }
