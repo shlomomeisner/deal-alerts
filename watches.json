@@ -108,8 +108,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T10:31:07Z",
-   "last": "2026-12-27T12:32:35Z"
+   "news_at": "2026-12-27T14:25:52Z",
+   "last": "2026-12-27T14:25:52Z"
   },
   {
    "q": "Allen Edmonds boot",
@@ -348,7 +348,7 @@
     }
    ],
    "news_at": "2026-12-27T12:32:34Z",
-   "last": "2026-12-27T12:32:34Z"
+   "last": "2026-12-27T14:25:49Z"
   },
   {
    "q": "Sui",
@@ -775,7 +775,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T12:38:02Z",
-   "last": "2026-12-27T12:38:02Z"
+   "last": "2026-12-27T14:26:04Z"
   },
   {
    "q": "Cor",
@@ -1414,7 +1414,7 @@
    "watch": true,
    "news": [],
    "news_at": "2026-12-27T12:32:38Z",
-   "last": "2026-12-27T12:32:38Z"
+   "last": "2026-12-27T14:25:54Z"
   },
   {
    "q": "Bath robe",
@@ -1692,9 +1692,16 @@
    "at": "2026-12-24T19:26:27Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-27T10:30:49Z",
-   "last": "2026-12-27T12:32:32Z"
+   "news": [
+    {
+     "title": "The valuation of the Golden State Group limited partner sale appears relatively modest when contrasted with the $10.5 billion NBA expansion",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNVTcybXdfU2pidVZtUU1NYUJpVDBDTkVSOUkyS1RWcDFHUWl2dTJPTVVCaUtjM0ZqTVlyVVJ2XzJQUTlUa1ZKSFhpYUItZjhEQml5cmdUTVo0TjNLS3A0RndOVWZrQkVlWHpoQW5ta2VZTTF0bFB6U3NkMjZyZ1laQi1HVGFOX2N2bDFXZ3VOWHJLTG80bDQwNVItdDlDSE13Smp3Z3hFUU1YalZQRHFXR2l4b2R4MjlIQXNxc2hGWjFKdUsxemw5TE9KVmh1eWJEdFp6dlNfcWlNb2RVX3JGLXg3eTU0YVplTkhoR1RxQmxpSVE4a0NzTkp5bUVkWTJ3Q3pxNWhhOHZURktEb0laUjFCbzBCdjZtNXpGRnJSMA?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-27T14:25:47Z",
+   "last": "2026-12-27T14:25:47Z"
   },
   {
    "q": "Men’s shabbos shoes",
@@ -2237,7 +2244,7 @@
     }
    ],
    "news_at": "2026-12-27T12:32:40Z",
-   "last": "2026-12-27T12:32:40Z"
+   "last": "2026-12-27T14:25:57Z"
   },
   {
    "q": "D n",
@@ -2253,7 +2260,7 @@
     }
    ],
    "news_at": "2026-12-27T12:32:43Z",
-   "last": "2026-12-27T12:32:43Z"
+   "last": "2026-12-27T14:26:00Z"
   },
   {
    "q": "Dji neo",
@@ -2269,7 +2276,7 @@
     }
    ],
    "news_at": "2026-12-27T12:38:01Z",
-   "last": "2026-12-27T12:38:01Z"
+   "last": "2026-12-27T14:26:02Z"
   },
   {
    "q": "Can",
@@ -2908,6 +2915,6 @@
    "last": "2026-12-27T12:47:45Z"
   }
  ],
- "auto_i": 15,
- "inbox_since": 1798381180720
+ "auto_i": 27,
+ "inbox_since": 1798381506769
 }
