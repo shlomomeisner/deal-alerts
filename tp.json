@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-27T07:29:13Z",
+  "checked": "2026-12-27T09:32:01Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-27T07:29:13Z",
+  "checked": "2026-12-27T09:32:01Z",
   "trips": [
    {
     "depart": "2027-01-21",
@@ -794,7 +794,7 @@
    "place": null
   },
   "flights": {
-   "checked": "2026-12-27T06:13:25Z",
+   "checked": "2026-12-27T09:32:01Z",
    "place": null
   },
   "aruba": {
@@ -1532,7 +1532,7 @@
    "place": null
   },
   "mackage nicholas": {
-   "checked": "2026-12-27T06:13:25Z",
+   "checked": "2026-12-27T09:32:01Z",
    "place": null
   },
   "allen edmonds boot": {
@@ -1640,7 +1640,7 @@
    "place": null
   },
   "fishman": {
-   "checked": "2026-12-27T06:07:27Z",
+   "checked": "2026-12-27T09:32:01Z",
    "place": null
   },
   "cordoba": {
@@ -1728,11 +1728,11 @@
    "place": null
   },
   "men’s ao": {
-   "checked": "2026-12-27T06:31:14Z",
+   "checked": "2026-12-27T09:32:01Z",
    "place": null
   },
   "printer": {
-   "checked": "2026-12-27T06:07:27Z",
+   "checked": "2026-12-27T09:32:01Z",
    "place": null
   },
   "colon": {
@@ -1828,7 +1828,7 @@
    "place": null
   },
   "women stuart weitzman": {
-   "checked": "2026-12-27T06:07:27Z",
+   "checked": "2026-12-27T09:32:01Z",
    "place": null
   },
   "golden goose": {
@@ -2019,7 +2019,7 @@
    "place": null
   },
   "tods shoes": {
-   "checked": "2026-12-27T06:07:27Z",
+   "checked": "2026-12-27T09:32:01Z",
    "place": null
   },
   "dji neo": {
@@ -2456,7 +2456,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-27T07:29:13Z",
+  "checked": "2026-12-27T09:32:01Z",
   "trips": [
    {
     "depart": "2027-01-18",
@@ -2615,7 +2615,7 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-27T07:29:13Z",
+  "checked": "2026-12-27T09:32:01Z",
   "trips": [
    {
     "depart": "2027-05-20",
@@ -2631,7 +2631,7 @@
   ]
  },
  "la": {
-  "checked": "2026-12-27T07:29:13Z",
+  "checked": "2026-12-27T09:32:01Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -2856,7 +2856,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-27T07:29:13Z",
+  "checked": "2026-12-27T09:32:01Z",
   "trips": [
    {
     "depart": "2027-01-25",
@@ -2903,17 +2903,6 @@
     "to": "SJU"
    },
    {
-    "depart": "2027-02-18",
-    "return": "2027-02-25",
-    "from": "LGA",
-    "price": 168,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1802SJU25021?t=F918029841001803048660001016LGAMIASJU18035358001803584160000866SJUATLLGA_2dc6247e7fa67f84dae5264a20ab965e_13777&search_date=25122026&expected_price_uuid=01a2addd-f396-8031-2db7-02c1538721fa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RZ9oY2yHLf99qjjWISxedw&expected_price_source=share&expected_price_currency=usd&expected_price=168&marker=824481",
-    "to": "SJU"
-   },
-   {
     "depart": "2027-01-23",
     "return": "2027-01-27",
     "from": "EWR",
@@ -2922,6 +2911,17 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2301SJU27011?t=F918007430401800794340000795EWRATLSJU18010263001801083540001014SJUMCOLGA_bfc6d861ea6c49509f5b91696cf4ddac_14164&search_date=22122026&expected_price_uuid=01a29d17-e737-8040-6faa-40b8e309c0d2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=A2Qk0tAXiZ6P31indQcGBA&expected_price_source=share&expected_price_currency=usd&expected_price=171&marker=824481",
+    "to": "SJU"
+   },
+   {
+    "depart": "2027-02-18",
+    "return": "2027-02-25",
+    "from": "LGA",
+    "price": 172,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC1802SJU25021?t=F918029841001803048660001016LGAMIASJU18035358001803584160000866SJUATLLGA_2dc6247e7fa67f84dae5264a20ab965e_14064&search_date=27122026&expected_price_uuid=01a2b6bc-a32b-8040-67ef-d279f937ce69&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RZ9oY2yHLf99qjjWISxedw&expected_price_source=share&expected_price_currency=usd&expected_price=172&marker=824481",
     "to": "SJU"
    },
    {
