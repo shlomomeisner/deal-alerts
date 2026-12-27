@@ -45,8 +45,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T05:57:20Z",
-   "last": "2026-12-27T07:42:06Z"
+   "news_at": "2026-12-27T09:18:34Z",
+   "last": "2026-12-27T09:18:34Z"
   },
   {
    "q": "Stuart weitzman under",
@@ -118,7 +118,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T07:37:04Z",
-   "last": "2026-12-27T07:37:04Z"
+   "last": "2026-12-27T09:18:27Z"
   },
   {
    "q": "Mackage nicholas",
@@ -406,8 +406,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T05:52:06Z",
-   "last": "2026-12-27T07:37:01Z"
+   "news_at": "2026-12-27T09:18:25Z",
+   "last": "2026-12-27T09:18:25Z"
   },
   {
    "q": "Longchamp",
@@ -1283,20 +1283,20 @@
      "exact": true
     },
     {
-     "title": "BÉIS: Shay Mitchell's $210M Sale to Samsonite - Everything-PR",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1YnNjN2EyaHItSDVnczdMUnV0TkFLWDZxNlpCdmpGamUyUGRXMW1OM3hZOF95Z2FoOFZTaGtOWFRjUGcwM0U5Ym5aeGZqQzc4WVhiVjVsNzVqc2gxeEZMdS1EMXI?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
      "title": "Nordstrom’s Half-yearly Sale Is Here—Shop 50 Deals on Tumi, Samsonite, Adidas, and More Up to 75% Off",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTYURpZ3JtdEtfQlFXckhNekw2OHJWeEk0YXdmSkNyQmxkZ3NiSnZCVTgwYkZBbGxZZXpsSTJOQ09wd0ZVSVJ0bExta0ZQNzJtTUw5M3NHNDdQRVo4Q09XX0MxQTJLSTJXMV9TTDdjem1yaGJ2V0xnLUVNWjJHZw?oc=5",
      "upcoming": false,
      "exact": true
+    },
+    {
+     "title": "BÉIS: Shay Mitchell's $210M Sale to Samsonite - Everything-PR",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1YnNjN2EyaHItSDVnczdMUnV0TkFLWDZxNlpCdmpGamUyUGRXMW1OM3hZOF95Z2FoOFZTaGtOWFRjUGcwM0U5Ym5aeGZqQzc4WVhiVjVsNzVqc2gxeEZMdS1EMXI?oc=5",
+     "upcoming": false,
+     "exact": true
     }
    ],
-   "news_at": "2026-12-27T05:57:17Z",
-   "last": "2026-12-27T07:42:04Z"
+   "news_at": "2026-12-27T09:18:32Z",
+   "last": "2026-12-27T09:18:32Z"
   },
   {
    "q": "bess",
@@ -1476,8 +1476,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T05:57:16Z",
-   "last": "2026-12-27T07:37:07Z"
+   "news_at": "2026-12-27T09:18:31Z",
+   "last": "2026-12-27T09:18:31Z"
   },
   {
    "q": "Sweatsgi",
@@ -2555,7 +2555,7 @@
     }
    ],
    "news_at": "2026-12-27T07:36:56Z",
-   "last": "2026-12-27T07:36:56Z"
+   "last": "2026-12-27T09:18:20Z"
   },
   {
    "q": "alexander mcqueens shoes",
@@ -2571,7 +2571,7 @@
     }
    ],
    "news_at": "2026-12-27T07:36:57Z",
-   "last": "2026-12-27T07:36:57Z"
+   "last": "2026-12-27T09:18:21Z"
   },
   {
    "q": "Men’s wat",
@@ -2617,7 +2617,7 @@
     }
    ],
    "news_at": "2026-12-27T07:37:00Z",
-   "last": "2026-12-27T07:37:00Z"
+   "last": "2026-12-27T09:18:24Z"
   },
   {
    "q": "Memphisto",
@@ -2903,6 +2903,6 @@
    "last": "2026-12-27T08:53:00Z"
   }
  ],
- "auto_i": 183,
- "inbox_since": 1798362749572
+ "auto_i": 6,
+ "inbox_since": 1798362941618
 }
