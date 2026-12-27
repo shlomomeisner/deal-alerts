@@ -389,7 +389,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T12:38:04Z",
-   "last": "2026-12-27T12:38:04Z"
+   "last": "2026-12-27T14:31:12Z"
   },
   {
    "q": "Clu",
@@ -433,8 +433,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T10:36:39Z",
-   "last": "2026-12-27T12:38:05Z"
+   "news_at": "2026-12-27T14:31:13Z",
+   "last": "2026-12-27T14:31:13Z"
   },
   {
    "q": "dress sho",
@@ -1340,6 +1340,12 @@
    "watch": false,
    "news": [
     {
+     "title": "IKEA changes direction, and discount chains in Israel should start worrying",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkcmN0U1NWUFFncEprbU1EMlgzMXcySUxMUndmdzNSMkdGNlRnMVpvWEFud2tVaFd6aWVCNHNsWXJHeHl1WjhicmxCdzVBbVVhOW1iNHlTc2RQQllxa1hfajByUnZGMGQtM0ZBNUtQamhvbTlsMTFJdw?oc=5",
+     "upcoming": true,
+     "exact": true
+    },
+    {
      "title": "For 72 hours: Discount starting at 25% at Israeli hotels through the end of March",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RQnVuampOUUFsVi1lWG10TlBCTXlQNFcxRWJHbnA3d09STnpDLXNZSll3YS1mVVYtanFEVnZXdUYwek1uR2c5eHhFUUVyaU5IMXRURkR3?oc=5",
      "upcoming": true,
@@ -1368,16 +1374,10 @@
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVmRLT2wyVmFXTVJkN0FjcGNQcW14eFZ3eGVzd19wOVFtZ255TGNLNXF6WWFhMEZuOGNRSkh0SDlBR1NncldNRnNMdW5Wejd0aTdwemtvSGp5TXlGb2t6bm1weENVeDVPWkxESE5oTnV5MXlfejVwbllFWVhqU3dkQkhRbERqRGl4TnF4UkVpWmJkSXhiZU5xQWhUZnV4OXgyc0xIaGw1b0wybXVIZmF5ZVZYYzRwMnloV1g2dWFR?oc=5",
      "upcoming": false,
      "exact": true
-    },
-    {
-     "title": "Israel’s Caesarstone files for bankruptcy, seeks sale as silicosis health suits mount",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORkxKanNWUEhBNHdVMHdHUVVmcnFlMFQ0LVNOeEZRREc0S1dGeEVObEJJZkpCc1dkcVdGRm9JZmFPMVItUlhqeUFwR2pEcEhEWWtfWjBJNS1HY1dVQnVrTWZGRnRUbjgzZlllNUV4MjNTN1Fjczc3QjRZWnZMemZfd0VtWlBJUDA3OFZsMURENDBzYXgySmNlbnNRMGUxa05UQXhGN2x1N2oyODE1QmozcjlYOUfSAboBQVVfeXFMTUpLZ2FOeFpqYndhbC05RFNON0Y1cllBenZ1dDBMTDlac3c1dzdjbHJ3YWJjWEVOLXpiRTRVWWJ4Z2ZVbTdIOGVmMktrMHFaQmJsMGlQd1Q4Sk1NdDN4TmtzZzR2TlEwUDJRLUw1aWdjaGh2S0VCU1NDeFdhYTk2anRpNzVWakRhR3NOejkyRXptT3pCOUZnZGtQRGhxYWJibGg1MUdRdlJGNnVlZ3NobXpEOVFESFlkbjNn?oc=5",
-     "upcoming": false,
-     "exact": true
     }
    ],
-   "news_at": "2026-12-27T10:36:41Z",
-   "last": "2026-12-27T12:38:06Z"
+   "news_at": "2026-12-27T14:31:16Z",
+   "last": "2026-12-27T14:31:16Z"
   },
   {
    "q": "Saint louis",
@@ -1808,8 +1808,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T10:41:57Z",
-   "last": "2026-12-27T12:38:10Z"
+   "news_at": "2026-12-27T14:31:22Z",
+   "last": "2026-12-27T14:31:22Z"
   },
   {
    "q": "Lego",
@@ -1863,8 +1863,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T10:36:42Z",
-   "last": "2026-12-27T12:38:07Z"
+   "news_at": "2026-12-27T14:31:17Z",
+   "last": "2026-12-27T14:31:17Z"
   },
   {
    "q": "Goldengoos",
@@ -1983,8 +1983,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T10:41:54Z",
-   "last": "2026-12-27T12:38:09Z"
+   "news_at": "2026-12-27T14:31:20Z",
+   "last": "2026-12-27T14:31:20Z"
   },
   {
    "q": "Ski helma",
@@ -2304,7 +2304,7 @@
     }
    ],
    "news_at": "2026-12-27T12:42:41Z",
-   "last": "2026-12-27T12:42:41Z"
+   "last": "2026-12-27T14:31:24Z"
   },
   {
    "q": "Canada goo",
@@ -2367,8 +2367,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T10:42:00Z",
-   "last": "2026-12-27T12:42:42Z"
+   "news_at": "2026-12-27T14:31:26Z",
+   "last": "2026-12-27T14:31:26Z"
   },
   {
    "q": "Rudsak Dallas sr",
@@ -2915,6 +2915,6 @@
    "last": "2026-12-27T12:47:45Z"
   }
  ],
- "auto_i": 27,
- "inbox_since": 1798381506769
+ "auto_i": 39,
+ "inbox_since": 1798381847062
 }
