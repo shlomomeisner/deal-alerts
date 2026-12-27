@@ -73,7 +73,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T09:08:21Z",
-   "last": "2026-12-27T09:08:21Z"
+   "last": "2026-12-27T10:58:06Z"
   },
   {
    "q": "Stuart weitzman 50",
@@ -856,8 +856,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T07:21:16Z",
-   "last": "2026-12-27T09:03:06Z"
+   "news_at": "2026-12-27T10:57:52Z",
+   "last": "2026-12-27T10:57:52Z"
   },
   {
    "q": "Women’s cost",
@@ -1959,8 +1959,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T07:26:27Z",
-   "last": "2026-12-27T09:03:14Z"
+   "news_at": "2026-12-27T10:58:03Z",
+   "last": "2026-12-27T10:58:03Z"
   },
   {
    "q": "Canada",
@@ -2235,8 +2235,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T07:21:17Z",
-   "last": "2026-12-27T09:03:07Z"
+   "news_at": "2026-12-27T10:57:54Z",
+   "last": "2026-12-27T10:57:54Z"
   },
   {
    "q": "Rud",
@@ -2252,16 +2252,9 @@
    "at": "2026-12-25T12:01:48Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "RUDSAK is Having A VIP Sale on Winter Coats and More",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QTEhnSEJ0YWFySlVBUUVoNHJLblk1M1lrZEdqV0sxUHBCR19BbGZNbG5ObFdBWXh4ZW1hRmk5NkptUElOTjJOM3ptajN4T3dacHJQSWZKSm1pVHdPY0ljTUtUb1ZvSm_SAWxBVV95cUxQNHowLTlGaHFSb05HdFhlRElIOHVKVC1HdENFcFVjbzVuV2FnZDdQU1ZDajNNNmsxOWlySzg2ZGh2SEJ6NWh6M2FWekhobFk1aEZ6emdPcUlXTkVqVGVZQmh4N1NRdkFjQ181RDQ?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-27T07:26:28Z",
-   "last": "2026-12-27T09:08:18Z"
+   "news": [],
+   "news_at": "2026-12-27T10:58:04Z",
+   "last": "2026-12-27T10:58:04Z"
   },
   {
    "q": "Ninja coffee machine",
@@ -2333,8 +2326,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T07:26:24Z",
-   "last": "2026-12-27T09:03:12Z"
+   "news_at": "2026-12-27T10:58:00Z",
+   "last": "2026-12-27T10:58:00Z"
   },
   {
    "q": "secrid",
@@ -2342,8 +2335,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T07:21:18Z",
-   "last": "2026-12-27T09:03:08Z"
+   "news_at": "2026-12-27T10:57:55Z",
+   "last": "2026-12-27T10:57:55Z"
   },
   {
    "q": "ninja coffee",
@@ -2388,8 +2381,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T07:21:21Z",
-   "last": "2026-12-27T09:03:10Z"
+   "news_at": "2026-12-27T10:57:58Z",
+   "last": "2026-12-27T10:57:58Z"
   },
   {
    "q": "Ale",
@@ -2732,6 +2725,6 @@
    "last": "2026-12-27T10:47:29Z"
   }
  ],
- "auto_i": 186,
+ "auto_i": 9,
  "inbox_since": 1798368653415
 }
