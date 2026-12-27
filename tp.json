@@ -1504,11 +1504,11 @@
    "place": null
   },
   "stuart we": {
-   "checked": "2026-12-27T12:35:21Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "stu": {
-   "checked": "2026-12-27T12:40:16Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "pen": {
@@ -1528,7 +1528,7 @@
    "place": null
   },
   "moo": {
-   "checked": "2026-12-27T12:35:21Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "mackage nicholas": {
@@ -1552,11 +1552,11 @@
    "place": null
   },
   "sui": {
-   "checked": "2026-12-27T12:40:16Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "sts": {
-   "checked": "2026-12-27T12:40:16Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "suiy": {
@@ -1658,7 +1658,7 @@
    "place": null
   },
   "pai": {
-   "checked": "2026-12-27T11:01:01Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": "Pai",
    "code": "PYY",
    "trips": []
@@ -1700,7 +1700,7 @@
    "place": null
   },
   "air": {
-   "checked": "2026-12-27T12:40:16Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "sweater": {
@@ -1764,7 +1764,7 @@
    "place": null
   },
   "flights president week": {
-   "checked": "2026-12-27T12:35:21Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "bath robe": {
@@ -1832,7 +1832,7 @@
    "place": null
   },
   "golden goose": {
-   "checked": "2026-12-27T12:40:16Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "boggi": {
@@ -1868,7 +1868,7 @@
    "place": null
   },
   "goldenhoo": {
-   "checked": "2026-12-27T12:40:16Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "golden goo": {
@@ -2027,11 +2027,11 @@
    "place": null
   },
   "d n": {
-   "checked": "2026-12-27T12:40:16Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "dji. me": {
-   "checked": "2026-12-27T12:40:16Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "canada goo": {
@@ -2198,11 +2198,11 @@
    "place": null
   },
   "ninja air fryer": {
-   "checked": "2026-12-27T11:01:01Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "bose headphones": {
-   "checked": "2026-12-27T11:01:01Z",
+   "checked": "2026-12-27T14:40:42Z",
    "place": null
   },
   "cof": {
@@ -3081,7 +3081,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-27T12:35:21Z",
+  "checked": "2026-12-27T14:40:42Z",
   "trips": [
    {
     "depart": "2027-01-16",
@@ -3172,6 +3172,17 @@
     "to": "MCO"
    },
    {
+    "depart": "2027-02-03",
+    "return": "2027-02-10",
+    "from": "EWR",
+    "price": 74,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0302MCO10021?t=F918016542001801664760000176EWRMCO18022830601802293140000168MCOLGA_63ad2ed2a845e6ff9fd7c76919d114cd_6051&search_date=27122026&expected_price_uuid=01a2b7d3-0aae-8031-612d-08a10364afc9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pwaS1aerP39-F_hdhoUH_Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=74&marker=824481",
+    "to": "MCO"
+   },
+   {
     "depart": "2027-02-06",
     "return": "2027-02-08",
     "from": "EWR",
@@ -3180,17 +3191,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0602MCO08021?t=F918019134001801923960000176EWRMCO18021102601802120340000168MCOLGA_c5e4ddba8bfe1f59030885de7d3ed4a5_7503&search_date=26122026&expected_price_uuid=01a2b475-c1da-8040-2def-986bbb95e2e6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q-b_uPsKtct5elmpnkZzMw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=92&marker=824481",
-    "to": "MCO"
-   },
-   {
-    "depart": "2027-02-17",
-    "return": "2027-02-24",
-    "from": "EWR",
-    "price": 95,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1702MCO24021?t=F918028645801802875140000176EWRMCO18035007601803510840000168MCOLGA_e972bdf9ee6906d4828b595d24422148_7871&search_date=24122026&expected_price_uuid=01a2a749-7826-8040-2cfb-bcdde6efd228&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NGl9PNpRc5zHDN10WWUX7A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=95&marker=824481",
     "to": "MCO"
    },
    {
