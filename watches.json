@@ -389,7 +389,7 @@
    "watch": true,
    "news": [],
    "news_at": "2026-12-27T19:51:21Z",
-   "last": "2026-12-27T19:51:21Z"
+   "last": "2026-12-27T21:52:41Z"
   },
   {
    "q": "Skiing",
@@ -932,8 +932,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T18:04:00Z",
-   "last": "2026-12-27T19:56:49Z"
+   "news_at": "2026-12-27T21:53:48Z",
+   "last": "2026-12-27T21:53:48Z"
   },
   {
    "q": "Bel",
@@ -1134,7 +1134,7 @@
     }
    ],
    "news_at": "2026-12-27T19:51:20Z",
-   "last": "2026-12-27T19:51:20Z"
+   "last": "2026-12-27T21:52:35Z"
   },
   {
    "q": "Flights",
@@ -1426,7 +1426,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T19:51:15Z",
-   "last": "2026-12-27T19:51:15Z"
+   "last": "2026-12-27T21:52:17Z"
   },
   {
    "q": "Coloh",
@@ -1435,7 +1435,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T19:51:16Z",
-   "last": "2026-12-27T19:51:16Z"
+   "last": "2026-12-27T21:52:25Z"
   },
   {
    "q": "Altaor",
@@ -2066,16 +2066,9 @@
    "at": "2026-12-25T04:36:27Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "FCC Bans Import and Sale of XTRA Cameras and WaveGo Drones",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Pa1M4anlTcmtHaTBGN1ZINkNua0VUenBzLVgtVTczZ25aSlJEcUtXanhDZDFmWWZXZm54TXVJM1pKZXRBTzZPZzlMdVBfLXMtdzAxUnlKamhMSGRud0NMLUE1SldyQ3pWaVhjbXVIZllKWTAyOVAzWGx3?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-27T18:04:02Z",
-   "last": "2026-12-27T19:56:51Z"
+   "news": [],
+   "news_at": "2026-12-27T21:54:05Z",
+   "last": "2026-12-27T21:54:05Z"
   },
   {
    "q": "Dji. Me",
@@ -2680,8 +2673,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T18:03:56Z",
-   "last": "2026-12-27T19:51:23Z"
+   "news_at": "2026-12-27T21:53:10Z",
+   "last": "2026-12-27T21:53:10Z"
   },
   {
    "q": "loewe loafer",
@@ -2689,8 +2682,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T18:03:58Z",
-   "last": "2026-12-27T19:51:25Z"
+   "news_at": "2026-12-27T21:53:29Z",
+   "last": "2026-12-27T21:53:29Z"
   },
   {
    "q": "Cof",
@@ -2859,6 +2852,6 @@
    "last": "2026-12-27T20:31:29Z"
   }
  ],
- "auto_i": 99,
+ "auto_i": 111,
  "inbox_since": 1798407364637
 }
