@@ -611,8 +611,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T14:06:32Z",
-   "last": "2026-12-27T16:10:19Z"
+   "news_at": "2026-12-27T18:09:36Z",
+   "last": "2026-12-27T18:09:36Z"
   },
   {
    "q": "Pra",
@@ -710,7 +710,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T16:04:08Z",
-   "last": "2026-12-27T16:04:08Z"
+   "last": "2026-12-27T18:09:30Z"
   },
   {
    "q": "Fishman",
@@ -1240,8 +1240,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-27T13:59:59Z",
-   "last": "2026-12-27T16:04:01Z"
+   "news_at": "2026-12-27T18:09:23Z",
+   "last": "2026-12-27T18:09:23Z"
   },
   {
    "q": "bes",
@@ -1249,8 +1249,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T14:00:01Z",
-   "last": "2026-12-27T16:04:03Z"
+   "news_at": "2026-12-27T18:09:25Z",
+   "last": "2026-12-27T18:09:25Z"
   },
   {
    "q": "beds",
@@ -1277,8 +1277,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-27T14:00:04Z",
-   "last": "2026-12-27T16:04:05Z"
+   "news_at": "2026-12-27T18:09:27Z",
+   "last": "2026-12-27T18:09:27Z"
   },
   {
    "q": "Israel",
@@ -1838,7 +1838,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T16:04:06Z",
-   "last": "2026-12-27T16:04:06Z"
+   "last": "2026-12-27T18:09:28Z"
   },
   {
    "q": "Shabbos show",
@@ -2077,8 +2077,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T13:59:58Z",
-   "last": "2026-12-27T16:04:00Z"
+   "news_at": "2026-12-27T18:09:21Z",
+   "last": "2026-12-27T18:09:21Z"
   },
   {
    "q": "Mah jon",
@@ -2389,7 +2389,7 @@
     }
    ],
    "news_at": "2026-12-27T16:04:11Z",
-   "last": "2026-12-27T16:04:11Z"
+   "last": "2026-12-27T18:09:32Z"
   },
   {
    "q": "Zimmer",
@@ -2840,46 +2840,6 @@
    "last": "2026-12-27T16:58:37Z"
   },
   {
-   "q": "cole haan car coat",
-   "at": "2026-12-27T02:26:03Z",
-   "done": 0,
-   "watch": true,
-   "news": [
-    {
-     "title": "Cole Haan's Most Comfortable Dress Shoes Are up to 64% Off Ahead of Christmas",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ReHZ6MW0tTmQxUnRfdXF3VEhHSjRET0xya2tKZWFHUWdxb2tiNGIxV0NxcnJFVXBKR240UmQ0RmZvQzROUHFpemFzQ1JSWmhvOTB6bjBKa3pCVGJHaVJEa1BpWmZfakZWRmRKdTI4U1VGcFJqRjVQNFl0NFI?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Cole Haan’s Genuine Leather Jacket Is 54% Off, and It Looks and Feels Luxurious",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUDdCejhQU0RidnFZOE9TSWRMcF9uNmdaa0x0Qm5FMFhvWDBDa3BIV0hZaEZnaElMRDc0dEZ6U0Y1aXlSUkJMM3NJMmF3bF9POGNrM3BYV2dfeEExYmxwQkdPYlRLS1lOMm5ma091SVlMVG1XbGNNUlo5RVFyNEIwUW0yLVdEODdoZzJhWHpGX3F2eEE?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Cole Haan’s Handsome Genuine Leather Jacket Is Nearly 50% Off at Walmart",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlFKMm1uV3RNOGRKX0VZSDZEeGVzcVRMYkFuNDlPSV9YdmpCN1YydXhNR2FCWE9uMEliVzE0Y29ycjdJSnFJVGpxUmt4V0NCNVpZTmlrbnlFaU1zc2NNcGt5bHZrZUVBbWExWnRLU0hSQUNxbDRPZXVfWnNiVjZDZGE2ajZUdkxGNlM5Mg?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Cole Haan's genuine leather jacket is nearly 50% off at Walmart",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYzhTblRUSVRHaVQxSkJoRzhFZ0xFY3lULTFEZjB4Tng3ZUJucDE3TXpqYlh6MU5fYWhQTGwtSmh1OXJKR0xqRHRTWUtuVnd2YllweWs2dTU5ZnY5NmFKdW1IMk82NmlZbmlob3hYRnlJN2VkNW1mY1IwdTBXOGlyMkpUTDAzX21mQjVLdXM0WWdsT3liaXA0T2pNTjY3NnE2?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Eric Cole Wins Minor League Event After Earning Millions On PGA Tour",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVpsSEo1UG1HbC1RQ1JpV0RNZFM2Rml0OEJUVW1SUWRvTjUtZHJJVXZPT2lockJFUmk1a3NreEdGVXEzXzhNR0YzMHpsMHFNcVVRdzNRa0pDeUd6NWZsZWVCS0E1S2prLXRLUUx5TkZWcE1mZTYtdjlLR1g5enIyNldLaXdHMFhH?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-27T16:45:31Z",
-   "last": "2026-12-27T16:45:31Z"
-  },
-  {
    "q": "Flights from jfk to Tlv",
    "at": "2026-12-27T02:34:22Z",
    "done": 0,
@@ -2965,8 +2925,48 @@
    ],
    "news_at": "2026-12-27T17:04:58Z",
    "last": "2026-12-27T17:04:58Z"
+  },
+  {
+   "q": "cole haan car coat",
+   "at": "2026-12-27T18:09:19Z",
+   "done": 0,
+   "watch": true,
+   "news": [
+    {
+     "title": "Cole Haan's Most Comfortable Dress Shoes Are up to 64% Off Ahead of Christmas",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ReHZ6MW0tTmQxUnRfdXF3VEhHSjRET0xya2tKZWFHUWdxb2tiNGIxV0NxcnJFVXBKR240UmQ0RmZvQzROUHFpemFzQ1JSWmhvOTB6bjBKa3pCVGJHaVJEa1BpWmZfakZWRmRKdTI4U1VGcFJqRjVQNFl0NFI?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Cole Haan’s Genuine Leather Jacket Is 54% Off, and It Looks and Feels Luxurious",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUDdCejhQU0RidnFZOE9TSWRMcF9uNmdaa0x0Qm5FMFhvWDBDa3BIV0hZaEZnaElMRDc0dEZ6U0Y1aXlSUkJMM3NJMmF3bF9POGNrM3BYV2dfeEExYmxwQkdPYlRLS1lOMm5ma091SVlMVG1XbGNNUlo5RVFyNEIwUW0yLVdEODdoZzJhWHpGX3F2eEE?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Cole Haan’s Handsome Genuine Leather Jacket Is Nearly 50% Off at Walmart",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlFKMm1uV3RNOGRKX0VZSDZEeGVzcVRMYkFuNDlPSV9YdmpCN1YydXhNR2FCWE9uMEliVzE0Y29ycjdJSnFJVGpxUmt4V0NCNVpZTmlrbnlFaU1zc2NNcGt5bHZrZUVBbWExWnRLU0hSQUNxbDRPZXVfWnNiVjZDZGE2ajZUdkxGNlM5Mg?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Cole Haan's genuine leather jacket is nearly 50% off at Walmart",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYzhTblRUSVRHaVQxSkJoRzhFZ0xFY3lULTFEZjB4Tng3ZUJucDE3TXpqYlh6MU5fYWhQTGwtSmh1OXJKR0xqRHRTWUtuVnd2YllweWs2dTU5ZnY5NmFKdW1IMk82NmlZbmlob3hYRnlJN2VkNW1mY1IwdTBXOGlyMkpUTDAzX21mQjVLdXM0WWdsT3liaXA0T2pNTjY3NnE2?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Eric Cole Wins Minor League Event After Earning Millions On PGA Tour",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVpsSEo1UG1HbC1RQ1JpV0RNZFM2Rml0OEJUVW1SUWRvTjUtZHJJVXZPT2lockJFUmk1a3NreEdGVXEzXzhNR0YzMHpsMHFNcVVRdzNRa0pDeUd6NWZsZWVCS0E1S2prLXRLUUx5TkZWcE1mZTYtdjlLR1g5enIyNldLaXdHMFhH?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-27T16:45:31Z",
+   "last": "2026-12-27T16:45:31Z"
   }
  ],
- "auto_i": 45,
- "inbox_since": 1798394559913
+ "auto_i": 57,
+ "inbox_since": 1798394875827
 }
