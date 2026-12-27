@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-27T03:24:08Z",
+  "checked": "2026-12-27T05:27:42Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-27T03:24:08Z",
+  "checked": "2026-12-27T05:27:42Z",
   "trips": [
    {
     "depart": "2027-01-21",
@@ -1041,7 +1041,7 @@
    "place": null
   },
   "israel": {
-   "checked": "2026-12-27T03:24:08Z",
+   "checked": "2026-12-27T05:27:42Z",
    "place": "Israel",
    "code": "TLV",
    "trips": [
@@ -1476,7 +1476,7 @@
    "place": null
   },
   "rud": {
-   "checked": "2026-12-27T01:53:48Z",
+   "checked": "2026-12-27T05:27:42Z",
    "place": null
   },
   "stuart weitzman under the knee": {
@@ -1484,7 +1484,7 @@
    "place": null
   },
   "stuart weitzman 50": {
-   "checked": "2026-12-27T01:48:08Z",
+   "checked": "2026-12-27T05:27:42Z",
    "place": null
   },
   "stuart weitzman 50/50": {
@@ -1572,7 +1572,7 @@
    "place": null
   },
   "cli": {
-   "checked": "2026-12-27T03:24:08Z",
+   "checked": "2026-12-27T05:27:42Z",
    "place": null
   },
   "clit": {
@@ -1584,7 +1584,7 @@
    "place": null
   },
   "skii": {
-   "checked": "2026-12-27T03:24:08Z",
+   "checked": "2026-12-27T05:27:42Z",
    "place": null
   },
   "skiing": {
@@ -1632,7 +1632,7 @@
    "place": null
   },
   "bac": {
-   "checked": "2026-12-27T03:24:08Z",
+   "checked": "2026-12-27T05:27:42Z",
    "place": null
   },
   "urb": {
@@ -1650,7 +1650,7 @@
    "trips": []
   },
   "cor": {
-   "checked": "2026-12-27T01:53:48Z",
+   "checked": "2026-12-27T05:27:42Z",
    "place": null
   },
   "pana": {
@@ -1664,7 +1664,7 @@
    "trips": []
   },
   "pair coa": {
-   "checked": "2026-12-27T01:53:48Z",
+   "checked": "2026-12-27T05:27:42Z",
    "place": null
   },
   "women’s cost": {
@@ -2023,7 +2023,7 @@
    "place": null
   },
   "dji neo": {
-   "checked": "2026-12-27T03:24:08Z",
+   "checked": "2026-12-27T05:27:42Z",
    "place": null
   },
   "d n": {
@@ -2039,7 +2039,7 @@
    "place": null
   },
   "can": {
-   "checked": "2026-12-27T01:53:48Z",
+   "checked": "2026-12-27T05:27:42Z",
    "place": null
   },
   "rudsak dallas sr": {
@@ -2210,11 +2210,11 @@
    "place": null
   },
   "bugatchi duffle": {
-   "checked": "2026-12-27T01:48:08Z",
+   "checked": "2026-12-27T05:27:42Z",
    "place": null
   },
   "cole haan car coat": {
-   "checked": "2026-12-27T01:48:08Z",
+   "checked": "2026-12-27T05:27:42Z",
    "place": null
   },
   "thiago": {
@@ -2452,7 +2452,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-27T03:24:08Z",
+  "checked": "2026-12-27T05:27:42Z",
   "trips": [
    {
     "depart": "2027-01-18",
@@ -2611,7 +2611,7 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-27T03:24:08Z",
+  "checked": "2026-12-27T05:27:42Z",
   "trips": [
    {
     "depart": "2027-05-20",
@@ -2627,7 +2627,7 @@
   ]
  },
  "la": {
-  "checked": "2026-12-27T03:24:08Z",
+  "checked": "2026-12-27T05:27:42Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -2852,7 +2852,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-27T03:24:08Z",
+  "checked": "2026-12-27T05:27:42Z",
   "trips": [
    {
     "depart": "2027-01-25",
@@ -2875,6 +2875,17 @@
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC0102SJU04021?t=F918014739001801504440000449LGAATLSJU18017511001801776540000484SJUMCOEWR_07bd76011f6a0654b4ade8e9287a5ca7_13368&search_date=20122026&expected_price_uuid=01a2953a-11ec-8040-aeda-82bf194f26fe&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Gt6gUPHdairfKtKsFb6CMw&expected_price_source=share&expected_price_currency=usd&expected_price=160&marker=824481",
     "to": "SJU"
+   },
+   {
+    "depart": "2027-01-16",
+    "return": "2027-01-27",
+    "from": "JFK",
+    "price": 164,
+    "airline": "AA",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC1601PUJ27011?t=AA18000850801800116160000458JFKCLTPUJ18010660201801088940000442PUJCLTJFK_affe401e25199bcf548f41e62095db0b_13431&search_date=27122026&expected_price_uuid=01a2b5e5-3f24-8040-a34a-059aee1054cd&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pyKkb39XQQIn0xAQnL6N3g&expected_price_source=share&expected_price_currency=usd&expected_price=164&marker=824481",
+    "to": "PUJ"
    },
    {
     "depart": "2027-01-30",
@@ -3042,6 +3053,17 @@
     "to": "SJU"
    },
    {
+    "depart": "2027-01-16",
+    "return": "2027-01-27",
+    "from": "EWR",
+    "price": 268,
+    "airline": "DM",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC1601PUJ27011?t=DM18000972001800116760000266EWRPUJ18010806001801092600000260PUJEWR_399f168bd5d4346a97e18d092a1b818e_21893&search_date=27122026&expected_price_uuid=01a2b5e5-3f24-8040-a34a-059aee1054cd&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jMEL-pfndEYuOchtEBrqdg&expected_price_source=share&expected_price_currency=usd&expected_price=268&marker=824481",
+    "to": "PUJ"
+   },
+   {
     "depart": "2027-01-06",
     "return": "2027-02-16",
     "from": "EWR",
@@ -3050,28 +3072,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0601SJU16021?t=UA17992350001799253480000248EWRSJU18027435001802755440000259SJUEWR_bb8da1dcf19a8d09fc3a42fcc99db1ae_22059&search_date=25122026&expected_price_uuid=01a2aadc-742d-8040-a7a4-46144e28abbc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uKJ0y8cxc420JpGdUJ-9JQ&expected_price_source=share&expected_price_currency=usd&expected_price=269&marker=824481",
-    "to": "SJU"
-   },
-   {
-    "depart": "2027-01-26",
-    "return": "2027-02-02",
-    "from": "EWR",
-    "price": 275,
-    "airline": "DM",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2601PUJ02021?t=DM18009414001800960540000259EWRPUJ18015954001801607400000260PUJEWR_bef802816448938f69627359d8ccddf3_22784&search_date=24122026&expected_price_uuid=01a2a76e-ec8a-8031-2a8e-ac3c5d2dc4c9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pK0smWE51QMBuh_o_v_k-w&expected_price_source=share&expected_price_currency=usd&expected_price=275&marker=824481",
-    "to": "PUJ"
-   },
-   {
-    "depart": "2027-01-09",
-    "return": "2027-01-13",
-    "from": "EWR",
-    "price": 278,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0901SJU13011?t=B617995152001799533080000238EWRSJU17998458001799857500000255SJUEWR_fc14b4602a14141016e9187ced314d22_23201&search_date=20122026&expected_price_uuid=01a295ba-7b3a-8031-275e-b6613fe0663a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xKdxJRh3vFmEBH_fxI_TVA&expected_price_source=share&expected_price_currency=usd&expected_price=278&marker=824481",
     "to": "SJU"
    }
   ]
