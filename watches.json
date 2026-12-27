@@ -467,8 +467,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-27T01:07:37Z",
-   "last": "2026-12-27T03:01:36Z"
+   "news_at": "2026-12-27T04:51:25Z",
+   "last": "2026-12-27T04:51:25Z"
   },
   {
    "q": "Underamour",
@@ -476,8 +476,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T01:07:38Z",
-   "last": "2026-12-27T03:01:36Z"
+   "news_at": "2026-12-27T04:51:26Z",
+   "last": "2026-12-27T04:51:26Z"
   },
   {
    "q": "Under armour",
@@ -522,8 +522,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T01:07:42Z",
-   "last": "2026-12-27T03:06:22Z"
+   "news_at": "2026-12-27T04:51:30Z",
+   "last": "2026-12-27T04:51:30Z"
   },
   {
    "q": "Spy",
@@ -587,7 +587,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T03:01:34Z",
-   "last": "2026-12-27T03:01:34Z"
+   "last": "2026-12-27T04:51:23Z"
   },
   {
    "q": "Pra",
@@ -721,8 +721,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T01:07:29Z",
-   "last": "2026-12-27T03:01:29Z"
+   "news_at": "2026-12-27T04:51:17Z",
+   "last": "2026-12-27T04:51:17Z"
   },
   {
    "q": "Fishman",
@@ -739,8 +739,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T01:12:32Z",
-   "last": "2026-12-27T03:06:24Z"
+   "news_at": "2026-12-27T04:51:31Z",
+   "last": "2026-12-27T04:51:31Z"
   },
   {
    "q": "Alexander. mcq",
@@ -1775,8 +1775,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T01:07:27Z",
-   "last": "2026-12-27T03:01:28Z"
+   "news_at": "2026-12-27T04:51:16Z",
+   "last": "2026-12-27T04:51:16Z"
   },
   {
    "q": "Shabbos show",
@@ -2302,12 +2302,6 @@
      "exact": false
     },
     {
-     "title": "Thousands of Amazon After-Christmas Deals Are Up to 70% Off: Brooks, Ninja, Breville and More Start at $4",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8td0w4NXNKSDBBSVJhWTR2cXYwTkpjOU1UNkRFT3VpakpJcldDN20wZkhBUy1sczhZV2ZlU3ROOHM5eFFVaENONEh1RmRxQnpsOHlMWDZVTk40WlpESHljVGZHdmJ2R2ZqZHdPTVVIX3pQSWZwYjRVNXNYQU9Ga1U?oc=5",
-     "upcoming": true,
-     "exact": false
-    },
-    {
      "title": "Ninja’s popular DualBrew Pro coffee maker dropped to $150, but the 42% discount disappears tomorrow",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX2VlZ21MVmg3ZVlqUmpxMUJKTkZ3dVZyY24yT1BrYnRLMkhFdUdIODVIVjQ1d1QxdXJhSW81ZHZ2QnRPazF0NmpmNUM4czdObnNZNWU1TmlySVNfc21RNENVYl9sRE05VXIyMmpuUUY2U0RSdThBOUFsMEVXTDlHaTh3UGF3U005LW14MGpzM014cFpZU0otS1UzUHA2cHpPR25kN1FnWENueHNLSFFTT2xxQTJNcVhfZERwMThRVUpZV2g3OWRuTWtnQnpIN3BJRHpBT0lOQ2dNOUo3blVaeHNkdTTSAfgBQVVfeXFMTjhDNUdYUVVuZ2JtemgxQ2owM09mUjVCQWIwWXd2U1pZYmRaQkNRal9WLWRyZG1GTC03aXk5bUhzTy1La0FVY05OcDBiYUpmaTRlSnBwbmNBX3JVdEU1TzUtSExNMXZQalVZNFhQODNJYUs5alI0ckRRZjNVN2tuV2ZnNDBOamZKMVhrYVFNOGNRWE9nSy05aG1rXy1vNlRGU1RPYUxCakxfYkpzR3pTQjBkZ3F5akJUYkFzanBzU29CZGR1T3duclN5dFJvR0VZeDh5RG9zektwaUhybmJQWEZPbjRjVHVTNTRxaHp3RDNPdnk4c3VTbFo?oc=5",
      "upcoming": false,
@@ -2324,10 +2318,16 @@
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVi1XN291V1doQkNnaDhlUEVKVm5vU0JwR3gxUTRjcUlGUGZVdDRocnpRZjBVTnMxUXh3amZOX0NXZ3FPc0IxQUxYcFF0VkNaRHNQT0l6QjBVVHhhR0NuMml3cDlqbjl2aGJlMFoxYVphU3U3dHV3cC1yYlhCVkxwTWVtemV3N0xQbHFFRDZOS3Q5TGxieGRvb3lndHNnbDJ6ZkpTMGEtV3JUdVV6alhCTE1TX05WbldYYV9pOTlRbFhkSmllTkxiRVlNWm03X1U?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "Ninja’s CREAMi Scoop and Swirl has a last-minute $70 discount at Best Buy, but the deal ends Christmas Eve",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObGZBRmd5UjBJT0RDZlB6bVlJU3N2cU03YTVXSDkwN2sxc2d1Y3JUWjhzWFVkR0lxNHJXeWlYLWlsaXZ1TEtuaVRPYmsyeHY0bEo3YzU5Z091NDJGVVZKemhBZmg0U0F1NW9LV0FkdVBZSlJTeC16UWM1RklhbG5mcERPME5IV3FHNlRMclphZGxkeUxTNGNwTEJIcHpQbWRoX2RHQWl4S2FqMlRmMW5lMzB3TWJDVGx6U2UxYjdkMzIxTmVCMnRPUzI0VVIxam1nNWpVelJJMzE5aFNzQi1CS2Zxdk92ZlpNTkNSaTJuONIBgwJBVV95cUxQTERsSkxDOHNob285dlMwY2g4eHRMbVk4cklvaXhNeEtZRTJaMnNCX3I2bE9ZOWFHQzBoZW13T0lNZXZJREJTVGZMMEpnUEZLVUY4TllVQk9jY3NwaWw4bEh1M0JmMmZmWWV5NVFzdHY1d0VLR3Y1NHNQcVlPa3pucVp5MzZJRmdqSUFUdDJVMFBzdGVsMnlhclVlZ253NzUyYjlQRU95TWRjQURqWk5xd2NCb3drWjRnSVY3UFNJVklBaDRIWUxsZmpDeG95OGIzZlJrZzJtVEVRX096N0lVN0xuQ2Y5N0pJX05qWjVacWgxM183cUk1RHNMMlJHdElScG5Z?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-27T01:07:33Z",
-   "last": "2026-12-27T03:01:31Z"
+   "news_at": "2026-12-27T04:51:20Z",
+   "last": "2026-12-27T04:51:20Z"
   },
   {
    "q": "Zimmer",
@@ -2799,6 +2799,6 @@
    "last": "2026-12-27T04:14:22Z"
   }
  ],
- "auto_i": 174,
+ "auto_i": 186,
  "inbox_since": 1798346201358
 }
