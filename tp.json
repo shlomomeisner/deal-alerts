@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-27T14:28:39Z",
+  "checked": "2026-12-27T16:28:30Z",
   "trips": [
    {
     "depart": "2027-02-20",
@@ -44,6 +44,17 @@
     "stops": 0,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC1702MIA24021?t=F918028977001802909640000199LGAMIA18034707001803497760000451MIAATLLGA_e72ac42c7888c9f4e49ac249d191538d_9326&search_date=26122026&expected_price_uuid=01a2b161-fa9c-8030-20e5-f5c5cfef1fa7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dNWIlTGlG3L44wZ5QxgKdQ&expected_price_source=share&expected_price_currency=usd&expected_price=114&marker=824481",
+    "to": "MIA"
+   },
+   {
+    "depart": "2027-01-20",
+    "return": "2027-01-27",
+    "from": "EWR",
+    "price": 117,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC2001MIA27011?t=F918004249201800448860000399EWRATLMIA18010708801801094520000394MIAATLEWR_734a0e1dce424fa0db46dc43cfb66a5c_9567&search_date=27122026&expected_price_uuid=01a2b83e-3551-8040-a7fe-633b884d3151&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GZ9eIHz2gm-d2ClGmQdPXA&expected_price_source=share&expected_price_currency=usd&expected_price=117&marker=824481",
     "to": "MIA"
    },
    {
@@ -113,28 +124,6 @@
     "to": "MIA"
    },
    {
-    "depart": "2027-01-26",
-    "return": "2027-01-27",
-    "from": "EWR",
-    "price": 135,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2601MIA27011?t=F918009433201800971100000463EWRATLMIA18010497001801078980000488MIAATLLGA_0044bdfef08f3b4e1c597fb2d0fe9dbc_11178&search_date=22122026&expected_price_uuid=01a2a005-ee93-8031-6b5e-3ddf6dd6aa13&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wSa3G8Ca7SSnrGdw_wfY2Q&expected_price_source=share&expected_price_currency=usd&expected_price=135&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-01-20",
-    "return": "2027-01-27",
-    "from": "LGA",
-    "price": 135,
-    "airline": "AA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2001MIA27011?t=AA18004241401800436500000206LGAMIA18010404601801051200000179MIALGA_68475138561b2a748a97384e0b9987be_11185&search_date=23122026&expected_price_uuid=01a2a533-3d8a-8030-ed8c-dc1b335c5215&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2O17S8W_ZPP9Fh4v5agw8w&expected_price_source=share&expected_price_currency=usd&expected_price=135&marker=824481",
-    "to": "MIA"
-   },
-   {
     "depart": "2027-01-20",
     "return": "2027-01-26",
     "from": "JFK",
@@ -154,6 +143,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2501MIA04021?t=AA18008568001800868500000195JFKMIA18017511601801762140000183MIAJFK_bdebfb656b1b2b9981af19b1510a3da8_11716&search_date=22122026&expected_price_uuid=01a29e1e-de73-8031-6371-3395e73de2e3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=O78dnTGmolcnk21iuJ-u2g&expected_price_source=share&expected_price_currency=usd&expected_price=142&marker=824481",
+    "to": "MIA"
+   },
+   {
+    "depart": "2027-01-20",
+    "return": "2027-01-27",
+    "from": "LGA",
+    "price": 146,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2001MIA27011?t=AA18004241401800436500000206LGAMIA18010331401801043940000180MIALGA_1d8e33fdc94307eacbab0bb2f8d1a970_11923&search_date=27122026&expected_price_uuid=01a2b83e-3551-8040-a7fe-633b884d3151&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bEMjJYUaeif9m5g6swx2Tg&expected_price_source=share&expected_price_currency=usd&expected_price=146&marker=824481",
     "to": "MIA"
    },
    {
@@ -1412,7 +1412,7 @@
    "place": null
   },
   "on clouds": {
-   "checked": "2026-12-27T14:28:39Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "ugh": {
@@ -1480,7 +1480,7 @@
    "place": null
   },
   "stuart weitzman under the knee": {
-   "checked": "2026-12-27T14:28:39Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "stuart weitzman 50": {
@@ -1492,11 +1492,11 @@
    "place": null
   },
   "stuart weitzman un": {
-   "checked": "2026-12-27T14:28:39Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "stuart weitzman under": {
-   "checked": "2026-12-27T14:23:31Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "stuart wei": {
@@ -1560,7 +1560,7 @@
    "place": null
   },
   "suiy": {
-   "checked": "2026-12-27T14:28:39Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "rolex": {
@@ -1568,7 +1568,7 @@
    "place": null
   },
   "clu": {
-   "checked": "2026-12-27T14:28:39Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "cli": {
@@ -1596,15 +1596,15 @@
    "place": null
   },
   "under armour": {
-   "checked": "2026-12-27T14:28:39Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "underamour": {
-   "checked": "2026-12-27T14:28:39Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "und": {
-   "checked": "2026-12-27T14:23:31Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "dress sho": {
@@ -1612,7 +1612,7 @@
    "place": null
   },
   "men’s ho": {
-   "checked": "2026-12-27T14:23:31Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "men’s hoo": {
@@ -1636,7 +1636,7 @@
    "place": null
   },
   "urb": {
-   "checked": "2026-12-27T14:23:31Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "fishman": {
@@ -1644,7 +1644,7 @@
    "place": null
   },
   "cordoba": {
-   "checked": "2026-12-27T14:23:31Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": "Cordoba",
    "code": "ODB",
    "trips": []
@@ -1708,7 +1708,7 @@
    "place": null
   },
   "swea": {
-   "checked": "2026-12-27T14:28:39Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "chanel shoes": {
@@ -1716,11 +1716,11 @@
    "place": null
   },
   "chanel pu": {
-   "checked": "2026-12-27T14:28:39Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "chanel purse": {
-   "checked": "2026-12-27T14:28:39Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "ray bans": {
@@ -1744,11 +1744,11 @@
    "place": null
   },
   "beds": {
-   "checked": "2026-12-27T14:23:31Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "bes": {
-   "checked": "2026-12-27T14:23:31Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "bess": {
@@ -1756,7 +1756,7 @@
    "place": null
   },
   "lego": {
-   "checked": "2026-12-27T12:35:21Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "saint louis": {
@@ -1880,7 +1880,7 @@
    "place": null
   },
   "shabbos dress": {
-   "checked": "2026-12-27T14:23:31Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "alexander mcquuens": {
@@ -2138,7 +2138,7 @@
    ]
   },
   "ninja coffee machine": {
-   "checked": "2026-12-27T14:23:31Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "zimmer": {
@@ -2162,7 +2162,7 @@
    "place": null
   },
   "memphisto": {
-   "checked": "2026-12-27T14:28:39Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "men’s wat": {
@@ -2206,7 +2206,7 @@
    "place": null
   },
   "cof": {
-   "checked": "2026-12-27T14:28:39Z",
+   "checked": "2026-12-27T16:28:30Z",
    "place": null
   },
   "bugatchi duffle": {
