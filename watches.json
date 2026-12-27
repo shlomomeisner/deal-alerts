@@ -345,8 +345,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-27T01:50:44Z",
-   "last": "2026-12-27T03:37:54Z"
+   "news_at": "2026-12-27T05:32:30Z",
+   "last": "2026-12-27T05:32:30Z"
   },
   {
    "q": "Cli",
@@ -1415,8 +1415,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T01:45:10Z",
-   "last": "2026-12-27T03:33:05Z"
+   "news_at": "2026-12-27T05:32:22Z",
+   "last": "2026-12-27T05:32:22Z"
   },
   {
    "q": "Altaire",
@@ -1424,8 +1424,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T01:45:11Z",
-   "last": "2026-12-27T03:33:06Z"
+   "news_at": "2026-12-27T05:32:22Z",
+   "last": "2026-12-27T05:32:22Z"
   },
   {
    "q": "Boggi",
@@ -1625,7 +1625,7 @@
     }
    ],
    "news_at": "2026-12-27T03:33:09Z",
-   "last": "2026-12-27T03:33:09Z"
+   "last": "2026-12-27T05:32:26Z"
   },
   {
    "q": "Men’s shabbos shoe",
@@ -1665,7 +1665,7 @@
     }
    ],
    "news_at": "2026-12-27T03:33:12Z",
-   "last": "2026-12-27T03:33:12Z"
+   "last": "2026-12-27T05:32:29Z"
   },
   {
    "q": "Golden goode",
@@ -2018,8 +2018,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T01:50:46Z",
-   "last": "2026-12-27T03:37:56Z"
+   "news_at": "2026-12-27T05:32:32Z",
+   "last": "2026-12-27T05:32:32Z"
   },
   {
    "q": "Moo",
@@ -2599,8 +2599,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-27T01:45:06Z",
-   "last": "2026-12-27T03:33:00Z"
+   "news_at": "2026-12-27T05:32:17Z",
+   "last": "2026-12-27T05:32:17Z"
   },
   {
    "q": "ninja air fryer",
@@ -2627,12 +2627,6 @@
      "exact": false
     },
     {
-     "title": "Thousands of Amazon After-Christmas Deals Are Up to 70% Off: Brooks, Ninja, Breville and More Start at $4",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8td0w4NXNKSDBBSVJhWTR2cXYwTkpjOU1UNkRFT3VpakpJcldDN20wZkhBUy1sczhZV2ZlU3ROOHM5eFFVaENONEh1RmRxQnpsOHlMWDZVTk40WlpESHljVGZHdmJ2R2ZqZHdPTVVIX3pQSWZwYjRVNXNYQU9Ga1U?oc=5",
-     "upcoming": true,
-     "exact": false
-    },
-    {
      "title": "Ninja’s popular DualBrew Pro coffee maker dropped to $150, but the 42% discount disappears tomorrow",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX2VlZ21MVmg3ZVlqUmpxMUJKTkZ3dVZyY24yT1BrYnRLMkhFdUdIODVIVjQ1d1QxdXJhSW81ZHZ2QnRPazF0NmpmNUM4czdObnNZNWU1TmlySVNfc21RNENVYl9sRE05VXIyMmpuUUY2U0RSdThBOUFsMEVXTDlHaTh3UGF3U005LW14MGpzM014cFpZU0otS1UzUHA2cHpPR25kN1FnWENueHNLSFFTT2xxQTJNcVhfZERwMThRVUpZV2g3OWRuTWtnQnpIN3BJRHpBT0lOQ2dNOUo3blVaeHNkdTTSAfgBQVVfeXFMTjhDNUdYUVVuZ2JtemgxQ2owM09mUjVCQWIwWXd2U1pZYmRaQkNRal9WLWRyZG1GTC03aXk5bUhzTy1La0FVY05OcDBiYUpmaTRlSnBwbmNBX3JVdEU1TzUtSExNMXZQalVZNFhQODNJYUs5alI0ckRRZjNVN2tuV2ZnNDBOamZKMVhrYVFNOGNRWE9nSy05aG1rXy1vNlRGU1RPYUxCakxfYkpzR3pTQjBkZ3F5akJUYkFzanBzU29CZGR1T3duclN5dFJvR0VZeDh5RG9zektwaUhybmJQWEZPbjRjVHVTNTRxaHp3RDNPdnk4c3VTbFo?oc=5",
      "upcoming": false,
@@ -2643,10 +2637,16 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeDEyaDBvMmlFWVdUUnBYWWNvT2NfZTFRNl9xLWIyemh4SmxrRE11M2tPMHVUaUJZYmZOaWVvODI2Sm1EYzRIbmxGWXhrdmpuZkdBRE1ramhxVHhfdmt3UmRpNHgySEE1akhZUVFZVW1VMDRnWGNicFhBeUVWZF9yVXBYYkdESUJld2tuX0lrR0ZoX1V4WmNzMW9LdVNqU0k?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "I found 5 SharkNinja gifts I'd actually buy, and they're on sale",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVi1XN291V1doQkNnaDhlUEVKVm5vU0JwR3gxUTRjcUlGUGZVdDRocnpRZjBVTnMxUXh3amZOX0NXZ3FPc0IxQUxYcFF0VkNaRHNQT0l6QjBVVHhhR0NuMml3cDlqbjl2aGJlMFoxYVphU3U3dHV3cC1yYlhCVkxwTWVtemV3N0xQbHFFRDZOS3Q5TGxieGRvb3lndHNnbDJ6ZkpTMGEtV3JUdVV6alhCTE1TX05WbldYYV9pOTlRbFhkSmllTkxiRVlNWm03X1U?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-27T01:45:09Z",
-   "last": "2026-12-27T03:33:03Z"
+   "news_at": "2026-12-27T05:32:20Z",
+   "last": "2026-12-27T05:32:20Z"
   },
   {
    "q": "versace loafer",
@@ -2762,6 +2762,6 @@
    "last": "2026-12-27T04:14:22Z"
   }
  ],
- "auto_i": 57,
- "inbox_since": 1798349072120
+ "auto_i": 69,
+ "inbox_since": 1798349506973
 }
