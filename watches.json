@@ -111,10 +111,16 @@
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WWmhfSkx1QTByZUJqbWFaQThQOF9XZWtYN3FWXzQxVHBxY1dyemZ3WFgxTS1Wam9kTEpqelJNZ3gtQkFMQmxJV1NUenBhcGlvNFYzcnlMZ25NYWRZdVAzR2NPNA?oc=5",
      "upcoming": false,
      "exact": true
+    },
+    {
+     "title": "Above the Clouds (2026) by Valentine Petportrait - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByMS1ENHB2dTFjWFk3eDFIbENmd1hCQ1BhbzR6b3Rha1FVdWVmXzJ2SXZxS3FxNU1BTUttQmhjVkc1QU8yVmloZzdOZjFhazZPR0pqR0IxU09mVDdTN3didFZwVTF5OU5RVmhqYlJlRzlWY1BQY2Nn?oc=5",
+     "upcoming": false,
+     "exact": true
     }
    ],
-   "news_at": "2026-12-28T19:55:42Z",
-   "last": "2026-12-28T21:44:07Z"
+   "news_at": "2026-12-28T23:26:46Z",
+   "last": "2026-12-28T23:26:46Z"
   },
   {
    "q": "On. C",
@@ -215,7 +221,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T21:48:38Z",
-   "last": "2026-12-28T21:48:38Z"
+   "last": "2026-12-28T23:26:46Z"
   },
   {
    "q": "Sts",
@@ -487,8 +493,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-28T19:55:45Z",
-   "last": "2026-12-28T21:48:40Z"
+   "news_at": "2026-12-28T23:26:50Z",
+   "last": "2026-12-28T23:26:50Z"
   },
   {
    "q": "Men’s ho",
@@ -904,8 +910,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T19:46:54Z",
-   "last": "2026-12-28T21:44:03Z"
+   "news_at": "2026-12-28T23:26:39Z",
+   "last": "2026-12-28T23:26:39Z"
   },
   {
    "q": "Sweater",
@@ -1021,8 +1027,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-28T19:46:56Z",
-   "last": "2026-12-28T21:44:05Z"
+   "news_at": "2026-12-28T23:26:42Z",
+   "last": "2026-12-28T23:26:42Z"
   },
   {
    "q": "Chanel Pu",
@@ -1037,8 +1043,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-28T19:55:40Z",
-   "last": "2026-12-28T21:44:06Z"
+   "news_at": "2026-12-28T23:26:43Z",
+   "last": "2026-12-28T23:26:43Z"
   },
   {
    "q": "Chanel shoes",
@@ -3041,8 +3047,33 @@
    "news": [],
    "news_at": "2026-12-28T22:32:06Z",
    "last": "2026-12-28T22:32:06Z"
+  },
+  {
+   "q": "Waxed cotton coat",
+   "at": "2026-12-28T23:26:31Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Huckberry’s Quilted Waxed Western Jacket Is 50% Off",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGRPWlUySElCUzVqc2toY1BhWGZLVlBrT1NaaTdGU0xJX2x2YzBfOGt1d3hJb3lyNXFKMHJRci1fTGp4V1VEZlVESElWZ2tfZFlTc280cW1TTXNpdXloVXVfR0J5ZTJpbGZ4eTNoUUFoZmRoazBiLVpKTDhmZmVjYmJkV3lHaVVzNFpfdW9POS1HNi0tTzRfUUZSVkN6S05MZ2VyNTZpUER2Ym1yRTc1RQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-28T23:26:35Z",
+   "last": "2026-12-28T23:26:35Z"
+  },
+  {
+   "q": "Waxed coat",
+   "at": "2026-12-28T23:26:31Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-28T23:26:38Z",
+   "last": "2026-12-28T23:26:38Z"
   }
  ],
- "auto_i": 39,
- "inbox_since": 1798500015237
+ "auto_i": 51,
+ "inbox_since": 1798500293110
 }
