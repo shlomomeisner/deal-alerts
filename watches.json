@@ -389,7 +389,7 @@
    "watch": true,
    "news": [],
    "news_at": "2026-12-27T23:50:24Z",
-   "last": "2026-12-27T23:50:24Z"
+   "last": "2026-12-28T01:37:51Z"
   },
   {
    "q": "Skiing",
@@ -1112,7 +1112,7 @@
     }
    ],
    "news_at": "2026-12-27T23:50:23Z",
-   "last": "2026-12-27T23:50:23Z"
+   "last": "2026-12-28T01:37:50Z"
   },
   {
    "q": "Flights",
@@ -1176,7 +1176,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T23:44:28Z",
-   "last": "2026-12-27T23:44:28Z"
+   "last": "2026-12-28T01:37:41Z"
   },
   {
    "q": "printer",
@@ -1421,7 +1421,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T23:44:35Z",
-   "last": "2026-12-27T23:44:35Z"
+   "last": "2026-12-28T01:37:47Z"
   },
   {
    "q": "Coloh",
@@ -1430,7 +1430,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T23:44:36Z",
-   "last": "2026-12-27T23:44:36Z"
+   "last": "2026-12-28T01:37:48Z"
   },
   {
    "q": "Altaor",
@@ -1600,8 +1600,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T21:45:40Z",
-   "last": "2026-12-27T23:44:29Z"
+   "news_at": "2026-12-28T01:37:42Z",
+   "last": "2026-12-28T01:37:42Z"
   },
   {
    "q": "Golden goose",
@@ -1832,7 +1832,7 @@
     }
    ],
    "news_at": "2026-12-27T23:44:33Z",
-   "last": "2026-12-27T23:44:33Z"
+   "last": "2026-12-28T01:37:46Z"
   },
   {
    "q": "Alexander mcquuens",
@@ -2361,9 +2361,16 @@
    "at": "2026-12-25T16:46:43Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-27T21:46:08Z",
-   "last": "2026-12-27T23:44:30Z"
+   "news": [
+    {
+     "title": "De'Longhi's stylish Dedica Maestro Plus espresso machine is 50% off at Amazon",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdXVTd2pYcDZBZjJzMmp5X0VGZUJsd0hqakpQWXdnWmVNd1BFekY2ZmhLN3NtY1hiR3JNU3dyWWJvUHZJaHdGU3JybUlvSG11Uk5qaWN1VFZ4VXQ0MDdpc3gzMTdlby1oWnpzYzJkSm5VcXB1MEI4NXMybm9wUGQwVGo4TmpFelBIdFZxVWpYRWFySFZlQ25welJB?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-28T01:37:44Z",
+   "last": "2026-12-28T01:37:44Z"
   },
   {
    "q": "moncler men",
@@ -2859,6 +2866,6 @@
    "last": "2026-12-28T00:31:05Z"
   }
  ],
- "auto_i": 165,
- "inbox_since": 1798420156982
+ "auto_i": 177,
+ "inbox_since": 1798421662629
 }
