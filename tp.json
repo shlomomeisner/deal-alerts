@@ -1586,7 +1586,7 @@
    "place": null
   },
   "dress sho": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "men’s ho": {
@@ -1606,7 +1606,7 @@
    "place": null
   },
   "pra": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "bac": {
@@ -1632,7 +1632,7 @@
    "place": null
   },
   "pana": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "pai": {
@@ -1666,7 +1666,7 @@
    "place": null
   },
   "paj": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "pajar coa": {
@@ -1690,7 +1690,7 @@
    "place": null
   },
   "chanel shoes": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "chanel pu": {
@@ -1786,7 +1786,7 @@
    "place": null
   },
   "altaor": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "gol": {
@@ -1794,15 +1794,15 @@
    "place": null
   },
   "women’s closed toe gold high heels": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "women’s closed toe fold high heels": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "women stuart weitzman gold high heels": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "women stuart weitzman": {
@@ -1818,7 +1818,7 @@
    "place": null
   },
   "golden goodw": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "fra": {
@@ -1838,11 +1838,11 @@
    "place": null
   },
   "goldengoo": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "goldengoos": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "goldenhoo": {
@@ -1874,11 +1874,11 @@
    "place": null
   },
   "miken freak ba": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "miken freak bat": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "canada": {
@@ -1989,7 +1989,7 @@
    "place": null
   },
   "start weitzman boots": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "tods shoe": {
@@ -2200,7 +2200,7 @@
    "place": null
   },
   "flights from jfk to tlv": {
-   "checked": "2026-12-28T19:25:30Z",
+   "checked": "2026-12-28T21:25:51Z",
    "place": null
   },
   "camethe a": {
@@ -3036,7 +3036,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-28T19:25:30Z",
+  "checked": "2026-12-28T21:25:51Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -3094,17 +3094,6 @@
     "to": "MCO"
    },
    {
-    "depart": "2027-02-06",
-    "return": "2027-02-11",
-    "from": "EWR",
-    "price": 73,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0602MCO11021?t=F918019134001801923960000176EWRMCO18023702401802380620000173MCOEWR_c183b02e55d8e2249c2b98668c170d15_5979&search_date=24122026&expected_price_uuid=01a2a893-a1d6-8040-a076-bda7b4ddde6e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=db4CKmVLuLbUmp4n8vzM5g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=73&marker=824481",
-    "to": "MCO"
-   },
-   {
     "depart": "2027-01-26",
     "return": "2027-01-30",
     "from": "LGA",
@@ -3113,6 +3102,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2601MCO30011?t=F918009450001800955680000178LGAMCO18013326601801342740000168MCOLGA_0dc65dcdc20f9a173dfe390a9cdb5cd6_7359&search_date=27122026&expected_price_uuid=01a2b8ac-4561-8040-a8f6-6f968475b3c7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rToDb5DgR4fZuybQAXWi8w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=90&marker=824481",
+    "to": "MCO"
+   },
+   {
+    "depart": "2027-02-06",
+    "return": "2027-02-11",
+    "from": "LGA",
+    "price": 91,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0602MCO11021?t=F918018954001801906080000178LGAMCO18023775601802387640000168MCOLGA_a4363f80fa47fd23c8be51c070e7ab4f_7461&search_date=28122026&expected_price_uuid=01a2be3f-2dd6-8040-2082-d3e48f842500&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=S8JKRLWAy0bqXwXJey9Lfw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=91&marker=824481",
     "to": "MCO"
    },
    {
