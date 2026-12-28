@@ -666,8 +666,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-28T08:35:25Z",
-   "last": "2026-12-28T10:42:19Z"
+   "news_at": "2026-12-28T12:39:53Z",
+   "last": "2026-12-28T12:39:53Z"
   },
   {
    "q": "Men’s puffer winter coa",
@@ -860,7 +860,7 @@
     }
    ],
    "news_at": "2026-12-28T10:48:16Z",
-   "last": "2026-12-28T10:48:16Z"
+   "last": "2026-12-28T12:40:02Z"
   },
   {
    "q": "Women’s cost",
@@ -1745,7 +1745,7 @@
     }
    ],
    "news_at": "2026-12-28T10:42:15Z",
-   "last": "2026-12-28T10:42:15Z"
+   "last": "2026-12-28T12:39:48Z"
   },
   {
    "q": "Golden goode",
@@ -2096,9 +2096,16 @@
    "at": "2026-12-25T02:02:42Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-28T08:35:22Z",
-   "last": "2026-12-28T10:42:17Z"
+   "news": [
+    {
+     "title": "S P Setia extends deadline for 275-acre land sale to Mah Sing",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWpFOHZqUjZQM0NYbDdONkFUalNIcm1nMTVQX1RBb1V0elRTUGtxbjZ6LU5vZTY5eHBEQ3daR0gteDBVQm9CbkEwY0tvMmx1OUVRSmZVRGFwRk5SYjFQVUFHM3hzMTlXYl9HRnVEUkE3NzBtNTlHUmI4T19QZV9rMjNSck5KSXZ5eS1XS0M3TUM5cnN0SHQ2S2RheFFDR0JvaTE0S1dCdC1EdVdMcFVqS1BoMUg3ZktFY1RjcThkOA?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-28T12:39:50Z",
+   "last": "2026-12-28T12:39:50Z"
   },
   {
    "q": "Moo",
@@ -2289,7 +2296,7 @@
     }
    ],
    "news_at": "2026-12-28T10:42:25Z",
-   "last": "2026-12-28T10:42:25Z"
+   "last": "2026-12-28T12:39:59Z"
   },
   {
    "q": "Gol",
@@ -2774,8 +2781,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T08:35:26Z",
-   "last": "2026-12-28T10:42:20Z"
+   "news_at": "2026-12-28T12:39:55Z",
+   "last": "2026-12-28T12:39:55Z"
   },
   {
    "q": "moncler top handle",
@@ -2783,8 +2790,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T08:48:10Z",
-   "last": "2026-12-28T10:42:22Z"
+   "news_at": "2026-12-28T12:39:57Z",
+   "last": "2026-12-28T12:39:57Z"
   },
   {
    "q": "burberry checked cotton shirt men",
@@ -2828,8 +2835,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T08:48:13Z",
-   "last": "2026-12-28T10:48:14Z"
+   "news_at": "2026-12-28T12:40:00Z",
+   "last": "2026-12-28T12:40:00Z"
   },
   {
    "q": "Flights from jfk to Tlv",
@@ -2959,6 +2966,6 @@
    "last": "2026-12-28T12:27:56Z"
   }
  ],
- "auto_i": 78,
+ "auto_i": 90,
  "inbox_since": 1798461119445
 }
