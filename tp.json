@@ -3093,7 +3093,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-27T22:49:20Z",
+  "checked": "2026-12-28T00:52:32Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -3151,17 +3151,6 @@
     "to": "MCO"
    },
    {
-    "depart": "2027-02-26",
-    "return": "2027-03-01",
-    "from": "LGA",
-    "price": 72,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2602MCO01031?t=F918036234001803634080000178LGAMCO18039327601803942840000168MCOLGA_3290683b3606511d3317b8601ff97dc3_5890&search_date=27122026&expected_price_uuid=01a2b532-962d-8040-a4da-1bfda301f400&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-val6VMw1dlA1UKP1ORJUQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=72&marker=824481",
-    "to": "MCO"
-   },
-   {
     "depart": "2027-01-19",
     "return": "2027-01-22",
     "from": "EWR",
@@ -3203,6 +3192,17 @@
     "stops": 1,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0602MCO08021?t=F918019059001801935420000492LGAATLMCO18021102601802120340000168MCOLGA_c3fb3707ca8f9c8b342a9702ad19ae5e_7768&search_date=27122026&expected_price_uuid=01a2b8d8-3e81-8040-638a-58e4fd202a27&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mpiT_YWS-dRdMkc8Rmrl-w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=95&marker=824481",
+    "to": "MCO"
+   },
+   {
+    "depart": "2027-02-26",
+    "return": "2027-03-01",
+    "from": "LGA",
+    "price": 95,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2602MCO01031?t=F918036234001803634080000178LGAMCO18039327601803942840000168MCOLGA_3290683b3606511d3317b8601ff97dc3_7794&search_date=28122026&expected_price_uuid=01a2ba1f-1f5d-8040-24eb-906642641107&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-val6VMw1dlA1UKP1ORJUQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=95&marker=824481",
     "to": "MCO"
    },
    {
