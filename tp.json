@@ -225,8 +225,19 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-28T14:11:45Z",
+  "checked": "2026-12-28T16:15:56Z",
   "trips": [
+   {
+    "depart": "2027-02-06",
+    "return": "2027-02-13",
+    "from": "JFK",
+    "price": 333,
+    "airline": "AM",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0602CUN13021?t=AM18019251001801963320000637JFKMEXCUN18025512001802609100000965CUNMEXJFK_cf2da3794594ce1bfe3755906626bfa4_27473&search_date=28122026&expected_price_uuid=01a2bd47-ce78-8030-eb71-f422843dc69b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h6RO5A1JkxZ0j8c47ARIzA&expected_price_source=share&expected_price_currency=usd&expected_price=333&marker=824481",
+    "to": "CUN"
+   },
    {
     "depart": "2027-02-01",
     "return": "2027-02-12",
@@ -280,17 +291,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2202CUN27021?t=AM18033075001803346320000647JFKMEXCUN18037303201803765840000592CUNMEXEWR_16ded63019a07d37062d4d699d686dfc_28464&search_date=22122026&expected_price_uuid=01a29bd1-c92c-8040-24f3-eb1d358b57c8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7-bSoGgIbV2BZK1lo1x-gw&expected_price_source=share&expected_price_currency=usd&expected_price=344&marker=824481",
-    "to": "CUN"
-   },
-   {
-    "depart": "2027-02-06",
-    "return": "2027-02-13",
-    "from": "JFK",
-    "price": 345,
-    "airline": "AM",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0602CUN13021?t=AM18019251001801963320000637JFKMEXCUN18025512001802609100000965CUNMEXJFK_cf2da3794594ce1bfe3755906626bfa4_28290&search_date=27122026&expected_price_uuid=01a2b9c8-9592-8030-6368-7fd901ad1884&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h6RO5A1JkxZ0j8c47ARIzA&expected_price_source=share&expected_price_currency=usd&expected_price=345&marker=824481",
     "to": "CUN"
    },
    {
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-28T14:11:45Z",
+  "checked": "2026-12-28T16:15:56Z",
   "trips": [
    {
     "depart": "2027-02-08",
@@ -2446,7 +2446,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-28T14:11:45Z",
+  "checked": "2026-12-28T16:15:56Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -2550,7 +2550,7 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-28T14:11:45Z",
+  "checked": "2026-12-28T16:15:56Z",
   "trips": [
    {
     "depart": "2027-05-20",
@@ -2566,7 +2566,7 @@
   ]
  },
  "la": {
-  "checked": "2026-12-28T14:11:45Z",
+  "checked": "2026-12-28T16:15:56Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -2791,7 +2791,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-28T14:11:45Z",
+  "checked": "2026-12-28T16:15:56Z",
   "trips": [
    {
     "depart": "2027-01-25",
@@ -2948,17 +2948,6 @@
     "to": "SJU"
    },
    {
-    "depart": "2027-02-13",
-    "return": "2027-02-20",
-    "from": "LGA",
-    "price": 243,
-    "airline": "AA",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1302AUA20021?t=AA18025501801802624340001176LGAMIAAUA18031420201803204420001100AUAORDJFK_7560f82446360bedbc234b792564fa75_19995&search_date=28122026&expected_price_uuid=01a2bca5-3ab9-8040-a313-6decf97470c0&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2GA_s3yTShGttUAYLO5CgA&expected_price_source=share&expected_price_currency=usd&expected_price=243&marker=824481",
-    "to": "AUA"
-   },
-   {
     "depart": "2027-01-23",
     "return": "2027-01-27",
     "from": "EWR",
@@ -2992,17 +2981,6 @@
     "to": "SJU"
    },
    {
-    "depart": "2027-02-02",
-    "return": "2027-02-11",
-    "from": "JFK",
-    "price": 272,
-    "airline": "B6",
-    "stops": 1,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0202PUJ11021?t=DM18015480001801574460000381JFKFLLPUJ18023766001802388600000260PUJEWR_b1609d3339a61dcb8eb0f3c1c4427d34_22271&search_date=28122026&expected_price_uuid=01a2bbbc-1830-8040-685d-e51514c93817&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TS1ov32I_I09_PLWEmMagg&expected_price_source=share&expected_price_currency=usd&expected_price=272&marker=824481",
-    "to": "PUJ"
-   },
-   {
     "depart": "2027-01-26",
     "return": "2027-02-02",
     "from": "EWR",
@@ -3011,6 +2989,28 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2601PUJ02021?t=DM18009414001800960540000259EWRPUJ18015954001801607400000260PUJEWR_bef802816448938f69627359d8ccddf3_22784&search_date=24122026&expected_price_uuid=01a2a76e-ec8a-8031-2a8e-ac3c5d2dc4c9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pK0smWE51QMBuh_o_v_k-w&expected_price_source=share&expected_price_currency=usd&expected_price=275&marker=824481",
+    "to": "PUJ"
+   },
+   {
+    "depart": "2027-01-02",
+    "return": "2027-01-08",
+    "from": "JFK",
+    "price": 281,
+    "airline": "B6",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0201SJU08011?t=F917989109401798928820000238JFKSJU17994307801799443740000276SJUEWR_45719eb515bf4609b5fbb7a57cca61b2_23137&search_date=28122026&expected_price_uuid=01a2bcb9-3db9-8040-a9cc-30f203c1375f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XBaAI5-9a9cycpVrfC4z_Q&expected_price_source=share&expected_price_currency=usd&expected_price=281&marker=824481",
+    "to": "SJU"
+   },
+   {
+    "depart": "2027-01-18",
+    "return": "2027-01-21",
+    "from": "EWR",
+    "price": 287,
+    "airline": "UA",
+    "stops": 1,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC1801PUJ21011?t=DM18002520001800277680000368EWRIADPUJ18005586001800570600000260PUJEWR_e918a1ecf7838d9cee157f1af1938717_23467&search_date=27122026&expected_price_uuid=01a2b594-4e61-8040-631a-e5591f3665a6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-KLvhLVM0A72B2hJaqfBtA&expected_price_source=share&expected_price_currency=usd&expected_price=287&marker=824481",
     "to": "PUJ"
    }
   ]
