@@ -382,8 +382,8 @@
    "done": 0,
    "watch": true,
    "news": [],
-   "news_at": "2026-12-28T03:44:38Z",
-   "last": "2026-12-28T05:48:06Z"
+   "news_at": "2026-12-28T07:49:56Z",
+   "last": "2026-12-28T07:49:56Z"
   },
   {
    "q": "Skiing",
@@ -965,7 +965,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T05:48:11Z",
-   "last": "2026-12-28T05:48:11Z"
+   "last": "2026-12-28T07:50:01Z"
   },
   {
    "q": "Bel",
@@ -980,8 +980,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-28T03:50:57Z",
-   "last": "2026-12-28T05:53:28Z"
+   "news_at": "2026-12-28T07:50:06Z",
+   "last": "2026-12-28T07:50:06Z"
   },
   {
    "q": "Swea",
@@ -1164,10 +1164,16 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHBaLWtjSHJKZ3JtOEtmRS1IenIwR2hXUzdnX05FWjNDNkFqNGxKSzlFdWZPT3dPTHBqTmZWNmItZjAwRDd6UGVfRko3SHBUVGxBQXZjcUpjb1ZVUHNvUkZ2OXRVTFFVeWh3VkFMakV6X0k4T2phdTRZZUZFZmhFU0xFel9XbloxNlg4dklSWGxrdzVoSVl2c1FkMWZXSnM0dFdmQTRmZkxIUTRoOW0wXzVzbmNYN2JfbUlqc1R3RkZ0TVk?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "A Ray of Light. Fern. (2025) by Olga Abubova - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WTWlUbDR3UGNkVUZGejVYMFlIZHJ2NGhmbVNVUDl2ZEhSQUVLMkF2QUZIby1lTU5NcDl2RUNOd2FmU1RCbTF3RkJzdFVIQ2N5Z3Bvb25YUkJaaFd2Q21HQVRDM09GYllUTGJ6ZC1MTQ?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-28T03:44:37Z",
-   "last": "2026-12-28T05:48:05Z"
+   "news_at": "2026-12-28T07:49:55Z",
+   "last": "2026-12-28T07:49:55Z"
   },
   {
    "q": "Flights",
@@ -2231,7 +2237,7 @@
     }
    ],
    "news_at": "2026-12-28T05:48:14Z",
-   "last": "2026-12-28T05:48:14Z"
+   "last": "2026-12-28T07:50:02Z"
   },
   {
    "q": "Dji. Me",
@@ -2737,7 +2743,7 @@
     }
    ],
    "news_at": "2026-12-28T05:53:26Z",
-   "last": "2026-12-28T05:53:26Z"
+   "last": "2026-12-28T07:50:04Z"
   },
   {
    "q": "bose headphones",
@@ -2856,7 +2862,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T05:48:08Z",
-   "last": "2026-12-28T05:48:08Z"
+   "last": "2026-12-28T07:49:58Z"
   },
   {
    "q": "loewe loafer",
@@ -2865,7 +2871,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T05:48:10Z",
-   "last": "2026-12-28T05:48:10Z"
+   "last": "2026-12-28T07:50:00Z"
   },
   {
    "q": "Cof",
@@ -3041,6 +3047,6 @@
    "last": "2026-12-28T06:34:24Z"
   }
  ],
- "auto_i": 93,
- "inbox_since": 1798443780294
+ "auto_i": 105,
+ "inbox_since": 1798443837932
 }
