@@ -772,7 +772,7 @@
    "place": null
   },
   "flights": {
-   "checked": "2026-12-28T05:29:13Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "aruba": {
@@ -1478,7 +1478,7 @@
    "place": null
   },
   "stuart wei": {
-   "checked": "2026-12-28T05:29:13Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "stuart we": {
@@ -1510,7 +1510,7 @@
    "place": null
   },
   "mackage nicholas": {
-   "checked": "2026-12-28T05:29:13Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "allen edmonds boot": {
@@ -1570,7 +1570,7 @@
    "place": null
   },
   "spy": {
-   "checked": "2026-12-28T05:34:23Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "under armour": {
@@ -1586,7 +1586,7 @@
    "place": null
   },
   "dress sho": {
-   "checked": "2026-12-28T05:34:23Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "men’s ho": {
@@ -1618,7 +1618,7 @@
    "place": null
   },
   "fishman": {
-   "checked": "2026-12-28T05:34:23Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "cordoba": {
@@ -1632,7 +1632,7 @@
    "place": null
   },
   "pana": {
-   "checked": "2026-12-28T05:34:23Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "pai": {
@@ -1674,7 +1674,7 @@
    "place": null
   },
   "wal": {
-   "checked": "2026-12-28T05:29:13Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "air": {
@@ -1706,11 +1706,11 @@
    "place": null
   },
   "men’s ao": {
-   "checked": "2026-12-28T05:29:13Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "printer": {
-   "checked": "2026-12-28T05:29:13Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "colon": {
@@ -1718,7 +1718,7 @@
    "place": null
   },
   "samsonite": {
-   "checked": "2026-12-28T05:29:13Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "beds": {
@@ -1746,7 +1746,7 @@
    "place": null
   },
   "bath robe": {
-   "checked": "2026-12-28T05:29:13Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "sweatsgi": {
@@ -1786,7 +1786,7 @@
    "place": null
   },
   "altaor": {
-   "checked": "2026-12-28T05:34:23Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "gol": {
@@ -1806,7 +1806,7 @@
    "place": null
   },
   "women stuart weitzman": {
-   "checked": "2026-12-28T05:34:23Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "golden goose": {
@@ -1814,7 +1814,7 @@
    "place": null
   },
   "boggi": {
-   "checked": "2026-12-28T05:34:23Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "golden goodw": {
@@ -1838,11 +1838,11 @@
    "place": null
   },
   "goldengoo": {
-   "checked": "2026-12-28T05:34:23Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "goldengoos": {
-   "checked": "2026-12-28T05:34:23Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "goldenhoo": {
@@ -1866,7 +1866,7 @@
    "place": null
   },
   "ski helma": {
-   "checked": "2026-12-28T05:29:13Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "designer ties": {
@@ -1882,7 +1882,7 @@
    "place": null
   },
   "canada": {
-   "checked": "2026-12-28T05:34:23Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": "Canada",
    "code": "YTO",
    "trips": [
@@ -1906,17 +1906,6 @@
      "stops": 0,
      "stops_back": 0,
      "url": "https://www.aviasales.com/search/NYC1501YTO22011?t=PD18000225001800028440000099EWRYTZ18006033001800608400000085YTZEWR_235640b0fc6de2b531acfb1fd00f388f_17338&search_date=28122026&expected_price_uuid=01a2bb1d-bbd2-8040-a86c-991c302f733a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SolSe8F-cwErexOjp-sQwg&expected_price_source=share&expected_price_currency=usd&expected_price=211&marker=824481",
-     "to": "YTO"
-    },
-    {
-     "depart": "2027-01-23",
-     "return": "2027-01-24",
-     "from": "LGA",
-     "price": 225,
-     "airline": "PD",
-     "stops": 0,
-     "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC2301YTO24011?t=PD18007254001800731640000104LGAYYZ18008154001800821340000099YYZLGA_cf782a80806b3fd3d07acd9aaa8a1a18_18763&search_date=21122026&expected_price_uuid=01a29720-66a9-8030-a4b5-f1a8f80bff6a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=B1HGcMT0PSmkin6M8w-8IA&expected_price_source=share&expected_price_currency=usd&expected_price=225&marker=824481",
      "to": "YTO"
     },
     {
@@ -1973,6 +1962,17 @@
      "stops_back": 0,
      "url": "https://www.aviasales.com/search/NYC0201YTO05011?t=PD17989236001798929780000103LGAYYZ17991627001799168340000094YYZLGA_0e957cb1e3210a47c6988ef35ca00f79_24938&search_date=21122026&expected_price_uuid=01a29aba-b741-8040-a1da-44a89be1645c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TEo8RznZU1skOJEWr7XfLg&expected_price_source=share&expected_price_currency=usd&expected_price=302&marker=824481",
      "to": "YTO"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-06",
+     "from": "EWR",
+     "price": 321,
+     "airline": "PD",
+     "stops": 0,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC0401YTO06011?t=PD17990880001799093940000099EWRYTZ17992188001799237520000312YTZYOWEWR_c5e5656382e1bb069a149911e9c58eaa_26250&search_date=26122026&expected_price_uuid=01a2affa-c4d6-8040-2f68-a59b41797434&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lWMELpCaTlu4h36u0V994Q&expected_price_source=share&expected_price_currency=usd&expected_price=321&marker=824481",
+     "to": "YTO"
     }
    ]
   },
@@ -1997,7 +1997,7 @@
    "place": null
   },
   "tods shoes": {
-   "checked": "2026-12-28T05:34:23Z",
+   "checked": "2026-12-28T07:34:38Z",
    "place": null
   },
   "dji neo": {
