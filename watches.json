@@ -553,8 +553,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-28T17:35:22Z",
-   "last": "2026-12-28T19:46:46Z"
+   "news_at": "2026-12-28T21:38:37Z",
+   "last": "2026-12-28T21:38:37Z"
   },
   {
    "q": "Pra",
@@ -689,7 +689,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T19:38:12Z",
-   "last": "2026-12-28T19:38:12Z"
+   "last": "2026-12-28T21:38:31Z"
   },
   {
    "q": "Fishman",
@@ -1243,20 +1243,14 @@
    "watch": false,
    "news": [
     {
-     "title": "WFW advises re.venture on 60 MW German BESS project sale",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0o0Qy1tMWd0Z3ZsYTh1VWhtdUFuTGZTQnhCeWhZOHpKaDhZTFdXTDctVjY5VVNnQlkzVVpCa2hRdVpXT19NblBEVlJyUmlfdlUwbzJlR0QzNXcxc3gyemFHdmlhRlV3NkhzTDdGTFgwLXItQTdic015eHFwSFUxcWNESDJpbF9tUnRV?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
      "title": "R.Power agrees sale of 808-MWh Polish BESS project to PGE",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVDZZMFJmRFFUQXlyTW1xY0VhYTlMSnF6MkN1Z2IzZUs5M3BfTXFXMUs0cTJGNmhVeGhMLXRiRnhFN3NPcTRrSEZhWFk1NEhCNXZGWmRPcEpETlprMmY3aHVMcldFbXoxVmRpdjVUcTNlbWJBRXItTHJuT2hwMWxKNDlmM0szbUxNNHdrNjEyTEpWWU5jRnB4aFI5MUVlZw?oc=5",
      "upcoming": false,
      "exact": true
     }
    ],
-   "news_at": "2026-12-28T17:35:09Z",
-   "last": "2026-12-28T19:38:05Z"
+   "news_at": "2026-12-28T21:38:25Z",
+   "last": "2026-12-28T21:38:25Z"
   },
   {
    "q": "bes",
@@ -1264,8 +1258,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T17:35:11Z",
-   "last": "2026-12-28T19:38:07Z"
+   "news_at": "2026-12-28T21:38:27Z",
+   "last": "2026-12-28T21:38:27Z"
   },
   {
    "q": "beds",
@@ -1292,8 +1286,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-28T17:35:13Z",
-   "last": "2026-12-28T19:38:08Z"
+   "news_at": "2026-12-28T21:38:29Z",
+   "last": "2026-12-28T21:38:29Z"
   },
   {
    "q": "Israel",
@@ -1828,7 +1822,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T19:38:10Z",
-   "last": "2026-12-28T19:38:10Z"
+   "last": "2026-12-28T21:38:30Z"
   },
   {
    "q": "Shabbos show",
@@ -2073,8 +2067,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T17:35:08Z",
-   "last": "2026-12-28T19:38:04Z"
+   "news_at": "2026-12-28T21:38:24Z",
+   "last": "2026-12-28T21:38:24Z"
   },
   {
    "q": "Mah jon",
@@ -2372,7 +2366,7 @@
     }
    ],
    "news_at": "2026-12-28T19:46:43Z",
-   "last": "2026-12-28T19:46:43Z"
+   "last": "2026-12-28T21:38:34Z"
   },
   {
    "q": "Zimmer",
@@ -3087,6 +3081,6 @@
    "last": "2026-12-28T20:50:53Z"
   }
  ],
- "auto_i": 177,
- "inbox_since": 1798493561736
+ "auto_i": 0,
+ "inbox_since": 1798493870979
 }
