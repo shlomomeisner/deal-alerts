@@ -433,8 +433,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-28T11:24:22Z",
-   "last": "2026-12-28T13:20:40Z"
+   "news_at": "2026-12-28T15:11:15Z",
+   "last": "2026-12-28T15:11:15Z"
   },
   {
    "q": "Und",
@@ -619,9 +619,16 @@
    "at": "2026-12-22T14:54:12Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-28T11:31:19Z",
-   "last": "2026-12-28T13:25:55Z"
+   "news": [
+    {
+     "title": "Better and B Singh Capital Sign Agreement for Sale of Birmingham Bank; PRA Approval Process Underway",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWDM1R2xOdzhVODhsQmFpWnhOb0tKTzRYQVNlcC1YZGdYNnJTbUJCVjF0ME5oX2V6VFhrbG9Rbml2LVdBeXNfY3VOTU1jQnMzZHI2U05wUU5reV9OdXhEb1BnSTNPT1JIMlZ1ME5BZlNueS1VaFR6WHl6aUd4bnMxNEVrNHE4VTYxbjFsVTE4MmtQY28?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-28T15:11:21Z",
+   "last": "2026-12-28T15:11:21Z"
   },
   {
    "q": "Men’s puf",
@@ -932,8 +939,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T11:31:12Z",
-   "last": "2026-12-28T13:20:41Z"
+   "news_at": "2026-12-28T15:11:17Z",
+   "last": "2026-12-28T15:11:17Z"
   },
   {
    "q": "Paj",
@@ -941,8 +948,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T11:31:17Z",
-   "last": "2026-12-28T13:25:54Z"
+   "news_at": "2026-12-28T15:11:19Z",
+   "last": "2026-12-28T15:11:19Z"
   },
   {
    "q": "Pajar coa",
@@ -1517,8 +1524,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T11:24:18Z",
-   "last": "2026-12-28T13:20:36Z"
+   "news_at": "2026-12-28T15:11:11Z",
+   "last": "2026-12-28T15:11:11Z"
   },
   {
    "q": "Altair",
@@ -1868,7 +1875,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T13:20:37Z",
-   "last": "2026-12-28T13:20:37Z"
+   "last": "2026-12-28T15:11:11Z"
   },
   {
    "q": "Goldengoo",
@@ -1877,7 +1884,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T13:20:38Z",
-   "last": "2026-12-28T13:20:38Z"
+   "last": "2026-12-28T15:11:12Z"
   },
   {
    "q": "Shabbos dress",
@@ -2428,7 +2435,7 @@
     }
    ],
    "news_at": "2026-12-28T13:20:43Z",
-   "last": "2026-12-28T13:20:43Z"
+   "last": "2026-12-28T15:11:18Z"
   },
   {
    "q": "Espresso Machi ea",
@@ -3008,6 +3015,6 @@
    "last": "2026-12-28T14:16:20Z"
   }
  ],
- "auto_i": 12,
- "inbox_since": 1798469979881
+ "auto_i": 24,
+ "inbox_since": 1798470640204
 }
