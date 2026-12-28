@@ -1019,21 +1019,10 @@
    "place": null
   },
   "israel": {
-   "checked": "2026-12-28T16:27:48Z",
+   "checked": "2026-12-28T20:18:41Z",
    "place": "Israel",
    "code": "TLV",
    "trips": [
-    {
-     "depart": "2027-01-19",
-     "return": "2027-01-25",
-     "from": "EWR",
-     "price": 441,
-     "airline": "EK",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC1901TLV25011?t=EK18004023001800530400001715EWRATHTLV18008796001800911400000950TLVATHEWR_23e6dc13421f9ee11bbab65867f2e04d_36179&search_date=28122026&expected_price_uuid=01a2ba1d-385f-8040-afcb-aceb2dc537f2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y3IbDN_pqIMBU3Y-CKz50A&expected_price_source=share&expected_price_currency=usd&expected_price=441&marker=824481",
-     "to": "TLV"
-    },
     {
      "depart": "2027-01-24",
      "return": "2027-02-07",
@@ -1109,6 +1098,17 @@
      "stops": 1,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC0302TLV10021?t=EK18016983001801826400001715EWRATHTLV18022866001802380200001980TLVATHEWR_1e95663d16595152f1690569d9eaa832_54153&search_date=26122026&expected_price_uuid=01a2b4c6-d324-8040-2bdd-7fbdcb31b141&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=x78pEl2QyxrC7PWwiC-0sA&expected_price_source=share&expected_price_currency=usd&expected_price=662&marker=824481",
+     "to": "TLV"
+    },
+    {
+     "depart": "2027-01-19",
+     "return": "2027-01-25",
+     "from": "EWR",
+     "price": 692,
+     "airline": "EK",
+     "stops": 1,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC1901TLV25011?t=EK18004023001800530400001715EWRATHTLV18008796001800911400000950TLVATHEWR_23e6dc13421f9ee11bbab65867f2e04d_56773&search_date=28122026&expected_price_uuid=01a2bdd8-4eac-8040-6865-cebb2471e4d5&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=Y3IbDN_pqIMBU3Y-CKz50A&expected_price_source=share&expected_price_currency=usd&expected_price=692&marker=824481",
      "to": "TLV"
     }
    ]
@@ -1550,7 +1550,7 @@
    "place": null
   },
   "cli": {
-   "checked": "2026-12-28T18:02:52Z",
+   "checked": "2026-12-28T20:18:41Z",
    "place": null
   },
   "clit": {
@@ -1562,7 +1562,7 @@
    "place": null
   },
   "skii": {
-   "checked": "2026-12-28T18:02:52Z",
+   "checked": "2026-12-28T20:18:41Z",
    "place": null
   },
   "skiing": {
@@ -1610,7 +1610,7 @@
    "place": null
   },
   "bac": {
-   "checked": "2026-12-28T18:02:52Z",
+   "checked": "2026-12-28T20:18:41Z",
    "place": null
   },
   "urb": {
@@ -2001,15 +2001,15 @@
    "place": null
   },
   "dji neo": {
-   "checked": "2026-12-28T18:02:52Z",
+   "checked": "2026-12-28T20:18:41Z",
    "place": null
   },
   "d n": {
-   "checked": "2026-12-28T18:02:52Z",
+   "checked": "2026-12-28T20:18:41Z",
    "place": null
   },
   "dji. me": {
-   "checked": "2026-12-28T18:02:52Z",
+   "checked": "2026-12-28T20:18:41Z",
    "place": null
   },
   "canada goo": {
@@ -2224,7 +2224,7 @@
    "place": null
   },
   "save the duck": {
-   "checked": "2026-12-28T18:08:50Z",
+   "checked": "2026-12-28T20:18:41Z",
    "place": null
   },
   "luhhage": {
