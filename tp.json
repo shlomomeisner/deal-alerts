@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-28T01:59:11Z",
+  "checked": "2026-12-28T04:00:17Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-28T01:59:11Z",
+  "checked": "2026-12-28T04:00:17Z",
   "trips": [
    {
     "depart": "2027-01-21",
@@ -1578,11 +1578,11 @@
    "place": null
   },
   "underamour": {
-   "checked": "2026-12-28T00:17:37Z",
+   "checked": "2026-12-28T04:00:17Z",
    "place": null
   },
   "und": {
-   "checked": "2026-12-28T00:17:37Z",
+   "checked": "2026-12-28T04:00:17Z",
    "place": null
   },
   "dress sho": {
@@ -1590,7 +1590,7 @@
    "place": null
   },
   "men’s ho": {
-   "checked": "2026-12-28T00:17:37Z",
+   "checked": "2026-12-28T04:00:17Z",
    "place": null
   },
   "men’s hoo": {
@@ -1622,7 +1622,7 @@
    "place": null
   },
   "cordoba": {
-   "checked": "2026-12-28T00:17:37Z",
+   "checked": "2026-12-28T04:00:17Z",
    "place": "Cordoba",
    "code": "ODB",
    "trips": []
@@ -1722,11 +1722,11 @@
    "place": null
   },
   "beds": {
-   "checked": "2026-12-28T00:17:37Z",
+   "checked": "2026-12-28T04:00:17Z",
    "place": null
   },
   "bes": {
-   "checked": "2026-12-28T00:17:37Z",
+   "checked": "2026-12-28T04:00:17Z",
    "place": null
   },
   "bess": {
@@ -1858,7 +1858,7 @@
    "place": null
   },
   "shabbos dress": {
-   "checked": "2026-12-28T00:17:37Z",
+   "checked": "2026-12-28T04:00:17Z",
    "place": null
   },
   "alexander mcquuens": {
@@ -2116,7 +2116,7 @@
    ]
   },
   "ninja coffee machine": {
-   "checked": "2026-12-28T00:17:37Z",
+   "checked": "2026-12-28T04:00:17Z",
    "place": null
   },
   "zimmer": {
@@ -2446,7 +2446,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-28T01:59:11Z",
+  "checked": "2026-12-28T04:00:17Z",
   "trips": [
    {
     "depart": "2027-01-19",
@@ -2468,17 +2468,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC3001NAS06021?t=B618013005001801312500000200JFKNAS18019221001801933200000185NASJFK_8cbef0b1a531808db0215b9e4b669eab_24136&search_date=26122026&expected_price_uuid=01a2b4b5-56a0-8031-6579-1cc6c401f382&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CyzZ16e1bFIiZpkW9STeCA&expected_price_source=share&expected_price_currency=usd&expected_price=295&marker=824481",
-    "to": "NAS"
-   },
-   {
-    "depart": "2027-01-06",
-    "return": "2027-01-16",
-    "from": "JFK",
-    "price": 336,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0601NAS16011?t=B617992269001799238960000201JFKNAS18001077001800118800000185NASJFK_68d45a0df9b4219624bf0fdeb43b018f_27839&search_date=24122026&expected_price_uuid=01a2a5b7-3037-8030-ac29-999b21894189&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dsa7Fun8dqgEIk5xSfNaDw&expected_price_source=share&expected_price_currency=usd&expected_price=336&marker=824481",
     "to": "NAS"
    },
    {
@@ -2548,6 +2537,17 @@
     "to": "NAS"
    },
    {
+    "depart": "2027-01-06",
+    "return": "2027-01-16",
+    "from": "LGA",
+    "price": 454,
+    "airline": "AC",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0601NAS16011?t=AC17992152001799241300000435LGAYULNAS18001008001800135720000582NASFLLJFK_38510a98219feb363627f38764ee6229_37213&search_date=28122026&expected_price_uuid=01a2ba68-bec9-8040-6257-bb82aabb9298&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TKPF3szsF--nM0QStkebLg&expected_price_source=share&expected_price_currency=usd&expected_price=454&marker=824481",
+    "to": "NAS"
+   },
+   {
     "depart": "2027-01-02",
     "return": "2027-01-08",
     "from": "EWR",
@@ -2557,11 +2557,22 @@
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0201NAS08011?t=UA17988785401798890540000200EWRNAS17994129001799424480000193NASEWR_11e998ba06dddd1f7c6eb363b870b0cb_39195&search_date=24122026&expected_price_uuid=01a2a804-a262-8030-6b3a-bd1698c0d74e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EM6uCaSUqnljtNjDrYJngw&expected_price_source=share&expected_price_currency=usd&expected_price=478&marker=824481",
     "to": "NAS"
+   },
+   {
+    "depart": "2027-01-06",
+    "return": "2027-01-16",
+    "from": "JFK",
+    "price": 481,
+    "airline": "B6",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0601NAS16011?t=B617992269001799238960000201JFKNAS18001077001800118800000185NASJFK_68d45a0df9b4219624bf0fdeb43b018f_39426&search_date=28122026&expected_price_uuid=01a2ba68-bec9-8040-6257-bb82aabb9298&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dsa7Fun8dqgEIk5xSfNaDw&expected_price_source=share&expected_price_currency=usd&expected_price=481&marker=824481",
+    "to": "NAS"
    }
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-28T01:59:11Z",
+  "checked": "2026-12-28T04:00:17Z",
   "trips": [
    {
     "depart": "2027-05-20",
@@ -2577,7 +2588,7 @@
   ]
  },
  "la": {
-  "checked": "2026-12-28T01:59:11Z",
+  "checked": "2026-12-28T04:00:17Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -2802,7 +2813,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-28T01:59:11Z",
+  "checked": "2026-12-28T04:00:17Z",
   "trips": [
    {
     "depart": "2027-01-25",
@@ -3010,7 +3021,7 @@
     "airline": "B6",
     "stops": 1,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0202PUJ11021?t=DM18015540001801583400000430JFKFLLPUJ18023766001802388600000260PUJEWR_ad348e05aa66d4ffa42a1d6145f9fc0b_22070&search_date=28122026&expected_price_uuid=01a2ba24-3526-8031-605f-ecef1574846d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XaIVfNucGG0LNz0uWqIAXQ&expected_price_source=share&expected_price_currency=usd&expected_price=269&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0202PUJ11021?t=DM18015480001801574460000381JFKFLLPUJ18023766001802388600000260PUJEWR_b1609d3339a61dcb8eb0f3c1c4427d34_22049&search_date=28122026&expected_price_uuid=01a2ba63-8fa3-8040-6e26-1b432afc935f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TS1ov32I_I09_PLWEmMagg&expected_price_source=share&expected_price_currency=usd&expected_price=269&marker=824481",
     "to": "PUJ"
    },
    {
