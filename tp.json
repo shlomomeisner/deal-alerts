@@ -1386,7 +1386,7 @@
    "place": null
   },
   "canada goose": {
-   "checked": "2026-12-28T06:58:56Z",
+   "checked": "2026-12-28T09:05:02Z",
    "place": null
   },
   "on clouds": {
@@ -2128,7 +2128,7 @@
    "place": null
   },
   "moncler men": {
-   "checked": "2026-12-28T06:58:56Z",
+   "checked": "2026-12-28T09:05:02Z",
    "place": null
   },
   "secrid": {
@@ -2136,7 +2136,7 @@
    "place": null
   },
   "ninja coffee": {
-   "checked": "2026-12-28T06:58:56Z",
+   "checked": "2026-12-28T09:05:02Z",
    "place": null
   },
   "memphisto": {
@@ -2212,11 +2212,11 @@
    "place": null
   },
   "alexander mcqueen shoes": {
-   "checked": "2026-12-28T06:58:56Z",
+   "checked": "2026-12-28T09:05:02Z",
    "place": null
   },
   "alexander mcq": {
-   "checked": "2026-12-28T06:58:56Z",
+   "checked": "2026-12-28T09:05:02Z",
    "place": null
   }
  },
@@ -3038,17 +3038,17 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-28T06:58:56Z",
+  "checked": "2026-12-28T09:05:02Z",
   "trips": [
    {
     "depart": "2027-02-03",
     "return": "2027-02-10",
     "from": "LGA",
-    "price": 61,
+    "price": 63,
     "airline": "F9",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0302MCO10021?t=F918016362001801646880000178LGAMCO18022830601802293140000168MCOLGA_f6e93d1e9cad160389cef833b0a88bb1_5008&search_date=28122026&expected_price_uuid=01a2ba80-2780-8040-a391-e1f3a712d02a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PiH4AE3KDkmYx18dZ46SpQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=61&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0302MCO10021?t=F918016362001801646880000178LGAMCO18022830601802293140000168MCOLGA_f6e93d1e9cad160389cef833b0a88bb1_5178&search_date=28122026&expected_price_uuid=01a2bb78-f587-8031-286e-5fb4469ae434&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PiH4AE3KDkmYx18dZ46SpQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=63&marker=824481",
     "to": "MCO"
    },
    {
