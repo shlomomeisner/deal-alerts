@@ -1586,7 +1586,7 @@
    "place": null
   },
   "dress sho": {
-   "checked": "2026-12-28T15:14:18Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "men’s ho": {
@@ -1606,7 +1606,7 @@
    "place": null
   },
   "pra": {
-   "checked": "2026-12-28T15:14:18Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "bac": {
@@ -1632,7 +1632,7 @@
    "place": null
   },
   "pana": {
-   "checked": "2026-12-28T15:14:18Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "pai": {
@@ -1666,7 +1666,7 @@
    "place": null
   },
   "paj": {
-   "checked": "2026-12-28T15:14:18Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "pajar coa": {
@@ -1690,7 +1690,7 @@
    "place": null
   },
   "chanel shoes": {
-   "checked": "2026-12-28T15:20:10Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "chanel pu": {
@@ -1786,7 +1786,7 @@
    "place": null
   },
   "altaor": {
-   "checked": "2026-12-28T15:14:18Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "gol": {
@@ -1794,15 +1794,15 @@
    "place": null
   },
   "women’s closed toe gold high heels": {
-   "checked": "2026-12-28T15:20:10Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "women’s closed toe fold high heels": {
-   "checked": "2026-12-28T15:20:10Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "women stuart weitzman gold high heels": {
-   "checked": "2026-12-28T15:20:10Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "women stuart weitzman": {
@@ -1818,7 +1818,7 @@
    "place": null
   },
   "golden goodw": {
-   "checked": "2026-12-28T15:20:10Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "fra": {
@@ -1838,11 +1838,11 @@
    "place": null
   },
   "goldengoo": {
-   "checked": "2026-12-28T15:14:18Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "goldengoos": {
-   "checked": "2026-12-28T15:14:18Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "goldenhoo": {
@@ -1874,11 +1874,11 @@
    "place": null
   },
   "miken freak ba": {
-   "checked": "2026-12-28T15:20:10Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "miken freak bat": {
-   "checked": "2026-12-28T15:20:10Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "canada": {
@@ -1989,7 +1989,7 @@
    "place": null
   },
   "start weitzman boots": {
-   "checked": "2026-12-28T15:20:10Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "tods shoe": {
@@ -2200,7 +2200,7 @@
    "place": null
   },
   "flights from jfk to tlv": {
-   "checked": "2026-12-28T15:20:10Z",
+   "checked": "2026-12-28T17:25:09Z",
    "place": null
   },
   "camethe a": {
@@ -3016,7 +3016,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-28T15:14:18Z",
+  "checked": "2026-12-28T17:25:09Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -3140,28 +3140,6 @@
     "to": "MCO"
    },
    {
-    "depart": "2027-02-13",
-    "return": "2027-02-16",
-    "from": "LGA",
-    "price": 126,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1302MCO16021?t=F918025511401802593440000705LGAATLMCO18028095601802819640000168MCOLGA_bb6ae742c9b14838c75baa0258228265_10459&search_date=21122026&expected_price_uuid=01a2994d-fd79-8040-62f9-5becdd60dde2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Vju0jLqtgPJnO815xEFHTQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=126&marker=824481",
-    "to": "MCO"
-   },
-   {
-    "depart": "2027-02-18",
-    "return": "2027-02-23",
-    "from": "EWR",
-    "price": 131,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1802MCO23021?t=F918029304001802953380000383EWRATLMCO18034057801803427800000367MCOATLEWR_808a71e188cdadef252eb2ba27d039fa_10874&search_date=21122026&expected_price_uuid=01a29957-d1e2-8040-a601-d600211672e3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y5uP6FCCoTbFYOJmuf_QLQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=131&marker=824481",
-    "to": "MCO"
-   },
-   {
     "depart": "2027-02-22",
     "return": "2027-02-27",
     "from": "EWR",
@@ -3237,6 +3215,28 @@
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC1702FLL24021?t=F918028967401802947380000844LGAATLFLL18034690801803497760000478FLLATLLGA_9cc41e1f77813bccce8a5be71451f7f8_11780&search_date=26122026&expected_price_uuid=01a2b3af-9ce5-8040-2124-9ad48334b7cd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qMP3JrzDTfys9M0w_KUIUg&expected_price_source=share&expected_price_currency=usd&expected_price=144&marker=824481",
     "to": "FLL"
+   },
+   {
+    "depart": "2027-02-22",
+    "return": "2027-03-04",
+    "from": "EWR",
+    "price": 148,
+    "airline": "F9",
+    "stops": 2,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC2202FLL04031?t=F918032965801803396840001671EWRMCOATLFLL18041382001804177380000653FLLDTWLGA_1b554b8dd06efa9d40378995bcdd7813_12102&search_date=27122026&expected_price_uuid=01a2b5a5-4984-8040-2f06-187ab8b59eab&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IQ7drNFiP0OI_uzDxfvZEw&expected_price_source=share&expected_price_currency=usd&expected_price=148&marker=824481",
+    "to": "FLL"
+   },
+   {
+    "depart": "2027-02-22",
+    "return": "2027-02-26",
+    "from": "LGA",
+    "price": 150,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC2202TPA26021?t=F918033287401803366180000624LGAATLTPA18036781201803717060000649TPAATLLGA_e09c52789b02dc0b64007b4c72bdae88_12428&search_date=23122026&expected_price_uuid=01a2a47f-4285-8040-686e-972e12ea44cc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X_vTCJQn6Uy9ibraJyTtlg&expected_price_source=share&expected_price_currency=usd&expected_price=150&marker=824481",
+    "to": "TPA"
    },
    {
     "depart": "2027-01-25",
