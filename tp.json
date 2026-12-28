@@ -1386,7 +1386,7 @@
    "place": null
   },
   "canada goose": {
-   "checked": "2026-12-27T23:19:05Z",
+   "checked": "2026-12-28T02:53:40Z",
    "place": null
   },
   "on clouds": {
@@ -3027,17 +3027,17 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-28T00:52:32Z",
+  "checked": "2026-12-28T02:53:40Z",
   "trips": [
    {
     "depart": "2027-02-03",
     "return": "2027-02-10",
     "from": "LGA",
-    "price": 66,
+    "price": 61,
     "airline": "F9",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0302MCO10021?t=F918016362001801646880000178LGAMCO18022830601802293140000168MCOLGA_f6e93d1e9cad160389cef833b0a88bb1_5394&search_date=27122026&expected_price_uuid=01a2b8e3-0eed-8040-ad42-f6c04a6d5217&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PiH4AE3KDkmYx18dZ46SpQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=66&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0302MCO10021?t=F918016362001801646880000178LGAMCO18022830601802293140000168MCOLGA_f6e93d1e9cad160389cef833b0a88bb1_5008&search_date=28122026&expected_price_uuid=01a2ba80-2780-8040-a391-e1f3a712d02a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PiH4AE3KDkmYx18dZ46SpQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=61&marker=824481",
     "to": "MCO"
    },
    {

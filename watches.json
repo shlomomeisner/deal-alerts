@@ -46,7 +46,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T00:49:50Z",
-   "last": "2026-12-28T00:49:50Z"
+   "last": "2026-12-28T02:50:13Z"
   },
   {
    "q": "Stuart weitzman 50",
@@ -73,7 +73,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T00:49:57Z",
-   "last": "2026-12-28T00:49:57Z"
+   "last": "2026-12-28T02:50:19Z"
   },
   {
    "q": "Allen edmonds",
@@ -118,7 +118,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T00:49:52Z",
-   "last": "2026-12-28T00:49:52Z"
+   "last": "2026-12-28T02:50:14Z"
   },
   {
    "q": "Men’s Moose knuckles parka",
@@ -164,7 +164,7 @@
     }
    ],
    "news_at": "2026-12-28T00:49:55Z",
-   "last": "2026-12-28T00:49:55Z"
+   "last": "2026-12-28T02:50:17Z"
   },
   {
    "q": "On clouds",
@@ -893,10 +893,40 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yTk1WS01Lc2tyam5Tc3FwcmFHTV9HNElMMXlJQ1g0aW43VGZkYzlPbS10cDdaTk1XaWgydHBud2VCOFVfZ2tBWUFaNzlOQW5WcWpuZU9PaFVUeW9tQ0tXVlVZbU1zbUpUSEx5M0J5c0lRWHpMZWc?oc=5",
      "upcoming": false,
      "exact": true
+    },
+    {
+     "title": "Precision Label, Inc.’s Sale to Steven Label Group",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGFJUi1ZTUx1cEdWV2lvNE4wbkZWVU43VEpSMzNnZFd1RlJ6ZkU2Qzc1Vm1QMmVGUklVdXFvUzlFdjhXZDhkS0dWOGRWR2hMd0dPdC1Bd3YtZXU4NUFrMXpnbU40T1h3amRTeHYwVlM3NWZOVFJ4Y3RMSmRTS0hsTm1CREdNemF0cGduc0NMcUVHOGpsRXQ2ZA?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Trump Defends the Sale of D.C.'s Red Cross HQ After Wave of Criticism",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSE94Nm9Fa2dCbnRqYWJBdk9jd1VZSk01OVlmak5MbEo0UnVpQUFFUGFQS0wzbWE1NlhaUjY0dmtKZFNZbVd3b2JZSFdieFk3VWNZdGNBWDJDQnJzOThCVEdpRHFIZFc0RjhlRUNtd25EdUp2Ym4tYm5MMGFmUmNiN2FWVUpWcUg0NzNiaFEwUkcyZTQzd1hkLUVEVzFhSjRuVVU1MVhUQWN1QVVS?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Türkiye’s S-400 sale to Indonesia finalized at least $1.25B: Turkish media",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXNvQnhTcXl0dzcycUFNWkV0end1NTlXOW1zUXJVQ25IdkNXYk1tVUQxVHFlSnhSWHdVb1RVSTQwbVdrQlItM1NRdXVTazA3eE8wVDdPd0JZMzFBSTZjN3ExcG9VcG8wZ2RKVE1rOUw4YzNiUHhBcTNfS0htY3VXVXRFdkpwQjhKdjdKbVhmWnZtMUFyOWZ4Q1ZBY0pfRWtVbTF3X1lvZzFaSUhNalNkOVBGbFFhdnF6?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "HMAC faces $8.6 million foreclosure judgment, potential sheriff’s sale",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQLVgyWEtaMGpOT2ZEbFktT0N1Sm1oT2RLWTlLS050b3dBd0ZnRG54MTVIeGR6QmJLU0lxLWQzd0VCWlIzbndNblg4NjdCd0V2akdid29jN1Z4dVN6T1VqeWw5MEZ3VFZpNVIyTzlfSUVEc2h3dnp2NG5rWGJPQ1dWZ0RWODJhY3BKTFFLUUxiM3VDWDhEZjd1b1FKbi1IcmowSEdEYzM3cnlQOURNYUQ3SjZuTTB2SmJFRkN4RzF0RFFkNnJjTTJMWUF0d0U4ZHUwMFdRaXpodXdoZ2U4MEE4YzJQWnNROFdBMVh6Vm9iNkFKSDFzNnppMGQzZUpYUU5LSGV2TWxieXJFTjJ1TzMycng3X1pSTHNjM1NCOWE1YjI?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "The Rubin Museum’s Manhattan Home Is Up for Sale",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YSGFITk1PelRiTndOLWQtbS1LMU1pcjJBM2c1TURiX1FiMDlwcGpoaUkwLXc3MzBmdjl6S1ZqNkVuMXF5MXhUeVFTN1lDLXN4cVcwcFhYVHlXUXQxVnRyd2dLbmY4ZVU2eFFhYUVlMXpQbFlOWGpYQVNyaGfSAYQBQVVfeXFMTWJIamxqQmlWTzM1d0VWSTM4SFJJcGU5UEFzdGVSZmxobUc0UGNIclRwLXdJU2dfUEVBQUEtb1M0TXdLOHFBeVVCbkVLMXQ3MkRKaS1GRXplZ1gtNzZQeW5Va1BYbXN2ejV4VW90TllpVFhQSXEtOHcwQWkzQ1VlM3ppNTlN?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-27T23:04:06Z",
-   "last": "2026-12-28T00:57:01Z"
+   "news_at": "2026-12-28T02:50:22Z",
+   "last": "2026-12-28T02:50:22Z"
   },
   {
    "q": "Pair coa",
@@ -1413,7 +1443,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T00:57:03Z",
-   "last": "2026-12-28T00:57:03Z"
+   "last": "2026-12-28T02:50:25Z"
   },
   {
    "q": "FPV Dro",
@@ -2016,8 +2046,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T22:58:12Z",
-   "last": "2026-12-28T00:49:46Z"
+   "news_at": "2026-12-28T02:50:09Z",
+   "last": "2026-12-28T02:50:09Z"
   },
   {
    "q": "Canada",
@@ -2310,9 +2340,16 @@
    "at": "2026-12-25T12:01:48Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-27T22:58:14Z",
-   "last": "2026-12-28T00:49:47Z"
+   "news": [
+    {
+     "title": "RUDSAK is Having A VIP Sale on Winter Coats and More",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QTEhnSEJ0YWFySlVBUUVoNHJLblk1M1lrZEdqV0sxUHBCR19BbGZNbG5ObFdBWXh4ZW1hRmk5NkptUElOTjJOM3ptajN4T3dacHJQSWZKSm1pVHdPY0ljTUtUb1ZvSm_SAWxBVV95cUxQNHowLTlGaHFSb05HdFhlRElIOHVKVC1HdENFcFVjbzVuV2FnZDdQU1ZDajNNNmsxOWlySzg2ZGh2SEJ6NWh6M2FWekhobFk1aEZ6emdPcUlXTkVqVGVZQmh4N1NRdkFjQ181RDQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-28T02:50:11Z",
+   "last": "2026-12-28T02:50:11Z"
   },
   {
    "q": "Ninja coffee machine",
@@ -2929,6 +2966,6 @@
    "last": "2026-12-28T02:29:17Z"
   }
  ],
- "auto_i": 108,
+ "auto_i": 120,
  "inbox_since": 1798425760586
 }
