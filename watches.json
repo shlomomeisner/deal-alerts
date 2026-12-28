@@ -9,8 +9,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T06:14:26Z",
-   "last": "2026-12-28T08:13:28Z"
+   "news_at": "2026-12-28T10:16:25Z",
+   "last": "2026-12-28T10:16:25Z"
   },
   {
    "q": "Stuart wei",
@@ -81,8 +81,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T06:20:50Z",
-   "last": "2026-12-28T08:18:51Z"
+   "news_at": "2026-12-28T10:16:37Z",
+   "last": "2026-12-28T10:16:37Z"
   },
   {
    "q": "Allen Edmonds boot",
@@ -315,23 +315,16 @@
     }
    ],
    "news_at": "2026-12-28T08:18:49Z",
-   "last": "2026-12-28T08:18:49Z"
+   "last": "2026-12-28T10:16:34Z"
   },
   {
    "q": "Sui",
    "at": "2026-12-22T03:53:50Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "Azionario sale in rally diffuso, ma allarme Micron pesa sui semiconduttori",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wNkk2bHIwZ0tYS2lSazBzVWh1S3Q4alg5M3BqRnJEcGxFWWdnTWlTOWRMSWg0alhLSnkyZk1oU0tORF8tVzJkQjNjbjhiYjI1c0NfeG9ValFfajdxWWUtZE02U1ptd2c0NkRPY0hSOU5NZmxIaXJsdg?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-28T06:14:29Z",
-   "last": "2026-12-28T08:13:30Z"
+   "news": [],
+   "news_at": "2026-12-28T10:16:29Z",
+   "last": "2026-12-28T10:16:29Z"
   },
   {
    "q": "Clit",
@@ -1075,7 +1068,7 @@
     }
    ],
    "news_at": "2026-12-28T08:13:32Z",
-   "last": "2026-12-28T08:13:32Z"
+   "last": "2026-12-28T10:16:30Z"
   },
   {
    "q": "Wal",
@@ -1696,8 +1689,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-28T06:20:46Z",
-   "last": "2026-12-28T08:13:34Z"
+   "news_at": "2026-12-28T10:16:33Z",
+   "last": "2026-12-28T10:16:33Z"
   },
   {
    "q": "Men’s shabbos shoes",
@@ -2158,7 +2151,7 @@
     }
    ],
    "news_at": "2026-12-28T08:13:29Z",
-   "last": "2026-12-28T08:13:29Z"
+   "last": "2026-12-28T10:16:27Z"
   },
   {
    "q": "Moose kn",
@@ -2847,7 +2840,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T08:13:26Z",
-   "last": "2026-12-28T08:13:26Z"
+   "last": "2026-12-28T10:16:23Z"
   },
   {
    "q": "bugatchi duffle",
@@ -2995,6 +2988,6 @@
    "last": "2026-12-28T08:30:45Z"
   }
  ],
- "auto_i": 180,
- "inbox_since": 1798452589945
+ "auto_i": 3,
+ "inbox_since": 1798452960547
 }
