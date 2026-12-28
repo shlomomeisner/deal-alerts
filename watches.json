@@ -356,7 +356,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T04:20:54Z",
-   "last": "2026-12-28T04:20:54Z"
+   "last": "2026-12-28T06:27:36Z"
   },
   {
    "q": "Clu",
@@ -400,8 +400,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T02:16:17Z",
-   "last": "2026-12-28T04:20:55Z"
+   "news_at": "2026-12-28T06:27:37Z",
+   "last": "2026-12-28T06:27:37Z"
   },
   {
    "q": "dress sho",
@@ -736,7 +736,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T04:20:52Z",
-   "last": "2026-12-28T04:20:52Z"
+   "last": "2026-12-28T06:27:34Z"
   },
   {
    "q": "Cor",
@@ -1341,9 +1341,46 @@
    "at": "2026-12-24T05:16:44Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-28T02:16:19Z",
-   "last": "2026-12-28T04:20:56Z"
+   "news": [
+    {
+     "title": "IKEA changes direction, and discount chains in Israel should start worrying",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkcmN0U1NWUFFncEprbU1EMlgzMXcySUxMUndmdzNSMkdGNlRnMVpvWEFud2tVaFd6aWVCNHNsWXJHeHl1WjhicmxCdzVBbVVhOW1iNHlTc2RQQllxa1hfajByUnZGMGQtM0ZBNUtQamhvbTlsMTFJdw?oc=5",
+     "upcoming": true,
+     "exact": true
+    },
+    {
+     "title": "For 72 hours: Discount starting at 25% at Israeli hotels through the end of March",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RQnVuampOUUFsVi1lWG10TlBCTXlQNFcxRWJHbnA3d09STnpDLXNZSll3YS1mVVYtanFEVnZXdUYwek1uR2c5eHhFUUVyaU5IMXRURkR3?oc=5",
+     "upcoming": true,
+     "exact": true
+    },
+    {
+     "title": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdENETmhTeFlwRTNBNHEwTHhJUnVZckdvM19fc2ZoVXZyZnBKWk1zMDFUajdWM0ducDV6S044VmVOZ0c5TGFVM2FrT1FoaVRuQU5EUFVINGFHVzFZc24tVDBYNXkxMUttdk1kZHZNMFNKdTBqUDVCQW81Y0JHVFc3OEpSVjgyeW54NHRuQzJNM3JUWkFNWXpWZUx1Wk1aeDR0X0RFb1NSMXdXaUs4MDFr0gG0AUFVX3lxTE9jeTVnSlE5TDJzZHFlZjBNQUhDdmlIOGZ0TERDMGhkUEROc0hMaEVudmZ5MHFBOGQ2Qksyd1FReWtWOEJod1dpLUpSRjYyQXp4WnNmVVFmZnpYbFhRcGdZQUk1Qm5xdzVOMWowOHZHLVdpdl9WZEpFS2hGZVlWSkQ5Q1djNGk0UTFaWUU4LV9JV1NKRko4Znk3SnQ0NkVHMjRUb0NaS01ZbVBySFNPYVlzVHB3RA?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Trump officials approve $6B arms sale to Israel over Democratic objections",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1ZHaTM2M0NEbnE4WVFRY1dHSDdyZjgwaVQ2UHljRWNlOS1EUjVkU3JCSmZXT3NlRXg0NzRmYTZpRkk0Z1k5NkxrX3hNdVZIQ1BnYUFGbGFIeWJnRFNZYmNFZ2tJcEpoRHdUZTctektMV3gybG85al9tWWI0eHhNejdvUXJoeHlYZUltRkpXNkhDYTh5VFNrem9SbGpjNDVuemNJQ1Y0M0c4ZnpaR2xWMjUxZlJWM05DNHpiZ0o0VQ?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Slotkin accuses Trump of sidestepping congressional oversight on $6B arms sale to Israel",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN29RQk93UGRVUlluN0NtTUZDMmRqN1Rrakpzalo0M1F0OExUdTY3Mzkwc3dBZDEyUjl3X21oaTFCNGtGdWJWRkRKTGVXbnllZW1TaXd3b0VCaWFfcHZsb1VJNFBvQWdwYlVMd1JJaWdaZUVNV1dBbWlMWWtwVFJyZVln0gGHAUFVX3lxTE0xaTlIbEJZbkpGT3ZyUng1X2k0dHBxaGRwZTFUanlZR1ZEMGVLZUw1TDVQZGhScFJEUVoySTVSME9NTThwZUJLRHVuQlJwMzkwckZONmhEekN6ZjVGZW9DREVZWEpoODNrMWlzVzBHMTVYRnBEN18wWjJZLTR5OW1BeC1QNmNCMA?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Israel’s Caesarstone files for bankruptcy, seeks sale as silicosis health suits mount",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORkxKanNWUEhBNHdVMHdHUVVmcnFlMFQ0LVNOeEZRREc0S1dGeEVObEJJZkpCc1dkcVdGRm9JZmFPMVItUlhqeUFwR2pEcEhEWWtfWjBJNS1HY1dVQnVrTWZGRnRUbjgzZlllNUV4MjNTN1Fjczc3QjRZWnZMemZfd0VtWlBJUDA3OFZsMURENDBzYXgySmNlbnNRMGUxa05UQXhGN2x1N2oyODE1QmozcjlYOUfSAboBQVVfeXFMTUpLZ2FOeFpqYndhbC05RFNON0Y1cllBenZ1dDBMTDlac3c1dzdjbHJ3YWJjWEVOLXpiRTRVWWJ4Z2ZVbTdIOGVmMktrMHFaQmJsMGlQd1Q4Sk1NdDN4TmtzZzR2TlEwUDJRLUw1aWdjaGh2S0VCU1NDeFdhYTk2anRpNzVWakRhR3NOejkyRXptT3pCOUZnZGtQRGhxYWJibGg1MUdRdlJGNnVlZ3NobXpEOVFESFlkbjNn?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-28T06:27:39Z",
+   "last": "2026-12-28T06:27:39Z"
   },
   {
    "q": "Saint louis",
@@ -1774,8 +1811,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-28T02:22:45Z",
-   "last": "2026-12-28T04:27:23Z"
+   "news_at": "2026-12-28T06:27:46Z",
+   "last": "2026-12-28T06:27:46Z"
   },
   {
    "q": "Lego",
@@ -1829,8 +1866,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T02:22:39Z",
-   "last": "2026-12-28T04:20:57Z"
+   "news_at": "2026-12-28T06:27:40Z",
+   "last": "2026-12-28T06:27:40Z"
   },
   {
    "q": "Goldengoos",
@@ -1955,8 +1992,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-28T02:22:42Z",
-   "last": "2026-12-28T04:21:00Z"
+   "news_at": "2026-12-28T06:27:44Z",
+   "last": "2026-12-28T06:27:44Z"
   },
   {
    "q": "Ski helma",
@@ -2276,7 +2313,7 @@
     }
    ],
    "news_at": "2026-12-28T04:27:25Z",
-   "last": "2026-12-28T04:27:25Z"
+   "last": "2026-12-28T06:27:48Z"
   },
   {
    "q": "Canada goo",
@@ -3011,6 +3048,6 @@
    "last": "2026-12-28T04:27:34Z"
   }
  ],
- "auto_i": 126,
- "inbox_since": 1798437999780
+ "auto_i": 138,
+ "inbox_since": 1798439219126
 }
