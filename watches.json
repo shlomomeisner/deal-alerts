@@ -342,8 +342,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T08:19:05Z",
-   "last": "2026-12-28T10:23:02Z"
+   "news_at": "2026-12-28T12:19:57Z",
+   "last": "2026-12-28T12:19:57Z"
   },
   {
    "q": "Clu",
@@ -388,7 +388,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T10:23:04Z",
-   "last": "2026-12-28T10:23:04Z"
+   "last": "2026-12-28T12:19:58Z"
   },
   {
    "q": "dress sho",
@@ -721,8 +721,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T08:19:03Z",
-   "last": "2026-12-28T10:23:01Z"
+   "news_at": "2026-12-28T12:19:56Z",
+   "last": "2026-12-28T12:19:56Z"
   },
   {
    "q": "Cor",
@@ -1372,7 +1372,7 @@
     }
    ],
    "news_at": "2026-12-28T10:23:06Z",
-   "last": "2026-12-28T10:23:06Z"
+   "last": "2026-12-28T12:19:59Z"
   },
   {
    "q": "Saint louis",
@@ -1816,7 +1816,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T10:28:46Z",
-   "last": "2026-12-28T10:28:46Z"
+   "last": "2026-12-28T12:20:00Z"
   },
   {
    "q": "Goldengoos",
@@ -1942,7 +1942,7 @@
     }
    ],
    "news_at": "2026-12-28T10:28:50Z",
-   "last": "2026-12-28T10:28:50Z"
+   "last": "2026-12-28T12:20:02Z"
   },
   {
    "q": "Ski helma",
@@ -2210,17 +2210,24 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-28T08:18:59Z",
-   "last": "2026-12-28T10:22:58Z"
+   "news_at": "2026-12-28T12:19:51Z",
+   "last": "2026-12-28T12:19:51Z"
   },
   {
    "q": "Dji neo",
    "at": "2026-12-25T04:36:27Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-28T08:19:01Z",
-   "last": "2026-12-28T10:23:00Z"
+   "news": [
+    {
+     "title": "DJI Pocket 3's 20% Off Mic Bundle Costs the Same as Its Parts",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTEVmaXp0YmpDV2pMdEluTVVzOUl6MmZQZkxwREJNZGc2WnBUaVd5LUdnUjZJbzJIcXNrTzBaNjNoRllXd2prZWMyUHRtZm1tQXNYeXpaUFFDNjNXSlRGVWZTdTBLWHBGQ1AxOFBhUy1Qdnh6VWxyaDljZnZLemd2Szl1QW5PQzhCSDF6Slk1VWo3NG9RRDZN?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-28T12:19:54Z",
+   "last": "2026-12-28T12:19:54Z"
   },
   {
    "q": "Can",
@@ -2958,6 +2965,6 @@
    "last": "2026-12-28T10:35:18Z"
   }
  ],
- "auto_i": 42,
+ "auto_i": 54,
  "inbox_since": 1798459874765
 }
