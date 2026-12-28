@@ -5,7 +5,7 @@ SLOTS=['LOCK','SERPAPI_KEY']
 STEPS=[['watcher.py',1500,True]]
 SUB=''
 PUBLIC=['deals.json','hunted.json','status.json','watches.json','tp.json','stats.enc','popular.json','deals.lite.json','deals.first.lite.json','hunted.lite.json']
-INONLY=['removed.json']
+INONLY=['removed.json','hand.json']
 PRIVATE=['seen.json','stores.json','taste.json','push.json','outbox.json','costco_index.json','sources.json']
 HERE=os.path.dirname(os.path.abspath(__file__))
 def x():from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey as A,X25519PublicKey as B;from cryptography.hazmat.primitives.ciphers.aead import AESGCM as C;return A,B,C
