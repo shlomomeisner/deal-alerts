@@ -82,7 +82,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-27T22:28:13Z",
-   "last": "2026-12-27T22:28:13Z"
+   "last": "2026-12-28T00:20:09Z"
   },
   {
    "q": "Allen Edmonds boot",
@@ -320,8 +320,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-27T20:19:34Z",
-   "last": "2026-12-27T22:28:10Z"
+   "news_at": "2026-12-28T00:20:07Z",
+   "last": "2026-12-28T00:20:07Z"
   },
   {
    "q": "Sui",
@@ -361,8 +361,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T20:25:53Z",
-   "last": "2026-12-27T22:34:17Z"
+   "news_at": "2026-12-28T00:20:23Z",
+   "last": "2026-12-28T00:20:23Z"
   },
   {
    "q": "Clu",
@@ -704,8 +704,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-27T20:25:51Z",
-   "last": "2026-12-27T22:34:15Z"
+   "news_at": "2026-12-28T00:20:22Z",
+   "last": "2026-12-28T00:20:22Z"
   },
   {
    "q": "Cor",
@@ -1233,16 +1233,9 @@
    "at": "2026-12-24T13:20:28Z",
    "done": 0,
    "watch": true,
-   "news": [
-    {
-     "title": "Southwest Flights on Sale to November 5, 2027: When to Book",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaFI3bzBSbWdOSTNJcGlJMURHUUVpV0d5d3dyVGZNUkZrNmJtMi1BVUVJMkFCdkR2cVJKU0o3M1lqMUcwdHpsUlFYMDl3U2gzTXA1MGlYcUo4QjFPTFRIdWxpUV9ZUjg1bDl3Nzh4Ql9RRVZsV1V1TWhWNmw4c2k3RHZTWmxZZEo2?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-27T20:19:40Z",
-   "last": "2026-12-27T22:28:15Z"
+   "news": [],
+   "news_at": "2026-12-28T00:20:12Z",
+   "last": "2026-12-28T00:20:12Z"
   },
   {
    "q": "Bath robe",
@@ -1990,8 +1983,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T20:19:43Z",
-   "last": "2026-12-27T22:28:18Z"
+   "news_at": "2026-12-28T00:20:14Z",
+   "last": "2026-12-28T00:20:14Z"
   },
   {
    "q": "D n",
@@ -2006,8 +1999,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T20:25:46Z",
-   "last": "2026-12-27T22:28:21Z"
+   "news_at": "2026-12-28T00:20:18Z",
+   "last": "2026-12-28T00:20:18Z"
   },
   {
    "q": "Dji neo",
@@ -2022,8 +2015,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-27T20:25:49Z",
-   "last": "2026-12-27T22:28:23Z"
+   "news_at": "2026-12-28T00:20:20Z",
+   "last": "2026-12-28T00:20:20Z"
   },
   {
    "q": "Can",
@@ -2715,6 +2708,6 @@
    "last": "2026-12-27T22:40:03Z"
   }
  ],
- "auto_i": 9,
+ "auto_i": 21,
  "inbox_since": 1798415847213
 }
