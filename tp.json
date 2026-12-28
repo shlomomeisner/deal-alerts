@@ -499,7 +499,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-28T04:18:14Z",
+  "checked": "2026-12-28T06:24:38Z",
   "trips": [
    {
     "depart": "2027-01-26",
@@ -579,6 +579,17 @@
     "to": "SJO"
    },
    {
+    "depart": "2027-02-07",
+    "return": "2027-02-11",
+    "from": "JFK",
+    "price": 518,
+    "airline": "CM",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0702SJO11021?t=CM18019668001802070240001784JFKPTYSJO18023688601802401140000478SJOPTYJFK_a3007a237bb141c3ae6f595ae9480834_42560&search_date=28122026&expected_price_uuid=01a2bb2c-3331-8040-2a2b-4c683e99c2a0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AZhClK2XWwSHN3GXVr48Hw&expected_price_source=share&expected_price_currency=usd&expected_price=518&marker=824481",
+    "to": "SJO"
+   },
+   {
     "depart": "2027-01-16",
     "return": "2027-01-22",
     "from": "JFK",
@@ -631,17 +642,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2701SJO31011?t=AV18010727401801089300000336JFKSJO18014121001801441500000430SJOJFK_dea3c24aa77df4e731e7c86558678c1d_43601&search_date=26122026&expected_price_uuid=01a2b350-7c55-8040-21be-9460a140b485&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yhgZGeVYpvdUoZSRKOtZ8A&expected_price_source=share&expected_price_currency=usd&expected_price=533&marker=824481",
-    "to": "SJO"
-   },
-   {
-    "depart": "2027-01-15",
-    "return": "2027-01-21",
-    "from": "JFK",
-    "price": 539,
-    "airline": "AV",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1501SJO21011?t=AV18000255001800056400000575JFKSALSJO18005607001800591600000455SJOSALJFK_a38d627e704d7ba735d2497afe1e468d_44072&search_date=27122026&expected_price_uuid=01a2b580-b3b2-8040-61a6-0bf493129760&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HhjdwRgqxtoPjj_pGHSWHg&expected_price_source=share&expected_price_currency=usd&expected_price=539&marker=824481",
     "to": "SJO"
    },
    {
@@ -1518,7 +1518,7 @@
    "place": null
   },
   "allen edmonds": {
-   "checked": "2026-12-28T04:18:14Z",
+   "checked": "2026-12-28T06:24:38Z",
    "place": null
   },
   "on c": {
@@ -1534,7 +1534,7 @@
    "place": null
   },
   "sts": {
-   "checked": "2026-12-28T04:18:14Z",
+   "checked": "2026-12-28T06:24:38Z",
    "place": null
   },
   "suiy": {
@@ -1678,7 +1678,7 @@
    "place": null
   },
   "air": {
-   "checked": "2026-12-28T04:18:14Z",
+   "checked": "2026-12-28T06:24:38Z",
    "place": null
   },
   "sweater": {
@@ -1742,7 +1742,7 @@
    "place": null
   },
   "flights president week": {
-   "checked": "2026-12-28T04:18:14Z",
+   "checked": "2026-12-28T06:24:38Z",
    "place": null
   },
   "bath robe": {
@@ -1810,7 +1810,7 @@
    "place": null
   },
   "golden goose": {
-   "checked": "2026-12-28T04:18:14Z",
+   "checked": "2026-12-28T06:24:38Z",
    "place": null
   },
   "boggi": {
@@ -2001,15 +2001,15 @@
    "place": null
   },
   "dji neo": {
-   "checked": "2026-12-28T02:40:37Z",
+   "checked": "2026-12-28T06:24:38Z",
    "place": null
   },
   "d n": {
-   "checked": "2026-12-28T02:40:37Z",
+   "checked": "2026-12-28T06:24:38Z",
    "place": null
   },
   "dji. me": {
-   "checked": "2026-12-28T04:18:14Z",
+   "checked": "2026-12-28T06:24:38Z",
    "place": null
   },
   "canada goo": {
@@ -2184,7 +2184,7 @@
    "place": null
   },
   "cof": {
-   "checked": "2026-12-28T04:18:14Z",
+   "checked": "2026-12-28T06:24:38Z",
    "place": null
   },
   "bugatchi duffle": {
@@ -2221,7 +2221,7 @@
   }
  },
  "israel": {
-  "checked": "2026-12-28T04:18:14Z",
+  "checked": "2026-12-28T06:24:38Z",
   "trips": [
    {
     "depart": "2027-01-19",
