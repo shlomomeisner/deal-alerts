@@ -643,7 +643,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T18:06:14Z",
-   "last": "2026-12-28T18:06:14Z"
+   "last": "2026-12-28T20:23:00Z"
   },
   {
    "q": "Cordoba",
@@ -1740,7 +1740,7 @@
     }
    ],
    "news_at": "2026-12-28T18:06:09Z",
-   "last": "2026-12-28T18:06:09Z"
+   "last": "2026-12-28T20:22:54Z"
   },
   {
    "q": "Lego",
@@ -1795,7 +1795,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T18:06:02Z",
-   "last": "2026-12-28T18:06:02Z"
+   "last": "2026-12-28T20:22:49Z"
   },
   {
    "q": "Goldengoos",
@@ -1921,7 +1921,7 @@
     }
    ],
    "news_at": "2026-12-28T18:06:06Z",
-   "last": "2026-12-28T18:06:06Z"
+   "last": "2026-12-28T20:22:52Z"
   },
   {
    "q": "Ski helma",
@@ -2238,10 +2238,16 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TFpvQ3ljYWlXV0RVTkZWUVlhNEpXelhwd2lNTktLNG9HU2c0MXJmRjBIWFo1NlVFTy1Ham0yUVFhNU9wOURja2tkZzNaTEEteVh3OFQ3VkNmaV96UW1sS19oTUZBV0tlbUcyR25YOW96MmZo?oc=5",
      "upcoming": false,
      "exact": true
+    },
+    {
+     "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXFWTVFCVWlRS0ppYjNCTmhEMVZfX0N1elZQdWZ0UnV1ZHFneFJpN2I5NGJ2ZlV4MHRiNFNWc3ZuVEJJTUJOYThCNFNMZ0hUVlZnSkpjanF1Zm5PQmlaRUdTUGYxaEkwb1pmcXo0YnotN0RPdEJESmhrdzFGbURwMTFvb3VySlQtb3lYSTQ4Y3ZJVlh1VldLbUpDdEtjQjduVnp4RFY1LTNWblN0MlRYVkhSTUjSAboBQVVfeXFMT0E5YVVZelloV1dzN1NnSEh2bmJGRkFoQlVBemlYLTYxSU5YMC1najM3aF84YWJDY3h1NUhfWXJCR1dWNldaT1I5T0JJUU8wR0k1eXBmcmRFT0NMbHVhcWFqaDhKVGJpN3Z4WjE3cC05VW8wY05DR0xsZ0Z0VVlNc280NzFubGNrX3RNNVE2QUhDQ1ZCSkJPOXJPZEM1MkZ0S0dkNnZxRHB0TEtyRVRWLURDZWt2MlFFSlNB?oc=5",
+     "upcoming": false,
+     "exact": true
     }
    ],
-   "news_at": "2026-12-28T16:06:52Z",
-   "last": "2026-12-28T18:06:10Z"
+   "news_at": "2026-12-28T20:22:57Z",
+   "last": "2026-12-28T20:22:57Z"
   },
   {
    "q": "Canada goo",
@@ -2305,7 +2311,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T18:06:12Z",
-   "last": "2026-12-28T18:06:12Z"
+   "last": "2026-12-28T20:22:58Z"
   },
   {
    "q": "Rudsak Dallas sr",
@@ -3045,7 +3051,7 @@
     }
    ],
    "news_at": "2026-12-28T18:06:01Z",
-   "last": "2026-12-28T18:06:01Z"
+   "last": "2026-12-28T20:22:49Z"
   },
   {
    "q": "Varrryom",
@@ -3054,7 +3060,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T18:11:42Z",
-   "last": "2026-12-28T18:11:42Z"
+   "last": "2026-12-28T20:23:00Z"
   },
   {
    "q": "Luhhage",
@@ -3075,6 +3081,6 @@
    "last": "2026-12-28T18:39:49Z"
   }
  ],
- "auto_i": 9,
- "inbox_since": 1798488683689
+ "auto_i": 21,
+ "inbox_since": 1798489251753
 }

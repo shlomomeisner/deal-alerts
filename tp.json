@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-28T18:20:14Z",
+  "checked": "2026-12-28T20:25:45Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -239,17 +239,6 @@
     "to": "CUN"
    },
    {
-    "depart": "2027-01-22",
-    "return": "2027-01-29",
-    "from": "JFK",
-    "price": 337,
-    "airline": "AM",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2201CUN29011?t=AM18006294001800667920000642JFKMEXCUN18012340801801265340000521CUNMEXJFK_1854aa2fe4ecb9d1fb9a3ac08d20bb4a_27891&search_date=24122026&expected_price_uuid=01a2a6f0-674a-8040-a71b-dcfce76f4cb0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bPcDJSEpe5w5CsjKOKJCSw&expected_price_source=share&expected_price_currency=usd&expected_price=337&marker=824481",
-    "to": "CUN"
-   },
-   {
     "depart": "2027-01-16",
     "return": "2027-01-23",
     "from": "LGA",
@@ -258,6 +247,17 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC1601CUN23011?t=AM18001314601800180300000814LGAATLCUN18007256401800794700001151CUNMEXJFK_b07234d5f5069cbf00678d4e785bd131_27568&search_date=26122026&expected_price_uuid=01a2b41a-cf72-8040-295a-443feaf2fe73&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1hDBeJzZcXga5hNB30TRtA&expected_price_source=share&expected_price_currency=usd&expected_price=337&marker=824481",
+    "to": "CUN"
+   },
+   {
+    "depart": "2027-01-22",
+    "return": "2027-01-29",
+    "from": "JFK",
+    "price": 338,
+    "airline": "AM",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC2201CUN29011?t=AM18006363001800697380001018JFKMEXCUN18012340801801265340000521CUNMEXJFK_1fd90270fdc8aaaa36695edfb76b3a04_27712&search_date=28122026&expected_price_uuid=01a2be27-2a5a-8040-2c83-1c5b2e815627&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qjVboWsFs1nTSrvg_vzCQA&expected_price_source=share&expected_price_currency=usd&expected_price=338&marker=824481",
     "to": "CUN"
    },
    {
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-28T18:20:14Z",
+  "checked": "2026-12-28T20:25:45Z",
   "trips": [
    {
     "depart": "2027-02-08",
@@ -1454,7 +1454,7 @@
    "place": null
   },
   "rud": {
-   "checked": "2026-12-28T18:08:50Z",
+   "checked": "2026-12-28T20:25:45Z",
    "place": null
   },
   "stuart weitzman under the knee": {
@@ -1628,7 +1628,7 @@
    "trips": []
   },
   "cor": {
-   "checked": "2026-12-28T18:08:50Z",
+   "checked": "2026-12-28T20:25:45Z",
    "place": null
   },
   "pana": {
@@ -1826,7 +1826,7 @@
    "place": null
   },
   "golden goode": {
-   "checked": "2026-12-28T18:08:50Z",
+   "checked": "2026-12-28T20:25:45Z",
    "place": null
   },
   "men’s shabbos shoe": {
@@ -1846,7 +1846,7 @@
    "place": null
   },
   "goldenhoo": {
-   "checked": "2026-12-28T18:14:48Z",
+   "checked": "2026-12-28T20:25:45Z",
    "place": null
   },
   "golden goo": {
@@ -1870,7 +1870,7 @@
    "place": null
   },
   "designer ties": {
-   "checked": "2026-12-28T16:27:48Z",
+   "checked": "2026-12-28T20:25:45Z",
    "place": null
   },
   "miken freak ba": {
@@ -2017,7 +2017,7 @@
    "place": null
   },
   "can": {
-   "checked": "2026-12-28T18:08:50Z",
+   "checked": "2026-12-28T20:25:45Z",
    "place": null
   },
   "rudsak dallas sr": {
@@ -2220,7 +2220,7 @@
    "place": null
   },
   "save the duc": {
-   "checked": "2026-12-28T18:08:50Z",
+   "checked": "2026-12-28T20:25:45Z",
    "place": null
   },
   "save the duck": {
@@ -2232,7 +2232,7 @@
    "place": null
   },
   "varrryom": {
-   "checked": "2026-12-28T18:14:48Z",
+   "checked": "2026-12-28T20:25:45Z",
    "place": null
   },
   "mens cloudtilt eclipse black": {
@@ -2466,7 +2466,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-28T18:20:14Z",
+  "checked": "2026-12-28T20:25:45Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -2570,7 +2570,7 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-28T18:20:14Z",
+  "checked": "2026-12-28T20:25:45Z",
   "trips": [
    {
     "depart": "2027-05-20",
@@ -2586,7 +2586,7 @@
   ]
  },
  "la": {
-  "checked": "2026-12-28T18:20:14Z",
+  "checked": "2026-12-28T20:25:45Z",
   "trips": [
    {
     "depart": "2027-01-14",
@@ -2811,7 +2811,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-28T18:20:14Z",
+  "checked": "2026-12-28T20:25:45Z",
   "trips": [
    {
     "depart": "2027-01-25",
