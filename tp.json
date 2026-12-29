@@ -1643,7 +1643,7 @@
    "place": null
   },
   "pana": {
-   "checked": "2026-12-29T16:32:44Z",
+   "checked": "2026-12-29T19:49:08Z",
    "place": null
   },
   "pai": {
@@ -1701,7 +1701,7 @@
    "place": null
   },
   "chanel shoes": {
-   "checked": "2026-12-29T16:22:09Z",
+   "checked": "2026-12-29T19:49:08Z",
    "place": null
   },
   "chanel pu": {
@@ -1797,7 +1797,7 @@
    "place": null
   },
   "altaor": {
-   "checked": "2026-12-29T16:17:03Z",
+   "checked": "2026-12-29T19:49:08Z",
    "place": null
   },
   "gol": {
@@ -1829,7 +1829,7 @@
    "place": null
   },
   "golden goodw": {
-   "checked": "2026-12-29T16:22:09Z",
+   "checked": "2026-12-29T19:49:08Z",
    "place": null
   },
   "fra": {
@@ -1849,11 +1849,11 @@
    "place": null
   },
   "goldengoo": {
-   "checked": "2026-12-29T16:17:03Z",
+   "checked": "2026-12-29T19:49:08Z",
    "place": null
   },
   "goldengoos": {
-   "checked": "2026-12-29T16:17:03Z",
+   "checked": "2026-12-29T19:49:08Z",
    "place": null
   },
   "goldenhoo": {
@@ -1893,19 +1893,41 @@
    "place": null
   },
   "canada": {
-   "checked": "2026-12-29T17:46:15Z",
+   "checked": "2026-12-29T19:49:08Z",
    "place": "Canada",
    "code": "YTO",
    "trips": [
     {
-     "depart": "2027-01-18",
-     "return": "2027-01-21",
+     "depart": "2027-01-19",
+     "return": "2027-01-23",
      "from": "LGA",
-     "price": 200,
+     "price": 205,
      "airline": "PD",
      "stops": 0,
      "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC1801YTO21011?t=PD18002934001800299640000104LGAYYZ18005562001800562140000099YYZLGA_ccf445e747d5f707922e3af77b34ac46_16361&search_date=26122026&expected_price_uuid=01a2b296-dc8b-8030-ef03-a6e4269bc7ee&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=F8vNiCF2s2PvZfCeNVqI4w&expected_price_source=share&expected_price_currency=usd&expected_price=200&marker=824481",
+     "url": "https://www.aviasales.com/search/NYC1901YTO23011?t=PD18003798001800386040000104LGAYYZ18007290001800734940000099YYZLGA_1759b1698c453763c25c9a995f5a1b09_16811&search_date=29122026&expected_price_uuid=01a2c2f7-8d14-8040-ae7f-044696263930&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZwxDimEr6qPpuG6e-33nNg&expected_price_source=share&expected_price_currency=usd&expected_price=205&marker=824481",
+     "to": "YTO"
+    },
+    {
+     "depart": "2027-01-19",
+     "return": "2027-01-22",
+     "from": "LGA",
+     "price": 209,
+     "airline": "PD",
+     "stops": 0,
+     "stops_back": 0,
+     "url": "https://www.aviasales.com/search/NYC1901YTO22011?t=PD18003510001800357240000104LGAYYZ18006306001800636540000099YYZLGA_d95b8d022c9a26e13f88078f6f886c5d_17139&search_date=29122026&expected_price_uuid=01a2c2f6-d16a-8040-64c7-6a12a90f6487&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WaPzOc_1U6EoxyRkJB0bSw&expected_price_source=share&expected_price_currency=usd&expected_price=209&marker=824481",
+     "to": "YTO"
+    },
+    {
+     "depart": "2027-01-19",
+     "return": "2027-01-21",
+     "from": "LGA",
+     "price": 212,
+     "airline": "PD",
+     "stops": 0,
+     "stops_back": 0,
+     "url": "https://www.aviasales.com/search/NYC1901YTO21011?t=PD18003510001800357240000104LGAYYZ18005442001800550140000099YYZLGA_b0aab106f404b948855c49cf8976f63f_17385&search_date=29122026&expected_price_uuid=01a2c2f7-f119-8040-6e87-e6dd63412eda&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k2mXE3ZHVUrDCTdNX2x94g&expected_price_source=share&expected_price_currency=usd&expected_price=212&marker=824481",
      "to": "YTO"
     },
     {
@@ -1931,6 +1953,17 @@
      "to": "YTO"
     },
     {
+     "depart": "2027-01-18",
+     "return": "2027-01-21",
+     "from": "LGA",
+     "price": 245,
+     "airline": "PD",
+     "stops": 0,
+     "stops_back": 0,
+     "url": "https://www.aviasales.com/search/NYC1801YTO21011?t=PD18002934001800299700000105LGAYYZ18005154001800521340000099YYZLGA_343ada417948f3ee0f641e9eb129eb3a_20091&search_date=29122026&expected_price_uuid=01a2c2f9-07ca-8040-6750-85e73b108a07&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pNce_UMdmOh4eu-OUCrMLQ&expected_price_source=share&expected_price_currency=usd&expected_price=245&marker=824481",
+     "to": "YTO"
+    },
+    {
      "depart": "2027-01-06",
      "return": "2027-01-13",
      "from": "EWR",
@@ -1950,39 +1983,6 @@
      "stops": 0,
      "stops_back": 0,
      "url": "https://www.aviasales.com/search/NYC1601YTO17011?t=PD18001332001800139440000104LGAYYZ18001986001800204540000099YYZLGA_7124f5474922538f3d75a2b5b7e241ff_22564&search_date=29122026&expected_price_uuid=01a2c217-2c14-8030-260c-38d60a05af70&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2cJyLIShZPRFmDh2XLh5zg&expected_price_source=share&expected_price_currency=usd&expected_price=274&marker=824481",
-     "to": "YTO"
-    },
-    {
-     "depart": "2027-01-08",
-     "return": "2027-01-11",
-     "from": "EWR",
-     "price": 278,
-     "airline": "PD",
-     "stops": 0,
-     "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC0801YTO11011?t=PD17994177001799423640000099EWRYTZ17996508001799656740000099YYZLGA_9453cca002df8a8807b1cb8c6abbcbb3_22731&search_date=27122026&expected_price_uuid=01a2b5ef-8e0a-8040-2653-8142eb40832b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uTSzussc_P7D7V1QMDNSaQ&expected_price_source=share&expected_price_currency=usd&expected_price=278&marker=824481",
-     "to": "YTO"
-    },
-    {
-     "depart": "2027-01-04",
-     "return": "2027-01-06",
-     "from": "EWR",
-     "price": 321,
-     "airline": "PD",
-     "stops": 0,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC0401YTO06011?t=PD17990880001799093940000099EWRYTZ17992188001799237520000312YTZYOWEWR_c5e5656382e1bb069a149911e9c58eaa_26250&search_date=26122026&expected_price_uuid=01a2affa-c4d6-8040-2f68-a59b41797434&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lWMELpCaTlu4h36u0V994Q&expected_price_source=share&expected_price_currency=usd&expected_price=321&marker=824481",
-     "to": "YTO"
-    },
-    {
-     "depart": "2027-01-02",
-     "return": "2027-01-04",
-     "from": "LGA",
-     "price": 346,
-     "airline": "PD",
-     "stops": 0,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC0201YTO04011?t=PD17989236001798929780000103LGAYYZ17990649001799081220000272YTZYOWEWR_dfc6c107a8f8680e468334cb20402c37_28359&search_date=28122026&expected_price_uuid=01a2be74-cb13-8040-a724-e6a51c0315f8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BhwKV_QfLT3feXplebhtYw&expected_price_source=share&expected_price_currency=usd&expected_price=346&marker=824481",
      "to": "YTO"
     }
    ]
@@ -2131,7 +2131,7 @@
    "place": null
   },
   "zimmer": {
-   "checked": "2026-12-29T16:32:44Z",
+   "checked": "2026-12-29T19:49:08Z",
    "place": null
   },
   "espresso machi ea": {
