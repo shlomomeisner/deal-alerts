@@ -250,7 +250,7 @@
     }
    ],
    "news_at": "2026-12-29T06:14:18Z",
-   "last": "2026-12-29T06:14:18Z"
+   "last": "2026-12-29T07:49:53Z"
   },
   {
    "q": "Men’s puf",
@@ -514,7 +514,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T06:14:14Z",
-   "last": "2026-12-29T06:14:14Z"
+   "last": "2026-12-29T07:49:49Z"
   },
   {
    "q": "Paj",
@@ -523,7 +523,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T06:14:16Z",
-   "last": "2026-12-29T06:14:16Z"
+   "last": "2026-12-29T07:49:51Z"
   },
   {
    "q": "Pajar coa",
@@ -676,9 +676,16 @@
    "at": "2026-12-23T21:48:06Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T04:46:39Z",
-   "last": "2026-12-29T06:14:22Z"
+   "news": [
+    {
+     "title": "Lips Series Chanel L6B (2018) by Giuliano Bekor - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QMUhfMUZaN2loV1Zremo3Rno2OC1aeHAxb2l1MTd4Qzc3RUd1cE00VllzakNXWllUSTJoQ0JWOG5tN1RuWkUwNmJFNEdDQjlDSXpIX0VWRVRTYjBpU0RiWHdnUElwTkVDaEZJelZfYjJtbi1rbVE?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-29T07:49:57Z",
+   "last": "2026-12-29T07:49:57Z"
   },
   {
    "q": "Ray bans",
@@ -1224,7 +1231,7 @@
     }
    ],
    "news_at": "2026-12-29T06:14:20Z",
-   "last": "2026-12-29T06:14:20Z"
+   "last": "2026-12-29T07:49:55Z"
   },
   {
    "q": "Fra",
@@ -1557,7 +1564,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T06:14:23Z",
-   "last": "2026-12-29T06:14:23Z"
+   "last": "2026-12-29T07:49:58Z"
   },
   {
    "q": "Miken freak ba",
@@ -1566,7 +1573,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T06:14:24Z",
-   "last": "2026-12-29T06:14:24Z"
+   "last": "2026-12-29T07:49:59Z"
   },
   {
    "q": "Canada goose",
@@ -1991,8 +1998,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-29T04:46:33Z",
-   "last": "2026-12-29T06:14:15Z"
+   "news_at": "2026-12-29T07:49:50Z",
+   "last": "2026-12-29T07:49:50Z"
   },
   {
    "q": "Espresso Machi ea",
@@ -2819,6 +2826,6 @@
    "last": "2026-12-29T06:32:01Z"
   }
  ],
- "auto_i": 90,
- "inbox_since": 1798528621988
+ "auto_i": 102,
+ "inbox_since": 1798530572339
 }
