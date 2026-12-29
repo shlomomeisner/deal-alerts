@@ -159,9 +159,16 @@
    "at": "2026-12-22T03:53:50Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-28T21:54:48Z",
-   "last": "2026-12-28T23:33:26Z"
+   "news": [
+    {
+     "title": "Sun Communities Director Shiffman Proposes 20,000-Share Sale | SUI SEC Filing - Form 144",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUm04S2VDeldLcTRnZHprY0JUeXhCSldrTlJHMl9kUmtqNWlhVnR0WmNPUXVvWXVOMGRUTm5MRThyRE9QdXhxRnB3MF8wNi0tQ3FwcHF6dFoxQTg5amNSTWZ6bmtnMzNXdDdyOWh1YzBMUmQweFg2UExTNDJMQ2pJUHdvRUthdDh4MFoxNUFwWmFuTHVXRTBEbjA2MA?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-29T01:25:47Z",
+   "last": "2026-12-29T01:25:47Z"
   },
   {
    "q": "Clit",
@@ -194,8 +201,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T21:48:41Z",
-   "last": "2026-12-28T23:33:19Z"
+   "news_at": "2026-12-29T01:25:40Z",
+   "last": "2026-12-29T01:25:40Z"
   },
   {
    "q": "Rolex",
@@ -403,7 +410,7 @@
     }
    ],
    "news_at": "2026-12-28T23:26:50Z",
-   "last": "2026-12-28T23:26:50Z"
+   "last": "2026-12-29T01:25:39Z"
   },
   {
    "q": "Men’s ho",
@@ -900,7 +907,7 @@
     }
    ],
    "news_at": "2026-12-28T23:33:28Z",
-   "last": "2026-12-28T23:33:28Z"
+   "last": "2026-12-29T01:25:49Z"
   },
   {
    "q": "Wal",
@@ -1700,7 +1707,7 @@
     }
    ],
    "news_at": "2026-12-28T23:33:22Z",
-   "last": "2026-12-28T23:33:22Z"
+   "last": "2026-12-29T01:25:42Z"
   },
   {
    "q": "Goldenhoo",
@@ -2014,7 +2021,7 @@
     }
    ],
    "news_at": "2026-12-28T23:33:25Z",
-   "last": "2026-12-28T23:33:25Z"
+   "last": "2026-12-29T01:25:45Z"
   },
   {
    "q": "Moose kn",
@@ -2480,7 +2487,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T23:33:20Z",
-   "last": "2026-12-28T23:33:20Z"
+   "last": "2026-12-29T01:25:40Z"
   },
   {
    "q": "mens coats size large",
@@ -2709,7 +2716,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-28T23:33:23Z",
-   "last": "2026-12-28T23:33:23Z"
+   "last": "2026-12-29T01:25:43Z"
   },
   {
    "q": "bugatchi duffle",
@@ -3053,6 +3060,6 @@
    "last": "2026-12-28T23:56:59Z"
   }
  ],
- "auto_i": 78,
- "inbox_since": 1798506132864
+ "auto_i": 90,
+ "inbox_since": 1798507446366
 }
