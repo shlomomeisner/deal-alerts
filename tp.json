@@ -510,7 +510,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-29T19:20:52Z",
+  "checked": "2026-12-29T21:26:13Z",
   "trips": [
    {
     "depart": "2027-01-26",
@@ -2420,7 +2420,7 @@
   }
  },
  "israel": {
-  "checked": "2026-12-29T19:20:52Z",
+  "checked": "2026-12-29T21:26:13Z",
   "trips": [
    {
     "depart": "2027-01-20",
@@ -2547,11 +2547,11 @@
     "depart": "2027-01-07",
     "return": "2027-01-17",
     "from": "JFK",
-    "price": 996,
+    "price": 1051,
     "airline": "6H",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0701TLV17011?t=6H17993322001799395800000640JFKTLV18001458001800165600000750TLVJFK_63b99f60dd2eba3fa7e4e7f931149321_81586&search_date=29122026&expected_price_uuid=01a2bfaa-cad1-8040-6c5a-bd4b6fba4b23&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=jr9Z_J_xPXu6N5ssU81eEA&expected_price_source=share&expected_price_currency=usd&expected_price=996&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0701TLV17011?t=IZ17993322001799395800000640JFKTLV18001443001800161700000710TLVJFK_205fe4af5e76d47189ff93a6e62d188f_86169&search_date=29122026&expected_price_uuid=01a2c38e-9f59-8040-af75-d0189562db42&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=EyB2YVR0Xbzc4ROaPGOkmg&expected_price_source=share&expected_price_currency=usd&expected_price=1051&marker=824481",
     "to": "TLV"
    },
    {
