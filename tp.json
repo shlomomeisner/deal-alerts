@@ -1801,7 +1801,7 @@
    "place": null
   },
   "gol": {
-   "checked": "2026-12-29T13:58:54Z",
+   "checked": "2026-12-29T16:01:11Z",
    "place": null
   },
   "women’s closed toe gold high heels": {
@@ -2143,11 +2143,11 @@
    "place": null
   },
   "secrid": {
-   "checked": "2026-12-29T13:58:54Z",
+   "checked": "2026-12-29T16:01:11Z",
    "place": null
   },
   "ninja coffee": {
-   "checked": "2026-12-29T13:58:54Z",
+   "checked": "2026-12-29T16:01:11Z",
    "place": null
   },
   "memphisto": {
@@ -2272,6 +2272,46 @@
   },
   "moncler cordee": {
    "checked": "2026-12-29T13:21:37Z",
+   "place": null
+  },
+  "oster": {
+   "checked": "2026-12-29T16:01:11Z",
+   "place": null
+  },
+  "sylvania": {
+   "checked": "2026-12-29T16:01:11Z",
+   "place": null
+  },
+  "crock-pot": {
+   "checked": "2026-12-29T16:01:11Z",
+   "place": null
+  },
+  "tide pods": {
+   "checked": "2026-12-29T16:01:11Z",
+   "place": null
+  },
+  "airtag": {
+   "checked": "2026-12-29T16:01:11Z",
+   "place": null
+  },
+  "anker 100w": {
+   "checked": "2026-12-29T16:01:11Z",
+   "place": null
+  },
+  "apple 20w": {
+   "checked": "2026-12-29T16:01:11Z",
+   "place": null
+  },
+  "aa batteries": {
+   "checked": "2026-12-29T16:01:11Z",
+   "place": null
+  },
+  "greenworks standing light": {
+   "checked": "2026-12-29T16:01:11Z",
+   "place": null
+  },
+  "dyson v9": {
+   "checked": "2026-12-29T16:01:11Z",
    "place": null
   }
  },
@@ -3071,7 +3111,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-29T13:58:54Z",
+  "checked": "2026-12-29T16:01:11Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -3151,6 +3191,17 @@
     "to": "MCO"
    },
    {
+    "depart": "2027-01-22",
+    "return": "2027-02-04",
+    "from": "LGA",
+    "price": 90,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2201MCO04021?t=F918005994001800610080000178LGAMCO18017646601801774740000168MCOLGA_3ab887a62667dc81576441697275496c_7412&search_date=29122026&expected_price_uuid=01a2c231-22b9-8030-2dd1-f09857a7ecab&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-YjTOl1gI9nKKZf3oAgbvg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=90&marker=824481",
+    "to": "MCO"
+   },
+   {
     "depart": "2027-02-06",
     "return": "2027-02-08",
     "from": "LGA",
@@ -3181,17 +3232,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2602MCO01031?t=F918036234001803634080000178LGAMCO18039327601803942840000168MCOLGA_3290683b3606511d3317b8601ff97dc3_7810&search_date=28122026&expected_price_uuid=01a2bcb0-1384-8040-6054-4288be10151d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-val6VMw1dlA1UKP1ORJUQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=95&marker=824481",
-    "to": "MCO"
-   },
-   {
-    "depart": "2027-01-31",
-    "return": "2027-02-02",
-    "from": "LGA",
-    "price": 98,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC3101MCO02021?t=F918013770001801387680000178LGAMCO18015918601801601940000168MCOLGA_fccc7f2b557852c647378db841ec74f4_8017&search_date=27122026&expected_price_uuid=01a2b54b-79e5-8040-2879-a02945be6c3b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kYitE98bUSPYlMoz8C5eQw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=98&marker=824481",
     "to": "MCO"
    },
    {
