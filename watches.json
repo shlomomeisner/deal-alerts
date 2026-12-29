@@ -531,8 +531,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T05:01:14Z",
-   "last": "2026-12-29T06:31:58Z"
+   "news_at": "2026-12-29T08:05:52Z",
+   "last": "2026-12-29T08:05:52Z"
   },
   {
    "q": "Bel",
@@ -541,7 +541,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T06:32:03Z",
-   "last": "2026-12-29T06:32:03Z"
+   "last": "2026-12-29T08:05:57Z"
   },
   {
    "q": "Swea",
@@ -1057,7 +1057,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T06:32:05Z",
-   "last": "2026-12-29T06:32:05Z"
+   "last": "2026-12-29T08:05:59Z"
   },
   {
    "q": "Prada cologne",
@@ -1661,8 +1661,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T05:01:23Z",
-   "last": "2026-12-29T06:32:08Z"
+   "news_at": "2026-12-29T08:06:03Z",
+   "last": "2026-12-29T08:06:03Z"
   },
   {
    "q": "Mah jon",
@@ -1744,9 +1744,16 @@
    "at": "2026-12-25T04:36:27Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T05:01:16Z",
-   "last": "2026-12-29T06:32:00Z"
+   "news": [
+    {
+     "title": "FCC Bans Import and Sale of XTRA Cameras and WaveGo Drones",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Pa1M4anlTcmtHaTBGN1ZINkNua0VUenBzLVgtVTczZ25aSlJEcUtXanhDZDFmWWZXZm54TXVJM1pKZXRBTzZPZzlMdVBfLXMtdzAxUnlKamhMSGRud0NMLUE1SldyQ3pWaVhjbXVIZllKWTAyOVAzWGx3?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-29T08:05:54Z",
+   "last": "2026-12-29T08:05:54Z"
   },
   {
    "q": "Dji. Me",
@@ -2327,8 +2334,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T05:01:12Z",
-   "last": "2026-12-29T06:31:57Z"
+   "news_at": "2026-12-29T08:05:50Z",
+   "last": "2026-12-29T08:05:50Z"
   },
   {
    "q": "bugatchi duffle",
@@ -2380,7 +2387,7 @@
     }
    ],
    "news_at": "2026-12-29T06:32:07Z",
-   "last": "2026-12-29T06:32:07Z"
+   "last": "2026-12-29T08:06:01Z"
   },
   {
    "q": "Ale",
@@ -2774,20 +2781,8 @@
    "watch": true,
    "news": [
     {
-     "title": "AirPods Pro 3 Quietly Return to Their Black Friday Low at 40% Off Just in Time to Go Under the Christmas Tree",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTzMxX3B5S1ZYSHdVZ2t6QndZSkJqSVJMLTQ0UnZDbDRRVGtISEplcnNfWEFGZjdKMWtIZDExcl9IVi1LWkJLQ2hNOF9RWks0RHlUOU1JZmdkNXlkWlc0ZXFOWGQ5Nm8tNnhFdWVQTjJRWTBSZGd0SWtPOTlrbUJ5MHg3RFVDWE5nVUxGc3NreWtyV2Y1WWdVelNKclNJdTd5T05ZUHFqNmM1NmtCcVpraDlsUXB2M0dzdS1nR3hMd2tPTUpNcXVFMC1qb1g4eGJMakJIWnJn?oc=5",
-     "upcoming": true,
-     "exact": true
-    },
-    {
      "title": "AirPods Pro 3 Are Still Going for a Steal at 40% Off, but Apple Could Pull the Plug on This Deal at Any Moment",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcmhjSUdubTI1N1hlT0lObXdXT3ZmdVgxVVFQY1VKS2NieE9PSVNoRl9UOUV5ZmRmYzJEZXlXZHF2SnFsMlhwdTBWcWtEUmpQekVlR255dTdtdjVmamZhS3VjWGZBU0pubGVQalNCUnE3X1J1VlNYYlJiOUhuS0JxZDg3bWtFdkxnNElaRU1FWmxwd3lUWVNTbUtZWXpqUUdfYTJBWEs5VTJHdnRWMTd1ZzZkUF9TN2FPa1Z4Rld4UFI4RVFnS01oYkF3WG1qcTcwZ2R3cHZn?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Last-minute shoppers can snag Apple’s luxurious AirPods Max 2 for rare $150 off - but this holiday flash sale won’t last long",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSktRSGRTc1UxYWNoWmdtR0RWUEQ1aVZUODN3OTVtTnVxbHhycHJpREdQdEJXMEt6T2lvNklNZVFFdGR4WjI1dm1oTWNLclFkZjM5MnB4QVJqTC1sYzNoanZ4Y1pua25Ic0I3M3NxLU9ybHl4R1FuckVyaGFaU1NEcnNPVHYzeWZtTVBETlZodUY4NFllS2M4X1hkWFRUaTVNcGQ0SHFFQ1FQRk1TS3poUWZuMmdqZFBEdUtSdGJrQ1RBWXRRdU1KMm1xZHpSZGpWMzhSVDZCbnpRbGZLdDM0MXlxV1ZJMFpENzVoODZrbWVmLWdtMjFIYmtBY3k?oc=5",
      "upcoming": false,
      "exact": true
     },
@@ -2798,8 +2793,8 @@
      "exact": true
     },
     {
-     "title": "The AirPods Pro 3 Are 40% Off on Amazon Right Now",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSkh3dy16d3pROTJ0SGM2d09NVzhnTUprVHNScWxNalBDYUY0am5DbVZIY0Z5OFRqZ09Wc0MtS0NnbENLOXBPZUZNaVdMdVMybnhZVDRsM1B6UVlhMDZXZWUyZnFENXI4c216Y1RHUndCTUdJUkhmdFV2ZG5XNVJCSXYyNHlYTm01OFF4TTFmN0RJVUJrX0xialNiRQ?oc=5",
+     "title": "Last-minute shoppers can snag Apple’s luxurious AirPods Max 2 for rare $150 off - but this holiday flash sale won’t last long",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSktRSGRTc1UxYWNoWmdtR0RWUEQ1aVZUODN3OTVtTnVxbHhycHJpREdQdEJXMEt6T2lvNklNZVFFdGR4WjI1dm1oTWNLclFkZjM5MnB4QVJqTC1sYzNoanZ4Y1pua25Ic0I3M3NxLU9ybHl4R1FuckVyaGFaU1NEcnNPVHYzeWZtTVBETlZodUY4NFllS2M4X1hkWFRUaTVNcGQ0SHFFQ1FQRk1TS3poUWZuMmdqZFBEdUtSdGJrQ1RBWXRRdU1KMm1xZHpSZGpWMzhSVDZCbnpRbGZLdDM0MXlxV1ZJMFpENzVoODZrbWVmLWdtMjFIYmtBY3k?oc=5",
      "upcoming": false,
      "exact": true
     },
@@ -2808,12 +2803,24 @@
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeEw3MXhIQlpOWmJxLUo0S016S2lrR1BXRUxUTTg0X09vTnJXRVpUTmRBZkRaa2VyWl9acFVJbkFKSXpSWGpjZzBGT1VkMFJPOTFNdkNtQU5nb3p1VWVkS2Y5QWE1WkVDU2V1TUEwby10aXdqZkxUNm5QNUZTaWs1Uk9NbzgxZ9IBggFBVV95cUxNZjBFQXlWUFlnMjUyNzYtcGpDQXJVTm1JZ0ZFaUJfNk9ZMEExb2FZSEYzMy1XS3VUOVdvUk5lR1VyOVJGanJITzYzNjdObzc0eFVMVVVuT0xLQ1hod0MxcGV1d3B3ZWlnM1FCSGt0Umd6OS12TFk4c0htUXhRM19xUEln?oc=5",
      "upcoming": false,
      "exact": true
+    },
+    {
+     "title": "Commute, gym, or flight: Apple's AirPods Pro 3 are 40% off",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBISzZycWVyNkhURUVkWVdXNEdpbUNQT0E0RnRKTTdPZl8yQ0o4WmJYSzlxcnlITjNqbmktTmVYTFRxSzF3allhS1dKRXY2ZFQwSk5QSmJNSGNfZDNsXzRJeVQ4RWptaE1MV2JqWlEwNV9oRHN4cF9r?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "AirPods Max 2 are 27% off — a great gift for Apple fans",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01b0tNTWIwSEJfN1h4QkVDQU5oVEJSY1ZJLXdBM2pYSE1qdHBOM0JReXBaN1c4bklPd0tXeGNFcUlsVWx6UXhYNHZKYWc1bHZEZHVNSTN1ZVNXTnE2QUxWYTlNUQ?oc=5",
+     "upcoming": false,
+     "exact": true
     }
    ],
-   "news_at": "2026-12-29T05:01:17Z",
-   "last": "2026-12-29T06:32:01Z"
+   "news_at": "2026-12-29T08:05:56Z",
+   "last": "2026-12-29T08:05:56Z"
   }
  ],
- "auto_i": 126,
+ "auto_i": 138,
  "inbox_since": 1798530815068
 }
