@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-29T09:27:56Z",
+  "checked": "2026-12-29T11:31:32Z",
   "trips": [
    {
     "depart": "2027-02-20",
@@ -179,6 +179,17 @@
     "to": "MIA"
    },
    {
+    "depart": "2027-01-20",
+    "return": "2027-01-25",
+    "from": "EWR",
+    "price": 149,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2001MIA25011?t=AA18004320001800444000000200EWRMIA18008676601800878400000179MIALGA_41fb2f7757c3eeeab98ce9366c7985bf_12255&search_date=29122026&expected_price_uuid=01a2c179-ff55-8031-602a-089552ea086e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2Fsz3P1thrCYtAh6uuemkQ&expected_price_source=share&expected_price_currency=usd&expected_price=149&marker=824481",
+    "to": "MIA"
+   },
+   {
     "depart": "2027-01-26",
     "return": "2027-01-29",
     "from": "JFK",
@@ -209,17 +220,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2502MIA03031?t=AA18035797201803591300000193EWRMIA18041105401804121940000190MIAEWR_6d3adb4a1f0a01dad3b8d860d8a4626e_12393&search_date=27122026&expected_price_uuid=01a2b99a-43b5-8040-2ee0-7d9b0d7489f7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KtXC4c8Yw6ge2kq936wMqg&expected_price_source=share&expected_price_currency=usd&expected_price=151&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-01-26",
-    "return": "2027-02-02",
-    "from": "LGA",
-    "price": 151,
-    "airline": "AA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2601MIA02021?t=AA18009684001800980760000206LGAMIA18015822001801592940000179MIALGA_e9e1b3d058ea2dc1a507f9d898bd5b38_12534&search_date=24122026&expected_price_uuid=01a2a78b-757e-8030-60ae-9cd58e184a7e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pTq-71hdYiIquTP_WyQNZQ&expected_price_source=share&expected_price_currency=usd&expected_price=151&marker=824481",
     "to": "MIA"
    }
   ]
@@ -1593,7 +1593,7 @@
    "place": null
   },
   "und": {
-   "checked": "2026-12-29T08:14:47Z",
+   "checked": "2026-12-29T11:31:32Z",
    "place": null
   },
   "dress sho": {
@@ -1601,7 +1601,7 @@
    "place": null
   },
   "men’s ho": {
-   "checked": "2026-12-29T08:14:47Z",
+   "checked": "2026-12-29T11:31:32Z",
    "place": null
   },
   "men’s hoo": {
@@ -1633,7 +1633,7 @@
    "place": null
   },
   "cordoba": {
-   "checked": "2026-12-29T08:14:47Z",
+   "checked": "2026-12-29T11:31:32Z",
    "place": "Cordoba",
    "code": "ODB",
    "trips": []
@@ -1733,7 +1733,7 @@
    "place": null
   },
   "beds": {
-   "checked": "2026-12-29T08:14:47Z",
+   "checked": "2026-12-29T11:31:32Z",
    "place": null
   },
   "bes": {
@@ -1869,7 +1869,7 @@
    "place": null
   },
   "shabbos dress": {
-   "checked": "2026-12-29T08:14:47Z",
+   "checked": "2026-12-29T11:31:32Z",
    "place": null
   },
   "alexander mcquuens": {
@@ -2127,7 +2127,7 @@
    ]
   },
   "ninja coffee machine": {
-   "checked": "2026-12-29T08:14:47Z",
+   "checked": "2026-12-29T11:31:32Z",
    "place": null
   },
   "zimmer": {
