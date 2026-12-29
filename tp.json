@@ -767,7 +767,7 @@
    "place": null
   },
   "airpods": {
-   "checked": "2026-12-29T06:34:29Z",
+   "checked": "2026-12-29T09:51:18Z",
    "place": null
   },
   "place to stay in miami jan 1": {
@@ -1197,7 +1197,7 @@
    "place": null
   },
   "bel": {
-   "checked": "2026-12-29T06:34:29Z",
+   "checked": "2026-12-29T09:51:18Z",
    "place": null
   },
   "men’s winter coats": {
@@ -1773,7 +1773,7 @@
    "place": null
   },
   "prada col": {
-   "checked": "2026-12-29T06:34:29Z",
+   "checked": "2026-12-29T09:51:18Z",
    "place": null
   },
   "fpv dro": {
@@ -1785,7 +1785,7 @@
    "place": null
   },
   "drones": {
-   "checked": "2026-12-29T06:34:29Z",
+   "checked": "2026-12-29T09:51:18Z",
    "place": null
   },
   "altaire": {
@@ -1988,7 +1988,7 @@
    ]
   },
   "new yor": {
-   "checked": "2026-12-29T06:34:29Z",
+   "checked": "2026-12-29T09:51:18Z",
    "place": null
   },
   "mah jon": {
@@ -2219,7 +2219,7 @@
    "place": null
   },
   "gymshark puffer": {
-   "checked": "2026-12-29T06:34:29Z",
+   "checked": "2026-12-29T09:51:18Z",
    "place": null
   },
   "alexander mcqueen shoes": {
@@ -3067,17 +3067,17 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-29T07:47:03Z",
+  "checked": "2026-12-29T09:51:18Z",
   "trips": [
    {
     "depart": "2027-02-03",
     "return": "2027-02-10",
     "from": "LGA",
-    "price": 63,
+    "price": 62,
     "airline": "F9",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0302MCO10021?t=F918016362001801646880000178LGAMCO18022830601802293140000168MCOLGA_f6e93d1e9cad160389cef833b0a88bb1_5178&search_date=28122026&expected_price_uuid=01a2bb78-f587-8031-286e-5fb4469ae434&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PiH4AE3KDkmYx18dZ46SpQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=63&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0302MCO10021?t=F918016362001801646880000178LGAMCO18022830601802293140000168MCOLGA_f6e93d1e9cad160389cef833b0a88bb1_5085&search_date=29122026&expected_price_uuid=01a2c0ff-7584-8030-ed82-635142b987c4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PiH4AE3KDkmYx18dZ46SpQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=62&marker=824481",
     "to": "MCO"
    },
    {
