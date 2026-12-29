@@ -1522,7 +1522,7 @@
    "place": null
   },
   "on c": {
-   "checked": "2026-12-28T21:04:19Z",
+   "checked": "2026-12-29T00:29:08Z",
    "place": null
   },
   "on. c": {
@@ -1662,7 +1662,7 @@
    "place": null
   },
   "ale": {
-   "checked": "2026-12-28T21:04:19Z",
+   "checked": "2026-12-29T00:29:08Z",
    "place": null
   },
   "paj": {
@@ -1718,7 +1718,7 @@
    "place": null
   },
   "samsonite": {
-   "checked": "2026-12-28T21:04:19Z",
+   "checked": "2026-12-29T00:29:08Z",
    "place": null
   },
   "beds": {
@@ -1738,7 +1738,7 @@
    "place": null
   },
   "saint louis": {
-   "checked": "2026-12-28T21:04:19Z",
+   "checked": "2026-12-29T00:29:08Z",
    "place": null
   },
   "flights president week": {
@@ -1814,7 +1814,7 @@
    "place": null
   },
   "boggi": {
-   "checked": "2026-12-28T21:09:10Z",
+   "checked": "2026-12-29T00:29:08Z",
    "place": null
   },
   "golden goodw": {
@@ -1866,7 +1866,7 @@
    "place": null
   },
   "ski helma": {
-   "checked": "2026-12-28T21:04:19Z",
+   "checked": "2026-12-29T00:29:08Z",
    "place": null
   },
   "designer ties": {
@@ -1882,7 +1882,7 @@
    "place": null
   },
   "canada": {
-   "checked": "2026-12-28T21:09:10Z",
+   "checked": "2026-12-29T00:29:08Z",
    "place": "Canada",
    "code": "YTO",
    "trips": [
@@ -1942,28 +1942,6 @@
      "to": "YTO"
     },
     {
-     "depart": "2026-12-29",
-     "return": "2027-01-07",
-     "from": "EWR",
-     "price": 293,
-     "airline": "UA",
-     "stops": 0,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC2912YTO07011?t=UA17985723001798579440000119EWRYYZ17993052001799323920000312YTZYOWEWR_d02ea555354995ea9aca14dbd81ef8d1_23968&search_date=26122026&expected_price_uuid=01a2b30b-7206-8040-6b15-4064ed24334b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zW6GWf-iBA7uJtcmB3X5pQ&expected_price_source=share&expected_price_currency=usd&expected_price=293&marker=824481",
-     "to": "YTO"
-    },
-    {
-     "depart": "2027-01-02",
-     "return": "2027-01-05",
-     "from": "LGA",
-     "price": 302,
-     "airline": "PD",
-     "stops": 0,
-     "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC0201YTO05011?t=PD17989236001798929780000103LGAYYZ17991627001799168340000094YYZLGA_0e957cb1e3210a47c6988ef35ca00f79_24938&search_date=21122026&expected_price_uuid=01a29aba-b741-8040-a1da-44a89be1645c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TEo8RznZU1skOJEWr7XfLg&expected_price_source=share&expected_price_currency=usd&expected_price=302&marker=824481",
-     "to": "YTO"
-    },
-    {
      "depart": "2027-01-04",
      "return": "2027-01-06",
      "from": "EWR",
@@ -1972,6 +1950,28 @@
      "stops": 0,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC0401YTO06011?t=PD17990880001799093940000099EWRYTZ17992188001799237520000312YTZYOWEWR_c5e5656382e1bb069a149911e9c58eaa_26250&search_date=26122026&expected_price_uuid=01a2affa-c4d6-8040-2f68-a59b41797434&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lWMELpCaTlu4h36u0V994Q&expected_price_source=share&expected_price_currency=usd&expected_price=321&marker=824481",
+     "to": "YTO"
+    },
+    {
+     "depart": "2027-01-02",
+     "return": "2027-01-04",
+     "from": "LGA",
+     "price": 346,
+     "airline": "PD",
+     "stops": 0,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC0201YTO04011?t=PD17989236001798929780000103LGAYYZ17990649001799081220000272YTZYOWEWR_dfc6c107a8f8680e468334cb20402c37_28359&search_date=28122026&expected_price_uuid=01a2be74-cb13-8040-a724-e6a51c0315f8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BhwKV_QfLT3feXplebhtYw&expected_price_source=share&expected_price_currency=usd&expected_price=346&marker=824481",
+     "to": "YTO"
+    },
+    {
+     "depart": "2027-01-01",
+     "return": "2027-01-04",
+     "from": "EWR",
+     "price": 354,
+     "airline": "PD",
+     "stops": 1,
+     "stops_back": 0,
+     "url": "https://www.aviasales.com/search/NYC0101YTO04011?t=PD17988249001798840740000264EWRYOWYTZ17990901001799095140000084YTZEWR_5f730760dfcc099504fa3c03b29496af_29027&search_date=24122026&expected_price_uuid=01a2a805-5b4d-8040-6879-486eee98ebc7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IAROq7vviJM-V_Gz21q6IQ&expected_price_source=share&expected_price_currency=usd&expected_price=354&marker=824481",
      "to": "YTO"
     }
    ]
@@ -1985,7 +1985,7 @@
    "place": null
   },
   "moose kn": {
-   "checked": "2026-12-28T21:04:19Z",
+   "checked": "2026-12-29T00:29:08Z",
    "place": null
   },
   "start weitzman boots": {
