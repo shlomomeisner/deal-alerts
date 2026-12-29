@@ -80,7 +80,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T11:51:19Z",
-   "last": "2026-12-29T11:51:19Z"
+   "last": "2026-12-29T13:37:42Z"
   },
   {
    "q": "Cordoba",
@@ -1072,7 +1072,7 @@
     }
    ],
    "news_at": "2026-12-29T11:51:14Z",
-   "last": "2026-12-29T11:51:14Z"
+   "last": "2026-12-29T13:37:37Z"
   },
   {
    "q": "Lego",
@@ -1127,7 +1127,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T11:51:06Z",
-   "last": "2026-12-29T11:51:06Z"
+   "last": "2026-12-29T13:37:31Z"
   },
   {
    "q": "Goldengoos",
@@ -1203,7 +1203,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T11:51:11Z",
-   "last": "2026-12-29T11:51:11Z"
+   "last": "2026-12-29T13:37:35Z"
   },
   {
    "q": "Ski helma",
@@ -1452,14 +1452,20 @@
      "exact": true
     },
     {
+     "title": "Beyer says only Congress can authorize the Red Cross headquarters sale",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdVB5UWdNclpseWxmUXZyNDM0cU5TY3J2MzhidGd5YmVBWUNEZjBGMk4yaGVuZFg1NTlUc0FTSXdjRVFrdUpMT0NxLU01RFJwQnNZUEhDQ005Zmp5bzVIaC1MY05QLUpOX2xrMzk4eENOQWxCVGFGaDRoTUhIOFp4MmtSNWFLWUptVTAtdXZLREs3RkVHb3J4bjh2YkpyUUh6ODFNVE93?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXFWTVFCVWlRS0ppYjNCTmhEMVZfX0N1elZQdWZ0UnV1ZHFneFJpN2I5NGJ2ZlV4MHRiNFNWc3ZuVEJJTUJOYThCNFNMZ0hUVlZnSkpjanF1Zm5PQmlaRUdTUGYxaEkwb1pmcXo0YnotN0RPdEJESmhrdzFGbURwMTFvb3VySlQtb3lYSTQ4Y3ZJVlh1VldLbUpDdEtjQjduVnp4RFY1LTNWblN0MlRYVkhSTUjSAboBQVVfeXFMT0E5YVVZelloV1dzN1NnSEh2bmJGRkFoQlVBemlYLTYxSU5YMC1najM3aF84YWJDY3h1NUhfWXJCR1dWNldaT1I5T0JJUU8wR0k1eXBmcmRFT0NMbHVhcWFqaDhKVGJpN3Z4WjE3cC05VW8wY05DR0xsZ0Z0VVlNc280NzFubGNrX3RNNVE2QUhDQ1ZCSkJPOXJPZEM1MkZ0S0dkNnZxRHB0TEtyRVRWLURDZWt2MlFFSlNB?oc=5",
      "upcoming": false,
      "exact": true
     }
    ],
-   "news_at": "2026-12-29T10:14:44Z",
-   "last": "2026-12-29T11:51:16Z"
+   "news_at": "2026-12-29T13:37:39Z",
+   "last": "2026-12-29T13:37:39Z"
   },
   {
    "q": "Canada goo",
@@ -1523,7 +1529,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T11:51:17Z",
-   "last": "2026-12-29T11:51:17Z"
+   "last": "2026-12-29T13:37:41Z"
   },
   {
    "q": "Rudsak Dallas sr",
@@ -2050,7 +2056,7 @@
     }
    ],
    "news_at": "2026-12-29T11:45:53Z",
-   "last": "2026-12-29T11:45:53Z"
+   "last": "2026-12-29T13:37:31Z"
   },
   {
    "q": "Save the duc",
@@ -2096,7 +2102,7 @@
     }
    ],
    "news_at": "2026-12-29T11:51:08Z",
-   "last": "2026-12-29T11:51:08Z"
+   "last": "2026-12-29T13:37:33Z"
   },
   {
    "q": "Varrryom",
@@ -2297,6 +2303,6 @@
    "last": "2026-12-29T12:55:51Z"
   }
  ],
- "auto_i": 30,
- "inbox_since": 1798551060881
+ "auto_i": 42,
+ "inbox_since": 1798551353142
 }
