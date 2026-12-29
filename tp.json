@@ -1030,7 +1030,7 @@
    "place": null
   },
   "israel": {
-   "checked": "2026-12-29T01:47:49Z",
+   "checked": "2026-12-29T03:50:22Z",
    "place": "Israel",
    "code": "TLV",
    "trips": [
@@ -1079,17 +1079,6 @@
      "to": "TLV"
     },
     {
-     "depart": "2027-01-20",
-     "return": "2027-01-25",
-     "from": "EWR",
-     "price": 589,
-     "airline": "EK",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC2001TLV25011?t=EK18004887001800616800001715EWRATHTLV18008796001800911400000950TLVATHEWR_17cbe321a9935209bb49986802cba15f_48277&search_date=24122026&expected_price_uuid=01a2a8dc-716b-8031-653a-84eef613714a&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=1zJ3UnIW0DqPlTO9SitDaQ&expected_price_source=share&expected_price_currency=usd&expected_price=589&marker=824481",
-     "to": "TLV"
-    },
-    {
      "depart": "2027-01-19",
      "return": "2027-01-30",
      "from": "EWR",
@@ -1098,6 +1087,17 @@
      "stops": 1,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC1901TLV30011?t=EK18004023001800530400001715EWRATHTLV18013362001801429800001980TLVATHEWR_f453765233e0b6637c1f5d84494ae64b_49011&search_date=25122026&expected_price_uuid=01a2ae1c-fafa-8040-abed-7a75895274e4&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=jfs3dQmEvo1zD9lGqsXqWA&expected_price_source=share&expected_price_currency=usd&expected_price=598&marker=824481",
+     "to": "TLV"
+    },
+    {
+     "depart": "2027-01-19",
+     "return": "2027-01-25",
+     "from": "EWR",
+     "price": 660,
+     "airline": "EK",
+     "stops": 1,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC1901TLV25011?t=EK18004023001800530400001715EWRATHTLV18008796001800911400000950TLVATHEWR_23e6dc13421f9ee11bbab65867f2e04d_54063&search_date=29122026&expected_price_uuid=01a2bfac-7467-8040-677e-bfb28a7ca073&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Y3IbDN_pqIMBU3Y-CKz50A&expected_price_source=share&expected_price_currency=usd&expected_price=660&marker=824481",
      "to": "TLV"
     },
     {
@@ -1112,14 +1112,14 @@
      "to": "TLV"
     },
     {
-     "depart": "2027-01-19",
+     "depart": "2027-01-20",
      "return": "2027-01-25",
      "from": "EWR",
-     "price": 692,
+     "price": 663,
      "airline": "EK",
      "stops": 1,
      "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC1901TLV25011?t=EK18004023001800530400001715EWRATHTLV18008796001800911400000950TLVATHEWR_23e6dc13421f9ee11bbab65867f2e04d_56773&search_date=28122026&expected_price_uuid=01a2bdd8-4eac-8040-6865-cebb2471e4d5&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=Y3IbDN_pqIMBU3Y-CKz50A&expected_price_source=share&expected_price_currency=usd&expected_price=692&marker=824481",
+     "url": "https://www.aviasales.com/search/NYC2001TLV25011?t=EK18004887001800616800001715EWRATHTLV18008796001800911400000950TLVATHEWR_17cbe321a9935209bb49986802cba15f_54327&search_date=29122026&expected_price_uuid=01a2bf9a-24ca-8040-642b-72d5c667b04c&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=1zJ3UnIW0DqPlTO9SitDaQ&expected_price_source=share&expected_price_currency=usd&expected_price=663&marker=824481",
      "to": "TLV"
     }
    ]
@@ -1573,7 +1573,7 @@
    "place": null
   },
   "skii": {
-   "checked": "2026-12-29T01:47:49Z",
+   "checked": "2026-12-29T03:50:22Z",
    "place": null
   },
   "skiing": {
@@ -1621,7 +1621,7 @@
    "place": null
   },
   "bac": {
-   "checked": "2026-12-29T01:47:49Z",
+   "checked": "2026-12-29T03:50:22Z",
    "place": null
   },
   "urb": {
@@ -2012,15 +2012,15 @@
    "place": null
   },
   "dji neo": {
-   "checked": "2026-12-29T01:47:49Z",
+   "checked": "2026-12-29T03:50:22Z",
    "place": null
   },
   "d n": {
-   "checked": "2026-12-29T01:47:49Z",
+   "checked": "2026-12-29T03:50:22Z",
    "place": null
   },
   "dji. me": {
-   "checked": "2026-12-29T01:47:49Z",
+   "checked": "2026-12-29T03:50:22Z",
    "place": null
   },
   "canada goo": {
@@ -2235,7 +2235,7 @@
    "place": null
   },
   "save the duck": {
-   "checked": "2026-12-29T01:47:49Z",
+   "checked": "2026-12-29T03:50:22Z",
    "place": null
   },
   "luhhage": {
@@ -2263,7 +2263,7 @@
    "place": null
   },
   "construction tools": {
-   "checked": "2026-12-29T01:47:49Z",
+   "checked": "2026-12-29T03:50:22Z",
    "place": null
   },
   "coffee ma": {

@@ -557,7 +557,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T01:50:49Z",
-   "last": "2026-12-29T01:50:49Z"
+   "last": "2026-12-29T03:47:41Z"
   },
   {
    "q": "Cordoba",
@@ -728,8 +728,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T23:51:04Z",
-   "last": "2026-12-29T01:50:53Z"
+   "news_at": "2026-12-29T03:47:44Z",
+   "last": "2026-12-29T03:47:44Z"
   },
   {
    "q": "Pai",
@@ -1622,7 +1622,7 @@
     }
    ],
    "news_at": "2026-12-29T01:44:26Z",
-   "last": "2026-12-29T01:44:26Z"
+   "last": "2026-12-29T03:47:36Z"
   },
   {
    "q": "Lego",
@@ -1797,7 +1797,7 @@
     }
    ],
    "news_at": "2026-12-29T01:44:23Z",
-   "last": "2026-12-29T01:44:23Z"
+   "last": "2026-12-29T03:47:33Z"
   },
   {
    "q": "Ski helma",
@@ -2127,14 +2127,20 @@
      "exact": true
     },
     {
+     "title": "Beyer says only Congress can authorize the Red Cross headquarters sale",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdVB5UWdNclpseWxmUXZyNDM0cU5TY3J2MzhidGd5YmVBWUNEZjBGMk4yaGVuZFg1NTlUc0FTSXdjRVFrdUpMT0NxLU01RFJwQnNZUEhDQ005Zmp5bzVIaC1MY05QLUpOX2xrMzk4eENOQWxCVGFGaDRoTUhIOFp4MmtSNWFLWUptVTAtdXZLREs3RkVHb3J4bjh2YkpyUUh6ODFNVE93?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXFWTVFCVWlRS0ppYjNCTmhEMVZfX0N1elZQdWZ0UnV1ZHFneFJpN2I5NGJ2ZlV4MHRiNFNWc3ZuVEJJTUJOYThCNFNMZ0hUVlZnSkpjanF1Zm5PQmlaRUdTUGYxaEkwb1pmcXo0YnotN0RPdEJESmhrdzFGbURwMTFvb3VySlQtb3lYSTQ4Y3ZJVlh1VldLbUpDdEtjQjduVnp4RFY1LTNWblN0MlRYVkhSTUjSAboBQVVfeXFMT0E5YVVZelloV1dzN1NnSEh2bmJGRkFoQlVBemlYLTYxSU5YMC1najM3aF84YWJDY3h1NUhfWXJCR1dWNldaT1I5T0JJUU8wR0k1eXBmcmRFT0NMbHVhcWFqaDhKVGJpN3Z4WjE3cC05VW8wY05DR0xsZ0Z0VVlNc280NzFubGNrX3RNNVE2QUhDQ1ZCSkJPOXJPZEM1MkZ0S0dkNnZxRHB0TEtyRVRWLURDZWt2MlFFSlNB?oc=5",
      "upcoming": false,
      "exact": true
     }
    ],
-   "news_at": "2026-12-28T23:45:30Z",
-   "last": "2026-12-29T01:50:45Z"
+   "news_at": "2026-12-29T03:47:38Z",
+   "last": "2026-12-29T03:47:38Z"
   },
   {
    "q": "Canada goo",
@@ -2198,7 +2204,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T01:50:47Z",
-   "last": "2026-12-29T01:50:47Z"
+   "last": "2026-12-29T03:47:40Z"
   },
   {
    "q": "Rudsak Dallas sr",
@@ -2920,7 +2926,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T01:50:50Z",
-   "last": "2026-12-29T01:50:50Z"
+   "last": "2026-12-29T03:47:42Z"
   },
   {
    "q": "Luhhage",
@@ -2929,7 +2935,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T01:50:51Z",
-   "last": "2026-12-29T01:50:51Z"
+   "last": "2026-12-29T03:47:43Z"
   },
   {
    "q": "mens cloudtilt eclipse black",
@@ -3108,6 +3114,6 @@
    "last": "2026-12-29T02:58:11Z"
   }
  ],
- "auto_i": 141,
- "inbox_since": 1798515601352
+ "auto_i": 153,
+ "inbox_since": 1798515761506
 }
