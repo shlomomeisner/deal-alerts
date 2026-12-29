@@ -1661,7 +1661,7 @@
    "place": null
   },
   "women’s coa": {
-   "checked": "2026-12-29T10:33:40Z",
+   "checked": "2026-12-29T13:58:54Z",
    "place": null
   },
   "alexander. mcqueen shoes": {
@@ -1801,7 +1801,7 @@
    "place": null
   },
   "gol": {
-   "checked": "2026-12-29T10:33:40Z",
+   "checked": "2026-12-29T13:58:54Z",
    "place": null
   },
   "women’s closed toe gold high heels": {
@@ -2024,7 +2024,7 @@
    "place": null
   },
   "canada goo": {
-   "checked": "2026-12-29T10:33:40Z",
+   "checked": "2026-12-29T13:58:54Z",
    "place": null
   },
   "can": {
@@ -2143,11 +2143,11 @@
    "place": null
   },
   "secrid": {
-   "checked": "2026-12-29T10:33:40Z",
+   "checked": "2026-12-29T13:58:54Z",
    "place": null
   },
   "ninja coffee": {
-   "checked": "2026-12-29T10:33:40Z",
+   "checked": "2026-12-29T13:58:54Z",
    "place": null
   },
   "memphisto": {
@@ -2179,11 +2179,11 @@
    "place": null
   },
   "moncler top handle": {
-   "checked": "2026-12-29T10:33:40Z",
+   "checked": "2026-12-29T13:58:54Z",
    "place": null
   },
   "versace loafer": {
-   "checked": "2026-12-29T10:28:14Z",
+   "checked": "2026-12-29T13:58:54Z",
    "place": null
   },
   "ninja air fryer": {
@@ -2207,7 +2207,7 @@
    "place": null
   },
   "thiago": {
-   "checked": "2026-12-29T10:33:40Z",
+   "checked": "2026-12-29T13:58:54Z",
    "place": null
   },
   "flights from jfk to tlv": {
@@ -3071,17 +3071,17 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-29T11:53:56Z",
+  "checked": "2026-12-29T13:58:54Z",
   "trips": [
    {
     "depart": "2027-02-03",
     "return": "2027-02-10",
     "from": "LGA",
-    "price": 62,
+    "price": 59,
     "airline": "F9",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0302MCO10021?t=F918016362001801646880000178LGAMCO18022830601802293140000168MCOLGA_f6e93d1e9cad160389cef833b0a88bb1_5085&search_date=29122026&expected_price_uuid=01a2c0ff-7584-8030-ed82-635142b987c4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PiH4AE3KDkmYx18dZ46SpQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=62&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0302MCO10021?t=F918016362001801646880000178LGAMCO18022830601802293140000168MCOLGA_f6e93d1e9cad160389cef833b0a88bb1_4839&search_date=29122026&expected_price_uuid=01a2c1e4-fc2f-8040-afe3-b8b395b812a9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PiH4AE3KDkmYx18dZ46SpQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=59&marker=824481",
     "to": "MCO"
    },
    {
@@ -3250,6 +3250,17 @@
     "to": "FLL"
    },
    {
+    "depart": "2027-01-30",
+    "return": "2027-02-05",
+    "from": "JFK",
+    "price": 143,
+    "airline": "B6",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC3001FLL05021?t=B618013175401801329120000193JFKFLL18018075001801817760000171FLLJFK_4ad36cfa5467a49955021159528d919b_11732&search_date=29122026&expected_price_uuid=01a2c1ad-e994-8040-a314-f35c76291987&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=boLPaWEI1ZMV0YgyqlHy3g&expected_price_source=share&expected_price_currency=usd&expected_price=143&marker=824481",
+    "to": "FLL"
+   },
+   {
     "depart": "2027-02-17",
     "return": "2027-02-24",
     "from": "LGA",
@@ -3281,17 +3292,6 @@
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2202TPA26021?t=F918033287401803366180000624LGAATLTPA18036781201803717060000649TPAATLLGA_e09c52789b02dc0b64007b4c72bdae88_12428&search_date=23122026&expected_price_uuid=01a2a47f-4285-8040-686e-972e12ea44cc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X_vTCJQn6Uy9ibraJyTtlg&expected_price_source=share&expected_price_currency=usd&expected_price=150&marker=824481",
     "to": "TPA"
-   },
-   {
-    "depart": "2027-02-12",
-    "return": "2027-03-01",
-    "from": "LGA",
-    "price": 151,
-    "airline": "WN",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1202FLL01031?t=WN18024381001802475300000620LGASTLFLL18038796001803914400000580FLLSTLLGA_9f1bf28cb670d03aea7d5b87787b3736_12340&search_date=27122026&expected_price_uuid=01a2b697-c1a9-8040-2546-c21e8bba7846&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hr7jvo2vTBDQQIfqSyhqGw&expected_price_source=share&expected_price_currency=usd&expected_price=151&marker=824481",
-    "to": "FLL"
    },
    {
     "depart": "2027-01-25",
