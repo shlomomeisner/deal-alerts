@@ -2286,8 +2286,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T19:13:37Z",
-   "last": "2026-12-29T20:57:32Z"
+   "news_at": "2026-12-29T22:45:34Z",
+   "last": "2026-12-29T22:45:34Z"
   },
   {
    "q": "apple 20w",
@@ -2326,14 +2326,14 @@
      "exact": false
     },
     {
-     "title": "Apple Music Student Discount: $6.99 With Apple TV",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MZGJla1gwZzROdVg1NVdRbjg1YVFSdzRCUVdRNXliSWNKVFYxcFdYeUJrSVBCSnluVFBhSEFrcks1YmUtdm5XWWx1eDZPTjlOOVZ6UEI0dXR1UEdlYnNwMUF0VWI5NTc0dVNEZ0ZpRQ?oc=5",
+     "title": "Best Buy’s Flash Sale Discounts Apple, Samsung, Beats and More, With Pickup in 1 Hour",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbVl1N1dVMk5rVUx0VmdWd2pJOHBCMzBTaGZRb0NOYXY2dXRVWV9Iajk4TzN2Uy1RMmxUUXUtdjl1VWxEZGtoSF9TMjlhcXhpUlRVdHlvQWlLRTBycUxJT1Nn?oc=5",
      "upcoming": false,
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T19:13:40Z",
-   "last": "2026-12-29T20:57:34Z"
+   "news_at": "2026-12-29T22:45:37Z",
+   "last": "2026-12-29T22:45:37Z"
   },
   {
    "q": "anker 100w",
@@ -2378,8 +2378,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T19:13:43Z",
-   "last": "2026-12-29T20:57:36Z"
+   "news_at": "2026-12-29T22:45:40Z",
+   "last": "2026-12-29T22:45:40Z"
   },
   {
    "q": "airtag",
@@ -2406,8 +2406,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-29T19:13:45Z",
-   "last": "2026-12-29T20:57:37Z"
+   "news_at": "2026-12-29T22:45:42Z",
+   "last": "2026-12-29T22:45:42Z"
   },
   {
    "q": "tide pods",
@@ -2422,8 +2422,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T19:18:30Z",
-   "last": "2026-12-29T20:57:39Z"
+   "news_at": "2026-12-29T22:45:45Z",
+   "last": "2026-12-29T22:45:45Z"
   },
   {
    "q": "crock-pot",
@@ -2431,8 +2431,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T19:18:32Z",
-   "last": "2026-12-29T20:57:40Z"
+   "news_at": "2026-12-29T22:45:47Z",
+   "last": "2026-12-29T22:45:47Z"
   },
   {
    "q": "sylvania",
@@ -2447,17 +2447,24 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-29T19:18:33Z",
-   "last": "2026-12-29T21:02:44Z"
+   "news_at": "2026-12-29T22:45:48Z",
+   "last": "2026-12-29T22:45:48Z"
   },
   {
    "q": "oster",
    "at": "2026-12-29T15:58:15Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T19:18:35Z",
-   "last": "2026-12-29T21:02:45Z"
+   "news": [
+    {
+     "title": "Grab the $110 Oster air fryer for $45 in Woot’s clearance sale",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeUc1Q3hVMEFVY1dpcUZMYXF2V05OSkxuZHBwMjk5ZjdsNExPRnh1aTNSS2dIM2daZGhGQlFoMDlyVmFvT3paaVNYbFJkTHpUTC1BUXM5SUpiQlYzVWdjOHhEMFg0NnhPbC05LVFuUktNMmtWN01XSTVjeTZuam54b2VGc2NuY0k?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-29T22:45:50Z",
+   "last": "2026-12-29T22:45:50Z"
   },
   {
    "q": "greenworks standing light",
@@ -2953,6 +2960,6 @@
    "last": "2026-12-29T21:13:06Z"
   }
  ],
- "auto_i": 36,
- "inbox_since": 1798583169571
+ "auto_i": 48,
+ "inbox_since": 1798584325766
 }
