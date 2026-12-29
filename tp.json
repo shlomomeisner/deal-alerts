@@ -510,7 +510,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-29T11:07:59Z",
+  "checked": "2026-12-29T13:13:45Z",
   "trips": [
    {
     "depart": "2027-01-26",
@@ -767,7 +767,7 @@
    "place": null
   },
   "airpods": {
-   "checked": "2026-12-29T09:51:18Z",
+   "checked": "2026-12-29T13:13:45Z",
    "place": null
   },
   "place to stay in miami jan 1": {
@@ -1197,7 +1197,7 @@
    "place": null
   },
   "bel": {
-   "checked": "2026-12-29T09:51:18Z",
+   "checked": "2026-12-29T13:13:45Z",
    "place": null
   },
   "men’s winter coats": {
@@ -1701,7 +1701,7 @@
    "place": null
   },
   "chanel shoes": {
-   "checked": "2026-12-29T11:07:59Z",
+   "checked": "2026-12-29T13:13:45Z",
    "place": null
   },
   "chanel pu": {
@@ -1737,11 +1737,11 @@
    "place": null
   },
   "bes": {
-   "checked": "2026-12-29T09:57:01Z",
+   "checked": "2026-12-29T13:13:45Z",
    "place": null
   },
   "bess": {
-   "checked": "2026-12-29T09:57:01Z",
+   "checked": "2026-12-29T13:13:45Z",
    "place": null
   },
   "lego": {
@@ -1773,7 +1773,7 @@
    "place": null
   },
   "prada col": {
-   "checked": "2026-12-29T09:51:18Z",
+   "checked": "2026-12-29T13:13:45Z",
    "place": null
   },
   "fpv dro": {
@@ -1785,7 +1785,7 @@
    "place": null
   },
   "drones": {
-   "checked": "2026-12-29T09:51:18Z",
+   "checked": "2026-12-29T13:13:45Z",
    "place": null
   },
   "altaire": {
@@ -1829,7 +1829,7 @@
    "place": null
   },
   "golden goodw": {
-   "checked": "2026-12-29T11:07:59Z",
+   "checked": "2026-12-29T13:13:45Z",
    "place": null
   },
   "fra": {
@@ -1885,11 +1885,11 @@
    "place": null
   },
   "miken freak ba": {
-   "checked": "2026-12-29T11:07:59Z",
+   "checked": "2026-12-29T13:13:45Z",
    "place": null
   },
   "miken freak bat": {
-   "checked": "2026-12-29T11:07:59Z",
+   "checked": "2026-12-29T13:13:45Z",
    "place": null
   },
   "canada": {
@@ -1988,7 +1988,7 @@
    ]
   },
   "new yor": {
-   "checked": "2026-12-29T09:51:18Z",
+   "checked": "2026-12-29T13:13:45Z",
    "place": null
   },
   "mah jon": {
@@ -2219,7 +2219,7 @@
    "place": null
   },
   "gymshark puffer": {
-   "checked": "2026-12-29T09:51:18Z",
+   "checked": "2026-12-29T13:13:45Z",
    "place": null
   },
   "alexander mcqueen shoes": {
@@ -2272,7 +2272,7 @@
   }
  },
  "israel": {
-  "checked": "2026-12-29T11:07:59Z",
+  "checked": "2026-12-29T13:13:45Z",
   "trips": [
    {
     "depart": "2027-01-24",
@@ -2374,14 +2374,14 @@
     "to": "TLV"
    },
    {
-    "depart": "2027-02-11",
-    "return": "2027-02-18",
+    "depart": "2027-02-01",
+    "return": "2027-02-10",
     "from": "EWR",
-    "price": 728,
+    "price": 717,
     "airline": "EK",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1102TLV18021?t=EK18023895001802487300001210EWRATHTLV18029280001802985000001370TLVATHEWR_d6da27ebebc36474610bef0542464f6e_59658&search_date=28122026&expected_price_uuid=01a2bda0-fde3-8040-65a1-ffa0d27e234a&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=RgYD8njkclkYAKYXRcDIpA&expected_price_source=share&expected_price_currency=usd&expected_price=728&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0102TLV10021?t=EK18015255001801623300001210EWRATHTLV18022866001802380200001980TLVATHEWR_b8f8265bf600bacf1034c8be35fd6a0e_58831&search_date=29122026&expected_price_uuid=01a2c1e6-a919-8031-6e17-43b2f6a5fd0c&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=TSRIgVLG76iFm4OOWK1wqQ&expected_price_source=share&expected_price_currency=usd&expected_price=717&marker=824481",
     "to": "TLV"
    },
    {
@@ -2462,6 +2462,17 @@
     "to": "TLV"
    },
    {
+    "depart": "2027-01-06",
+    "return": "2027-01-13",
+    "from": "EWR",
+    "price": 1357,
+    "airline": "UA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0601TLV13011?t=UA17992785001799341200000625EWRTLV17998398001799858100000725TLVEWR_9d3d265aed34793966ef43f16d2f5721_111261&search_date=29122026&expected_price_uuid=01a2c1eb-01cc-8030-2abd-b4a43dd48936&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=JRiREH5Dx05UKPsPDGVJAA&expected_price_source=share&expected_price_currency=usd&expected_price=1357&marker=824481",
+    "to": "TLV"
+   },
+   {
     "depart": "2027-01-20",
     "return": "2027-01-25",
     "from": "EWR",
@@ -2481,17 +2492,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2501TLV01021?t=UA18009096001800972300000625EWRTLV18014814001801499700000725TLVEWR_7363cade10c62cc3529f82b83d164a64_116174&search_date=28122026&expected_price_uuid=01a2ba17-80dd-8030-2b72-dcefa827893f&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=SvgD0r92fqXr79IUAVj12Q&expected_price_source=share&expected_price_currency=usd&expected_price=1416&marker=824481",
-    "to": "TLV"
-   },
-   {
-    "depart": "2027-01-16",
-    "return": "2027-01-23",
-    "from": "EWR",
-    "price": 1422,
-    "airline": "UA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1601TLV23011?t=UA18001149001800177600000625EWRTLV18006654001800683700000725TLVEWR_abbaad9f69ecb66bba618462ec2ef7cb_116693&search_date=27122026&expected_price_uuid=01a2b9c5-b179-8030-e646-a01460891432&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=psu7NqVFfWm8OVGsuq3Apw&expected_price_source=share&expected_price_currency=usd&expected_price=1422&marker=824481",
     "to": "TLV"
    }
   ]

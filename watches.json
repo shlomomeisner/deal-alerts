@@ -352,8 +352,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T09:48:39Z",
-   "last": "2026-12-29T11:22:26Z"
+   "news_at": "2026-12-29T13:09:28Z",
+   "last": "2026-12-29T13:09:28Z"
   },
   {
    "q": "Swea",
@@ -656,7 +656,7 @@
     }
    ],
    "news_at": "2026-12-29T11:28:22Z",
-   "last": "2026-12-29T11:28:22Z"
+   "last": "2026-12-29T13:10:25Z"
   },
   {
    "q": "bes",
@@ -665,7 +665,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T11:28:24Z",
-   "last": "2026-12-29T11:28:24Z"
+   "last": "2026-12-29T13:10:32Z"
   },
   {
    "q": "beds",
@@ -857,8 +857,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T09:48:41Z",
-   "last": "2026-12-29T11:22:28Z"
+   "news_at": "2026-12-29T13:09:53Z",
+   "last": "2026-12-29T13:09:53Z"
   },
   {
    "q": "Prada cologne",
@@ -1381,7 +1381,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T11:22:30Z",
-   "last": "2026-12-29T11:22:30Z"
+   "last": "2026-12-29T13:10:19Z"
   },
   {
    "q": "Mah jon",
@@ -1465,7 +1465,7 @@
     }
    ],
    "news_at": "2026-12-29T11:22:23Z",
-   "last": "2026-12-29T11:22:23Z"
+   "last": "2026-12-29T13:09:06Z"
   },
   {
    "q": "Dji. Me",
@@ -2046,16 +2046,9 @@
    "at": "2026-12-27T16:03:56Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "SaleSpy: Take A Peek At the Gymshark Warehouse Sale",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWFKR2R2YmpzRF9xYmcyOW5zanVubC12bEZhelBSTnN2VWhFZ20tQXgwTlJKYUJ1MEpiZjNpaG5vNVhKU1c2aE5mcWlidFlXWDlaZ3JxSlg4VFBoR01VbWgxRUVYcnhxeFJ3bV9XX1l0T0QtemZCUEIxZU9PeEJzaWRxSm5PZkpnanI5b2hMX1dqdUdX?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-29T09:48:42Z",
-   "last": "2026-12-29T11:22:29Z"
+   "news": [],
+   "news_at": "2026-12-29T13:10:09Z",
+   "last": "2026-12-29T13:10:09Z"
   },
   {
    "q": "Ale",
@@ -2449,9 +2442,9 @@
     }
    ],
    "news_at": "2026-12-29T11:22:25Z",
-   "last": "2026-12-29T11:22:25Z"
+   "last": "2026-12-29T13:09:14Z"
   }
  ],
- "auto_i": 171,
- "inbox_since": 1798549130642
+ "auto_i": 183,
+ "inbox_since": 1798549707224
 }
