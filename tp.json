@@ -1893,7 +1893,7 @@
    "place": null
   },
   "canada": {
-   "checked": "2026-12-29T14:24:13Z",
+   "checked": "2026-12-29T17:46:15Z",
    "place": "Canada",
    "code": "YTO",
    "trips": [
@@ -1917,6 +1917,17 @@
      "stops": 1,
      "stops_back": 0,
      "url": "https://www.aviasales.com/search/NYC1501YTO22011?t=PD18000174001800039960000376EWRYOWYYZ18006018001800607740000099YYZLGA_82bc8ec26afae1b235c28dce09bc3cd3_18095&search_date=29122026&expected_price_uuid=01a2c16b-8fee-8040-6ea6-078ee9577f02&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dy67u2yjA3OLh9eQUcODJg&expected_price_source=share&expected_price_currency=usd&expected_price=220&marker=824481",
+     "to": "YTO"
+    },
+    {
+     "depart": "2027-01-16",
+     "return": "2027-01-18",
+     "from": "EWR",
+     "price": 227,
+     "airline": "PD",
+     "stops": 0,
+     "stops_back": 0,
+     "url": "https://www.aviasales.com/search/NYC1601YTO18011?t=PD18001002001800106140000099EWRYTZ18002994001800304440000084YTZEWR_a9adbf8a87df5071bdc6e10dec31990c_18722&search_date=29122026&expected_price_uuid=01a2c285-4efd-8030-a4ec-51dc04cc1e3e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=faVqcEohYG-dkTw-MInnug&expected_price_source=share&expected_price_currency=usd&expected_price=227&marker=824481",
      "to": "YTO"
     },
     {
@@ -1972,17 +1983,6 @@
      "stops": 0,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC0201YTO04011?t=PD17989236001798929780000103LGAYYZ17990649001799081220000272YTZYOWEWR_dfc6c107a8f8680e468334cb20402c37_28359&search_date=28122026&expected_price_uuid=01a2be74-cb13-8040-a724-e6a51c0315f8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BhwKV_QfLT3feXplebhtYw&expected_price_source=share&expected_price_currency=usd&expected_price=346&marker=824481",
-     "to": "YTO"
-    },
-    {
-     "depart": "2027-01-01",
-     "return": "2027-01-04",
-     "from": "EWR",
-     "price": 354,
-     "airline": "PD",
-     "stops": 1,
-     "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC0101YTO04011?t=PD17988249001798840740000264EWRYOWYTZ17990901001799095140000084YTZEWR_5f730760dfcc099504fa3c03b29496af_29027&search_date=24122026&expected_price_uuid=01a2a805-5b4d-8040-6879-486eee98ebc7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IAROq7vviJM-V_Gz21q6IQ&expected_price_source=share&expected_price_currency=usd&expected_price=354&marker=824481",
      "to": "YTO"
     }
    ]
