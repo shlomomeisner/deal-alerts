@@ -539,7 +539,7 @@
     }
    ],
    "news_at": "2026-12-29T14:14:09Z",
-   "last": "2026-12-29T14:14:09Z"
+   "last": "2026-12-29T16:03:57Z"
   },
   {
    "q": "bess",
@@ -672,7 +672,7 @@
     }
    ],
    "news_at": "2026-12-29T14:14:17Z",
-   "last": "2026-12-29T14:14:17Z"
+   "last": "2026-12-29T16:04:06Z"
   },
   {
    "q": "Flights president week",
@@ -727,7 +727,7 @@
     }
    ],
    "news_at": "2026-12-29T14:14:07Z",
-   "last": "2026-12-29T14:14:07Z"
+   "last": "2026-12-29T16:03:56Z"
   },
   {
    "q": "Sweatsgi",
@@ -1246,8 +1246,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T12:24:25Z",
-   "last": "2026-12-29T14:14:11Z"
+   "news_at": "2026-12-29T16:03:59Z",
+   "last": "2026-12-29T16:03:59Z"
   },
   {
    "q": "Miken freak bat",
@@ -1376,7 +1376,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T14:14:14Z",
-   "last": "2026-12-29T14:14:14Z"
+   "last": "2026-12-29T16:04:03Z"
   },
   {
    "q": "Start weitzman boots",
@@ -1948,8 +1948,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T12:24:27Z",
-   "last": "2026-12-29T14:14:12Z"
+   "news_at": "2026-12-29T16:04:01Z",
+   "last": "2026-12-29T16:04:01Z"
   },
   {
    "q": "Alexander mcq",
@@ -2514,15 +2514,65 @@
    "q": "greenworks standing light",
    "at": "2026-12-29T15:58:15Z",
    "done": 0,
-   "watch": false
+   "watch": false,
+   "news": [
+    {
+     "title": "EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Cd0NqZGM2Yy1lRkZDRHp3UVgwTXRfNV90azZjbDU1Z2x4ZlpWZ3JIbnY3cFNhSUNWbWZXVnNmQzNCMm5QVGFjeVp3czNpakpGeTBaMlhObGtBRmo5REhuVVpSTk1ESmVKZTBnaGdMZWF6WkU?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-29T16:03:51Z",
+   "last": "2026-12-29T16:03:51Z"
   },
   {
    "q": "dyson v9",
    "at": "2026-12-29T15:58:15Z",
    "done": 0,
-   "watch": false
+   "watch": false,
+   "news": [
+    {
+     "title": "Dyson V9 Motorbar cordless vacuum just fell to $270 at Best Buy - a massive 55% off",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOemNPdmRsM2llTGp5ZDdncVVoUjhVNzNIZmJ3eG4yc2ktSURGMWVTUkpXaUV5cEk2N2VkeUpKUlZ6Vk9OZ0hPVzI0azVQUTh3djAwcjdncV96VVlGTlVhUmc5RDJQVGZyVjRnT0JXbHdmSl9zSjhVOFpFMFlCeHhwdDMyRmxzd0xacFNHZ2tyVDRBQ3F1RjhOTnRKWmktVjd0UERtUXE2d3k2VlNhbWoweWhmbV9iOU55VlNPZWJYLWpEVjA0VHc?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Amazon Boxing Day sale: 20 best deals to shop this weekend in Canada — up to 73% off Apple, Cuisinart, Dyson & more",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR3NySl9QRlZMelNKd1dYejUxSE1tNHJtMDlUd3I5cmJJd1BNOV82RXBhSmVDZC1GOENOYnpqTi13OUxkMXFQNHVNWTY0LVdFWWczN3M4QXpGcm9QdERMTE1udTlENWpocEtpdDRxQTJoaExvbE1QUWNmX0RlcTBDZHV3NUpGVDBWakZuM0kwNEhNODBCaHc3cFJTNkpGTzM2WjJDQndPckRSeGlHczEtS1BkUWNFQl9rX05rUkVqMFBjcTVjTFFuVFJOZHUxZ1p2Q0pUb2RFZ3l1aG5YZmJMVnl1UDNHZw?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
+     "title": "Amazon Announced Its Last Sale Before Christmas—Early Super Saturday Deals On Ugg, Dyson, And More Are Up To 63% Off",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQmczdGlNMjJ2bjVjSUlCMC1GamZIX3FIcGxUMWtSR2l6ZFpfb3NNMFR4TmRvTWVCRnZfNHRDcU1QNUVqclhUVThzN2NicXpuZ1NPQkp1bVdjd1FfWk01MkxzRUZrTjIxUUZYaDVyaDFWN1JUZTR1SjVQZ3FqS1FqSkhnSmNaNTFkUGdrLXgyeXk?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
+     "title": "PSA: Dyson is offering up to 46% off vacuums, hair dryers and more",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TWDNVTzNfTnpvRWhuaWtLXzlRVUp3d0l1alBfZE1xcmZCS3R2TVBlSVVzaGVxaFJjbTFmLWItWG5sM2tZWTRPX29YUGh2RmJfNGt2eDIzRWhvUWFIOTdtQWV3SlhmN1hKMU1BaXJyc0dsYkNi?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Reviewers Say This On-Sale Stick Vacuum Blows Dyson, Bissell And iRobot Out Of The Water",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHc4S3ZXemhzOFFjX3pYNHJiV2tnYWR4UWhEdGllLXhqUTdsSzh3N1RKLWpoendxSlR1amxweWdlMHc5czVfR3BfVF9tV09PUFl6b0RRWG9uaTBpLVE1Vy1QWDNkQ1lRdk12RUdVVi1HSmJjNkRFTEdLbWRlcUk0YnVzcEgwRmFhOG1OYjlUQU0ycnBOb3fSAZsBQVVfeXFMTzJjS2VFQ2ZKTGF5Skt6YnFOZldxYkI5b1VaSHl0cm9IZWItSW5HYWEwNHIzeGVWM1RacU5FWURJTjNQTW9KOHVmYU9weUtHeDU4RTRLaWhqeWZWaUJrdG1WOXB5Y2Z0VEdLTHVpb2Y4SzU2bXFlQmRaV1dhLVVNbUxjckpYUlNZZnlDTWZYcGFCMW9qQ3ZZNWV3QTg?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Grab the Cult Classic Dyson Airwrap at a $150 Discount Right Now",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpdUhzU0RNeDc5LTYyLTN5M0RELWdfY1V2MVlrRk9NM3dOS1Q2d0FVMnc0bFRnOVFwVUlENGxlUHBLR2E2di1neEl3b1dvTzZhcWdPTUhsUGZjUzNaTUhQMV9yZXpXamp0UXc?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-29T16:03:54Z",
+   "last": "2026-12-29T16:03:54Z"
   }
  ],
- "auto_i": 117,
- "inbox_since": 1798559725356
+ "auto_i": 129,
+ "inbox_since": 1798560179181
 }
