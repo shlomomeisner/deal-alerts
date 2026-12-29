@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-29T13:34:32Z",
+  "checked": "2026-12-29T15:37:46Z",
   "trips": [
    {
     "depart": "2027-02-20",
@@ -80,6 +80,17 @@
     "to": "MIA"
    },
    {
+    "depart": "2027-01-20",
+    "return": "2027-01-26",
+    "from": "EWR",
+    "price": 121,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC2001MIA26011?t=F918004249201800448860000399EWRATLMIA18009844801801008120000394MIAATLEWR_3149433deadb8c0912f22e112acfa8b2_9947&search_date=29122026&expected_price_uuid=01a2c24c-23fa-8040-a615-990d1ec43c37&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EfH4qBnXyrRUHqGjifzs4A&expected_price_source=share&expected_price_currency=usd&expected_price=121&marker=824481",
+    "to": "MIA"
+   },
+   {
     "depart": "2027-01-26",
     "return": "2027-01-27",
     "from": "EWR",
@@ -113,36 +124,14 @@
     "to": "MIA"
    },
    {
-    "depart": "2027-01-22",
-    "return": "2027-02-11",
-    "from": "LGA",
-    "price": 129,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2201MIA11021?t=F918006099001800634860000416LGAATLMIA18023649001802376000000185MIALGA_4d0e6ae040df8da79caa3790486e8d2c_10655&search_date=23122026&expected_price_uuid=01a2a4f2-aaf5-8030-e737-4eb91168916c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1j6Jhqvc-TaPY12lMs-5rQ&expected_price_source=share&expected_price_currency=usd&expected_price=129&marker=824481",
-    "to": "MIA"
-   },
-   {
     "depart": "2027-01-20",
     "return": "2027-01-26",
     "from": "JFK",
-    "price": 135,
+    "price": 140,
     "airline": "AA",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2001MIA26011?t=AA18004248001800436500000195JFKMIA18009502201800961200000183MIAJFK_28902435a31aa64a6c4eb58b29407c18_11044&search_date=26122026&expected_price_uuid=01a2b42b-9179-8040-6e8d-7babe7238fa1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IKn760dIvrtSTQ46pLsN-Q&expected_price_source=share&expected_price_currency=usd&expected_price=135&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-01-25",
-    "return": "2027-02-04",
-    "from": "JFK",
-    "price": 142,
-    "airline": "AA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2501MIA04021?t=AA18008568001800868500000195JFKMIA18017511601801762140000183MIAJFK_bdebfb656b1b2b9981af19b1510a3da8_11716&search_date=22122026&expected_price_uuid=01a29e1e-de73-8031-6371-3395e73de2e3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=O78dnTGmolcnk21iuJ-u2g&expected_price_source=share&expected_price_currency=usd&expected_price=142&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC2001MIA26011?t=AA18004248001800436500000195JFKMIA18009502201800961200000183MIAJFK_28902435a31aa64a6c4eb58b29407c18_11509&search_date=29122026&expected_price_uuid=01a2c24c-23fa-8040-a615-990d1ec43c37&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IKn760dIvrtSTQ46pLsN-Q&expected_price_source=share&expected_price_currency=usd&expected_price=140&marker=824481",
     "to": "MIA"
    },
    {
@@ -220,6 +209,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2601MIA02021?t=AA18009684001800980760000206LGAMIA18015822001801592940000179MIALGA_e9e1b3d058ea2dc1a507f9d898bd5b38_12534&search_date=24122026&expected_price_uuid=01a2a78b-757e-8030-60ae-9cd58e184a7e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pTq-71hdYiIquTP_WyQNZQ&expected_price_source=share&expected_price_currency=usd&expected_price=151&marker=824481",
+    "to": "MIA"
+   },
+   {
+    "depart": "2027-01-25",
+    "return": "2027-02-05",
+    "from": "EWR",
+    "price": 152,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2501MIA05021?t=AA18008796001800891540000199EWRMIA18018379201801849140000187MIAEWR_0577390caf17f1b73eeb47f6a037997f_12396&search_date=26122026&expected_price_uuid=01a2b423-3ab9-8031-668e-de1799f6f7b3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UzM9cPqTZU9KGYm9YTdV2g&expected_price_source=share&expected_price_currency=usd&expected_price=152&marker=824481",
     "to": "MIA"
    }
   ]
@@ -1030,10 +1030,21 @@
    "place": null
   },
   "israel": {
-   "checked": "2026-12-29T13:34:32Z",
+   "checked": "2026-12-29T15:37:46Z",
    "place": "Israel",
    "code": "TLV",
    "trips": [
+    {
+     "depart": "2027-01-20",
+     "return": "2027-01-25",
+     "from": "EWR",
+     "price": 532,
+     "airline": "EK",
+     "stops": 1,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC2001TLV25011?t=EK18004887001800616800001715EWRATHTLV18008796001800911400000950TLVATHEWR_17cbe321a9935209bb49986802cba15f_43872&search_date=29122026&expected_price_uuid=01a2c271-d2e1-8040-2a05-d18c2888f768&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=1zJ3UnIW0DqPlTO9SitDaQ&expected_price_source=share&expected_price_currency=usd&expected_price=532&marker=824481",
+     "to": "TLV"
+    },
     {
      "depart": "2027-01-24",
      "return": "2027-02-07",
@@ -1079,6 +1090,17 @@
      "to": "TLV"
     },
     {
+     "depart": "2027-02-17",
+     "return": "2027-02-22",
+     "from": "EWR",
+     "price": 586,
+     "airline": "EK",
+     "stops": 1,
+     "stops_back": 1,
+     "url": "https://www.aviasales.com/search/NYC1702TLV22021?t=EK18029079001803036000001715EWRATHTLV18032988001803330600000950TLVATHEWR_c3a1a2570d295e78ac9befb2f3ca271f_48132&search_date=29122026&expected_price_uuid=01a2c265-5f50-8040-2360-217761bda19f&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=1zJ3UnIW0DqPlTO9SitDaQ&expected_price_source=share&expected_price_currency=usd&expected_price=586&marker=824481",
+     "to": "TLV"
+    },
+    {
      "depart": "2027-01-19",
      "return": "2027-01-30",
      "from": "EWR",
@@ -1098,28 +1120,6 @@
      "stops": 1,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC1901TLV25011?t=EK18004023001800530400001715EWRATHTLV18008796001800911400000950TLVATHEWR_23e6dc13421f9ee11bbab65867f2e04d_54063&search_date=29122026&expected_price_uuid=01a2bfac-7467-8040-677e-bfb28a7ca073&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Y3IbDN_pqIMBU3Y-CKz50A&expected_price_source=share&expected_price_currency=usd&expected_price=660&marker=824481",
-     "to": "TLV"
-    },
-    {
-     "depart": "2027-02-03",
-     "return": "2027-02-10",
-     "from": "EWR",
-     "price": 662,
-     "airline": "EK",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC0302TLV10021?t=EK18016983001801826400001715EWRATHTLV18022866001802380200001980TLVATHEWR_1e95663d16595152f1690569d9eaa832_54153&search_date=26122026&expected_price_uuid=01a2b4c6-d324-8040-2bdd-7fbdcb31b141&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=x78pEl2QyxrC7PWwiC-0sA&expected_price_source=share&expected_price_currency=usd&expected_price=662&marker=824481",
-     "to": "TLV"
-    },
-    {
-     "depart": "2027-01-20",
-     "return": "2027-01-25",
-     "from": "EWR",
-     "price": 663,
-     "airline": "EK",
-     "stops": 1,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC2001TLV25011?t=EK18004887001800616800001715EWRATHTLV18008796001800911400000950TLVATHEWR_17cbe321a9935209bb49986802cba15f_54327&search_date=29122026&expected_price_uuid=01a2bf9a-24ca-8040-642b-72d5c667b04c&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=1zJ3UnIW0DqPlTO9SitDaQ&expected_price_source=share&expected_price_currency=usd&expected_price=663&marker=824481",
      "to": "TLV"
     }
    ]
@@ -1621,7 +1621,7 @@
    "place": null
   },
   "bac": {
-   "checked": "2026-12-29T13:34:32Z",
+   "checked": "2026-12-29T15:37:46Z",
    "place": null
   },
   "urb": {
@@ -2012,15 +2012,15 @@
    "place": null
   },
   "dji neo": {
-   "checked": "2026-12-29T13:34:32Z",
+   "checked": "2026-12-29T15:37:46Z",
    "place": null
   },
   "d n": {
-   "checked": "2026-12-29T13:34:32Z",
+   "checked": "2026-12-29T15:37:46Z",
    "place": null
   },
   "dji. me": {
-   "checked": "2026-12-29T13:34:32Z",
+   "checked": "2026-12-29T15:37:46Z",
    "place": null
   },
   "canada goo": {
@@ -2263,7 +2263,7 @@
    "place": null
   },
   "construction tools": {
-   "checked": "2026-12-29T13:34:32Z",
+   "checked": "2026-12-29T15:37:46Z",
    "place": null
   },
   "coffee ma": {
