@@ -510,7 +510,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-29T17:16:46Z",
+  "checked": "2026-12-29T19:20:52Z",
   "trips": [
    {
     "depart": "2027-01-26",
@@ -1729,7 +1729,7 @@
    "place": null
   },
   "samsonite": {
-   "checked": "2026-12-29T16:07:03Z",
+   "checked": "2026-12-29T19:20:52Z",
    "place": null
   },
   "beds": {
@@ -1757,7 +1757,7 @@
    "place": null
   },
   "bath robe": {
-   "checked": "2026-12-29T16:17:03Z",
+   "checked": "2026-12-29T19:20:52Z",
    "place": null
   },
   "sweatsgi": {
@@ -2139,7 +2139,7 @@
    "place": null
   },
   "moncler men": {
-   "checked": "2026-12-29T17:16:46Z",
+   "checked": "2026-12-29T19:20:52Z",
    "place": null
   },
   "secrid": {
@@ -2227,7 +2227,7 @@
    "place": null
   },
   "alexander mcq": {
-   "checked": "2026-12-29T17:16:46Z",
+   "checked": "2026-12-29T19:20:52Z",
    "place": null
   },
   "save the duc": {
@@ -2275,19 +2275,19 @@
    "place": null
   },
   "oster": {
-   "checked": "2026-12-29T16:01:11Z",
+   "checked": "2026-12-29T19:20:52Z",
    "place": null
   },
   "sylvania": {
-   "checked": "2026-12-29T16:01:11Z",
+   "checked": "2026-12-29T19:20:52Z",
    "place": null
   },
   "crock-pot": {
-   "checked": "2026-12-29T16:01:11Z",
+   "checked": "2026-12-29T19:20:52Z",
    "place": null
   },
   "tide pods": {
-   "checked": "2026-12-29T16:01:11Z",
+   "checked": "2026-12-29T19:20:52Z",
    "place": null
   },
   "airtag": {
@@ -2307,11 +2307,11 @@
    "place": null
   },
   "greenworks standing light": {
-   "checked": "2026-12-29T16:01:11Z",
+   "checked": "2026-12-29T19:20:52Z",
    "place": null
   },
   "dyson v9": {
-   "checked": "2026-12-29T16:01:11Z",
+   "checked": "2026-12-29T19:20:52Z",
    "place": null
   },
   "girls rhinestone star gloves": {
@@ -2372,7 +2372,7 @@
   }
  },
  "israel": {
-  "checked": "2026-12-29T17:16:46Z",
+  "checked": "2026-12-29T19:20:52Z",
   "trips": [
    {
     "depart": "2027-01-20",
@@ -2518,6 +2518,17 @@
     "to": "TLV"
    },
    {
+    "depart": "2026-12-30",
+    "return": "2027-01-12",
+    "from": "EWR",
+    "price": 1242,
+    "airline": "UA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC3012TLV12011?t=UA17986461001798708800000625EWRTLV17997534001799771700000725TLVEWR_2b481fa0fc94f1ce6743adebd8f0ad4d_101814&search_date=29122026&expected_price_uuid=01a2c302-f854-8031-6582-aadea511bdcc&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=SJjU4gcJ-oi-ysBr3bHuBQ&expected_price_source=share&expected_price_currency=usd&expected_price=1242&marker=824481",
+    "to": "TLV"
+   },
+   {
     "depart": "2027-01-04",
     "return": "2027-01-17",
     "from": "EWR",
@@ -2581,17 +2592,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1901TLV30011?t=UA18003741001800436800000625EWRTLV18012702001801288500000725TLVEWR_13d3894c6b2be046ee66fcb7497c7ad2_106715&search_date=25122026&expected_price_uuid=01a2ae1c-fafa-8040-abed-7a75895274e4&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=XMkopd6Pqq79ymB28IQtxw&expected_price_source=share&expected_price_currency=usd&expected_price=1301&marker=824481",
-    "to": "TLV"
-   },
-   {
-    "depart": "2027-01-06",
-    "return": "2027-01-13",
-    "from": "EWR",
-    "price": 1357,
-    "airline": "UA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0601TLV13011?t=UA17992785001799341200000625EWRTLV17998398001799858100000725TLVEWR_9d3d265aed34793966ef43f16d2f5721_111261&search_date=29122026&expected_price_uuid=01a2c1eb-01cc-8030-2abd-b4a43dd48936&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=JRiREH5Dx05UKPsPDGVJAA&expected_price_source=share&expected_price_currency=usd&expected_price=1357&marker=824481",
     "to": "TLV"
    }
   ]

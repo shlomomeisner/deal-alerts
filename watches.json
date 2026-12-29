@@ -570,7 +570,7 @@
     }
    ],
    "news_at": "2026-12-29T17:36:55Z",
-   "last": "2026-12-29T17:36:55Z"
+   "last": "2026-12-29T19:18:43Z"
   },
   {
    "q": "bess",
@@ -715,7 +715,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T17:36:53Z",
-   "last": "2026-12-29T17:36:53Z"
+   "last": "2026-12-29T19:18:42Z"
   },
   {
    "q": "Sweatsgi",
@@ -2677,8 +2677,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T15:58:30Z",
-   "last": "2026-12-29T17:31:10Z"
+   "news_at": "2026-12-29T19:18:30Z",
+   "last": "2026-12-29T19:18:30Z"
   },
   {
    "q": "crock-pot",
@@ -2686,8 +2686,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T15:58:32Z",
-   "last": "2026-12-29T17:31:11Z"
+   "news_at": "2026-12-29T19:18:32Z",
+   "last": "2026-12-29T19:18:32Z"
   },
   {
    "q": "sylvania",
@@ -2702,8 +2702,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-29T15:58:33Z",
-   "last": "2026-12-29T17:31:13Z"
+   "news_at": "2026-12-29T19:18:33Z",
+   "last": "2026-12-29T19:18:33Z"
   },
   {
    "q": "oster",
@@ -2711,24 +2711,17 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T15:58:35Z",
-   "last": "2026-12-29T17:31:14Z"
+   "news_at": "2026-12-29T19:18:35Z",
+   "last": "2026-12-29T19:18:35Z"
   },
   {
    "q": "greenworks standing light",
    "at": "2026-12-29T15:58:15Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Cd0NqZGM2Yy1lRkZDRHp3UVgwTXRfNV90azZjbDU1Z2x4ZlpWZ3JIbnY3cFNhSUNWbWZXVnNmQzNCMm5QVGFjeVp3czNpakpGeTBaMlhObGtBRmo5REhuVVpSTk1ESmVKZTBnaGdMZWF6WkU?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-29T16:03:51Z",
-   "last": "2026-12-29T17:31:16Z"
+   "news": [],
+   "news_at": "2026-12-29T19:18:37Z",
+   "last": "2026-12-29T19:18:37Z"
   },
   {
    "q": "dyson v9",
@@ -2773,8 +2766,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T16:03:54Z",
-   "last": "2026-12-29T17:36:50Z"
+   "news_at": "2026-12-29T19:18:40Z",
+   "last": "2026-12-29T19:18:40Z"
   },
   {
    "q": "girls earmuffs",
@@ -3037,6 +3030,6 @@
    "last": "2026-12-29T18:56:55Z"
   }
  ],
- "auto_i": 159,
- "inbox_since": 1798571599903
+ "auto_i": 171,
+ "inbox_since": 1798571879907
 }
