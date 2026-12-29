@@ -37,7 +37,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T16:39:48Z",
-   "last": "2026-12-29T16:39:48Z"
+   "last": "2026-12-29T18:22:31Z"
   },
   {
    "q": "Fishman",
@@ -579,20 +579,14 @@
    "watch": false,
    "news": [
     {
-     "title": "WFW advises re.venture on 60 MW German BESS project sale",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0o0Qy1tMWd0Z3ZsYTh1VWhtdUFuTGZTQnhCeWhZOHpKaDhZTFdXTDctVjY5VVNnQlkzVVpCa2hRdVpXT19NblBEVlJyUmlfdlUwbzJlR0QzNXcxc3gyemFHdmlhRlV3NkhzTDdGTFgwLXItQTdic015eHFwSFUxcWNESDJpbF9tUnRV?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
      "title": "R.Power agrees sale of 808-MWh Polish BESS project to PGE",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVDZZMFJmRFFUQXlyTW1xY0VhYTlMSnF6MkN1Z2IzZUs5M3BfTXFXMUs0cTJGNmhVeGhMLXRiRnhFN3NPcTRrSEZhWFk1NEhCNXZGWmRPcEpETlprMmY3aHVMcldFbXoxVmRpdjVUcTNlbWJBRXItTHJuT2hwMWxKNDlmM0szbUxNNHdrNjEyTEpWWU5jRnB4aFI5MUVlZw?oc=5",
      "upcoming": false,
      "exact": true
     }
    ],
-   "news_at": "2026-12-29T14:55:42Z",
-   "last": "2026-12-29T16:35:05Z"
+   "news_at": "2026-12-29T18:22:23Z",
+   "last": "2026-12-29T18:22:23Z"
   },
   {
    "q": "bes",
@@ -600,8 +594,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T14:55:44Z",
-   "last": "2026-12-29T16:35:06Z"
+   "news_at": "2026-12-29T18:22:24Z",
+   "last": "2026-12-29T18:22:24Z"
   },
   {
    "q": "beds",
@@ -622,8 +616,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-29T15:05:58Z",
-   "last": "2026-12-29T16:39:44Z"
+   "news_at": "2026-12-29T18:22:28Z",
+   "last": "2026-12-29T18:22:28Z"
   },
   {
    "q": "Israel",
@@ -1140,7 +1134,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T16:39:46Z",
-   "last": "2026-12-29T16:39:46Z"
+   "last": "2026-12-29T18:22:29Z"
   },
   {
    "q": "Shabbos show",
@@ -1379,8 +1373,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T14:55:40Z",
-   "last": "2026-12-29T16:35:03Z"
+   "news_at": "2026-12-29T18:22:21Z",
+   "last": "2026-12-29T18:22:21Z"
   },
   {
    "q": "Mah jon",
@@ -1702,7 +1696,7 @@
     }
    ],
    "news_at": "2026-12-29T16:39:51Z",
-   "last": "2026-12-29T16:39:51Z"
+   "last": "2026-12-29T18:22:33Z"
   },
   {
    "q": "Zimmer",
@@ -2511,7 +2505,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T16:35:08Z",
-   "last": "2026-12-29T16:35:08Z"
+   "last": "2026-12-29T18:22:26Z"
   },
   {
    "q": "Coffee ma",
@@ -3027,6 +3021,6 @@
    "last": "2026-12-29T18:11:26Z"
   }
  ],
- "auto_i": 39,
- "inbox_since": 1798567687752
+ "auto_i": 51,
+ "inbox_since": 1798568271294
 }
