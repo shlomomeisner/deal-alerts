@@ -238,9 +238,16 @@
    "at": "2026-12-23T05:08:11Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T10:19:31Z",
-   "last": "2026-12-29T11:56:36Z"
+   "news": [
+    {
+     "title": "Springfield Armory Echelon Ec9409bfc-coa - For Sale, Used - Very-good Condition",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY3Jkdzc0SHg3YUhNaHJvR1pYUlA4Tks2b2dFSWhGWE1GSjdtZzllRGEzVjJTYnFTWWxZLUNkNGJfZFdxTU1YTmEzSFlMWFFWb3ZkaUlCVEttYm8weG5iQ25WYXVUVzZHaWxaR0pFa1AtQ3E1Snd2SERKUHF5aENENnVQcGpsZnZURWc?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-29T13:43:30Z",
+   "last": "2026-12-29T13:43:30Z"
   },
   {
    "q": "Pai",
@@ -248,8 +255,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T10:19:32Z",
-   "last": "2026-12-29T11:56:37Z"
+   "news_at": "2026-12-29T13:43:31Z",
+   "last": "2026-12-29T13:43:31Z"
   },
   {
    "q": "Pana",
@@ -825,8 +832,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T10:19:40Z",
-   "last": "2026-12-29T11:56:42Z"
+   "news_at": "2026-12-29T13:43:38Z",
+   "last": "2026-12-29T13:43:38Z"
   },
   {
    "q": "Altaire",
@@ -1874,8 +1881,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T10:19:34Z",
-   "last": "2026-12-29T11:56:38Z"
+   "news_at": "2026-12-29T13:43:32Z",
+   "last": "2026-12-29T13:43:32Z"
   },
   {
    "q": "Thiago",
@@ -1985,12 +1992,6 @@
      "exact": false
     },
     {
-     "title": "Cole Haan’s Cozy Down-And-Feather Coat Is on Sale for 66% Off at Nordstrom Rack",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWWVrN2ZxdmJaSlQ2VVZNcnpkMjY1bHdMQ0dNWkx4SlFVbHBUenl5dWF0bDV2aUpSSWx1c0ktUHBZV1BmYUZfek9Sc3RvSGp4b1NZNGdNb3pZV1hHaExFZW5UQmp6OFhTNUtXblV3OWItNHN6U2tCSWh4c09QUG5RMlFDdkxLM2VMTzFsaVFkSUk4d1E3NWpVZg?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
      "title": "Cole Haan’s Genuine Leather Jacket Is 54% Off, and It Looks and Feels Luxurious",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUDdCejhQU0RidnFZOE9TSWRMcF9uNmdaa0x0Qm5FMFhvWDBDa3BIV0hZaEZnaElMRDc0dEZ6U0Y1aXlSUkJMM3NJMmF3bF9POGNrM3BYV2dfeEExYmxwQkdPYlRLS1lOMm5ma091SVlMVG1XbGNNUlo5RVFyNEIwUW0yLVdEODdoZzJhWHpGX3F2eEE?oc=5",
      "upcoming": false,
@@ -2007,10 +2008,16 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYzhTblRUSVRHaVQxSkJoRzhFZ0xFY3lULTFEZjB4Tng3ZUJucDE3TXpqYlh6MU5fYWhQTGwtSmh1OXJKR0xqRHRTWUtuVnd2YllweWs2dTU5ZnY5NmFKdW1IMk82NmlZbmlob3hYRnlJN2VkNW1mY1IwdTBXOGlyMkpUTDAzX21mQjVLdXM0WWdsT3liaXA0T2pNTjY3NnE2?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "Cole Haan’s Cozy Down-And-Feather Coat Is on Sale for 66% Off at Nordstrom Rack",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWWVrN2ZxdmJaSlQ2VVZNcnpkMjY1bHdMQ0dNWkx4SlFVbHBUenl5dWF0bDV2aUpSSWx1c0ktUHBZV1BmYUZfek9Sc3RvSGp4b1NZNGdNb3pZV1hHaExFZW5UQmp6OFhTNUtXblV3OWItNHN6U2tCSWh4c09QUG5RMlFDdkxLM2VMTzFsaVFkSUk4d1E3NWpVZg?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-29T10:19:36Z",
-   "last": "2026-12-29T11:56:40Z"
+   "news_at": "2026-12-29T13:43:35Z",
+   "last": "2026-12-29T13:43:35Z"
   },
   {
    "q": "Save the duck",
@@ -2111,7 +2118,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T11:51:19Z",
-   "last": "2026-12-29T11:51:19Z"
+   "last": "2026-12-29T13:43:27Z"
   },
   {
    "q": "Luhhage",
@@ -2120,7 +2127,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T11:56:34Z",
-   "last": "2026-12-29T11:56:34Z"
+   "last": "2026-12-29T13:43:28Z"
   },
   {
    "q": "mens cloudtilt eclipse black",
@@ -2192,8 +2199,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T10:19:39Z",
-   "last": "2026-12-29T11:56:41Z"
+   "news_at": "2026-12-29T13:43:37Z",
+   "last": "2026-12-29T13:43:37Z"
   },
   {
    "q": "Construction Tools",
@@ -2303,6 +2310,6 @@
    "last": "2026-12-29T12:55:51Z"
   }
  ],
- "auto_i": 42,
- "inbox_since": 1798551353142
+ "auto_i": 54,
+ "inbox_since": 1798551478965
 }
