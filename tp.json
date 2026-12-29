@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-29T21:48:53Z",
+  "checked": "2026-12-29T23:49:09Z",
   "trips": [
    {
     "depart": "2027-02-20",
@@ -80,6 +80,17 @@
     "to": "MIA"
    },
    {
+    "depart": "2027-02-09",
+    "return": "2027-02-16",
+    "from": "EWR",
+    "price": 120,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0902MIA16021?t=F918021529201802180700000463EWRATLMIA18027969001802808000000185MIALGA_eb71e7e0552c332e1720e8cb23772726_9841&search_date=29122026&expected_price_uuid=01a2c3db-233e-8031-2b67-29121abe1f60&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WueFHn3i3on-iOa2I1eY8w&expected_price_source=share&expected_price_currency=usd&expected_price=120&marker=824481",
+    "to": "MIA"
+   },
+   {
     "depart": "2027-01-20",
     "return": "2027-01-26",
     "from": "EWR",
@@ -113,17 +124,6 @@
     "to": "MIA"
    },
    {
-    "depart": "2027-02-02",
-    "return": "2027-02-16",
-    "from": "EWR",
-    "price": 128,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0202MIA16021?t=F918015481201801575900000463EWRATLMIA18027795001802806560000451MIAATLLGA_98c43519193f2936c0ce74d57c5d2c88_10490&search_date=26122026&expected_price_uuid=01a2b198-0f94-8030-a0d1-3b880f102e5b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=v8GIanTzGF61JqplNvSJ6w&expected_price_source=share&expected_price_currency=usd&expected_price=128&marker=824481",
-    "to": "MIA"
-   },
-   {
     "depart": "2027-01-20",
     "return": "2027-01-27",
     "from": "JFK",
@@ -143,6 +143,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2001MIA26011?t=AA18004248001800436500000195JFKMIA18009502201800961200000183MIAJFK_28902435a31aa64a6c4eb58b29407c18_11509&search_date=29122026&expected_price_uuid=01a2c24c-23fa-8040-a615-990d1ec43c37&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IKn760dIvrtSTQ46pLsN-Q&expected_price_source=share&expected_price_currency=usd&expected_price=140&marker=824481",
+    "to": "MIA"
+   },
+   {
+    "depart": "2027-02-25",
+    "return": "2027-03-03",
+    "from": "JFK",
+    "price": 145,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2502MIA03031?t=AA18035817001803594000000205JFKMIA18040929001804104000000185MIALGA_dc1261c65ed78c42c1a2895302285235_11877&search_date=29122026&expected_price_uuid=01a2c421-ce80-8030-e538-939166afcef8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HMJsaW36gV0dNwEimy_bcA&expected_price_source=share&expected_price_currency=usd&expected_price=145&marker=824481",
     "to": "MIA"
    },
    {
@@ -198,17 +209,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1601MIA23011?t=AA18001349401800147060000202JFKMIA18007411201800752340000187MIAJFK_09ec3849a23195628075449d8d6bb079_12240&search_date=26122026&expected_price_uuid=01a2b425-12e0-8040-29df-07773413416d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEoR-_L0SGkyL4V1F2OV5g&expected_price_source=share&expected_price_currency=usd&expected_price=150&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-02-25",
-    "return": "2027-03-03",
-    "from": "EWR",
-    "price": 151,
-    "airline": "AA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2502MIA03031?t=AA18035797201803591300000193EWRMIA18041105401804121940000190MIAEWR_6d3adb4a1f0a01dad3b8d860d8a4626e_12393&search_date=27122026&expected_price_uuid=01a2b99a-43b5-8040-2ee0-7d9b0d7489f7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KtXC4c8Yw6ge2kq936wMqg&expected_price_source=share&expected_price_currency=usd&expected_price=151&marker=824481",
     "to": "MIA"
    },
    {
@@ -1681,7 +1681,7 @@
    "place": null
   },
   "pajar coa": {
-   "checked": "2026-12-29T21:48:53Z",
+   "checked": "2026-12-29T23:49:09Z",
    "place": null
   },
   "wal": {
@@ -1745,7 +1745,7 @@
    "place": null
   },
   "lego": {
-   "checked": "2026-12-29T20:34:28Z",
+   "checked": "2026-12-29T23:49:09Z",
    "place": null
   },
   "saint louis": {
@@ -2151,7 +2151,7 @@
    "place": null
   },
   "memphisto": {
-   "checked": "2026-12-29T20:34:28Z",
+   "checked": "2026-12-29T23:49:09Z",
    "place": null
   },
   "men’s wat": {
@@ -2195,7 +2195,7 @@
    "place": null
   },
   "cof": {
-   "checked": "2026-12-29T20:39:39Z",
+   "checked": "2026-12-29T23:49:09Z",
    "place": null
   },
   "bugatchi duffle": {
@@ -2251,11 +2251,11 @@
    "place": null
   },
   "waxed coat": {
-   "checked": "2026-12-29T20:34:28Z",
+   "checked": "2026-12-29T23:49:09Z",
    "place": null
   },
   "waxed cotton coat": {
-   "checked": "2026-12-29T20:34:28Z",
+   "checked": "2026-12-29T23:49:09Z",
    "place": null
   },
   "marc jo": {
