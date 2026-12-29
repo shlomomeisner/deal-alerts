@@ -245,8 +245,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T13:09:28Z",
-   "last": "2026-12-29T14:55:36Z"
+   "news_at": "2026-12-29T16:34:58Z",
+   "last": "2026-12-29T16:34:58Z"
   },
   {
    "q": "Swea",
@@ -586,7 +586,7 @@
     }
    ],
    "news_at": "2026-12-29T14:55:42Z",
-   "last": "2026-12-29T14:55:42Z"
+   "last": "2026-12-29T16:35:05Z"
   },
   {
    "q": "bes",
@@ -595,7 +595,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T14:55:44Z",
-   "last": "2026-12-29T14:55:44Z"
+   "last": "2026-12-29T16:35:06Z"
   },
   {
    "q": "beds",
@@ -787,8 +787,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T13:09:53Z",
-   "last": "2026-12-29T14:55:38Z"
+   "news_at": "2026-12-29T16:35:00Z",
+   "last": "2026-12-29T16:35:00Z"
   },
   {
    "q": "Prada cologne",
@@ -1411,7 +1411,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T14:55:40Z",
-   "last": "2026-12-29T14:55:40Z"
+   "last": "2026-12-29T16:35:03Z"
   },
   {
    "q": "Mah jon",
@@ -2064,9 +2064,16 @@
    "at": "2026-12-27T16:03:56Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T13:10:09Z",
-   "last": "2026-12-29T14:55:39Z"
+   "news": [
+    {
+     "title": "SaleSpy: Take A Peek At the Gymshark Warehouse Sale",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWFKR2R2YmpzRF9xYmcyOW5zanVubC12bEZhelBSTnN2VWhFZ20tQXgwTlJKYUJ1MEpiZjNpaG5vNVhKU1c2aE5mcWlidFlXWDlaZ3JxSlg4VFBoR01VbWgxRUVYcnhxeFJ3bV9XX1l0T0QtemZCUEIxZU9PeEJzaWRxSm5PZkpnanI5b2hMX1dqdUdX?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-29T16:35:02Z",
+   "last": "2026-12-29T16:35:02Z"
   },
   {
    "q": "Ale",
@@ -2437,7 +2444,7 @@
     }
    ],
    "news_at": "2026-12-29T14:55:35Z",
-   "last": "2026-12-29T14:55:35Z"
+   "last": "2026-12-29T16:34:57Z"
   },
   {
    "q": "moncler cordee",
@@ -2445,8 +2452,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T13:16:52Z",
-   "last": "2026-12-29T15:05:55Z"
+   "news_at": "2026-12-29T16:35:08Z",
+   "last": "2026-12-29T16:35:08Z"
   },
   {
    "q": "Coffee ma",
@@ -2736,6 +2743,6 @@
    "last": "2026-12-29T16:03:54Z"
   }
  ],
- "auto_i": 0,
+ "auto_i": 12,
  "inbox_since": 1798561743366
 }
