@@ -3067,7 +3067,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-29T03:44:21Z",
+  "checked": "2026-12-29T05:45:20Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -3127,12 +3127,12 @@
    {
     "depart": "2027-02-06",
     "return": "2027-02-11",
-    "from": "EWR",
-    "price": 74,
+    "from": "LGA",
+    "price": 87,
     "airline": "F9",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0602MCO11021?t=F918019134001801923960000176EWRMCO18023702401802380620000173MCOEWR_c183b02e55d8e2249c2b98668c170d15_6056&search_date=29122026&expected_price_uuid=01a2bfbb-aaad-8040-6b4f-19b6f4f57ad1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=db4CKmVLuLbUmp4n8vzM5g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=74&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0602MCO11021?t=F918018954001801906080000178LGAMCO18023775601802387640000168MCOLGA_a4363f80fa47fd23c8be51c070e7ab4f_7154&search_date=29122026&expected_price_uuid=01a2c02c-ea2c-8040-a0f2-fac5f7e45230&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=S8JKRLWAy0bqXwXJey9Lfw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=824481",
     "to": "MCO"
    },
    {
