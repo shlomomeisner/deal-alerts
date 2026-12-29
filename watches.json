@@ -219,8 +219,8 @@
    "done": 0,
    "watch": true,
    "news": [],
-   "news_at": "2026-12-28T23:08:54Z",
-   "last": "2026-12-29T00:55:02Z"
+   "news_at": "2026-12-29T02:58:23Z",
+   "last": "2026-12-29T02:58:23Z"
   },
   {
    "q": "Skiing",
@@ -991,8 +991,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-28T23:08:53Z",
-   "last": "2026-12-29T00:55:00Z"
+   "news_at": "2026-12-29T02:58:21Z",
+   "last": "2026-12-29T02:58:21Z"
   },
   {
    "q": "Flights",
@@ -1350,8 +1350,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T23:08:47Z",
-   "last": "2026-12-29T00:54:58Z"
+   "news_at": "2026-12-29T02:58:17Z",
+   "last": "2026-12-29T02:58:17Z"
   },
   {
    "q": "Coloh",
@@ -1359,8 +1359,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-28T23:08:49Z",
-   "last": "2026-12-29T00:54:58Z"
+   "news_at": "2026-12-29T02:58:18Z",
+   "last": "2026-12-29T02:58:18Z"
   },
   {
    "q": "Altaor",
@@ -1761,8 +1761,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-28T23:03:32Z",
-   "last": "2026-12-29T00:54:56Z"
+   "news_at": "2026-12-29T02:58:15Z",
+   "last": "2026-12-29T02:58:15Z"
   },
   {
    "q": "Alexander mcquuens",
@@ -2318,7 +2318,7 @@
     }
    ],
    "news_at": "2026-12-29T00:49:26Z",
-   "last": "2026-12-29T00:49:26Z"
+   "last": "2026-12-29T02:58:12Z"
   },
   {
    "q": "moncler men",
@@ -2692,7 +2692,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T00:55:05Z",
-   "last": "2026-12-29T00:55:05Z"
+   "last": "2026-12-29T02:58:26Z"
   },
   {
    "q": "loewe loafer",
@@ -2702,15 +2702,6 @@
    "news": [],
    "news_at": "2026-12-29T00:55:06Z",
    "last": "2026-12-29T00:55:06Z"
-  },
-  {
-   "q": "Cof",
-   "at": "2026-12-27T01:25:24Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-28T23:33:23Z",
-   "last": "2026-12-29T01:25:43Z"
   },
   {
    "q": "bugatchi duffle",
@@ -3086,8 +3077,63 @@
    ],
    "news_at": "2026-12-29T01:44:07Z",
    "last": "2026-12-29T01:44:07Z"
+  },
+  {
+   "q": "Cof",
+   "at": "2026-12-29T02:58:06Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-28T23:33:23Z",
+   "last": "2026-12-29T01:25:43Z"
+  },
+  {
+   "q": "Coffee ma",
+   "at": "2026-12-29T02:58:06Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Forget the Expensive Café Trips! These 10 Coffee Makers Are Secretly on Sale at Amazon, Starting at $25",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nVVhhWi1HWGgxREpiWXpNSlpZSjNGTjFZVk14NEU4TjBudnZpdGRHMEtYRGl6S0g1bU9WMDM4OWpqRXZDa1B2dWZHRUpuWVFUVS1XaGNzWTZNeXpGdHRxaU1xMDFWcGd5MHJrdlhUUC1PWEhEUXc?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
+     "title": "Coffee Inclusive Thanksgiving pie sale returns with four desserts; preorders due Nov. 23",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa2xFOGJPTF8zc1dqaEdqa1NtZVk2TFhYV2VPRlY5MFJybkpnR3g1bFV2Y1RLR2tBOGoxVURVTjBRaHRhZHRTVDZPMk5ITnZEZTZMY1luSlJrUHZDNEFlSlFxTDNzT0JNU1c4dWtBLU5JUzZzUVp2cXpqZlcyZmVWQjBqOEVjSG5kUDNuOWtRQUptcVQyVUxKVnRnV2lvbGVUVlIzR2ptdGxsVnk3QkZsUHpVS3JKRzJFeFNNM2l1Q1NPTzhZQlAtQzFnVQ?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
+     "title": "Ninja’s popular DualBrew Pro coffee maker dropped to $150, but the 42% discount disappears tomorrow",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX2VlZ21MVmg3ZVlqUmpxMUJKTkZ3dVZyY24yT1BrYnRLMkhFdUdIODVIVjQ1d1QxdXJhSW81ZHZ2QnRPazF0NmpmNUM4czdObnNZNWU1TmlySVNfc21RNENVYl9sRE05VXIyMmpuUUY2U0RSdThBOUFsMEVXTDlHaTh3UGF3U005LW14MGpzM014cFpZU0otS1UzUHA2cHpPR25kN1FnWENueHNLSFFTT2xxQTJNcVhfZERwMThRVUpZV2g3OWRuTWtnQnpIN3BJRHpBT0lOQ2dNOUo3blVaeHNkdTTSAfgBQVVfeXFMTjhDNUdYUVVuZ2JtemgxQ2owM09mUjVCQWIwWXd2U1pZYmRaQkNRal9WLWRyZG1GTC03aXk5bUhzTy1La0FVY05OcDBiYUpmaTRlSnBwbmNBX3JVdEU1TzUtSExNMXZQalVZNFhQODNJYUs5alI0ckRRZjNVN2tuV2ZnNDBOamZKMVhrYVFNOGNRWE9nSy05aG1rXy1vNlRGU1RPYUxCakxfYkpzR3pTQjBkZ3F5akJUYkFzanBzU29CZGR1T3duclN5dFJvR0VZeDh5RG9zektwaUhybmJQWEZPbjRjVHVTNTRxaHp3RDNPdnk4c3VTbFo?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Judge stops sale of Boulder-area coffee shops",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XQVhoeWJsbjFQd09pczFOMVByTkZ1Z0laVFlsRGR0dXQxMG1RQ3BuTklaV2tOVnVZQ0VtcURSSzNic3NVQ0RXOWZja3NabzRSZjhjODF6T2RaOVJoWm9MZTF0dzZwN29yVzdIeHM3SzkyZnFOQ0FES2ZB?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Miracle Car Wash Advisors Represents McBee’s Coffee N Carwash in Sale to Club Car Wash",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUDdNc1NQOVBRZ1pZN2xENGFWY1VyYlJURS1qNmJuWmJ0c19QbDBVdks3Y3oyWkZDdGNFUXl6YXkzcEVYX3hrYkFJTzgzLTdoaHBxcnlZc2NHam00SWVQbW9qa1lYMTJhVjk1cW8wS3NBbjBKMnd2Zjh3dUNOU3ZzZHFxR1hONzBGUXpkeXlpMEFwLXZZT1psWUE4YXpCN2h5MmZSYnFfNEpRT1FMS1o1UDRMWmVnZVlTWHI3ZHFVVy15ampzdjR1Nm1WX1NqempBRjV3dm1faUdNSzQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "The Ninja Pods and Grounds coffee maker is on sale at Amazon for under $100, brewing up easy drinks in time for Christmas",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQU14WkFtSms2amF1MlQwUFV1YTcxWENxM2hOSGFsTWpZMC1lY0JCaXFqNGpBazh5UFBiVWppUEV4TFNxMy1sRGNieHpvaFdmZVE2elZ2aXFmT29fQ0g0bHZzM0x1Tm5WY1BSUHBHMExicDRjTUZhdUloeW53VVlEUnpybXIwbUswTzdNS1k0M1dyUUs3RjhqUkFiY0R4NjZIcmw5Zw?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-29T02:58:11Z",
+   "last": "2026-12-29T02:58:11Z"
   }
  ],
- "auto_i": 57,
- "inbox_since": 1798512527978
+ "auto_i": 69,
+ "inbox_since": 1798512986707
 }
