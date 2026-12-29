@@ -1397,7 +1397,7 @@
    "place": null
   },
   "canada goose": {
-   "checked": "2026-12-29T16:07:03Z",
+   "checked": "2026-12-29T19:05:14Z",
    "place": null
   },
   "on clouds": {
@@ -1801,7 +1801,7 @@
    "place": null
   },
   "gol": {
-   "checked": "2026-12-29T16:01:11Z",
+   "checked": "2026-12-29T19:05:14Z",
    "place": null
   },
   "women’s closed toe gold high heels": {
@@ -2032,7 +2032,7 @@
    "place": null
   },
   "rudsak dallas sr": {
-   "checked": "2026-12-29T16:07:03Z",
+   "checked": "2026-12-29T19:05:14Z",
    "place": "Rudsak Dallas sr",
    "code": "DFW",
    "trips": [
@@ -2050,12 +2050,12 @@
     {
      "depart": "2027-01-27",
      "return": "2027-02-03",
-     "from": "LGA",
-     "price": 126,
+     "from": "EWR",
+     "price": 125,
      "airline": "F9",
      "stops": 1,
      "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC2701DFW03021?t=F918010419001801062480000403LGAATLDFW18016711801801699320000409DFWATLEWR_b15906d0f3ca6f090ec72463f4710631_10358&search_date=29122026&expected_price_uuid=01a2c23c-58bd-8040-622c-eba7cdcf4bea&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IjvM0qL9CgSCdVhrnZzttg&expected_price_source=share&expected_price_currency=usd&expected_price=126&marker=824481",
+     "url": "https://www.aviasales.com/search/NYC2701DFW03021?t=F918010297201801052100000433EWRATLDFW18016711801801699320000409DFWATLEWR_ef18c63cde58c0b20bb83f8d68a9f302_10251&search_date=29122026&expected_price_uuid=01a2c2dc-df46-8040-2f8e-37f41b4183bd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JlqHYcJkFzHYLRoicvt3AQ&expected_price_source=share&expected_price_currency=usd&expected_price=125&marker=824481",
      "to": "DFW"
     },
     {
@@ -2143,11 +2143,11 @@
    "place": null
   },
   "secrid": {
-   "checked": "2026-12-29T16:01:11Z",
+   "checked": "2026-12-29T19:05:14Z",
    "place": null
   },
   "ninja coffee": {
-   "checked": "2026-12-29T16:01:11Z",
+   "checked": "2026-12-29T19:05:14Z",
    "place": null
   },
   "memphisto": {
@@ -2243,7 +2243,7 @@
    "place": null
   },
   "varrryom": {
-   "checked": "2026-12-29T17:00:32Z",
+   "checked": "2026-12-29T19:05:14Z",
    "place": null
   },
   "mens cloudtilt eclipse black": {
