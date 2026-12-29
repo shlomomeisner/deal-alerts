@@ -1517,7 +1517,7 @@
    "place": null
   },
   "moo": {
-   "checked": "2026-12-29T01:41:06Z",
+   "checked": "2026-12-29T03:44:21Z",
    "place": null
   },
   "mackage nicholas": {
@@ -1541,11 +1541,11 @@
    "place": null
   },
   "sui": {
-   "checked": "2026-12-29T01:41:06Z",
+   "checked": "2026-12-29T03:44:21Z",
    "place": null
   },
   "sts": {
-   "checked": "2026-12-29T01:41:06Z",
+   "checked": "2026-12-29T03:44:21Z",
    "place": null
   },
   "suiy": {
@@ -1561,7 +1561,7 @@
    "place": null
   },
   "cli": {
-   "checked": "2026-12-29T01:41:06Z",
+   "checked": "2026-12-29T03:44:21Z",
    "place": null
   },
   "clit": {
@@ -1689,7 +1689,7 @@
    "place": null
   },
   "air": {
-   "checked": "2026-12-29T01:41:06Z",
+   "checked": "2026-12-29T03:44:21Z",
    "place": null
   },
   "sweater": {
@@ -1745,7 +1745,7 @@
    "place": null
   },
   "lego": {
-   "checked": "2026-12-29T01:41:06Z",
+   "checked": "2026-12-29T03:44:21Z",
    "place": null
   },
   "saint louis": {
@@ -1753,7 +1753,7 @@
    "place": null
   },
   "flights president week": {
-   "checked": "2026-12-29T01:41:06Z",
+   "checked": "2026-12-29T03:44:21Z",
    "place": null
   },
   "bath robe": {
@@ -1821,7 +1821,7 @@
    "place": null
   },
   "golden goose": {
-   "checked": "2026-12-29T01:41:06Z",
+   "checked": "2026-12-29T03:44:21Z",
    "place": null
   },
   "boggi": {
@@ -2195,7 +2195,7 @@
    "place": null
   },
   "cof": {
-   "checked": "2026-12-29T01:41:06Z",
+   "checked": "2026-12-29T03:44:21Z",
    "place": null
   },
   "bugatchi duffle": {
@@ -2251,11 +2251,11 @@
    "place": null
   },
   "waxed coat": {
-   "checked": "2026-12-29T01:41:06Z",
+   "checked": "2026-12-29T03:44:21Z",
    "place": null
   },
   "waxed cotton coat": {
-   "checked": "2026-12-29T01:41:06Z",
+   "checked": "2026-12-29T03:44:21Z",
    "place": null
   },
   "marc jo": {
@@ -3067,7 +3067,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-29T01:41:06Z",
+  "checked": "2026-12-29T03:44:21Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -3114,17 +3114,6 @@
     "to": "MCO"
    },
    {
-    "depart": "2027-02-06",
-    "return": "2027-02-11",
-    "from": "EWR",
-    "price": 72,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0602MCO11021?t=F918019134001801923960000176EWRMCO18023775601802387640000168MCOLGA_1f0ed95bc09a19a19592d482be5fd91d_5902&search_date=29122026&expected_price_uuid=01a2bf1d-64e4-8040-6827-a376b6bced74&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8aXYB0kcpIW44Mykrib3YQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=72&marker=824481",
-    "to": "MCO"
-   },
-   {
     "depart": "2027-01-19",
     "return": "2027-01-22",
     "from": "EWR",
@@ -3133,6 +3122,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1901MCO22011?t=F918003960001800406320000172EWRMCO18006429601800653340000173MCOEWR_8c2ab6cd963ff88cb13506c0383b9a4b_5947&search_date=27122026&expected_price_uuid=01a2b8c0-09da-8040-aa21-489c6f7a16c8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=VSXsiTkzSIg4zu1H0lHV6g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=73&marker=824481",
+    "to": "MCO"
+   },
+   {
+    "depart": "2027-02-06",
+    "return": "2027-02-11",
+    "from": "EWR",
+    "price": 74,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0602MCO11021?t=F918019134001801923960000176EWRMCO18023702401802380620000173MCOEWR_c183b02e55d8e2249c2b98668c170d15_6056&search_date=29122026&expected_price_uuid=01a2bfbb-aaad-8040-6b4f-19b6f4f57ad1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=db4CKmVLuLbUmp4n8vzM5g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=74&marker=824481",
     "to": "MCO"
    },
    {
