@@ -10,7 +10,7 @@
    "watch": true,
    "news": [],
    "news_at": "2026-12-29T09:38:38Z",
-   "last": "2026-12-29T09:38:38Z"
+   "last": "2026-12-29T11:16:29Z"
   },
   {
    "q": "Skiing",
@@ -721,7 +721,7 @@
     }
    ],
    "news_at": "2026-12-29T09:38:37Z",
-   "last": "2026-12-29T09:38:37Z"
+   "last": "2026-12-29T11:16:28Z"
   },
   {
    "q": "Flights",
@@ -1068,7 +1068,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T09:38:32Z",
-   "last": "2026-12-29T09:38:32Z"
+   "last": "2026-12-29T11:16:25Z"
   },
   {
    "q": "Coloh",
@@ -1077,7 +1077,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T09:38:33Z",
-   "last": "2026-12-29T09:38:33Z"
+   "last": "2026-12-29T11:16:25Z"
   },
   {
    "q": "Altaor",
@@ -1412,7 +1412,7 @@
     }
    ],
    "news_at": "2026-12-29T09:38:30Z",
-   "last": "2026-12-29T09:38:30Z"
+   "last": "2026-12-29T11:16:23Z"
   },
   {
    "q": "Alexander mcquuens",
@@ -1960,16 +1960,9 @@
    "at": "2026-12-25T16:46:43Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "De'Longhi's stylish Dedica Maestro Plus espresso machine is 50% off at Amazon",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdXVTd2pYcDZBZjJzMmp5X0VGZUJsd0hqakpQWXdnWmVNd1BFekY2ZmhLN3NtY1hiR3JNU3dyWWJvUHZJaHdGU3JybUlvSG11Uk5qaWN1VFZ4VXQ0MDdpc3gzMTdlby1oWnpzYzJkSm5VcXB1MEI4NXMybm9wUGQwVGo4TmpFelBIdFZxVWpYRWFySFZlQ25welJB?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-29T08:00:04Z",
-   "last": "2026-12-29T09:38:27Z"
+   "news": [],
+   "news_at": "2026-12-29T11:16:21Z",
+   "last": "2026-12-29T11:16:21Z"
   },
   {
    "q": "moncler men",
@@ -2271,8 +2264,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T08:00:16Z",
-   "last": "2026-12-29T09:38:40Z"
+   "news_at": "2026-12-29T11:16:32Z",
+   "last": "2026-12-29T11:16:32Z"
   },
   {
    "q": "loewe loafer",
@@ -2681,7 +2674,7 @@
     }
    ],
    "news_at": "2026-12-29T09:38:25Z",
-   "last": "2026-12-29T09:38:25Z"
+   "last": "2026-12-29T11:16:19Z"
   },
   {
    "q": "AirPods",
@@ -2730,6 +2723,6 @@
    "last": "2026-12-29T09:48:37Z"
   }
  ],
- "auto_i": 144,
- "inbox_since": 1798541932869
+ "auto_i": 156,
+ "inbox_since": 1798542856257
 }
