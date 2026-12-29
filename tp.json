@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-29T10:51:11Z",
+  "checked": "2026-12-29T12:51:19Z",
   "trips": [
    {
     "depart": "2027-01-22",
@@ -294,6 +294,17 @@
     "to": "CUN"
    },
    {
+    "depart": "2027-02-04",
+    "return": "2027-02-08",
+    "from": "LGA",
+    "price": 353,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0402CUN08021?t=AM18017747401801823400000811LGADFWCUN18021156001802177100001025CUNMEXJFK_d8520ee4ad85d1aa1ad963151519e635_29033&search_date=29122026&expected_price_uuid=01a2c172-0e16-8030-2eae-b501f0db9933&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9sSgsSm4GCOnhKN4vC0bIw&expected_price_source=share&expected_price_currency=usd&expected_price=353&marker=824481",
+    "to": "CUN"
+   },
+   {
     "depart": "2027-01-30",
     "return": "2027-02-02",
     "from": "LGA",
@@ -313,17 +324,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2001CUN23011?t=WN18004284001800455700000455LGAHOUCUN18006930001800742200000820CUNHOULGA_d3aa619dddd31ba6156bfdb568d53f62_29151&search_date=28122026&expected_price_uuid=01a2bb2a-b841-8030-a286-0bbf16081561&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LbwXd-DUTYM2wDmOf5oSXA&expected_price_source=share&expected_price_currency=usd&expected_price=355&marker=824481",
-    "to": "CUN"
-   },
-   {
-    "depart": "2027-02-04",
-    "return": "2027-02-08",
-    "from": "LGA",
-    "price": 357,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0402CUN08021?t=AM18017747401801823400000811LGADFWCUN18021156001802177100001025CUNMEXJFK_d8520ee4ad85d1aa1ad963151519e635_29345&search_date=29122026&expected_price_uuid=01a2c0b0-2910-8030-ad3b-f166471e166e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9sSgsSm4GCOnhKN4vC0bIw&expected_price_source=share&expected_price_currency=usd&expected_price=357&marker=824481",
     "to": "CUN"
    },
    {
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-29T10:51:11Z",
+  "checked": "2026-12-29T12:51:19Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -1673,7 +1673,7 @@
    "place": null
   },
   "ale": {
-   "checked": "2026-12-29T10:51:11Z",
+   "checked": "2026-12-29T12:51:19Z",
    "place": null
   },
   "paj": {
@@ -1729,7 +1729,7 @@
    "place": null
   },
   "samsonite": {
-   "checked": "2026-12-29T10:51:11Z",
+   "checked": "2026-12-29T12:51:19Z",
    "place": null
   },
   "beds": {
@@ -1749,7 +1749,7 @@
    "place": null
   },
   "saint louis": {
-   "checked": "2026-12-29T10:51:11Z",
+   "checked": "2026-12-29T12:51:19Z",
    "place": null
   },
   "flights president week": {
@@ -1825,7 +1825,7 @@
    "place": null
   },
   "boggi": {
-   "checked": "2026-12-29T10:51:11Z",
+   "checked": "2026-12-29T12:51:19Z",
    "place": null
   },
   "golden goodw": {
@@ -1877,7 +1877,7 @@
    "place": null
   },
   "ski helma": {
-   "checked": "2026-12-29T10:51:11Z",
+   "checked": "2026-12-29T12:51:19Z",
    "place": null
   },
   "designer ties": {
@@ -1996,7 +1996,7 @@
    "place": null
   },
   "moose kn": {
-   "checked": "2026-12-29T10:51:11Z",
+   "checked": "2026-12-29T12:51:19Z",
    "place": null
   },
   "start weitzman boots": {
@@ -2497,7 +2497,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-29T10:51:11Z",
+  "checked": "2026-12-29T12:51:19Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -2601,7 +2601,7 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-29T10:51:11Z",
+  "checked": "2026-12-29T12:51:19Z",
   "trips": [
    {
     "depart": "2027-05-20",
@@ -2617,7 +2617,7 @@
   ]
  },
  "la": {
-  "checked": "2026-12-29T10:51:11Z",
+  "checked": "2026-12-29T12:51:19Z",
   "trips": [
    {
     "depart": "2027-01-14",
@@ -2639,6 +2639,17 @@
     "stops": 2,
     "stops_back": 2,
     "url": "https://www.aviasales.com/search/NYC0302LAX10021?t=F918016345201801690800001118EWRATLLASLAX18022585801802341980001210LAXLASATLEWR_3ef540931bb6db4f84a7f34bec743da9_17960&search_date=24122026&expected_price_uuid=01a2a6dc-a4f3-8040-a447-bbd6a2fed91b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qc52HLr13sFQUJi9tkjymg&expected_price_source=share&expected_price_currency=usd&expected_price=217&marker=824481",
+    "to": "LAX"
+   },
+   {
+    "depart": "2027-02-09",
+    "return": "2027-02-24",
+    "from": "EWR",
+    "price": 217,
+    "airline": "F9",
+    "stops": 2,
+    "stops_back": 2,
+    "url": "https://www.aviasales.com/search/NYC0902LAX24021?t=F918021529201802209200001118EWRATLLASLAX18034827001803552180000978LAXLASATLEWR_bf08585b227ea5f23f4bd60a11391199_17795&search_date=29122026&expected_price_uuid=01a2c1d5-9981-8030-2d54-5bcc5bb5080d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ctX96AxThEQ8arDIXZY5gg&expected_price_source=share&expected_price_currency=usd&expected_price=217&marker=824481",
     "to": "LAX"
    },
    {
@@ -2727,17 +2738,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2401LAX10021?t=F918008243401800867660000902LGADFWLAX18022446001802289840000574LAXDFWLGA_22c4d1ef764597e6384ecab0eb4ab103_20644&search_date=29122026&expected_price_uuid=01a2c16b-efbc-8040-62e5-1ad8e0522d48&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XxSxQ18Nj-0Q4FXQQvxioQ&expected_price_source=share&expected_price_currency=usd&expected_price=251&marker=824481",
-    "to": "LAX"
-   },
-   {
-    "depart": "2027-02-10",
-    "return": "2027-02-17",
-    "from": "LGA",
-    "price": 252,
-    "airline": "F9",
-    "stops": 3,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1002ONT17021?t=F918022515001802346060001756LGAATLDFWLASONT18028575601802897940000493LAXDFWLGA_3406225e434882e053102a7989772501_20639&search_date=26122026&expected_price_uuid=01a2b135-031f-8040-6b30-280d72157dd8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GoY_bwKFHZ6s6kPMrzjdSw&expected_price_source=share&expected_price_currency=usd&expected_price=252&marker=824481",
     "to": "LAX"
    },
    {
@@ -2842,7 +2842,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-29T10:51:11Z",
+  "checked": "2026-12-29T12:51:19Z",
   "trips": [
    {
     "depart": "2027-01-13",
@@ -2966,6 +2966,17 @@
     "to": "SJU"
    },
    {
+    "depart": "2027-02-13",
+    "return": "2027-02-20",
+    "from": "LGA",
+    "price": 211,
+    "airline": "AA",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC1302AUA20021?t=AA18025451401802620020001188LGAORDAUA18031420201803201360001049AUAORDLGA_45b2df47e9d6049986ba428e08feb6ea_17320&search_date=29122026&expected_price_uuid=01a2c190-9fa2-8040-6018-1d9052c16101&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=poppCYUEwY8FdM4yzESlpw&expected_price_source=share&expected_price_currency=usd&expected_price=211&marker=824481",
+    "to": "AUA"
+   },
+   {
     "depart": "2027-01-01",
     "return": "2027-01-21",
     "from": "JFK",
@@ -3052,17 +3063,6 @@
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0201SJU08011?t=F917989109401798928820000238JFKSJU17994307801799443740000276SJUEWR_45719eb515bf4609b5fbb7a57cca61b2_23137&search_date=28122026&expected_price_uuid=01a2bcb9-3db9-8040-a9cc-30f203c1375f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XBaAI5-9a9cycpVrfC4z_Q&expected_price_source=share&expected_price_currency=usd&expected_price=281&marker=824481",
     "to": "SJU"
-   },
-   {
-    "depart": "2027-01-26",
-    "return": "2027-02-02",
-    "from": "EWR",
-    "price": 285,
-    "airline": "DM",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2601PUJ02021?t=DM18009414001800960540000259EWRPUJ18015990001801611000000260PUJEWR_5caf0673be6abd8423f372f8a6347e73_23371&search_date=29122026&expected_price_uuid=01a2c0dd-466e-8030-2a44-a448442d54b8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=J7Rg0FgzW5QJskEhVIO0yQ&expected_price_source=share&expected_price_currency=usd&expected_price=285&marker=824481",
-    "to": "PUJ"
    }
   ]
  },
