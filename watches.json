@@ -497,7 +497,7 @@
     }
    ],
    "news_at": "2026-12-29T17:37:04Z",
-   "last": "2026-12-29T17:37:04Z"
+   "last": "2026-12-29T19:29:01Z"
   },
   {
    "q": "Flights president week",
@@ -1048,8 +1048,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T16:03:59Z",
-   "last": "2026-12-29T17:36:57Z"
+   "news_at": "2026-12-29T19:28:55Z",
+   "last": "2026-12-29T19:28:55Z"
   },
   {
    "q": "Miken freak bat",
@@ -1215,7 +1215,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T17:37:01Z",
-   "last": "2026-12-29T17:37:01Z"
+   "last": "2026-12-29T19:28:58Z"
   },
   {
    "q": "Start weitzman boots",
@@ -1907,8 +1907,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T16:04:01Z",
-   "last": "2026-12-29T17:36:58Z"
+   "news_at": "2026-12-29T19:28:57Z",
+   "last": "2026-12-29T19:28:57Z"
   },
   {
    "q": "Alexander mcq",
@@ -2924,27 +2924,90 @@
    "q": "two-way radio",
    "at": "2026-12-29T19:23:32Z",
    "done": 0,
-   "watch": false
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-29T19:28:40Z",
+   "last": "2026-12-29T19:28:40Z"
   },
   {
    "q": "escort max 4",
    "at": "2026-12-29T19:23:32Z",
    "done": 0,
-   "watch": false
+   "watch": false,
+   "news": [
+    {
+     "title": "Hatsan Arms Company Escort - For Sale, Used - Very-good Condition",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qQUdkTVFLcDZsNHhMblM2UHZQYWpTcEs1QUdVcU9NbWlDLUktVTdNS0drUHJEZ3draVh3MFE5bzJKbDd4QWtCdEY4OEdhOFZwS195V3pWdDM2OVBONEk4WC1XbF9kdXV6T3Y3WVBReldyMXRFbXNv?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-29T19:28:47Z",
+   "last": "2026-12-29T19:28:47Z"
   },
   {
    "q": "garmin dash cam",
    "at": "2026-12-29T19:23:32Z",
    "done": 0,
-   "watch": false
+   "watch": false,
+   "news": [
+    {
+     "title": "The Garmin Dash Cam Mini 3 is on sale at Amazon for under $85 — save $65",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZGd3T3plZFNHb2JGV0RXbl8yOTF0RVF5b1lmYVJNZnRzRUUwS1dOdXNKeHZSZ2YxRG1hcmxEX01HdWU4YmJIckhlX0ZQbnpZVDhlV2NTVkVrN3VtQkJoYlJnSERPVFc5NnJHaE5rOGxwRVctRUtHazZ1d3JDNjUyS2FRWUhnU1hUekR0ME1yZUdBdy00Uk9lWHFzS09oRmQyZ2JwUDlqMEM3UGRveXppQUFINVdsT2FtZ2l0UzJqc2dYVk1FY2RiNC1VRk1TREptVjBoMVowWUZBSTlsaE5pNi1JVTdGVlk?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Garmin's Best Fitness Watch for Running, Working Out, Biking, and Beyond Is 33% Off at REI",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96NG5sSE5wQWRBRGdwQkx6bnNoMk1wcTVrZXpCMnN0YkNHcWdxRU1SY0RJSVJVTFkwMHJ6RmwyTDBWeFRkZVhscks5elNLblZBWmpDcGZYSVkzM0tZTjJvdTV2MU9hdHB6VENDclYxN3NyZ1YwY0E?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "The Garmin smartwatch with unlimited battery life is now just $250 thanks to a steep 44% discount",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT2I3Ym1oUi0wV29SVlFCZkJ4eHFhVnJ6THRQM052a3A4bThuYldTcDNEeTgzV2ZJc1JYLVo0d3d0RkJ5cDItT0FiVGVMNExIVWhNSDZMdmJ2ZjZhQ2RjWHNhTnFFOVhIMV9IaXdKZTN6LVpiajRWcG8tZ3diN1I1SzR0Z1FhSTg4THQ4SWZMdHFGTWZBeUdxd0ZSTmQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Garmin Instinct 3 Solar 45mm is 38% off: solar charging stretches its battery - How-To Geek",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2gwbFlwWHY5SFktZHFvNEVzeUdpd0hLcEV4QUkxVFBjdFB6RTlnMktqZ25KYXpuY2ZtUHQ1ZXVFX05HZU52TWFvdi10OTVLWE00S3RvYVRGNXVTcmdpUncyaVhQQWswb0NtY29BUTZsOERTZUdvWlhtY2pocjhaaHo5Ul9WNWs5anVGQ1FZbDhIak1fa1lneXVfRmxqN3hQTXNSZA?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Garmin Goes on a Nearly 50% Off Run With Its Instinct 3 AMOLED Rugged GPS Smartwatch",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTkMxeXA5bk9RSWNWT1Q5NGFyVW84Sm1FbUk1TElqZjhkUWNtZC1acnNJSGtGRFVSM2lKTkJONlBWeWoxckQ3Q1VKY2M0MlMtOGNteVFlM3hqOTZPcUZmSFF0elNKbW9xdGFpS3dCRGt0R204LWlIZm9mNGFYcGR3N2ZfTkQ0eGl5WS1zRUlQME53Xzc3RkdDV0poajI0djVyR1BYMEJ0M29DUGJ1eEk5aWw0QTI?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Garmin's AMOLED Forerunner 265 running watch is 33% off",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5MDhzZ2RnOGx4ZTNWQ1VFeGgxRF9yNU9wVlotTkxGMnhqTExCOFJUU095X2pnd0FVRHh6Z0ZqaXpWUEw0UER6Q2Mtd0JmR1RtYnRNamZCZXJMd3EwaXlNc0pjek9BMlo0Z29KUzFtWkF1WmxTMU53?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-29T19:28:50Z",
+   "last": "2026-12-29T19:28:50Z"
   },
   {
    "q": "weather radio",
    "at": "2026-12-29T19:23:32Z",
    "done": 0,
-   "watch": false
+   "watch": false,
+   "news": [
+    {
+     "title": "Amazon’s Winter Sale has up to 38% off cold weather essentials",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSlVRYXhvanZOSUh1Y2FZM0dSNWtwdXpxQW5FY25Mel9jWXlsYXQyUDhVRFVONENPbVd6aHJfUlA2VjB6aTRoR01rSTNxZGtfeXdNQ2huaFZEalBRRTRmUGs4dFBzVDBZV1lfR3FXV3JMZkdocENBUGVNSjFYNVdLcXFmSkdRcmc3OUNtSGtVSFcyWnhGQjBPeW53Q3VNbWVkdmNDY0dzSXBJTThXaGVWS0cySDBhU1RHU0ZBUFAzTFLSAcYBQVVfeXFMUEU3cDFwSVp1LXhhc3NRV2dNZF81ZnVuS3BRLVlqMFVRVF9ZVk1PQ3ZGUkxFbndQbGdhOFRETm1mTHZBVkU1aDVNS01ndGZzZHNEMEpocFdTRzE1V2dURXpsamFfbm8taDYtOU83QVNvRDNNZHR4ZnhscEw2WnJxRU1GQWtITXJfM3JWcVVVd1BROFZEMWQ2bG5BU2d5djNKSXFabklFd181aVpSQUNuaXV1VHNhODhxeUtOa2VPNGFMUC1zWkV3?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-29T19:28:53Z",
+   "last": "2026-12-29T19:28:53Z"
   }
  ],
- "auto_i": 183,
- "inbox_since": 1798572190415
+ "auto_i": 6,
+ "inbox_since": 1798572497508
 }
