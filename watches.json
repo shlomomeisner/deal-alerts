@@ -148,6 +148,12 @@
    "watch": false,
    "news": [
     {
+     "title": "NYC’s priciest home sale of 2026 is a 220 Central Park South condo that sold for $73.25 million; in 2020, it cost roughly $52 million",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yTk1WS01Lc2tyam5Tc3FwcmFHTV9HNElMMXlJQ1g0aW43VGZkYzlPbS10cDdaTk1XaWgydHBud2VCOFVfZ2tBWUFaNzlOQW5WcWpuZU9PaFVUeW9tQ0tXVlVZbU1zbUpUSEx5M0J5c0lRWHpMZWc?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
      "title": "Precision Label, Inc.’s Sale to Steven Label Group",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGFJUi1ZTUx1cEdWV2lvNE4wbkZWVU43VEpSMzNnZFd1RlJ6ZkU2Qzc1Vm1QMmVGUklVdXFvUzlFdjhXZDhkS0dWOGRWR2hMd0dPdC1Bd3YtZXU4NUFrMXpnbU40T1h3amRTeHYwVlM3NWZOVFJ4Y3RMSmRTS0hsTm1CREdNemF0cGduc0NMcUVHOGpsRXQ2ZA?oc=5",
      "upcoming": false,
@@ -178,8 +184,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T12:13:01Z",
-   "last": "2026-12-29T14:02:36Z"
+   "news_at": "2026-12-29T15:47:13Z",
+   "last": "2026-12-29T15:47:13Z"
   },
   {
    "q": "Pair coa",
@@ -729,8 +735,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T12:18:25Z",
-   "last": "2026-12-29T14:08:15Z"
+   "news_at": "2026-12-29T15:47:17Z",
+   "last": "2026-12-29T15:47:17Z"
   },
   {
    "q": "FPV Drones",
@@ -739,7 +745,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T14:02:39Z",
-   "last": "2026-12-29T14:02:39Z"
+   "last": "2026-12-29T15:47:15Z"
   },
   {
    "q": "FPV Dro",
@@ -748,7 +754,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T14:02:40Z",
-   "last": "2026-12-29T14:02:40Z"
+   "last": "2026-12-29T15:47:16Z"
   },
   {
    "q": "Prada col",
@@ -1304,8 +1310,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T12:12:56Z",
-   "last": "2026-12-29T14:02:33Z"
+   "news_at": "2026-12-29T15:47:07Z",
+   "last": "2026-12-29T15:47:07Z"
   },
   {
    "q": "Canada",
@@ -1553,8 +1559,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T12:12:57Z",
-   "last": "2026-12-29T14:02:33Z"
+   "news_at": "2026-12-29T15:47:08Z",
+   "last": "2026-12-29T15:47:08Z"
   },
   {
    "q": "Ninja coffee machine",
@@ -1965,7 +1971,7 @@
     }
    ],
    "news_at": "2026-12-29T14:02:29Z",
-   "last": "2026-12-29T14:02:29Z"
+   "last": "2026-12-29T15:47:02Z"
   },
   {
    "q": "Alexander mcqueen shoes",
@@ -1987,7 +1993,7 @@
     }
    ],
    "news_at": "2026-12-29T14:02:31Z",
-   "last": "2026-12-29T14:02:31Z"
+   "last": "2026-12-29T15:47:04Z"
   },
   {
    "q": "cole haan car coat",
@@ -2326,6 +2332,6 @@
    "last": "2026-12-29T14:40:52Z"
   }
  ],
- "auto_i": 81,
+ "auto_i": 93,
  "inbox_since": 1798558508848
 }
