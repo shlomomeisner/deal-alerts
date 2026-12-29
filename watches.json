@@ -317,8 +317,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T06:22:01Z",
-   "last": "2026-12-29T07:54:56Z"
+   "news_at": "2026-12-29T09:32:02Z",
+   "last": "2026-12-29T09:32:02Z"
   },
   {
    "q": "bac",
@@ -764,8 +764,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T06:22:06Z",
-   "last": "2026-12-29T07:55:00Z"
+   "news_at": "2026-12-29T09:32:07Z",
+   "last": "2026-12-29T09:32:07Z"
   },
   {
    "q": "printer",
@@ -1123,7 +1123,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T07:54:43Z",
-   "last": "2026-12-29T07:54:43Z"
+   "last": "2026-12-29T09:31:49Z"
   },
   {
    "q": "Women’s closed toe fold high heels",
@@ -1157,7 +1157,7 @@
     }
    ],
    "news_at": "2026-12-29T07:54:49Z",
-   "last": "2026-12-29T07:54:49Z"
+   "last": "2026-12-29T09:31:54Z"
   },
   {
    "q": "Women’s closed toe gold high heels",
@@ -1191,7 +1191,7 @@
     }
    ],
    "news_at": "2026-12-29T07:54:53Z",
-   "last": "2026-12-29T07:54:53Z"
+   "last": "2026-12-29T09:31:57Z"
   },
   {
    "q": "Golden goodw",
@@ -1216,7 +1216,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-29T07:55:03Z",
-   "last": "2026-12-29T07:55:03Z"
+   "last": "2026-12-29T09:32:09Z"
   },
   {
    "q": "Golden goose",
@@ -1675,8 +1675,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T06:21:50Z",
-   "last": "2026-12-29T07:54:45Z"
+   "news_at": "2026-12-29T09:31:51Z",
+   "last": "2026-12-29T09:31:51Z"
   },
   {
    "q": "Tods shoes",
@@ -2114,14 +2114,20 @@
    "watch": false,
    "news": [
     {
-     "title": "Fjallraven’s Insulated Skogso Jacket Is 30% Off at REI",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeTJpaVlINjB0bVlGMklma3V6OFRDR3NpbUhsbl9WclBYZHh0WHh0VlI4ckN4bHJoMWVNbk1EM2dxcnBJR20wQk5YWTJmeGwwUzBua3ctZ0Jmdy1wSlV6WjlGVUdRWUROaklET1NvdzZwUjEtSE5pZXhJblNiVzJzOXNRZU9uY05MVmNsTTBZQWowb2ZpMWEyX3h1eHdHX1Y5VHdZ?oc=5",
+     "title": "Huckberry’s Quilted Waxed Western Jacket Is 50% Off",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGRPWlUySElCUzVqc2toY1BhWGZLVlBrT1NaaTdGU0xJX2x2YzBfOGt1d3hJb3lyNXFKMHJRci1fTGp4V1VEZlVESElWZ2tfZFlTc280cW1TTXNpdXloVXVfR0J5ZTJpbGZ4eTNoUUFoZmRoazBiLVpKTDhmZmVjYmJkV3lHaVVzNFpfdW9POS1HNi0tTzRfUUZSVkN6S05MZ2VyNTZpUER2Ym1yRTc1RQ?oc=5",
      "upcoming": false,
      "exact": false
     },
     {
      "title": "Complex Winter Sale: Best Jacket and Outerwear Deals",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGlIamctbUlQTlZwMWQtRGQybnNYR0pvRkUzYWhpY3JUR0RjUC1GTEJVVnowTjh3TkQ5NHp1eGFFSk1DWVpqRnhwZmsxb1JTak5SOGpsR3QyVEJHeGprNzdXcXB4TTVpNm42TUk5d3liYjVEYzNsTEJCN1RHMmZWZk5NbDlxeFNfamkzU1lB?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Fjallraven’s Insulated Skogso Jacket Is 30% Off at REI",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeTJpaVlINjB0bVlGMklma3V6OFRDR3NpbUhsbl9WclBYZHh0WHh0VlI4ckN4bHJoMWVNbk1EM2dxcnBJR20wQk5YWTJmeGwwUzBua3ctZ0Jmdy1wSlV6WjlGVUdRWUROaklET1NvdzZwUjEtSE5pZXhJblNiVzJzOXNRZU9uY05MVmNsTTBZQWowb2ZpMWEyX3h1eHdHX1Y5VHdZ?oc=5",
      "upcoming": false,
      "exact": false
     },
@@ -2138,20 +2144,14 @@
      "exact": false
     },
     {
-     "title": "Huckberry’s Quilted Waxed Western Jacket Is 50% Off",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGRPWlUySElCUzVqc2toY1BhWGZLVlBrT1NaaTdGU0xJX2x2YzBfOGt1d3hJb3lyNXFKMHJRci1fTGp4V1VEZlVESElWZ2tfZFlTc280cW1TTXNpdXloVXVfR0J5ZTJpbGZ4eTNoUUFoZmRoazBiLVpKTDhmZmVjYmJkV3lHaVVzNFpfdW9POS1HNi0tTzRfUUZSVkN6S05MZ2VyNTZpUER2Ym1yRTc1RQ?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
      "title": "J.Crew Factory Is Selling Its Classic Wool-Blend Car Coat for 75% Off",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tejQxUjVvSWszOFpybjRoMG9sX1lFaEtyR2VSU2g1RGh4aE5KQVg1T0hUOWFJX2wzcjZXQkJUUERaYVFLRGNoM3BBbzhQN1JsSEVlY2E4WFdQOFdWbE5BMURPN203cEFwaWl5blRRMlM2VENvQ3lUWGloWUV6QQ?oc=5",
      "upcoming": false,
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T06:22:04Z",
-   "last": "2026-12-29T07:54:59Z"
+   "news_at": "2026-12-29T09:32:05Z",
+   "last": "2026-12-29T09:32:05Z"
   },
   {
    "q": "bose headphones",
@@ -2728,6 +2728,6 @@
    "last": "2026-12-29T08:05:56Z"
   }
  ],
- "auto_i": 117,
- "inbox_since": 1798536140420
+ "auto_i": 129,
+ "inbox_since": 1798536607408
 }
