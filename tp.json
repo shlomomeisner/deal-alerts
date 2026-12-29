@@ -1397,7 +1397,7 @@
    "place": null
   },
   "canada goose": {
-   "checked": "2026-12-29T02:17:18Z",
+   "checked": "2026-12-29T04:21:26Z",
    "place": null
   },
   "on clouds": {
@@ -1801,7 +1801,7 @@
    "place": null
   },
   "gol": {
-   "checked": "2026-12-29T02:17:18Z",
+   "checked": "2026-12-29T04:21:26Z",
    "place": null
   },
   "women’s closed toe gold high heels": {
@@ -2032,7 +2032,7 @@
    "place": null
   },
   "rudsak dallas sr": {
-   "checked": "2026-12-29T02:17:18Z",
+   "checked": "2026-12-29T04:21:26Z",
    "place": "Rudsak Dallas sr",
    "code": "DFW",
    "trips": [
@@ -2081,17 +2081,6 @@
      "to": "DFW"
     },
     {
-     "depart": "2027-01-04",
-     "return": "2027-01-11",
-     "from": "LGA",
-     "price": 185,
-     "airline": "F9",
-     "stops": 1,
-     "stops_back": 0,
-     "url": "https://www.aviasales.com/search/NYC0401DFW11011?t=F917991000001799143800000790LGAATLDFW17996813401799697600000211DFWLGA_aaf851ee10f4517a966bb6d0f7f5b7cd_15336&search_date=22122026&expected_price_uuid=01a29bf2-09f2-8030-27a5-7580f46cf917&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IpyOdwGrbOip0Bdj0yu2JA&expected_price_source=share&expected_price_currency=usd&expected_price=185&marker=824481",
-     "to": "DFW"
-    },
-    {
      "depart": "2027-01-18",
      "return": "2027-01-22",
      "from": "LGA",
@@ -2100,6 +2089,17 @@
      "stops": 1,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC1801DFW22011?t=F918002538001800351420001687LGAMCODFW18006222601800646980000352DFWATLLGA_fee8e92aa245feee22417a23358ef0b1_15580&search_date=24122026&expected_price_uuid=01a2a86c-efd0-8031-246a-8922395caffc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UpyMvqufb4yMxS9_dax9oA&expected_price_source=share&expected_price_currency=usd&expected_price=190&marker=824481",
+     "to": "DFW"
+    },
+    {
+     "depart": "2027-01-04",
+     "return": "2027-01-11",
+     "from": "LGA",
+     "price": 253,
+     "airline": "F9",
+     "stops": 1,
+     "stops_back": 0,
+     "url": "https://www.aviasales.com/search/NYC0401DFW11011?t=F917990547001799091000000665LGAATLDFW17996813401799697600000211DFWLGA_91ed0ef2547b8c8e262df42211ffc0f0_20930&search_date=22122026&expected_price_uuid=01a29d35-08c2-8031-6182-494596587f9a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MQniG6G6yUqmpYcQ0fic5A&expected_price_source=share&expected_price_currency=usd&expected_price=253&marker=824481",
      "to": "DFW"
     },
     {
@@ -2139,15 +2139,15 @@
    "place": null
   },
   "moncler men": {
-   "checked": "2026-12-29T02:17:18Z",
+   "checked": "2026-12-29T04:21:26Z",
    "place": null
   },
   "secrid": {
-   "checked": "2026-12-29T02:17:18Z",
+   "checked": "2026-12-29T04:21:26Z",
    "place": null
   },
   "ninja coffee": {
-   "checked": "2026-12-29T02:17:18Z",
+   "checked": "2026-12-29T04:21:26Z",
    "place": null
   },
   "memphisto": {
@@ -2223,11 +2223,11 @@
    "place": null
   },
   "alexander mcqueen shoes": {
-   "checked": "2026-12-29T02:17:18Z",
+   "checked": "2026-12-29T04:21:26Z",
    "place": null
   },
   "alexander mcq": {
-   "checked": "2026-12-29T02:17:18Z",
+   "checked": "2026-12-29T04:21:26Z",
    "place": null
   },
   "save the duc": {
