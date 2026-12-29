@@ -36,8 +36,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T13:17:41Z",
-   "last": "2026-12-29T15:06:00Z"
+   "news_at": "2026-12-29T16:39:48Z",
+   "last": "2026-12-29T16:39:48Z"
   },
   {
    "q": "Fishman",
@@ -54,8 +54,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T13:18:19Z",
-   "last": "2026-12-29T15:06:04Z"
+   "news_at": "2026-12-29T16:39:52Z",
+   "last": "2026-12-29T16:39:52Z"
   },
   {
    "q": "Alexander. mcq",
@@ -254,8 +254,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T13:24:35Z",
-   "last": "2026-12-29T15:12:12Z"
+   "news_at": "2026-12-29T16:39:58Z",
+   "last": "2026-12-29T16:39:58Z"
   },
   {
    "q": "Sweater",
@@ -617,7 +617,7 @@
     }
    ],
    "news_at": "2026-12-29T15:05:58Z",
-   "last": "2026-12-29T15:05:58Z"
+   "last": "2026-12-29T16:39:44Z"
   },
   {
    "q": "Israel",
@@ -1170,8 +1170,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T13:17:23Z",
-   "last": "2026-12-29T15:05:59Z"
+   "news_at": "2026-12-29T16:39:46Z",
+   "last": "2026-12-29T16:39:46Z"
   },
   {
    "q": "Shabbos show",
@@ -1656,9 +1656,46 @@
    "at": "2026-12-25T13:57:25Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T13:18:03Z",
-   "last": "2026-12-29T15:06:03Z"
+   "news": [
+    {
+     "title": "The best kitchen upgrades worth shopping this Boxing Day: shop up to 57% off Ninja's air fryers, coffee machines and frozen dessert makers",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdWd2U0FtNk5lQmQ5VzVWakdWQ09BdXl4b2I0UHd2dkNCSkVGN3VqbjI3d3pGMnprUWpET3NGc0NyQjhlaHdrYUxoRDVvNDN6SEY3czY4QWtPX21mNWdNMjVmdzZjLXhPOG8yanJ6c3pkUE16SlVaRmdOWE1wbWVuMktNczkyeGJlSUNZMzNSYm5FTlRBOVlrZmZiR1ZKS3luTXhNSmMwZTNWUWZ3aVZ2YzNKYmZxYmQ4NWlhS2VzVTJ6dERqT2VHeHgxdHhOZWpQUEpHeVpMSkd4ajZ2RXNxTUJmeFI5SzB2YmFiOEpCX2Q0SjVnUTFzYmhUU241Tzc0SlpIcTc2SVJmUmFuekZJckpfcUU?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Nordstrom’s Half-Yearly Sale Starts Now — Save Up to 79% on Le Creuset, Staub, Ninja, and More Top Brands",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT3VvTFMwVG0wa1laOFpPcEJjT29XNzZaZ2VCNUtfdTd4eDV5MmdxM1k3T1F5U1UtSmlxa0kzdGJ3MHFocmhIa2I3LWEzZXF4WFk4WmNYNU5rU1Q3dXZrc0d6c1JwSjl3Y2VfNEZJQ0JZdFM5blVualExTXA4Y2VrbERHbkFrRmlRRlJ4a0tRaXNsbHpjaUxVSi1B?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
+     "title": "Ninja’s popular DualBrew Pro coffee maker dropped to $150, but the 42% discount disappears tomorrow",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX2VlZ21MVmg3ZVlqUmpxMUJKTkZ3dVZyY24yT1BrYnRLMkhFdUdIODVIVjQ1d1QxdXJhSW81ZHZ2QnRPazF0NmpmNUM4czdObnNZNWU1TmlySVNfc21RNENVYl9sRE05VXIyMmpuUUY2U0RSdThBOUFsMEVXTDlHaTh3UGF3U005LW14MGpzM014cFpZU0otS1UzUHA2cHpPR25kN1FnWENueHNLSFFTT2xxQTJNcVhfZERwMThRVUpZV2g3OWRuTWtnQnpIN3BJRHpBT0lOQ2dNOUo3blVaeHNkdTTSAfgBQVVfeXFMTjhDNUdYUVVuZ2JtemgxQ2owM09mUjVCQWIwWXd2U1pZYmRaQkNRal9WLWRyZG1GTC03aXk5bUhzTy1La0FVY05OcDBiYUpmaTRlSnBwbmNBX3JVdEU1TzUtSExNMXZQalVZNFhQODNJYUs5alI0ckRRZjNVN2tuV2ZnNDBOamZKMVhrYVFNOGNRWE9nSy05aG1rXy1vNlRGU1RPYUxCakxfYkpzR3pTQjBkZ3F5akJUYkFzanBzU29CZGR1T3duclN5dFJvR0VZeDh5RG9zektwaUhybmJQWEZPbjRjVHVTNTRxaHp3RDNPdnk4c3VTbFo?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Save on Solo Stove, Ninja, Tiki, and More—Fire Pit Deals Up to 50% Off at Amazon",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoY2tDY3lQSnNFc0tORnU4WFZTSXBJRzExOWxQdDQ1V25SMzVJUG1Db1hUN2FfOUVfVk5hYUI3bFpaZkg3djBoOVpNNFNySC15ejBhMnFUel91dWxUay1jWWhYR3oxaEh1ay1NaE90enE?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Ninja’s new CREAMi soft serve ice cream machine is on sale for $70 off",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeDEyaDBvMmlFWVdUUnBYWWNvT2NfZTFRNl9xLWIyemh4SmxrRE11M2tPMHVUaUJZYmZOaWVvODI2Sm1EYzRIbmxGWXhrdmpuZkdBRE1ramhxVHhfdmt3UmRpNHgySEE1akhZUVFZVW1VMDRnWGNicFhBeUVWZF9yVXBYYkdESUJld2tuX0lrR0ZoX1V4WmNzMW9LdVNqU0k?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "I’ve Been Cooking with Ninja’s First-of-Its-Kind Nonstick Skillets, and They Officially Replaced All My Other Pans (They’re on Sale!)",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfQmFKd0ZHOUFBbkZ3MGU4ZFotTThSVmRKSEIyU1J4eEpoQU04VjJHOGZMYnB3MHltN21RVXg0S0dNWXRDS09iZ2xlUndrcEJuc0pwMFZ5MVBmeTdscEJVNlZpMDVXcmJNanZkQ3Z0bmgybUI4eUFvMUNPSQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-29T16:39:51Z",
+   "last": "2026-12-29T16:39:51Z"
   },
   {
    "q": "Zimmer",
@@ -2298,18 +2335,32 @@
    "at": "2026-12-28T23:26:31Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T13:18:40Z",
-   "last": "2026-12-29T15:06:06Z"
+   "news": [
+    {
+     "title": "Huckberry’s Quilted Waxed Western Jacket Is 50% Off",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGRPWlUySElCUzVqc2toY1BhWGZLVlBrT1NaaTdGU0xJX2x2YzBfOGt1d3hJb3lyNXFKMHJRci1fTGp4V1VEZlVESElWZ2tfZFlTc280cW1TTXNpdXloVXVfR0J5ZTJpbGZ4eTNoUUFoZmRoazBiLVpKTDhmZmVjYmJkV3lHaVVzNFpfdW9POS1HNi0tTzRfUUZSVkN6S05MZ2VyNTZpUER2Ym1yRTc1RQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-29T16:39:55Z",
+   "last": "2026-12-29T16:39:55Z"
   },
   {
    "q": "Waxed coat",
    "at": "2026-12-28T23:26:31Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T13:18:55Z",
-   "last": "2026-12-29T15:06:09Z"
+   "news": [
+    {
+     "title": "Huckberry’s Quilted Waxed Western Jacket Is 50% Off",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGRPWlUySElCUzVqc2toY1BhWGZLVlBrT1NaaTdGU0xJX2x2YzBfOGt1d3hJb3lyNXFKMHJRci1fTGp4V1VEZlVESElWZ2tfZFlTc280cW1TTXNpdXloVXVfR0J5ZTJpbGZ4eTNoUUFoZmRoazBiLVpKTDhmZmVjYmJkV3lHaVVzNFpfdW9POS1HNi0tTzRfUUZSVkN6S05MZ2VyNTZpUER2Ym1yRTc1RQ?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-29T16:39:57Z",
+   "last": "2026-12-29T16:39:57Z"
   },
   {
    "q": "Marc jo",
@@ -2743,6 +2794,6 @@
    "last": "2026-12-29T16:03:54Z"
   }
  ],
- "auto_i": 12,
- "inbox_since": 1798561743366
+ "auto_i": 24,
+ "inbox_since": 1798562380367
 }
