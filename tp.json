@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-30T03:06:18Z",
+  "checked": "2026-12-30T05:06:39Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -235,7 +235,7 @@
     "airline": "AM",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0602CUN13021?t=AM18019251001801963320000637JFKMEXCUN18025512001802609100000965CUNMEXJFK_cf2da3794594ce1bfe3755906626bfa4_27306&search_date=29122026&expected_price_uuid=01a2c322-3a1a-8040-6a8d-e307db688a1e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h6RO5A1JkxZ0j8c47ARIzA&expected_price_source=share&expected_price_currency=usd&expected_price=333&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0602CUN13021?t=AM18019251001801963320000637JFKMEXCUN18025512001802609100000965CUNMEXJFK_cf2da3794594ce1bfe3755906626bfa4_27307&search_date=30122026&expected_price_uuid=01a2c519-469a-8030-6443-3f2e34fef181&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h6RO5A1JkxZ0j8c47ARIzA&expected_price_source=share&expected_price_currency=usd&expected_price=333&marker=824481",
     "to": "CUN"
    },
    {
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-30T03:06:18Z",
+  "checked": "2026-12-30T05:06:39Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -1695,7 +1695,7 @@
    "place": null
   },
   "ale": {
-   "checked": "2026-12-30T03:06:18Z",
+   "checked": "2026-12-30T05:06:39Z",
    "place": null
   },
   "paj": {
@@ -1899,7 +1899,7 @@
    "place": null
   },
   "ski helma": {
-   "checked": "2026-12-30T03:06:18Z",
+   "checked": "2026-12-30T05:06:39Z",
    "place": null
   },
   "designer ties": {
@@ -2382,11 +2382,11 @@
    "place": null
   },
   "walkie talkies": {
-   "checked": "2026-12-30T03:06:18Z",
+   "checked": "2026-12-30T05:06:39Z",
    "place": null
   },
   "radar detector": {
-   "checked": "2026-12-30T03:06:18Z",
+   "checked": "2026-12-30T05:06:39Z",
    "place": null
   },
   "dash cam": {
@@ -2414,19 +2414,19 @@
    "place": null
   },
   "two-way radio": {
-   "checked": "2026-12-30T03:06:18Z",
+   "checked": "2026-12-30T05:06:39Z",
    "place": null
   },
   "escort max 4": {
-   "checked": "2026-12-30T03:06:18Z",
+   "checked": "2026-12-30T05:06:39Z",
    "place": null
   },
   "garmin dash cam": {
-   "checked": "2026-12-30T03:06:18Z",
+   "checked": "2026-12-30T05:06:39Z",
    "place": null
   },
   "weather radio": {
-   "checked": "2026-12-30T03:06:18Z",
+   "checked": "2026-12-30T05:06:39Z",
    "place": null
   },
   "vertuo pop": {
@@ -2872,7 +2872,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-30T03:06:18Z",
+  "checked": "2026-12-30T05:06:39Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -2976,11 +2976,11 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-30T03:06:18Z",
+  "checked": "2026-12-30T05:06:39Z",
   "trips": []
  },
  "la": {
-  "checked": "2026-12-30T03:06:18Z",
+  "checked": "2026-12-30T05:06:39Z",
   "trips": [
    {
     "depart": "2027-01-14",
@@ -3049,17 +3049,6 @@
     "to": "LAX"
    },
    {
-    "depart": "2027-02-05",
-    "return": "2027-02-09",
-    "from": "LGA",
-    "price": 231,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0502LAX09021?t=F918018195001801858920000837LGAATLLAX18021582001802203440000574LAXDFWLGA_cf064440af5b6436f419680a077c6ec0_19098&search_date=23122026&expected_price_uuid=01a2a121-cd3d-8040-268c-107ca1004add&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=A3Qe1T_WfTPp1q4-yDGgtA&expected_price_source=share&expected_price_currency=usd&expected_price=231&marker=824481",
-    "to": "LAX"
-   },
-   {
     "depart": "2027-01-16",
     "return": "2027-01-20",
     "from": "EWR",
@@ -3112,6 +3101,17 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC1201LAX26011?t=F917997542401799800860000957EWRATLLAX18009997801801045980000590LAXATLEWR_c550e54ba6cde97f4ecea91ea9099c9e_19841&search_date=30122026&expected_price_uuid=01a2c4c9-b37a-8040-6c4e-be7260dc33da&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=snm28qAIxxozSfn2zTVZqQ&expected_price_source=share&expected_price_currency=usd&expected_price=242&marker=824481",
+    "to": "LAX"
+   },
+   {
+    "depart": "2027-01-13",
+    "return": "2027-01-27",
+    "from": "EWR",
+    "price": 247,
+    "airline": "AA",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC1301LAX27011?t=AA17998505401799869020000488EWRORDLAX18010302601801067400000439LAXORDEWR_85be0dce897f5b436140df4efc267b30_20251&search_date=30122026&expected_price_uuid=01a2c4ca-412d-8040-a6e5-22f2a8b7597a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UVIJXCRoZ7I59Y_qWe-VTQ&expected_price_source=share&expected_price_currency=usd&expected_price=247&marker=824481",
     "to": "LAX"
    },
    {
@@ -3205,17 +3205,17 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-30T03:06:18Z",
+  "checked": "2026-12-30T05:06:39Z",
   "trips": [
    {
     "depart": "2027-01-25",
     "return": "2027-02-03",
     "from": "EWR",
-    "price": 156,
+    "price": 157,
     "airline": "F9",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2501SJU03021?t=F918008569201800899640000652EWRATLSJU18016663201801699320000610SJUATLEWR_6538b86ddb48414b09c71748abbe63ef_12791&search_date=30122026&expected_price_uuid=01a2c48c-c5e8-8040-20fe-f5b1ec640db2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-JpMN7M6jv-oXa3GFgH3Zg&expected_price_source=share&expected_price_currency=usd&expected_price=156&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC2501SJU03021?t=F918008569201800899640000652EWRATLSJU18016663201801699320000610SJUATLEWR_6538b86ddb48414b09c71748abbe63ef_12875&search_date=30122026&expected_price_uuid=01a2c525-050c-8040-24d4-bb1a6c33c7a8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-JpMN7M6jv-oXa3GFgH3Zg&expected_price_source=share&expected_price_currency=usd&expected_price=157&marker=824481",
     "to": "SJU"
    },
    {
@@ -3292,7 +3292,7 @@
     "airline": "B6",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2501SJU03021?t=B618009030001800920940000239JFKSJU18016422001801653120000242SJUJFK_2103dacfbdf5694168b0811f6cd23c5f_15251&search_date=30122026&expected_price_uuid=01a2c48c-c5e8-8040-20fe-f5b1ec640db2&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cOjBVcf_M3ok2lqi6ipBMQ&expected_price_source=share&expected_price_currency=usd&expected_price=186&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC2501SJU03021?t=B618009030001800920940000239JFKSJU18016422001801653120000242SJUJFK_2103dacfbdf5694168b0811f6cd23c5f_15253&search_date=30122026&expected_price_uuid=01a2c525-050c-8040-24d4-bb1a6c33c7a8&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cOjBVcf_M3ok2lqi6ipBMQ&expected_price_source=share&expected_price_currency=usd&expected_price=186&marker=824481",
     "to": "SJU"
    },
    {
