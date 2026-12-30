@@ -554,7 +554,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-30T17:46:03Z",
+  "checked": "2026-12-30T19:51:29Z",
   "trips": [
    {
     "depart": "2027-01-26",
@@ -1717,7 +1717,7 @@
    "place": null
   },
   "ale": {
-   "checked": "2026-12-30T17:46:03Z",
+   "checked": "2026-12-30T19:51:29Z",
    "place": null
   },
   "paj": {
@@ -2364,15 +2364,15 @@
    "place": null
   },
   "rainbow earmuffs": {
-   "checked": "2026-12-30T17:46:03Z",
+   "checked": "2026-12-30T19:51:29Z",
    "place": null
   },
   "girls sequin hat": {
-   "checked": "2026-12-30T17:46:03Z",
+   "checked": "2026-12-30T19:51:29Z",
    "place": null
   },
   "girls earmuffs": {
-   "checked": "2026-12-30T17:46:03Z",
+   "checked": "2026-12-30T19:51:29Z",
    "place": null
   },
   "ferragamo tie": {
@@ -2436,19 +2436,19 @@
    "place": null
   },
   "two-way radio": {
-   "checked": "2026-12-30T17:46:03Z",
+   "checked": "2026-12-30T19:51:29Z",
    "place": null
   },
   "escort max 4": {
-   "checked": "2026-12-30T17:46:03Z",
+   "checked": "2026-12-30T19:51:29Z",
    "place": null
   },
   "garmin dash cam": {
-   "checked": "2026-12-30T17:46:03Z",
+   "checked": "2026-12-30T19:51:29Z",
    "place": null
   },
   "weather radio": {
-   "checked": "2026-12-30T17:46:03Z",
+   "checked": "2026-12-30T19:51:29Z",
    "place": null
   },
   "vertuo pop": {
@@ -2769,7 +2769,7 @@
   }
  },
  "israel": {
-  "checked": "2026-12-30T17:46:03Z",
+  "checked": "2026-12-30T19:51:29Z",
   "trips": [
    {
     "depart": "2027-01-20",
@@ -2970,6 +2970,17 @@
     "to": "TLV"
    },
    {
+    "depart": "2026-12-31",
+    "return": "2027-01-11",
+    "from": "EWR",
+    "price": 1161,
+    "airline": "LY",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC3112TLV11011?t=LY17987472001798809300000615EWRTLV17996724001799690400000720TLVJFK_4f35aa39d4942c5200937e595308b229_96364&search_date=30122026&expected_price_uuid=01a2c82d-31a7-8031-61a7-842ec548ea71&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=T5qC6Eh8NUUZqRFn6YgMFQ&expected_price_source=share&expected_price_currency=usd&expected_price=1161&marker=824481",
+    "to": "TLV"
+   },
+   {
     "depart": "2027-01-04",
     "return": "2027-01-17",
     "from": "EWR",
@@ -2978,17 +2989,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0401TLV17011?t=UA17990781001799140800000625EWRTLV18001854001800203700000725TLVEWR_0a2ec4672be6e13f7843b9e5c2f05ee2_101737&search_date=29122026&expected_price_uuid=01a2bf94-619e-8040-aa3e-5967ae964089&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=SJjU4gcJ-oi-ysBr3bHuBQ&expected_price_source=share&expected_price_currency=usd&expected_price=1242&marker=824481",
-    "to": "TLV"
-   },
-   {
-    "depart": "2027-01-06",
-    "return": "2027-01-17",
-    "from": "EWR",
-    "price": 1243,
-    "airline": "UA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0601TLV17011?t=UA17992785001799341200000625EWRTLV18001854001800203700000725TLVEWR_115893bf82c11d39f912858642b08568_101885&search_date=28122026&expected_price_uuid=01a2ba5d-90fa-8040-2055-ec0d05fa4c31&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=gNejvOdhBpZ-Y-X8A337Hw&expected_price_source=share&expected_price_currency=usd&expected_price=1243&marker=824481",
     "to": "TLV"
    }
   ]
