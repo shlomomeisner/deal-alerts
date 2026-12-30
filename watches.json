@@ -4,98 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Canada goose",
-   "at": "2026-12-24T22:30:42Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "Canada Goose jacket dupe has prices reduced by 62% in rare pre-Christmas sale",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTzkySDQ4ejZ3cHZiV2laZHBSTVU4WWRjaXd6OXRNMGZrcC1rdEo4NHZiTnZjSGphS1VBM0x4TC1kcm5ObzBSR0JlYmRGWm1VQUFOLVRYeFk0SlFVSWlNTzVGTzdwQ3NXZnNuQXMxN0JCSDh2ejNtWi1CZVZaenFqdGZB?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "US State Department approves possible Black Hawk helicopter sale to Canada",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFJvVWYwWkFxNjFsUmFjNTNoOGs2Y1dQM3lIS1JING1kTFh3ZkdjSFVaRHNfUTY3VDlFWG5lSlNPc2NTSjJ2NVVKaV95dlo5UDJkU19zU3dsTXBneHpwclNXdWNqbGcwcVBVeV9LMExwYTJ2R1JKS3FMQXp4VGtCcWhZWTZrNkRwdVhEX1JybFhSVFAyWXY1d2pkX3JzWm1uazBiYWx2dVQyS2U4aldVOUMyNTBPREU?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Canada eyes 16 Black Hawks for special forces as US approves possible $1.3B sale",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYlBsVkVlbjNwRU9STjltSWlBeWhlcTNUWG9zWGU5WEgtbFBST2QyVWJEQktpU3NJS2pJX1Bfay1oeG9ZZ012bHdGUkplYi1ZSlJHY0VMOFlJZS13TUpNdXVNQnA0OVdWVzZJNnEwbGxNbzBIeW9tMnF2SWFRRGdVd2E0em5yYWl2aF8zTXhtbnNxdDgwQkNsME9lbUpqeXBGZDJ3MWtaMEtSaUMxYlZzSDAyb1HSAboBQVVfeXFMT0lkVFN2bXhSM1pFYjZjQ0NNci1qU2w1RDk2Y0l1RVc3XzM4OWh3T2dMYlJxeUVQQzdjRkM3Tnp3QzEtLXRicW9PbXg5TGhUZ3lQaWdMZkFMU2M5SzZKRHBSUU1hcTlRclV0Z1NhRm9CZlRSaEdYSmJFaG9yRWlYUE41R0F2UmZ2aGZpaVd1SUdjclR5MTBtNWtCRExwQXRnTjJIT3BXbDRDTUJqQ0JuUExsZHRFZ0JwUHpn?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "US approves sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWTdZWktRTUEzbldxLVNxSXptTHVfNjVwY2pwNWpiNGhwM1ZPSVl3ZXpRNWJIV2hEbS1vVVFfQmtiMXJhc3VpUllZWUljWjVXdUowM3FrNGZfck1mMHJzck1ndlBsbl9IMlRReTRVNi1hS1lWUm5WeGpQekFoWUlvTEpLOFUzcnRBSXVMc3ljSzE4WmQ1QnB3YUM1V3Bfd2RKN0pGYmtZUjJnNWJIVGJOcFJuZw?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "U.S. clears sale of 16 Black Hawk helicopters to Canada",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDRDb1ZkX0FDaVJsOVFmSDcyYndqaWFEMzlweEVXRnVadk1FZGsxYkI3YVU0NmZuTVU2bkpzTHRQVmNOMUpJNzBnYjR5bDh6LUlKRG55cFFuSl9ELWZBVXZpQUhUeVpJSnFIV2FPVXg0UHh0V3hBb2g3M2Z2VlJUMXh2NzI5NFHSAYwBQVVfeXFMTTN2em0xVF9GWVhmVTNvcFJUSHkxS2gtT25lekZEWmEyR1pmWGRmWW5HQ3BkWldsZjVVZzFlUEE1Z2V0ck1DbDdMYldXem85SENnUDhDYzNJM0pIX3FDTHBfSE5QMm9nQXRvby0xbDJCYmxZT1lxUEVYRmxYQkpjU0hRZXluSjg4anhLUWQ?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "US Clears $1.3 Billion Black Hawk Sale to Canada for Special Forces",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fSFlXSDNhc2p4WVNaYmNlSjZVb2FNU1JzNDl6a09IOEJLZS05YVFKdF9RZWpEU1kxTnNEZ0xMR25kVVFnSzVQU1p2UEZxbWRlSmV4YzNvNEhRTDlBa21Ha0E5eFQ1eFIwa3FwSDBn?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-30T02:23:33Z",
-   "last": "2026-12-30T04:28:04Z"
-  },
-  {
-   "q": "Canada",
-   "at": "2026-12-24T22:30:42Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "US State Department approves possible Black Hawk helicopter sale to Canada",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFJvVWYwWkFxNjFsUmFjNTNoOGs2Y1dQM3lIS1JING1kTFh3ZkdjSFVaRHNfUTY3VDlFWG5lSlNPc2NTSjJ2NVVKaV95dlo5UDJkU19zU3dsTXBneHpwclNXdWNqbGcwcVBVeV9LMExwYTJ2R1JKS3FMQXp4VGtCcWhZWTZrNkRwdVhEX1JybFhSVFAyWXY1d2pkX3JzWm1uazBiYWx2dVQyS2U4aldVOUMyNTBPREU?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Canada eyes 16 Black Hawks for special forces as US approves possible $1.3B sale",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYlBsVkVlbjNwRU9STjltSWlBeWhlcTNUWG9zWGU5WEgtbFBST2QyVWJEQktpU3NJS2pJX1Bfay1oeG9ZZ012bHdGUkplYi1ZSlJHY0VMOFlJZS13TUpNdXVNQnA0OVdWVzZJNnEwbGxNbzBIeW9tMnF2SWFRRGdVd2E0em5yYWl2aF8zTXhtbnNxdDgwQkNsME9lbUpqeXBGZDJ3MWtaMEtSaUMxYlZzSDAyb1HSAboBQVVfeXFMT0lkVFN2bXhSM1pFYjZjQ0NNci1qU2w1RDk2Y0l1RVc3XzM4OWh3T2dMYlJxeUVQQzdjRkM3Tnp3QzEtLXRicW9PbXg5TGhUZ3lQaWdMZkFMU2M5SzZKRHBSUU1hcTlRclV0Z1NhRm9CZlRSaEdYSmJFaG9yRWlYUE41R0F2UmZ2aGZpaVd1SUdjclR5MTBtNWtCRExwQXRnTjJIT3BXbDRDTUJqQ0JuUExsZHRFZ0JwUHpn?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "US approves sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWTdZWktRTUEzbldxLVNxSXptTHVfNjVwY2pwNWpiNGhwM1ZPSVl3ZXpRNWJIV2hEbS1vVVFfQmtiMXJhc3VpUllZWUljWjVXdUowM3FrNGZfck1mMHJzck1ndlBsbl9IMlRReTRVNi1hS1lWUm5WeGpQekFoWUlvTEpLOFUzcnRBSXVMc3ljSzE4WmQ1QnB3YUM1V3Bfd2RKN0pGYmtZUjJnNWJIVGJOcFJuZw?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "U.S. clears sale of 16 Black Hawk helicopters to Canada",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDRDb1ZkX0FDaVJsOVFmSDcyYndqaWFEMzlweEVXRnVadk1FZGsxYkI3YVU0NmZuTVU2bkpzTHRQVmNOMUpJNzBnYjR5bDh6LUlKRG55cFFuSl9ELWZBVXZpQUhUeVpJSnFIV2FPVXg0UHh0V3hBb2g3M2Z2VlJUMXh2NzI5NFHSAYwBQVVfeXFMTTN2em0xVF9GWVhmVTNvcFJUSHkxS2gtT25lekZEWmEyR1pmWGRmWW5HQ3BkWldsZjVVZzFlUEE1Z2V0ck1DbDdMYldXem85SENnUDhDYzNJM0pIX3FDTHBfSE5QMm9nQXRvby0xbDJCYmxZT1lxUEVYRmxYQkpjU0hRZXluSjg4anhLUWQ?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "US Clears $1.3 Billion Black Hawk Sale to Canada for Special Forces",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fSFlXSDNhc2p4WVNaYmNlSjZVb2FNU1JzNDl6a09IOEJLZS05YVFKdF9RZWpEU1kxTnNEZ0xMR25kVVFnSzVQU1p2UEZxbWRlSmV4YzNvNEhRTDlBa21Ha0E5eFQ1eFIwa3FwSDBn?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Walmart Canada is selling an electric bathroom scrubber for 85% off, a Keurig for $70, plus 17 more great Boxing Day deals",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX1BfUlBkeE1LYi02ZFJWZzlUV3VMYzg2MEJlaXFHdmVmQnlnSXBOcTE3QXNkX1FLUFM4Y2E0Zm1aVjNwR3FOTElBTmxUdjdKRklRckpnVWxlTEVJQzhQWXBlU0ZoY0pBNkt4TDFFY0FlMDV2aDkzQmlRQXd4MzRPb0NSN2Rqbl9jRTg1ZTlOZmRYdGpHdUdQQ3J5MGR1T0dJRnQtYjNqbTdLbE1wSEhuSjJHYUFtYUtzVVNFLVBuMjBudU9LZjBMLUZXR3J6NnZaYnNHYUxBS2hyYzROa1VWUW9nUUNEbnh4bTc3YXMwSXdsZw?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-30T03:08:55Z",
-   "last": "2026-12-30T04:53:53Z"
-  },
-  {
    "q": "New yor",
    "at": "2026-12-25T01:37:28Z",
    "done": 0,
@@ -405,7 +313,7 @@
     }
    ],
    "news_at": "2026-12-30T03:49:39Z",
-   "last": "2026-12-30T03:49:39Z"
+   "last": "2026-12-30T05:36:59Z"
   },
   {
    "q": "Zimmer",
@@ -588,7 +496,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T03:56:00Z",
-   "last": "2026-12-30T03:56:00Z"
+   "last": "2026-12-30T05:37:04Z"
   },
   {
    "q": "mens coats size large",
@@ -1048,7 +956,7 @@
     }
    ],
    "news_at": "2026-12-30T03:49:41Z",
-   "last": "2026-12-30T03:49:41Z"
+   "last": "2026-12-30T05:37:01Z"
   },
   {
    "q": "Waxed coat",
@@ -1064,7 +972,7 @@
     }
    ],
    "news_at": "2026-12-30T03:49:44Z",
-   "last": "2026-12-30T03:49:44Z"
+   "last": "2026-12-30T05:37:03Z"
   },
   {
    "q": "Marc jo",
@@ -1153,7 +1061,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T03:56:04Z",
-   "last": "2026-12-30T03:56:04Z"
+   "last": "2026-12-30T05:37:06Z"
   },
   {
    "q": "moncler cordee",
@@ -1162,7 +1070,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T03:49:35Z",
-   "last": "2026-12-30T03:49:35Z"
+   "last": "2026-12-30T05:36:57Z"
   },
   {
    "q": "Coffee ma",
@@ -2988,8 +2896,40 @@
    ],
    "news_at": "2026-12-30T05:29:50Z",
    "last": "2026-12-30T05:29:50Z"
+  },
+  {
+   "q": "football cleats",
+   "at": "2026-12-30T05:36:50Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Football Manager 27 now 20% off across platforms",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDU2dWV4dnlYcDZBSTdfVmpHbllwc0JqTy1jcFByaldwdl9ncVNDampjWElYX3l3bUdTclVNMHFLNDkzUmFLRUxWZXFhbVU3a3RmVmtxVjMyTkdZYUw4cG54bS1KQVhsUDB1UXRQclZrb2tCWFNmN1d2NGZxRkk4cWpZbnkybTA?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T05:36:54Z",
+   "last": "2026-12-30T05:36:54Z"
+  },
+  {
+   "q": "football gloves",
+   "at": "2026-12-30T05:36:50Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Football Manager 27 now 20% off across platforms",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDU2dWV4dnlYcDZBSTdfVmpHbllwc0JqTy1jcFByaldwdl9ncVNDampjWElYX3l3bUdTclVNMHFLNDkzUmFLRUxWZXFhbVU3a3RmVmtxVjMyTkdZYUw4cG54bS1KQVhsUDB1UXRQclZrb2tCWFNmN1d2NGZxRkk4cWpZbnkybTA?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T05:36:56Z",
+   "last": "2026-12-30T05:36:56Z"
   }
  ],
- "auto_i": 132,
- "inbox_since": 1798608587126
+ "auto_i": 144,
+ "inbox_since": 1798608998028
 }
