@@ -4,42 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Altaor",
-   "at": "2026-12-24T17:34:50Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T03:19:10Z",
-   "last": "2026-12-30T03:19:10Z"
-  },
-  {
-   "q": "Altair",
-   "at": "2026-12-24T17:34:50Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T00:03:55Z",
-   "last": "2026-12-30T02:06:27Z"
-  },
-  {
-   "q": "Altaire",
-   "at": "2026-12-24T17:34:50Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T00:09:25Z",
-   "last": "2026-12-30T02:06:30Z"
-  },
-  {
-   "q": "Boggi",
-   "at": "2026-12-24T19:01:03Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T03:08:53Z",
-   "last": "2026-12-30T03:08:53Z"
-  },
-  {
    "q": "Women Stuart weitzman",
    "at": "2026-12-24T19:01:03Z",
    "done": 0,
@@ -150,8 +114,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-29T23:18:51Z",
-   "last": "2026-12-30T01:14:23Z"
+   "news_at": "2026-12-30T03:24:29Z",
+   "last": "2026-12-30T03:24:29Z"
   },
   {
    "q": "Fra",
@@ -333,7 +297,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T01:14:19Z",
-   "last": "2026-12-30T01:14:19Z"
+   "last": "2026-12-30T03:24:24Z"
   },
   {
    "q": "Shabbos dress",
@@ -471,8 +435,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-29T23:18:55Z",
-   "last": "2026-12-30T01:14:24Z"
+   "news_at": "2026-12-30T03:24:30Z",
+   "last": "2026-12-30T03:24:30Z"
   },
   {
    "q": "Miken freak ba",
@@ -914,7 +878,7 @@
     }
    ],
    "news_at": "2026-12-30T01:14:21Z",
-   "last": "2026-12-30T01:14:21Z"
+   "last": "2026-12-30T03:24:26Z"
   },
   {
    "q": "Espresso Machi ea",
@@ -2998,8 +2962,26 @@
    "last": "2026-12-30T02:50:09Z"
   },
   {
+   "q": "caoe",
+   "at": "2026-12-30T03:13:58Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T03:14:00Z",
+   "last": "2026-12-30T03:14:00Z"
+  },
+  {
+   "q": "vape",
+   "at": "2026-12-30T03:13:58Z",
+   "done": 0,
+   "watch": true,
+   "news": [],
+   "news_at": "2026-12-30T03:14:01Z",
+   "last": "2026-12-30T03:14:01Z"
+  },
+  {
    "q": "AirPods",
-   "at": "2026-12-30T03:08:50Z",
+   "at": "2026-12-30T03:24:13Z",
    "done": 0,
    "watch": true,
    "news": [
@@ -3044,24 +3026,75 @@
    "last": "2026-12-30T01:40:30Z"
   },
   {
-   "q": "caoe",
-   "at": "2026-12-30T03:13:58Z",
+   "q": "traeger",
+   "at": "2026-12-30T03:24:13Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Traeger sale of Meater ‘the right move,’ says Canaccord",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNczF6Y2lvVkJGTzREbU92WWVMN2VudGNqSnowQWgwQ1J6UG9TVFhVc0k5MnJOUy1EcHBCZVZpc3pQSjFocWZYNXNUNU9MR1ZYMUdJb1k5a1dKaFpWa2RoTEpnS1VvUUJLNEZXTklPemthVmNrbDdqMDVKNnp6d1c0WndWakczYS02VG82bHBWblloU095VmUzNnpiWmhSMHF3VGlMTg?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-30T03:24:15Z",
+   "last": "2026-12-30T03:24:15Z"
+  },
+  {
+   "q": "pellet grill",
+   "at": "2026-12-30T03:24:13Z",
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T03:14:00Z",
-   "last": "2026-12-30T03:14:00Z"
+   "news_at": "2026-12-30T03:24:18Z",
+   "last": "2026-12-30T03:24:18Z"
   },
   {
-   "q": "vape",
-   "at": "2026-12-30T03:13:58Z",
+   "q": "electric smoker",
+   "at": "2026-12-30T03:24:13Z",
    "done": 0,
-   "watch": true,
-   "news": [],
-   "news_at": "2026-12-30T03:14:01Z",
-   "last": "2026-12-30T03:14:01Z"
+   "watch": false,
+   "news": [
+    {
+     "title": "This 'powerful' electric scrubber 'saves your back' when cleaning — it's 76% off during Amazon's Boxing Week sale",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcThVbHczaDI3QlpITlVCMWpmc2xsYklFUkNWY0FKSWxETWRGYVlBUlA5bi1BWmJIV1FUZWNDVTZRU3lDMmxYZVl5VTJyaTVnM3EyUDZKeEpwaDZ6dmRySWkzOE5Pa282SVdsRms5NndSWXpPMkpCaGVQc1BVVmxNSUpVOHhtMWxqOFFaZ08tbmV2ZElsSEcxekxncjBoakFBRmEyMnBJaXBYVEMyVFQycUlEY2E5RnlPeWhfajJnNzZ4S2tmRGlGYXNRQ1BBUThHUGFQZDNSejRCcEdhelpQMQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Save 25% Off This Hoto 40-Piece Tool Kit, Including an Electric Screwdriver",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jc0pVYXVrbFhHWGV6R1AyLVU3d2U5NmVTUG1fdHhrckRycHdSTjZDZHdPNE1ieFpjaTZaa2ltQXJfQjRaT3NvVXFodTZ4ZG03Y2VOSzFNTE9fNXExUnZjZzA4SDBlQQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Walmart Canada is selling an electric bathroom scrubber for 85% off, a Keurig for $70, plus 17 more great Boxing Day deals",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX1BfUlBkeE1LYi02ZFJWZzlUV3VMYzg2MEJlaXFHdmVmQnlnSXBOcTE3QXNkX1FLUFM4Y2E0Zm1aVjNwR3FOTElBTmxUdjdKRklRckpnVWxlTEVJQzhQWXBlU0ZoY0pBNkt4TDFFY0FlMDV2aDkzQmlRQXd4MzRPb0NSN2Rqbl9jRTg1ZTlOZmRYdGpHdUdQQ3J5MGR1T0dJRnQtYjNqbTdLbE1wSEhuSjJHYUFtYUtzVVNFLVBuMjBudU9LZjBMLUZXR3J6NnZaYnNHYUxBS2hyYzROa1VWUW9nUUNEbnh4bTc3YXMwSXdsZw?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T03:24:21Z",
+   "last": "2026-12-30T03:24:21Z"
+  },
+  {
+   "q": "valentino yellow dream",
+   "at": "2026-12-30T03:24:13Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Psst: This Is My Secret Source for Gucci and Valentino on Sale",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3BzM0YtYjBqN25LN2w3N09nNkJ3dTJhTGFGemR2MXZlWWVDWU11akFTNXl5cDB6RExtZ0lNZE84MERiY1lQT2dwNElLNjY2T0k2djUzUkpMYjBZTV9mbEFXY1pHNUtzQXBpQ01xQzRGajFhWEUxX20zS0lZUnJSMTFPbDcxUmV0MlE3OVRkcmUxWGJQTWE0?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T03:24:24Z",
+   "last": "2026-12-30T03:24:24Z"
   }
  ],
- "auto_i": 21,
- "inbox_since": 1798600733765
+ "auto_i": 33,
+ "inbox_since": 1798600914177
 }
