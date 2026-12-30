@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-30T10:07:24Z",
+  "checked": "2026-12-30T12:11:36Z",
   "trips": [
    {
     "depart": "2027-02-18",
@@ -102,17 +102,6 @@
     "to": "MIA"
    },
    {
-    "depart": "2027-02-02",
-    "return": "2027-02-09",
-    "from": "EWR",
-    "price": 121,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0202MIA09021?t=F918015481201801575900000463EWRATLMIA18021940801802217720000394MIAATLEWR_35d43b9d57db172564c5ca976b37a200_9922&search_date=30122026&expected_price_uuid=01a2c574-6c40-8030-ebc5-d7343dce4bcf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Bvzz7FZUJ9lkWuzwjfbaSg&expected_price_source=share&expected_price_currency=usd&expected_price=121&marker=824481",
-    "to": "MIA"
-   },
-   {
     "depart": "2027-01-26",
     "return": "2027-01-27",
     "from": "EWR",
@@ -121,6 +110,17 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2601MIA27011?t=F918009433201800971100000463EWRATLMIA18010708801801094520000394MIAATLEWR_f4b3afc471169aaea538e5f0d52e1780_9994&search_date=29122026&expected_price_uuid=01a2bfbb-330d-8040-641f-cfb627d63bcb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EMlQ6IfXixbCeGwkAok2xw&expected_price_source=share&expected_price_currency=usd&expected_price=122&marker=824481",
+    "to": "MIA"
+   },
+   {
+    "depart": "2027-02-02",
+    "return": "2027-02-09",
+    "from": "EWR",
+    "price": 122,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0202MIA09021?t=F918015481201801575900000463EWRATLMIA18021940801802217720000394MIAATLEWR_35d43b9d57db172564c5ca976b37a200_10004&search_date=30122026&expected_price_uuid=01a2c6ac-0e17-8030-e98a-7b86090f351d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Bvzz7FZUJ9lkWuzwjfbaSg&expected_price_source=share&expected_price_currency=usd&expected_price=122&marker=824481",
     "to": "MIA"
    },
    {
