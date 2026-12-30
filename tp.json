@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-30T08:02:21Z",
+  "checked": "2026-12-30T10:07:24Z",
   "trips": [
    {
     "depart": "2027-02-18",
@@ -157,6 +157,17 @@
     "to": "MIA"
    },
    {
+    "depart": "2027-01-26",
+    "return": "2027-02-05",
+    "from": "JFK",
+    "price": 141,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2601MIA05021?t=AA18009432001800954900000195JFKMIA18018142201801825200000183MIAJFK_1f9d785bbdae635db981d064a8a7de23_11563&search_date=30122026&expected_price_uuid=01a2c63a-c495-8040-abc9-e1f2899f6996&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s408QUgeL7TpplYWi_ohaw&expected_price_source=share&expected_price_currency=usd&expected_price=141&marker=824481",
+    "to": "MIA"
+   },
+   {
     "depart": "2027-02-25",
     "return": "2027-03-03",
     "from": "JFK",
@@ -165,17 +176,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2502MIA03031?t=AA18035817001803594000000205JFKMIA18040929001804104000000185MIALGA_dc1261c65ed78c42c1a2895302285235_11877&search_date=29122026&expected_price_uuid=01a2c421-ce80-8030-e538-939166afcef8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HMJsaW36gV0dNwEimy_bcA&expected_price_source=share&expected_price_currency=usd&expected_price=145&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-01-26",
-    "return": "2027-02-05",
-    "from": "JFK",
-    "price": 147,
-    "airline": "AA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2601MIA05021?t=AA18009432001800954900000195JFKMIA18018142201801825200000183MIAJFK_1f9d785bbdae635db981d064a8a7de23_12006&search_date=26122026&expected_price_uuid=01a2b421-b6de-8040-216f-7b1bdf8b115d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s408QUgeL7TpplYWi_ohaw&expected_price_source=share&expected_price_currency=usd&expected_price=147&marker=824481",
     "to": "MIA"
    },
    {
@@ -2166,7 +2166,7 @@
    "place": null
   },
   "men’s wat": {
-   "checked": "2026-12-30T08:02:21Z",
+   "checked": "2026-12-30T10:07:24Z",
    "place": null
   },
   "alexander mcqueens shoes": {
@@ -2390,15 +2390,15 @@
    "place": null
   },
   "dash cam": {
-   "checked": "2026-12-30T06:37:51Z",
+   "checked": "2026-12-30T10:07:24Z",
    "place": null
   },
   "canali suit": {
-   "checked": "2026-12-30T06:37:51Z",
+   "checked": "2026-12-30T10:07:24Z",
    "place": null
   },
   "ferragamo card holder": {
-   "checked": "2026-12-30T06:37:51Z",
+   "checked": "2026-12-30T10:07:24Z",
    "place": null
   },
   "ferragamo loafers": {
@@ -2518,11 +2518,11 @@
    "place": null
   },
   "crome hearts": {
-   "checked": "2026-12-30T08:02:21Z",
+   "checked": "2026-12-30T10:07:24Z",
    "place": null
   },
   "crime": {
-   "checked": "2026-12-30T08:02:21Z",
+   "checked": "2026-12-30T10:07:24Z",
    "place": null
   },
   "extradose": {
