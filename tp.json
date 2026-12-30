@@ -1,16 +1,16 @@
 {
  "miami": {
-  "checked": "2026-12-30T06:01:07Z",
+  "checked": "2026-12-30T08:02:21Z",
   "trips": [
    {
     "depart": "2027-02-18",
     "return": "2027-02-25",
     "from": "LGA",
-    "price": 84,
+    "price": 82,
     "airline": "F9",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1802MIA25021?t=F918029841001802996040000199LGAMIA18035745001803585600000185MIALGA_c8a4fa4ce6aa5e4c62b07e210255952f_6889&search_date=30122026&expected_price_uuid=01a2c4c7-ab2b-8040-218f-fe56bc2b4b6e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEBFu1y1vu0MpUoGvgr4sg&expected_price_source=share&expected_price_currency=usd&expected_price=84&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC1802MIA25021?t=F918029841001802996040000199LGAMIA18035745001803585600000185MIALGA_c8a4fa4ce6aa5e4c62b07e210255952f_6724&search_date=30122026&expected_price_uuid=01a2c58b-9bbc-8040-6a0b-ace32b27daef&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEBFu1y1vu0MpUoGvgr4sg&expected_price_source=share&expected_price_currency=usd&expected_price=82&marker=824481",
     "to": "MIA"
    },
    {
@@ -2166,7 +2166,7 @@
    "place": null
   },
   "men’s wat": {
-   "checked": "2026-12-30T04:51:43Z",
+   "checked": "2026-12-30T08:02:21Z",
    "place": null
   },
   "alexander mcqueens shoes": {
@@ -2518,11 +2518,11 @@
    "place": null
   },
   "crome hearts": {
-   "checked": "2026-12-30T04:46:16Z",
+   "checked": "2026-12-30T08:02:21Z",
    "place": null
   },
   "crime": {
-   "checked": "2026-12-30T04:46:16Z",
+   "checked": "2026-12-30T08:02:21Z",
    "place": null
   },
   "extradose": {
