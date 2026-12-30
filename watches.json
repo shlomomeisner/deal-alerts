@@ -29,7 +29,7 @@
     }
    ],
    "news_at": "2026-12-30T03:03:27Z",
-   "last": "2026-12-30T03:03:27Z"
+   "last": "2026-12-30T04:53:47Z"
   },
   {
    "q": "Miken freak bat",
@@ -139,7 +139,7 @@
     }
    ],
    "news_at": "2026-12-30T03:08:55Z",
-   "last": "2026-12-30T03:08:55Z"
+   "last": "2026-12-30T04:53:53Z"
   },
   {
    "q": "New yor",
@@ -200,8 +200,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T00:54:43Z",
-   "last": "2026-12-30T03:08:52Z"
+   "news_at": "2026-12-30T04:53:52Z",
+   "last": "2026-12-30T04:53:52Z"
   },
   {
    "q": "Start weitzman boots",
@@ -226,7 +226,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T03:08:57Z",
-   "last": "2026-12-30T03:08:57Z"
+   "last": "2026-12-30T04:53:55Z"
   },
   {
    "q": "Tods shoe",
@@ -869,7 +869,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T03:03:28Z",
-   "last": "2026-12-30T03:03:28Z"
+   "last": "2026-12-30T04:53:49Z"
   },
   {
    "q": "Alexander mcq",
@@ -1497,8 +1497,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T01:01:23Z",
-   "last": "2026-12-30T03:09:02Z"
+   "news_at": "2026-12-30T04:53:57Z",
+   "last": "2026-12-30T04:53:57Z"
   },
   {
    "q": "girls sequin hat",
@@ -1506,17 +1506,24 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T01:01:26Z",
-   "last": "2026-12-30T03:09:04Z"
+   "news_at": "2026-12-30T04:53:59Z",
+   "last": "2026-12-30T04:53:59Z"
   },
   {
    "q": "rainbow earmuffs",
    "at": "2026-12-29T17:48:54Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T01:01:28Z",
-   "last": "2026-12-30T03:09:06Z"
+   "news": [
+    {
+     "title": "Butterfly Rainbow (Large, H7-1) (2020) by Damien Hirst - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoRUhBN0t1dXBSRXhSSU9ELVBJc3gyUFFNTG9UZUhJOEZRbzZ4Q1Z1b3R0VDc3TE16QmZhOTU2a1kxUDFUVXBubmdKV09WUzVVS0RsSFFNRFJJeXg4NlI3cWFqQWIyalM1QzlDLUVoSlVORks4eUZpQ0dydnFzUnc?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T04:54:01Z",
+   "last": "2026-12-30T04:54:01Z"
   },
   {
    "q": "unicorn earmuffs",
@@ -3006,6 +3013,6 @@
    "last": "2026-12-30T04:17:30Z"
   }
  ],
- "auto_i": 36,
- "inbox_since": 1798606085171
+ "auto_i": 48,
+ "inbox_since": 1798606321335
 }
