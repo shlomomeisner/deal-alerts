@@ -2146,7 +2146,7 @@
    "place": null
   },
   "espresso machi ea": {
-   "checked": "2026-12-30T09:07:58Z",
+   "checked": "2026-12-30T12:17:51Z",
    "place": null
   },
   "moncler men": {
@@ -2510,11 +2510,11 @@
    "place": null
   },
   "gotrax cosmos": {
-   "checked": "2026-12-30T08:51:21Z",
+   "checked": "2026-12-30T12:17:51Z",
    "place": null
   },
   "soundlink flex": {
-   "checked": "2026-12-30T08:51:21Z",
+   "checked": "2026-12-30T12:17:51Z",
    "place": null
   },
   "crome hearts": {
@@ -3450,7 +3450,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-30T10:18:24Z",
+  "checked": "2026-12-30T12:17:51Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -3629,6 +3629,17 @@
     "to": "MCO"
    },
    {
+    "depart": "2027-02-01",
+    "return": "2027-02-06",
+    "from": "LGA",
+    "price": 128,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0102MCO06021?t=F918014634001801474080000178LGAMCO18018999001801942980000718MCOATLLGA_0b2769521108323fcde0187426cb8f1b_10496&search_date=30122026&expected_price_uuid=01a2c6a5-8c78-8030-a6f5-240359f4fb1c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=w1cFWS8nF6PgDU2J28Gy1g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=128&marker=824481",
+    "to": "MCO"
+   },
+   {
     "depart": "2027-01-24",
     "return": "2027-01-25",
     "from": "LGA",
@@ -3659,17 +3670,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC0602FLL09021?t=F918019526401801991820000653EWRATLFLL18021528001802190540000629FLLDTWLGA_1df2776bba08f395bee006164c8714e7_11233&search_date=30122026&expected_price_uuid=01a2c47c-4c76-8031-23b9-c09a9f438369&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SWO60PsKPgCt9-lMJJEBxg&expected_price_source=share&expected_price_currency=usd&expected_price=137&marker=824481",
-    "to": "FLL"
-   },
-   {
-    "depart": "2027-01-23",
-    "return": "2027-01-24",
-    "from": "LGA",
-    "price": 137,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2301FLL24011?t=B618006840001800695340000189LGAFLL18007837201800793800000168FLLLGA_2d7b1da8353f11a21be2266add2eca9d_11242&search_date=29122026&expected_price_uuid=01a2c42c-7186-8040-297e-d358baec3a35&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QqLf_8DpIc1ymssE47DkGg&expected_price_source=share&expected_price_currency=usd&expected_price=137&marker=824481",
     "to": "FLL"
    },
    {
