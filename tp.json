@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-30T17:25:56Z",
+  "checked": "2026-12-30T19:26:34Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -316,6 +316,17 @@
     "to": "CUN"
    },
    {
+    "depart": "2027-02-04",
+    "return": "2027-02-08",
+    "from": "LGA",
+    "price": 351,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0402CUN08021?t=AM18017747401801823400000811LGADFWCUN18021192001802177100000965CUNMEXJFK_7715f5b43db166dfe197e4cafa1c20e9_29134&search_date=30122026&expected_price_uuid=01a2c850-7fdb-8031-6faf-28cc9300ea71&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4iNf4Lnn41lZGceY1APOgA&expected_price_source=share&expected_price_currency=usd&expected_price=351&marker=824481",
+    "to": "CUN"
+   },
+   {
     "depart": "2027-01-16",
     "return": "2027-01-23",
     "from": "LGA",
@@ -324,17 +335,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC1601CUN23011?t=AM18001329001800185640000879LGADFWCUN18007294201800794700001088CUNMEXJFK_6da22797343a42bcfc58810d58cfaab3_28865&search_date=30122026&expected_price_uuid=01a2c63c-129d-8040-2785-356799d1495c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wAJhxp2dfYnquqDcNJl0fQ&expected_price_source=share&expected_price_currency=usd&expected_price=352&marker=824481",
-    "to": "CUN"
-   },
-   {
-    "depart": "2027-02-04",
-    "return": "2027-02-08",
-    "from": "LGA",
-    "price": 353,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0402CUN08021?t=AM18017747401801823400000811LGADFWCUN18021156001802177100001025CUNMEXJFK_d8520ee4ad85d1aa1ad963151519e635_29069&search_date=29122026&expected_price_uuid=01a2c21f-fff8-8030-ea68-d795a98e6a23&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9sSgsSm4GCOnhKN4vC0bIw&expected_price_source=share&expected_price_currency=usd&expected_price=353&marker=824481",
     "to": "CUN"
    },
    {
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-30T17:25:56Z",
+  "checked": "2026-12-30T19:26:34Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -2188,15 +2188,15 @@
    "place": null
   },
   "men’s wat": {
-   "checked": "2026-12-30T17:25:56Z",
+   "checked": "2026-12-30T19:26:34Z",
    "place": null
   },
   "alexander mcqueens shoes": {
-   "checked": "2026-12-30T17:25:56Z",
+   "checked": "2026-12-30T19:26:34Z",
    "place": null
   },
   "alexander mcquu": {
-   "checked": "2026-12-30T17:25:56Z",
+   "checked": "2026-12-30T19:26:34Z",
    "place": null
   },
   "mens coats size large": {
@@ -2280,7 +2280,7 @@
    "place": null
   },
   "mens cloudtilt eclipse black": {
-   "checked": "2026-12-30T17:25:56Z",
+   "checked": "2026-12-30T19:26:34Z",
    "place": null
   },
   "waxed coat": {
@@ -2540,11 +2540,11 @@
    "place": null
   },
   "crome hearts": {
-   "checked": "2026-12-30T17:25:56Z",
+   "checked": "2026-12-30T19:26:34Z",
    "place": null
   },
   "crime": {
-   "checked": "2026-12-30T17:25:56Z",
+   "checked": "2026-12-30T19:26:34Z",
    "place": null
   },
   "extradose": {
@@ -2994,7 +2994,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-30T17:25:56Z",
+  "checked": "2026-12-30T19:26:34Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -3098,11 +3098,11 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-30T17:25:56Z",
+  "checked": "2026-12-30T19:26:34Z",
   "trips": []
  },
  "la": {
-  "checked": "2026-12-30T17:25:56Z",
+  "checked": "2026-12-30T19:26:34Z",
   "trips": [
    {
     "depart": "2027-01-14",
@@ -3327,7 +3327,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-30T17:25:56Z",
+  "checked": "2026-12-30T19:26:34Z",
   "trips": [
    {
     "depart": "2027-01-25",
