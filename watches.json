@@ -437,8 +437,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T13:39:15Z",
-   "last": "2026-12-30T15:40:51Z"
+   "news_at": "2026-12-30T17:42:18Z",
+   "last": "2026-12-30T17:42:18Z"
   },
   {
    "q": "Alexander mcq",
@@ -1060,7 +1060,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T15:40:54Z",
-   "last": "2026-12-30T15:40:54Z"
+   "last": "2026-12-30T17:42:20Z"
   },
   {
    "q": "girls sequin hat",
@@ -1069,7 +1069,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T15:40:56Z",
-   "last": "2026-12-30T15:40:56Z"
+   "last": "2026-12-30T17:42:23Z"
   },
   {
    "q": "rainbow earmuffs",
@@ -1078,7 +1078,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T15:40:58Z",
-   "last": "2026-12-30T15:40:58Z"
+   "last": "2026-12-30T17:42:25Z"
   },
   {
    "q": "unicorn earmuffs",
@@ -1094,7 +1094,7 @@
     }
    ],
    "news_at": "2026-12-30T15:47:07Z",
-   "last": "2026-12-30T15:47:07Z"
+   "last": "2026-12-30T17:42:28Z"
   },
   {
    "q": "hearts pom-pom hat",
@@ -1440,12 +1440,6 @@
      "exact": true
     },
     {
-     "title": "Best smartwatch deal: Garmin vívoactive 5 is 44% off",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sUUNaTU9IcldqbF9sOWo4RExnVjEzdndhYjRoNUtCSV9aNUl6T19nWkE4bXQyaUdfcnJBemN6UjNNaXJScmc4TUlRMjd0a0FPZDdtaEV2cm82M0JjUDF0V0RLOUlXeVFH?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
      "title": "The Garmin smartwatch with unlimited battery life is now just $250 thanks to a steep 44% discount",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT2I3Ym1oUi0wV29SVlFCZkJ4eHFhVnJ6THRQM052a3A4bThuYldTcDNEeTgzV2ZJc1JYLVo0d3d0RkJ5cDItT0FiVGVMNExIVWhNSDZMdmJ2ZjZhQ2RjWHNhTnFFOVhIMV9IaXdKZTN6LVpiajRWcG8tZ3diN1I1SzR0Z1FhSTg4THQ4SWZMdHFGTWZBeUdxd0ZSTmQ?oc=5",
      "upcoming": false,
@@ -1468,19 +1462,32 @@
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTkMxeXA5bk9RSWNWT1Q5NGFyVW84Sm1FbUk1TElqZjhkUWNtZC1acnNJSGtGRFVSM2lKTkJONlBWeWoxckQ3Q1VKY2M0MlMtOGNteVFlM3hqOTZPcUZmSFF0elNKbW9xdGFpS3dCRGt0R204LWlIZm9mNGFYcGR3N2ZfTkQ0eGl5WS1zRUlQME53Xzc3RkdDV0poajI0djVyR1BYMEJ0M29DUGJ1eEk5aWw0QTI?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "Garmin's AMOLED Forerunner 265 running watch is 33% off",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5MDhzZ2RnOGx4ZTNWQ1VFeGgxRF9yNU9wVlotTkxGMnhqTExCOFJUU095X2pnd0FVRHh6Z0ZqaXpWUEw0UER6Q2Mtd0JmR1RtYnRNamZCZXJMd3EwaXlNc0pjek9BMlo0Z29KUzFtWkF1WmxTMU53?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-30T13:39:10Z",
-   "last": "2026-12-30T15:40:47Z"
+   "news_at": "2026-12-30T17:42:13Z",
+   "last": "2026-12-30T17:42:13Z"
   },
   {
    "q": "weather radio",
    "at": "2026-12-29T19:23:32Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T13:39:13Z",
-   "last": "2026-12-30T15:40:50Z"
+   "news": [
+    {
+     "title": "Prep for wintry weather with 39% off the Honeywell Home Smart Color Thermostat",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXRUT3NDTzBGVXE4WmZoYXZCM2V3NFFYUnRrWVVneXdaZGtuZDJCZEVaY25nUWZLZ0ZhZ3JpcWVxc25kNHp0TjZRTmV2YnpSUUFaZkxFQ3VvM0dyMEtnbl9wa1Q2VTFvcHU2b0VpMElCTExRa0t0aDNzUGhBWl9FdQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T17:42:16Z",
+   "last": "2026-12-30T17:42:16Z"
   },
   {
    "q": "coffee pods",
@@ -2123,8 +2130,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T13:44:57Z",
-   "last": "2026-12-30T15:46:59Z"
+   "news_at": "2026-12-30T17:42:26Z",
+   "last": "2026-12-30T17:42:26Z"
   },
   {
    "q": "traeger",
@@ -2993,6 +3000,6 @@
    "last": "2026-12-30T16:28:30Z"
   }
  ],
- "auto_i": 108,
+ "auto_i": 120,
  "inbox_since": 1798651717670
 }
