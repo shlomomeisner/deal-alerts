@@ -63,7 +63,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T08:17:50Z",
-   "last": "2026-12-30T08:17:50Z"
+   "last": "2026-12-30T10:10:14Z"
   },
   {
    "q": "Start weitzman boots",
@@ -87,8 +87,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T06:40:33Z",
-   "last": "2026-12-30T08:23:30Z"
+   "news_at": "2026-12-30T10:10:16Z",
+   "last": "2026-12-30T10:10:16Z"
   },
   {
    "q": "Tods shoe",
@@ -756,8 +756,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T06:40:31Z",
-   "last": "2026-12-30T08:17:48Z"
+   "news_at": "2026-12-30T10:10:12Z",
+   "last": "2026-12-30T10:10:12Z"
   },
   {
    "q": "Alexander mcq",
@@ -1367,7 +1367,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T08:23:33Z",
-   "last": "2026-12-30T08:23:33Z"
+   "last": "2026-12-30T10:10:17Z"
   },
   {
    "q": "girls sequin hat",
@@ -1376,7 +1376,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T08:23:35Z",
-   "last": "2026-12-30T08:23:35Z"
+   "last": "2026-12-30T10:10:19Z"
   },
   {
    "q": "rainbow earmuffs",
@@ -1385,7 +1385,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T08:23:38Z",
-   "last": "2026-12-30T08:23:38Z"
+   "last": "2026-12-30T10:10:21Z"
   },
   {
    "q": "unicorn earmuffs",
@@ -1772,24 +1772,17 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-30T06:40:25Z",
-   "last": "2026-12-30T08:17:44Z"
+   "news_at": "2026-12-30T10:10:07Z",
+   "last": "2026-12-30T10:10:07Z"
   },
   {
    "q": "weather radio",
    "at": "2026-12-29T19:23:32Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "Prep for wintry weather with 39% off the Honeywell Home Smart Color Thermostat",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXRUT3NDTzBGVXE4WmZoYXZCM2V3NFFYUnRrWVVneXdaZGtuZDJCZEVaY25nUWZLZ0ZhZ3JpcWVxc25kNHp0TjZRTmV2YnpSUUFaZkxFQ3VvM0dyMEtnbl9wa1Q2VTFvcHU2b0VpMElCTExRa0t0aDNzUGhBWl9FdQ?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-30T06:40:29Z",
-   "last": "2026-12-30T08:17:46Z"
+   "news": [],
+   "news_at": "2026-12-30T10:10:11Z",
+   "last": "2026-12-30T10:10:11Z"
   },
   {
    "q": "coffee pods",
@@ -2904,6 +2897,6 @@
    "last": "2026-12-30T09:05:17Z"
   }
  ],
- "auto_i": 141,
+ "auto_i": 153,
  "inbox_since": 1798624684412
 }
