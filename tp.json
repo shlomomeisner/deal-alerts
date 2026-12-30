@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-30T21:29:44Z",
+  "checked": "2026-12-30T23:34:49Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-30T21:29:44Z",
+  "checked": "2026-12-30T23:34:49Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -1717,7 +1717,7 @@
    "place": null
   },
   "ale": {
-   "checked": "2026-12-30T19:51:29Z",
+   "checked": "2026-12-30T23:34:49Z",
    "place": null
   },
   "paj": {
@@ -2368,11 +2368,11 @@
    "place": null
   },
   "girls sequin hat": {
-   "checked": "2026-12-30T19:51:29Z",
+   "checked": "2026-12-30T23:34:49Z",
    "place": null
   },
   "girls earmuffs": {
-   "checked": "2026-12-30T19:51:29Z",
+   "checked": "2026-12-30T23:34:49Z",
    "place": null
   },
   "ferragamo tie": {
@@ -2436,19 +2436,19 @@
    "place": null
   },
   "two-way radio": {
-   "checked": "2026-12-30T19:51:29Z",
+   "checked": "2026-12-30T23:34:49Z",
    "place": null
   },
   "escort max 4": {
-   "checked": "2026-12-30T19:51:29Z",
+   "checked": "2026-12-30T23:34:49Z",
    "place": null
   },
   "garmin dash cam": {
-   "checked": "2026-12-30T19:51:29Z",
+   "checked": "2026-12-30T23:34:49Z",
    "place": null
   },
   "weather radio": {
-   "checked": "2026-12-30T19:51:29Z",
+   "checked": "2026-12-30T23:34:49Z",
    "place": null
   },
   "vertuo pop": {
@@ -3018,7 +3018,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-30T21:29:44Z",
+  "checked": "2026-12-30T23:34:49Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -3122,11 +3122,11 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-30T21:29:44Z",
+  "checked": "2026-12-30T23:34:49Z",
   "trips": []
  },
  "la": {
-  "checked": "2026-12-30T21:29:44Z",
+  "checked": "2026-12-30T23:34:49Z",
   "trips": [
    {
     "depart": "2027-01-14",
@@ -3283,6 +3283,17 @@
     "to": "LAX"
    },
    {
+    "depart": "2027-01-14",
+    "return": "2027-01-19",
+    "from": "JFK",
+    "price": 269,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC1401LAX19011?t=AA17999136001799926140000389JFKLAX18003670801800397740000331LAXJFK_6911abc3c6cbe5d8955295aa1c9083a5_22292&search_date=30122026&expected_price_uuid=01a2c905-d87b-8030-a7e3-4ab76ea81ad7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UxcpwZYk5LqMu3szfBD7Jg&expected_price_source=share&expected_price_currency=usd&expected_price=269&marker=824481",
+    "to": "LAX"
+   },
+   {
     "depart": "2027-01-19",
     "return": "2027-01-24",
     "from": "JFK",
@@ -3336,22 +3347,11 @@
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2201LAX24011?t=AA18006090001800621060000381JFKLAX18008334601800863940000328LAXJFK_b71dd88a5478f455b976f3ccaff1b6cc_23863&search_date=30122026&expected_price_uuid=01a2c63b-a72b-8040-a1e4-2b000b6ac651&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0E5LuozAB4-gOKEeH_U9YQ&expected_price_source=share&expected_price_currency=usd&expected_price=291&marker=824481",
     "to": "LAX"
-   },
-   {
-    "depart": "2027-01-15",
-    "return": "2027-01-18",
-    "from": "JFK",
-    "price": 292,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1501LAX18011?t=B618000215401800033660000382JFKLAX18003167401800347400000331LAXJFK_a5face3037dd2b39a816bc0646790699_23917&search_date=30122026&expected_price_uuid=01a2c5bb-6944-8040-2c4d-3a33b7de20ca&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uJ5z4u9VxkyIHDTExJfW_w&expected_price_source=share&expected_price_currency=usd&expected_price=292&marker=824481",
-    "to": "LAX"
    }
   ]
  },
  "caribbean": {
-  "checked": "2026-12-30T21:29:44Z",
+  "checked": "2026-12-30T23:34:49Z",
   "trips": [
    {
     "depart": "2027-01-25",
