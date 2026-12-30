@@ -2210,7 +2210,7 @@
    "place": null
   },
   "bugatchi duffle": {
-   "checked": "2026-12-30T02:09:28Z",
+   "checked": "2026-12-30T04:09:46Z",
    "place": null
   },
   "cole haan car coat": {
@@ -2607,6 +2607,34 @@
   },
   "nexkcklae": {
    "checked": "2026-12-30T03:52:18Z",
+   "place": null
+  },
+  "10502b": {
+   "checked": "2026-12-30T04:09:46Z",
+   "place": null
+  },
+  "frigidaire wine": {
+   "checked": "2026-12-30T04:09:46Z",
+   "place": null
+  },
+  "nutrichef": {
+   "checked": "2026-12-30T04:09:46Z",
+   "place": null
+  },
+  "newair": {
+   "checked": "2026-12-30T04:09:46Z",
+   "place": null
+  },
+  "euhomy": {
+   "checked": "2026-12-30T04:09:46Z",
+   "place": null
+  },
+  "ivation": {
+   "checked": "2026-12-30T04:09:46Z",
+   "place": null
+  },
+  "rovsun": {
+   "checked": "2026-12-30T04:09:46Z",
    "place": null
   }
  },
@@ -3394,7 +3422,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-30T02:09:28Z",
+  "checked": "2026-12-30T04:09:46Z",
   "trips": [
    {
     "depart": "2027-02-03",
@@ -3427,17 +3455,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1601MCO23011?t=F918000810001800091680000178LGAMCO18007278601800737940000168MCOLGA_1f284b4a8bf8e924460f1671741b72a9_5837&search_date=27122026&expected_price_uuid=01a2b806-24bb-8040-6f21-43a4f2165d9a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PiH4AE3KDkmYx18dZ46SpQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=71&marker=824481",
-    "to": "MCO"
-   },
-   {
-    "depart": "2027-01-19",
-    "return": "2027-01-22",
-    "from": "EWR",
-    "price": 73,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1901MCO22011?t=F918003960001800406320000172EWRMCO18006429601800653340000173MCOEWR_8c2ab6cd963ff88cb13506c0383b9a4b_5947&search_date=27122026&expected_price_uuid=01a2b8c0-09da-8040-aa21-489c6f7a16c8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=VSXsiTkzSIg4zu1H0lHV6g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=73&marker=824481",
     "to": "MCO"
    },
    {
@@ -3515,6 +3532,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC3101MCO02021?t=F918013770001801387680000178LGAMCO18015918601801601940000168MCOLGA_fccc7f2b557852c647378db841ec74f4_8017&search_date=27122026&expected_price_uuid=01a2b54b-79e5-8040-2879-a02945be6c3b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kYitE98bUSPYlMoz8C5eQw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=98&marker=824481",
+    "to": "MCO"
+   },
+   {
+    "depart": "2027-02-25",
+    "return": "2027-03-04",
+    "from": "LGA",
+    "price": 99,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2502MCO04031?t=F918035370001803547680000178LGAMCO18041846401804195020000173MCOEWR_4b54c137822309620a0da8c2624b7372_8123&search_date=29122026&expected_price_uuid=01a2c1c8-808c-8031-6678-dd78a9e40a94&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=I0AAvFrz-s3j9MFrWPeobw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=99&marker=824481",
     "to": "MCO"
    },
    {

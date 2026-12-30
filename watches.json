@@ -4,113 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Lego",
-   "at": "2026-12-24T19:41:30Z",
-   "done": 0,
-   "watch": true,
-   "news": [
-    {
-     "title": "Is there a LEGO sale right now?",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE04U0hoZkdDQVRvVkhvZ2VUTXdMdjNBLXJyUExNeUEwaF9EUDdBWXJnYWotSjRrRTFZNWtlcDhIZnoyYndMX3ozeFhR?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "LEGO Christmas Sale Is Live! Up to 50% Off – 68 Sets Newly Discounted, Including Many Exclusives",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNaWlFVDlmT0NleWRaVWFUdHpIbHhoQWtualB2Rkxkb2JOM0xBY2NxSlhJQUVyaHdtVXBWUFJfSWhBYU5Mdk1ENVVPR0gycDBHVGVhUVJkX3YyNWljNGloVG03MA?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "New LEGO Pokémon Set With 2,386-Piece Trainer Ball Gets $60 Price Cut Before 2027",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTjJJYXRhOHdkZm1ncnZaZWlrRkdnNXl5M0FHV1ptXzJiZVBwTzNKaHdOelVrR1ZBVDJKTVNuSm94TmtnOGxaWTU3OF9fbVV2LXpESm8tVDd4cnRzalFSODdvenotaS1lU1RjNVZnYUNsYzhlYXc2cXY3LWhubk1sNVI5am5PZjgwTGZaY1k0dEZudzNYc0Y0Uw?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "35 LEGO Sets On Sale on Amazon for Up to 51% Off",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMmh0MjNmX1hwZXozZzJ3Yzk5dDRlc090V01oVEh5dzBiMExMUlVENkJUQmhMTzFrcWtyVDBrNkROelVPRTN6ZVN4V3pNMzREVlp4M0tnS3dMcWtqTHU5SjFHQVpEcTVsT2FZS1ZrRlZWR2pwa3Nra2VMS21hYU5ndWdxazU0U09kbXlyczRPTm9mT3M1?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "This 831-piece Lego Pokémon Umbreon vs. Garchomp set is 20% off at Amazon — just bring your own SMART Brick",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IYVVjNFZOblZieGhLRTFnZEZfdEd6THpvRTI3WTZxc0dPVkFXNXZLZVRKVkczdllVQ2VrR2MtRTRMcEJyX1VfNHNFVDB6VFJIb29HanJYZDVWYUx0V3Y2amZMeVZwX2t1aWx3MGVScUg0RnU4LVE?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "LEGO End of Year 2026 Sale Live on LEGO Shop",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13d05ReVY1T3ZRTFVRZHlwV3lSOXY3LWNucGpnaW9CZGpndHVHaTdQbjByTWJMb1hEWVNzQVhubjM2UExPOFRUUVFSaG5YWlBzekxCb1BlV2FNZG9sbnV4T3NnZUdyT1RKYS16NmpES3BTMTlFb1ZJXzJiTDB6dw?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-30T03:56:02Z",
-   "last": "2026-12-30T03:56:02Z"
-  },
-  {
-   "q": "Goldenhoo",
-   "at": "2026-12-24T19:41:30Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T01:53:50Z",
-   "last": "2026-12-30T04:01:28Z"
-  },
-  {
-   "q": "Goldengoos",
-   "at": "2026-12-24T19:41:30Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T01:14:14Z",
-   "last": "2026-12-30T03:19:10Z"
-  },
-  {
-   "q": "Goldengoo",
-   "at": "2026-12-24T19:41:30Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T01:14:19Z",
-   "last": "2026-12-30T03:24:24Z"
-  },
-  {
-   "q": "Shabbos dress",
-   "at": "2026-12-24T19:46:31Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T03:49:37Z",
-   "last": "2026-12-30T03:49:37Z"
-  },
-  {
-   "q": "Shabbos show",
-   "at": "2026-12-24T19:46:31Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T02:28:29Z",
-   "last": "2026-12-30T02:28:29Z"
-  },
-  {
-   "q": "Golden goo",
-   "at": "2026-12-24T19:46:31Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "The valuation of the Golden State Group limited partner sale appears relatively modest when contrasted with the $10.5 billion NBA expansion",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNVTcybXdfU2pidVZtUU1NYUJpVDBDTkVSOUkyS1RWcDFHUWl2dTJPTVVCaUtjM0ZqTVlyVVJ2XzJQUTlUa1ZKSFhpYUItZjhEQml5cmdUTVo0TjNLS3A0RndOVWZrQkVlWHpoQW5ta2VZTTF0bFB6U3NkMjZyZ1laQi1HVGFOX2N2bDFXZ3VOWHJLTG80bDQwNVItdDlDSE13Smp3Z3hFUU1YalZQRHFXR2l4b2R4MjlIQXNxc2hGWjFKdUsxemw5TE9KVmh1eWJEdFp6dlNfcWlNb2RVX3JGLXg3eTU0YVplTkhoR1RxQmxpSVE4a0NzTkp5bUVkWTJ3Q3pxNWhhOHZURktEb0laUjFCbzBCdjZtNXpGRnJSMA?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-30T03:34:20Z",
-   "last": "2026-12-30T03:34:20Z"
-  },
-  {
    "q": "Alexander mcquuens",
    "at": "2026-12-24T19:51:26Z",
    "done": 0,
@@ -985,8 +878,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T00:03:48Z",
-   "last": "2026-12-30T02:00:10Z"
+   "news_at": "2026-12-30T04:06:59Z",
+   "last": "2026-12-30T04:06:59Z"
   },
   {
    "q": "Thiago",
@@ -3048,8 +2941,78 @@
    ],
    "news_at": "2026-12-30T03:49:33Z",
    "last": "2026-12-30T03:49:33Z"
+  },
+  {
+   "q": "ivation",
+   "at": "2026-12-30T04:06:48Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T04:06:50Z",
+   "last": "2026-12-30T04:06:50Z"
+  },
+  {
+   "q": "rovsun",
+   "at": "2026-12-30T04:06:48Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T04:06:50Z",
+   "last": "2026-12-30T04:06:50Z"
+  },
+  {
+   "q": "euhomy",
+   "at": "2026-12-30T04:06:48Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T04:06:51Z",
+   "last": "2026-12-30T04:06:51Z"
+  },
+  {
+   "q": "newair",
+   "at": "2026-12-30T04:06:48Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T04:06:53Z",
+   "last": "2026-12-30T04:06:53Z"
+  },
+  {
+   "q": "nutrichef",
+   "at": "2026-12-30T04:06:48Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T04:06:55Z",
+   "last": "2026-12-30T04:06:55Z"
+  },
+  {
+   "q": "frigidaire wine",
+   "at": "2026-12-30T04:06:48Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Frigidaire's Mini Fridge Is 44% Off at Walmart, and It's the 'Perfect Size' for a Garage",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1g3N1FuQm9neFRkT2t0UTlmMk9SZXE4RzExc0ZHMnNHZlRYQjZmUnV2Z2JycWEzZ1hJcW9QNXFPZnZfRmFVUlRGd0VSOGZtRlJtSml4bnBVRW5JWGVzdjB2QUZUM0lOR2RqQ1JVMU44RzRDeG5NU0JoR0lvM3FaeUJTNUJDMFVJT0tlOVRQYXlUbjFSQVpn?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T04:06:57Z",
+   "last": "2026-12-30T04:06:57Z"
+  },
+  {
+   "q": "10502b",
+   "at": "2026-12-30T04:06:48Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T04:06:58Z",
+   "last": "2026-12-30T04:06:58Z"
   }
  ],
- "auto_i": 117,
- "inbox_since": 1798603164417
+ "auto_i": 129,
+ "inbox_since": 1798603391907
 }
