@@ -1397,7 +1397,7 @@
    "place": null
   },
   "canada goose": {
-   "checked": "2026-12-29T22:37:28Z",
+   "checked": "2026-12-30T00:39:49Z",
    "place": null
   },
   "on clouds": {
@@ -1777,11 +1777,11 @@
    "place": null
   },
   "fpv dro": {
-   "checked": "2026-12-29T22:37:28Z",
+   "checked": "2026-12-30T00:39:49Z",
    "place": null
   },
   "fpv drones": {
-   "checked": "2026-12-29T22:37:28Z",
+   "checked": "2026-12-30T00:39:49Z",
    "place": null
   },
   "drones": {
@@ -2032,7 +2032,7 @@
    "place": null
   },
   "rudsak dallas sr": {
-   "checked": "2026-12-29T22:37:28Z",
+   "checked": "2026-12-30T00:39:49Z",
    "place": "Rudsak Dallas sr",
    "code": "DFW",
    "trips": [
@@ -2089,17 +2089,6 @@
      "stops": 1,
      "stops_back": 1,
      "url": "https://www.aviasales.com/search/NYC1801DFW22011?t=F918002538001800351420001687LGAMCODFW18006222601800646980000352DFWATLLGA_fee8e92aa245feee22417a23358ef0b1_15580&search_date=24122026&expected_price_uuid=01a2a86c-efd0-8031-246a-8922395caffc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UpyMvqufb4yMxS9_dax9oA&expected_price_source=share&expected_price_currency=usd&expected_price=190&marker=824481",
-     "to": "DFW"
-    },
-    {
-     "depart": "2026-12-30",
-     "return": "2027-01-09",
-     "from": "LGA",
-     "price": 304,
-     "airline": "F9",
-     "stops": 0,
-     "stops_back": 1,
-     "url": "https://www.aviasales.com/search/NYC3012DFW09011?t=F917986626001798674000000250LGADFW17994740401799523780000769DFWATLLGA_6c654567dfde005bb30699f5ded5ae92_24924&search_date=24122026&expected_price_uuid=01a2a9e7-39c5-8040-211c-0383063c2c06&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pQCC8QiRe4HDaZFsqcZ_AA&expected_price_source=share&expected_price_currency=usd&expected_price=304&marker=824481",
      "to": "DFW"
     },
     {
