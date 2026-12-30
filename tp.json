@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-30T12:11:36Z",
+  "checked": "2026-12-30T14:15:43Z",
   "trips": [
    {
     "depart": "2027-02-18",
@@ -182,11 +182,11 @@
     "depart": "2027-01-31",
     "return": "2027-02-03",
     "from": "EWR",
-    "price": 148,
+    "price": 145,
     "airline": "AA",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC3101MIA03021?t=AA18013980001801409940000199EWRMIA18016686001801679340000179MIALGA_aec78d2ecee4d3f029ea83c15246c7b0_12262&search_date=24122026&expected_price_uuid=01a2a735-817e-8040-2288-cac702adccbe&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LCCmUBBFWgBLKd8U3dx3uw&expected_price_source=share&expected_price_currency=usd&expected_price=148&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC3101MIA03021?t=AA18013824001801394400000200EWRMIA18016379401801648740000180MIALGA_2f43b1f0ce0b9bbbba5420b6b0d9f5a5_11890&search_date=30122026&expected_price_uuid=01a2c709-7fa5-8040-a9e4-fb3b4d03e787&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xXULXwMBVyrWttG0JVptNA&expected_price_source=share&expected_price_currency=usd&expected_price=145&marker=824481",
     "to": "MIA"
    },
    {
@@ -2498,15 +2498,15 @@
    "place": null
   },
   "gotrax g3 max": {
-   "checked": "2026-12-30T10:40:24Z",
+   "checked": "2026-12-30T14:15:43Z",
    "place": null
   },
   "ray-ban meta": {
-   "checked": "2026-12-30T10:40:24Z",
+   "checked": "2026-12-30T14:15:43Z",
    "place": null
   },
   "bose quietcomfort sandstone": {
-   "checked": "2026-12-30T10:40:24Z",
+   "checked": "2026-12-30T14:15:43Z",
    "place": null
   },
   "gotrax cosmos": {
@@ -2667,6 +2667,18 @@
   },
   "milwaukee pruning": {
    "checked": "2026-12-30T14:05:45Z",
+   "place": null
+  },
+  "comicics": {
+   "checked": "2026-12-30T14:15:43Z",
+   "place": null
+  },
+  "sefurim": {
+   "checked": "2026-12-30T14:15:43Z",
+   "place": null
+  },
+  "judai": {
+   "checked": "2026-12-30T14:15:43Z",
    "place": null
   }
  },
