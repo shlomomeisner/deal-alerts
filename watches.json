@@ -4,198 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Tods shoe",
-   "at": "2026-12-25T04:26:50Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T15:09:48Z",
-   "last": "2026-12-30T15:09:48Z"
-  },
-  {
-   "q": "Drones",
-   "at": "2026-12-25T04:36:27Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "FCC Bans Import and Sale of XTRA Cameras and WaveGo Drones",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Pa1M4anlTcmtHaTBGN1ZINkNua0VUenBzLVgtVTczZ25aSlJEcUtXanhDZDFmWWZXZm54TXVJM1pKZXRBTzZPZzlMdVBfLXMtdzAxUnlKamhMSGRud0NMLUE1SldyQ3pWaVhjbXVIZllKWTAyOVAzWGx3?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-30T12:27:14Z",
-   "last": "2026-12-30T14:23:42Z"
-  },
-  {
-   "q": "Dji. Me",
-   "at": "2026-12-25T04:36:27Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "DJI Pocket 3's 20% Off Mic Bundle Costs the Same as Its Parts",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTEVmaXp0YmpDV2pMdEluTVVzOUl6MmZQZkxwREJNZGc2WnBUaVd5LUdnUjZJbzJIcXNrTzBaNjNoRllXd2prZWMyUHRtZm1tQXNYeXpaUFFDNjNXSlRGVWZTdTBLWHBGQ1AxOFBhUy1Qdnh6VWxyaDljZnZLemd2Szl1QW5PQzhCSDF6Slk1VWo3NG9RRDZN?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "DJI’s new Osmo 360 II just got its first big discount",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUUFRT0ZGYU9rdFdnYkxxZnQ5dko1OGpfNFNWX0FqWXZDcDdCRHRJT0w1OXdQLUFPLVAzbnhERW45clJhT3l2SnpDVENLalpKN2tPY2FaWGU4VFBwR2FUaGppcUdKUnM2b29BY2VmYzRKRTFiTGl4eDVqTnFGazJsNE5uQkFRbDVfVXJJbk5MeUdsYjg?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-30T14:33:58Z",
-   "last": "2026-12-30T14:33:58Z"
-  },
-  {
-   "q": "D n",
-   "at": "2026-12-25T04:36:27Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "Johnnie-O’s Rare Sale Is Live. Here Are 3 Things I’d Buy First",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmZTSWxKWnlXZG1JRlJqYUZ0clRwbGR1b1UtRTdXRmJFQ3JlWVRiVFZHQV9xMnFBYXJQYkFPZ3kwdE1hOFZnSXNBYVlJNUNCZU9VdUZoNk1KY2Y2RDVYT1JpU3FhODA5dmkwWlRlYUNMU3lUTHM4RnZTUUtxTzcwd0wtbm9XOEk?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Buy GHA Discovery Dollars (D$) For 15% Off: Intriguing, But Is It Worth It?",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zQUlNNzNidGNRTWdvdFdJOU0ycWstMkhObDQ2cjlINHFoem1sVVgxS3JDbGVERnA5MFdCOWdnTGJpT1dKeTN5cS1IeEdQZlEwT1hCTXF6TnlyS0ROWXFPV0ZZczVCcjdIWDZr?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Rigetti Climbs 12% as D-Wave's First Gate-Model Sale Lifts Quantum Sector",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwemZfbm1SX3lWa0xVZ2NJWndLN3NRT0txbGpkeEtSWjRudXl3aHZTQ2ZKaDhxenZxeElnWWdUdTZ2S0J6WF9QSVBZSng2T2NFMnlwbjl1MXliNDhBQ09JRXZMRFdvcEVIbHRZSVZ2elR3alVCelE?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-30T14:34:02Z",
-   "last": "2026-12-30T14:34:02Z"
-  },
-  {
-   "q": "Dji neo",
-   "at": "2026-12-25T04:36:27Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "DJI Pocket 3's 20% Off Mic Bundle Costs the Same as Its Parts",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTEVmaXp0YmpDV2pMdEluTVVzOUl6MmZQZkxwREJNZGc2WnBUaVd5LUdnUjZJbzJIcXNrTzBaNjNoRllXd2prZWMyUHRtZm1tQXNYeXpaUFFDNjNXSlRGVWZTdTBLWHBGQ1AxOFBhUy1Qdnh6VWxyaDljZnZLemd2Szl1QW5PQzhCSDF6Slk1VWo3NG9RRDZN?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "DJI’s new Osmo 360 II just got its first big discount",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUUFRT0ZGYU9rdFdnYkxxZnQ5dko1OGpfNFNWX0FqWXZDcDdCRHRJT0w1OXdQLUFPLVAzbnhERW45clJhT3l2SnpDVENLalpKN2tPY2FaWGU4VFBwR2FUaGppcUdKUnM2b29BY2VmYzRKRTFiTGl4eDVqTnFGazJsNE5uQkFRbDVfVXJJbk5MeUdsYjg?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-30T14:34:05Z",
-   "last": "2026-12-30T14:34:05Z"
-  },
-  {
-   "q": "Can",
-   "at": "2026-12-25T04:49:13Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "Best Buy’s Year-End Tablet Sale Can Save You Hundreds on iPads, Galaxy Tabs and More",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TFpvQ3ljYWlXV0RVTkZWUVlhNEpXelhwd2lNTktLNG9HU2c0MXJmRjBIWFo1NlVFTy1Ham0yUVFhNU9wOURja2tkZzNaTEEteVh3OFQ3VkNmaV96UW1sS19oTUZBV0tlbUcyR25YOW96MmZo?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Beyer says only Congress can authorize the Red Cross headquarters sale",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdVB5UWdNclpseWxmUXZyNDM0cU5TY3J2MzhidGd5YmVBWUNEZjBGMk4yaGVuZFg1NTlUc0FTSXdjRVFrdUpMT0NxLU01RFJwQnNZUEhDQ005Zmp5bzVIaC1MY05QLUpOX2xrMzk4eENOQWxCVGFGaDRoTUhIOFp4MmtSNWFLWUptVTAtdXZLREs3RkVHb3J4bjh2YkpyUUh6ODFNVE93?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "This bestselling dryer cleaner can help prevent house fires — it's on sale for $21 on Amazon",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObnpxNTR4clcyaEFnMFJzeEkxVDNXSGxNVkxpVnZoNENOTlFIa0JzSEExaUs2UVZzaVB0MEZRYjUzVlcwOU9IblpYeDlRZ1dZZlQ4WUo4N0M2YmFIME5OS3lwRG1pLWplRl90SXdRMzF4ZGtfOGItaW9TWW5rQkVYZXVucnV0aDhmT1Z1VzdybGZ1RWlrb3JVS01vYjNUM2dyb3NaN0JTbkdZMEFIakdzQy1SNUxvYXRvdHZSVFU0SDhzNEs3MXVkVlltaw?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXFWTVFCVWlRS0ppYjNCTmhEMVZfX0N1elZQdWZ0UnV1ZHFneFJpN2I5NGJ2ZlV4MHRiNFNWc3ZuVEJJTUJOYThCNFNMZ0hUVlZnSkpjanF1Zm5PQmlaRUdTUGYxaEkwb1pmcXo0YnotN0RPdEJESmhrdzFGbURwMTFvb3VySlQtb3lYSTQ4Y3ZJVlh1VldLbUpDdEtjQjduVnp4RFY1LTNWblN0MlRYVkhSTUjSAboBQVVfeXFMT0E5YVVZelloV1dzN1NnSEh2bmJGRkFoQlVBemlYLTYxSU5YMC1najM3aF84YWJDY3h1NUhfWXJCR1dWNldaT1I5T0JJUU8wR0k1eXBmcmRFT0NMbHVhcWFqaDhKVGJpN3Z4WjE3cC05VW8wY05DR0xsZ0Z0VVlNc280NzFubGNrX3RNNVE2QUhDQ1ZCSkJPOXJPZEM1MkZ0S0dkNnZxRHB0TEtyRVRWLURDZWt2MlFFSlNB?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Can Semtech (SMTC) Sustain A Discount After Export Control Pressure?",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNek5pRk5PWDVObFFac1B5MlpJM3h5MzFwRGpSVHZESmxIUzBRcE5xMFMwUjJvYUVYVi14NTNxSTdxRGR6OEUyZWZVX3BUdnRKa2duZ3c4cy03WG5sTWtiekNtMHdXTHRjTmdBZ1pkRGNPemI1TWZjYTQ3TmdmS3pXcVRPVGFPbV8zbVRyb0lyZXQ4ejNuNlhkRTNJLXFval9FSDNV?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-30T14:34:13Z",
-   "last": "2026-12-30T14:34:13Z"
-  },
-  {
-   "q": "Canada goo",
-   "at": "2026-12-25T04:49:13Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "US State Department approves possible Black Hawk helicopter sale to Canada",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFJvVWYwWkFxNjFsUmFjNTNoOGs2Y1dQM3lIS1JING1kTFh3ZkdjSFVaRHNfUTY3VDlFWG5lSlNPc2NTSjJ2NVVKaV95dlo5UDJkU19zU3dsTXBneHpwclNXdWNqbGcwcVBVeV9LMExwYTJ2R1JKS3FMQXp4VGtCcWhZWTZrNkRwdVhEX1JybFhSVFAyWXY1d2pkX3JzWm1uazBiYWx2dVQyS2U4aldVOUMyNTBPREU?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Canada eyes 16 Black Hawks for special forces as US approves possible $1.3B sale",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYlBsVkVlbjNwRU9STjltSWlBeWhlcTNUWG9zWGU5WEgtbFBST2QyVWJEQktpU3NJS2pJX1Bfay1oeG9ZZ012bHdGUkplYi1ZSlJHY0VMOFlJZS13TUpNdXVNQnA0OVdWVzZJNnEwbGxNbzBIeW9tMnF2SWFRRGdVd2E0em5yYWl2aF8zTXhtbnNxdDgwQkNsME9lbUpqeXBGZDJ3MWtaMEtSaUMxYlZzSDAyb1HSAboBQVVfeXFMT0lkVFN2bXhSM1pFYjZjQ0NNci1qU2w1RDk2Y0l1RVc3XzM4OWh3T2dMYlJxeUVQQzdjRkM3Tnp3QzEtLXRicW9PbXg5TGhUZ3lQaWdMZkFMU2M5SzZKRHBSUU1hcTlRclV0Z1NhRm9CZlRSaEdYSmJFaG9yRWlYUE41R0F2UmZ2aGZpaVd1SUdjclR5MTBtNWtCRExwQXRnTjJIT3BXbDRDTUJqQ0JuUExsZHRFZ0JwUHpn?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "US approves sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWTdZWktRTUEzbldxLVNxSXptTHVfNjVwY2pwNWpiNGhwM1ZPSVl3ZXpRNWJIV2hEbS1vVVFfQmtiMXJhc3VpUllZWUljWjVXdUowM3FrNGZfck1mMHJzck1ndlBsbl9IMlRReTRVNi1hS1lWUm5WeGpQekFoWUlvTEpLOFUzcnRBSXVMc3ljSzE4WmQ1QnB3YUM1V3Bfd2RKN0pGYmtZUjJnNWJIVGJOcFJuZw?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "U.S. clears sale of 16 Black Hawk helicopters to Canada",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDRDb1ZkX0FDaVJsOVFmSDcyYndqaWFEMzlweEVXRnVadk1FZGsxYkI3YVU0NmZuTVU2bkpzTHRQVmNOMUpJNzBnYjR5bDh6LUlKRG55cFFuSl9ELWZBVXZpQUhUeVpJSnFIV2FPVXg0UHh0V3hBb2g3M2Z2VlJUMXh2NzI5NFHSAYwBQVVfeXFMTTN2em0xVF9GWVhmVTNvcFJUSHkxS2gtT25lekZEWmEyR1pmWGRmWW5HQ3BkWldsZjVVZzFlUEE1Z2V0ck1DbDdMYldXem85SENnUDhDYzNJM0pIX3FDTHBfSE5QMm9nQXRvby0xbDJCYmxZT1lxUEVYRmxYQkpjU0hRZXluSjg4anhLUWQ?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Walmart Canada is selling an electric bathroom scrubber for 85% off, a Keurig for $70, plus 17 more great Boxing Day deals",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX1BfUlBkeE1LYi02ZFJWZzlUV3VMYzg2MEJlaXFHdmVmQnlnSXBOcTE3QXNkX1FLUFM4Y2E0Zm1aVjNwR3FOTElBTmxUdjdKRklRckpnVWxlTEVJQzhQWXBlU0ZoY0pBNkt4TDFFY0FlMDV2aDkzQmlRQXd4MzRPb0NSN2Rqbl9jRTg1ZTlOZmRYdGpHdUdQQ3J5MGR1T0dJRnQtYjNqbTdLbE1wSEhuSjJHYUFtYUtzVVNFLVBuMjBudU9LZjBMLUZXR3J6NnZaYnNHYUxBS2hyYzROa1VWUW9nUUNEbnh4bTc3YXMwSXdsZw?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "US Clears $1.3 Billion Black Hawk Sale to Canada for Special Forces",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fSFlXSDNhc2p4WVNaYmNlSjZVb2FNU1JzNDl6a09IOEJLZS05YVFKdF9RZWpEU1kxTnNEZ0xMR25kVVFnSzVQU1p2UEZxbWRlSmV4YzNvNEhRTDlBa21Ha0E5eFQ1eFIwa3FwSDBn?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-30T12:58:37Z",
-   "last": "2026-12-30T14:50:25Z"
-  },
-  {
-   "q": "Gol",
-   "at": "2026-12-25T05:48:16Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T13:04:39Z",
-   "last": "2026-12-30T14:50:27Z"
-  },
-  {
    "q": "Rud",
    "at": "2026-12-25T12:01:48Z",
    "done": 0,
@@ -2890,15 +2698,6 @@
    "last": "2026-12-30T14:12:55Z"
   },
   {
-   "q": "originalgrand max platform",
-   "at": "2026-12-30T14:55:31Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T14:55:34Z",
-   "last": "2026-12-30T14:55:34Z"
-  },
-  {
    "q": "cole haan womens max platform sneakers",
    "at": "2026-12-30T15:01:03Z",
    "done": 0,
@@ -2945,15 +2744,6 @@
    "last": "2026-12-30T15:01:07Z"
   },
   {
-   "q": "vince dani",
-   "at": "2026-12-30T15:01:03Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T15:01:09Z",
-   "last": "2026-12-30T15:01:09Z"
-  },
-  {
    "q": "vince knee-high boot",
    "at": "2026-12-30T15:09:40Z",
    "done": 0,
@@ -2961,8 +2751,199 @@
    "news": [],
    "news_at": "2026-12-30T15:09:43Z",
    "last": "2026-12-30T15:09:43Z"
+  },
+  {
+   "q": "originalgrand max platform",
+   "at": "2026-12-30T15:15:39Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T14:55:34Z",
+   "last": "2026-12-30T14:55:34Z"
+  },
+  {
+   "q": "vince dani",
+   "at": "2026-12-30T15:15:39Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T15:01:09Z",
+   "last": "2026-12-30T15:01:09Z"
+  },
+  {
+   "q": "max mara mm0141",
+   "at": "2026-12-30T15:15:39Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "MAX FASHION ANNOUNCES END OF SEASON SALE WITH UP TO 70% OFF",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUjlBa3laaE5BTV9ZTlYtRFVQTWEzZkxtUTZ4X3FvdldMZG1IbWxrUDA5VnlIblhWcHBaOG1EZWVfNEZZd0VQdWZjYnMxZHZsM3E5S2JsMi1YdzlkdVN2NWFsY21MS2U4OC1KQlRLdWFpUERMMTdXLTNkLW5BaHlRaGVGT044SVE?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
+     "title": "Last-minute shoppers can snag Apple’s luxurious AirPods Max 2 for rare $150 off - but this holiday flash sale won’t last long",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSktRSGRTc1UxYWNoWmdtR0RWUEQ1aVZUODN3OTVtTnVxbHhycHJpREdQdEJXMEt6T2lvNklNZVFFdGR4WjI1dm1oTWNLclFkZjM5MnB4QVJqTC1sYzNoanZ4Y1pua25Ic0I3M3NxLU9ybHl4R1FuckVyaGFaU1NEcnNPVHYzeWZtTVBETlZodUY4NFllS2M4X1hkWFRUaTVNcGQ0SHFFQ1FQRk1TS3poUWZuMmdqZFBEdUtSdGJrQ1RBWXRRdU1KMm1xZHpSZGpWMzhSVDZCbnpRbGZLdDM0MXlxV1ZJMFpENzVoODZrbWVmLWdtMjFIYmtBY3k?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Last-minute deal: The DeWalt 20V Max Cordless Drill Driver Set with a battery is on sale for 50% off",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYjlUUWxWUFdRWi1XblY4MTNGZlAyRTVTRGhqa2YzS2N1ems0MVhDd1F1RnJyMnhuQnF6LVpkbS1pWm4zT1U2dHY1XzFwMnZPcWYwLVdVbW01ZmE1cDNCZ0ppbTN4ZjRGT0FNRVNCYlBycl9qR1FkY1ZUVjVpd2lyaVdBZw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "AirPods Max 2 are 27% off — a great gift for Apple fans",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01b0tNTWIwSEJfN1h4QkVDQU5oVEJSY1ZJLXdBM2pYSE1qdHBOM0JReXBaN1c4bklPd0tXeGNFcUlsVWx6UXhYNHZKYWc1bHZEZHVNSTN1ZVNXTnE2QUxWYTlNUQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Amazon Cuts 58% Off the Echo Dot Max to Clear Out Its Best-Selling Alexa Speaker Ahead of Christmas",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNzFVdE1HaEZMR2NxT29qRjBlM2xya0dNZDc3S1lvU0xZaWxQUlpVN1N2MHNSQTBsVG5QTzd5ZlJTXzgxd3ZfOTI4TFNuM0draC1BYlVNNjhXTnVNcF9lV1ZYVGpKZUdxQ3Z6aVQ4YTluaW0zbDRFbnRIUXZVWldLOV8wR0pEUTdBcG5kYnFZeVdacG5JaUhkazRLcVJEMlVzV0VqY042WEJDRDQxTXVxSWI2cHc5eEtmS1ZBTnk4V00wTE42QWxrRQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Deal: the Apple AirPods Max 2 are 27% off - GSMArena.com news",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeEw3MXhIQlpOWmJxLUo0S016S2lrR1BXRUxUTTg0X09vTnJXRVpUTmRBZkRaa2VyWl9acFVJbkFKSXpSWGpjZzBGT1VkMFJPOTFNdkNtQU5nb3p1VWVkS2Y5QWE1WkVDU2V1TUEwby10aXdqZkxUNm5QNUZTaWs1Uk9NbzgxZ9IBggFBVV95cUxNZjBFQXlWUFlnMjUyNzYtcGpDQXJVTm1JZ0ZFaUJfNk9ZMEExb2FZSEYzMy1XS3VUOVdvUk5lR1VyOVJGanJITzYzNjdObzc0eFVMVVVuT0xLQ1hod0MxcGV1d3B3ZWlnM1FCSGt0Umd6OS12TFk4c0htUXhRM19xUEln?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T15:15:43Z",
+   "last": "2026-12-30T15:15:43Z"
+  },
+  {
+   "q": "rebecca minkoff perfect leather tote",
+   "at": "2026-12-30T15:15:39Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Demeter (2026) by Rebecca Goldberg - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rMERnR0Fma1hidUlGWXdwbldkQ0pOdHlwbUJtRWFBWklaSk83WlRGZHZ4T2tnQ05FQXVMOEZFdkhZMThfd2psZUpHNnJNWEVrSTQ3UGdhQy1xbmw1clZ1Sml1SVI?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Light on the Dunes (2026) by Rebecca Anne Nagle - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oemVtd2RHRVdsS0loai1OdWlLSjV3QklBdHVIT0RBc0RNRzFyeC15NW9pN3RDNnBwSFlRUVRjM3RoY1pNdmlIVHpRcDdCR2ZKSUx6eTZxUU1jUEZPcmdXV0s5bGVlLXhFUVh6VFJLb1ZmcmVKR3c?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T15:15:46Z",
+   "last": "2026-12-30T15:15:46Z"
+  },
+  {
+   "q": "rebecca minkoff rivington",
+   "at": "2026-12-30T15:15:39Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Demeter (2026) by Rebecca Goldberg - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rMERnR0Fma1hidUlGWXdwbldkQ0pOdHlwbUJtRWFBWklaSk83WlRGZHZ4T2tnQ05FQXVMOEZFdkhZMThfd2psZUpHNnJNWEVrSTQ3UGdhQy1xbmw1clZ1Sml1SVI?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Light on the Dunes (2026) by Rebecca Anne Nagle - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oemVtd2RHRVdsS0loai1OdWlLSjV3QklBdHVIT0RBc0RNRzFyeC15NW9pN3RDNnBwSFlRUVRjM3RoY1pNdmlIVHpRcDdCR2ZKSUx6eTZxUU1jUEZPcmdXV0s5bGVlLXhFUVh6VFJLb1ZmcmVKR3c?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T15:15:47Z",
+   "last": "2026-12-30T15:15:47Z"
+  },
+  {
+   "q": "schutz vick",
+   "at": "2026-12-30T15:15:39Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T15:15:49Z",
+   "last": "2026-12-30T15:15:49Z"
+  },
+  {
+   "q": "saint laurent 54mm cat eye",
+   "at": "2026-12-30T15:15:39Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Sale closed in Saint Helena: $1.1 million for a single-family home",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTG14djA3UmtrYUJ0SjhiRl9DNGR5cEs2QUFyMHlUSDI4cVJjSUE5YXZPa3I3WHFnaG95QlBaSWh3eDdJLV9qRkVFRURrRFVuVWFHZGlBU1dRbXk3OTQxZnYyWmdkcW9OOEFjQXJIeVdRUnVlSjNNaUNnWTZUak5pVW5mZGhscDhtLWk1bFdSMmxpRWdQRHljUmFHbU5xMnRhQ2R5MUNnZUtpdw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Blue Öyster Cult Saint Charles tickets on sale at Family Arena",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZzRwbThpcmU3b0Vva2h2dTBQdkVxejB1YmVXbjhOQ183TDRxNktMcklkSGlMbGpndndGaGwyVEJ2dUQzMjJIaEhnRnBMODdDMm5lbEw0TjA5aDJDVWN2WTRCTU1qZ3VXZTJMcnNlWTFGQkllSnh4MGhxMjNQWDBZcEhPcnhsQTc0RnpuRFNMaHVueFdFN0ZtZFN0cDU1alk?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Stars on Ice Saint Paul tickets on sale Dec. 18 for May 9 show",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcGg0T1RnM3FHazg4MEw2NUZ3czZHdjZzNGNjOTkzZzZEZGNQcHllVXc5VjZuUlhVY2pLaGxZTVdfX2cxSnh4ZU5mc3lrVEFNZVV0cTllODFVa1pmQzh2YnVmaXZObHRuRUFLOXoyT19WSzRKbVVhYXlWZEQwSVFFNWpB?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T15:15:52Z",
+   "last": "2026-12-30T15:15:52Z"
+  },
+  {
+   "q": "coach samuel sling",
+   "at": "2026-12-30T15:15:39Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Florida State expected to hire Rob Sale as assistant OL coach",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZEhMd3cwdy1FUGhEaWFrMEtlUUZGajV2cDFzckhqbGx2Z0tHbHh2aXR0M2JXZlp0TkxkamFqdFNySi1SVzVMUWtTS3RzYUNTdGVRM3cyYlBYNHo3dDc4S01tdHJ2X1oyX2RHbEtVTjA1RFBReVpZZ1dOQ3ViV1piaTBSa05yU0xxbExZU3VNcks2WlVaNDhobFBJSzJjY1hXakl0b3hxT1hNU1ZBYThtcGhBT1ZMeW1l?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Florida State to hire JMU's Rob Sale as assistant offensive line coach",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ21yZl9iWlRKZFAzU05qVmladTdReEVhNXZnUV9vZnlGSFFtSmVDSG9TOUkyX1l3cXZoRDQ0TG5nTHhqV3RaWmRVaGRyYy1QWHl2RXZ4bVJkMnhma1hFT3JBbGZWbVJZR1dRbjFUaXBoNTdoS3BUUy1mUU1kUmREWTdjVlVfc09MTnFveG5QRk5OZVlWSE9lag?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Florida State expected to hire JMU's Rob Sale as assistant offensive line coach",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObUFiTlE2ckhZNnRBa2pHMWotdFo1QUo2OFZjMVh1MldHNWQtQVVaeU1Fd2pQZjh6YnJSeEJncm44QkFIUFBCejNaNlBVcWNwYWR3X0RlU0p3bWRVYWxVNFhtRjQ1cFRYY2lRc3RJWnNJQndwQ1gwdlBNWWU4bVhaMmd2Z09HbWl1NGhTVjFlVE82ZzJnZWp3Y0w0TThGbjkxTjVfN1d4cEZ0OGFPM3VRR29Uenc1VlNIeUdwNWg3OUV0TE0?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T15:15:54Z",
+   "last": "2026-12-30T15:15:54Z"
+  },
+  {
+   "q": "stuart weitzman lenora",
+   "at": "2026-12-30T15:15:39Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T15:15:56Z",
+   "last": "2026-12-30T15:15:56Z"
+  },
+  {
+   "q": "Afnan",
+   "at": "2026-12-30T15:15:39Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T15:15:58Z",
+   "last": "2026-12-30T15:15:58Z"
   }
  ],
- "auto_i": 21,
- "inbox_since": 1798643261026
+ "auto_i": 33,
+ "inbox_since": 1798643712643
 }
