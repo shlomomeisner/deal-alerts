@@ -347,8 +347,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-30T05:09:03Z",
-   "last": "2026-12-30T06:55:47Z"
+   "news_at": "2026-12-30T08:35:38Z",
+   "last": "2026-12-30T08:35:38Z"
   },
   {
    "q": "Espresso Machi ea",
@@ -726,9 +726,16 @@
    "at": "2026-12-27T02:34:22Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T05:04:10Z",
-   "last": "2026-12-30T06:50:40Z"
+   "news": [
+    {
+     "title": "Chase the Snow | Flash Sale: Save up to 20% on Flights to Jackson Hole",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMV0l6Q2JQdnVxNjRYR3NfVHBRZ0REdEdJRGJjbTFlOGVwNXpXTzFId2ExZV9aaUtiTFNlSjhULXU5Yk5zQTZpYndlajhHM3l6c0tPUDQ5SHdXVHoxcEw1UGNsMDA3S28yTEE?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T08:35:29Z",
+   "last": "2026-12-30T08:35:29Z"
   },
   {
    "q": "CameThe a",
@@ -2488,7 +2495,7 @@
     }
    ],
    "news_at": "2026-12-30T06:50:42Z",
-   "last": "2026-12-30T06:50:42Z"
+   "last": "2026-12-30T08:35:31Z"
   },
   {
    "q": "pellet grill",
@@ -2497,7 +2504,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T06:50:45Z",
-   "last": "2026-12-30T06:50:45Z"
+   "last": "2026-12-30T08:35:33Z"
   },
   {
    "q": "electric smoker",
@@ -2525,7 +2532,7 @@
     }
    ],
    "news_at": "2026-12-30T06:50:48Z",
-   "last": "2026-12-30T06:50:48Z"
+   "last": "2026-12-30T08:35:35Z"
   },
   {
    "q": "valentino yellow dream",
@@ -2541,7 +2548,7 @@
     }
    ],
    "news_at": "2026-12-30T06:55:46Z",
-   "last": "2026-12-30T06:55:46Z"
+   "last": "2026-12-30T08:35:37Z"
   },
   {
    "q": "sim2 max irons",
@@ -2550,7 +2557,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T06:55:49Z",
-   "last": "2026-12-30T06:55:49Z"
+   "last": "2026-12-30T08:35:39Z"
   },
   {
    "q": "taylormade qi irons",
@@ -2572,7 +2579,7 @@
     }
    ],
    "news_at": "2026-12-30T06:55:51Z",
-   "last": "2026-12-30T06:55:51Z"
+   "last": "2026-12-30T08:35:41Z"
   },
   {
    "q": "p790",
@@ -2929,6 +2936,6 @@
    "last": "2026-12-30T07:17:29Z"
   }
  ],
- "auto_i": 138,
- "inbox_since": 1798619181340
+ "auto_i": 150,
+ "inbox_since": 1798619572096
 }
