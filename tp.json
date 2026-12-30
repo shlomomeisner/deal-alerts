@@ -1,7 +1,18 @@
 {
  "miami": {
-  "checked": "2026-12-30T01:56:28Z",
+  "checked": "2026-12-30T03:58:47Z",
   "trips": [
+   {
+    "depart": "2027-02-18",
+    "return": "2027-02-25",
+    "from": "LGA",
+    "price": 84,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC1802MIA25021?t=F918029841001802996040000199LGAMIA18035745001803585600000185MIALGA_c8a4fa4ce6aa5e4c62b07e210255952f_6889&search_date=30122026&expected_price_uuid=01a2c4c7-ab2b-8040-218f-fe56bc2b4b6e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEBFu1y1vu0MpUoGvgr4sg&expected_price_source=share&expected_price_currency=usd&expected_price=84&marker=824481",
+    "to": "MIA"
+   },
    {
     "depart": "2027-02-20",
     "return": "2027-02-23",
@@ -209,17 +220,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1601MIA23011?t=AA18001349401800147060000202JFKMIA18007411201800752340000187MIAJFK_09ec3849a23195628075449d8d6bb079_12240&search_date=26122026&expected_price_uuid=01a2b425-12e0-8040-29df-07773413416d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OEoR-_L0SGkyL4V1F2OV5g&expected_price_source=share&expected_price_currency=usd&expected_price=150&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-01-26",
-    "return": "2027-02-02",
-    "from": "LGA",
-    "price": 151,
-    "airline": "AA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2601MIA02021?t=AA18009684001800980760000206LGAMIA18015822001801592940000179MIALGA_e9e1b3d058ea2dc1a507f9d898bd5b38_12534&search_date=24122026&expected_price_uuid=01a2a78b-757e-8030-60ae-9cd58e184a7e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pTq-71hdYiIquTP_WyQNZQ&expected_price_source=share&expected_price_currency=usd&expected_price=151&marker=824481",
     "to": "MIA"
    }
   ]
@@ -1539,7 +1539,7 @@
    "place": null
   },
   "moo": {
-   "checked": "2026-12-30T01:56:28Z",
+   "checked": "2026-12-30T03:58:47Z",
    "place": null
   },
   "mackage nicholas": {
@@ -1767,7 +1767,7 @@
    "place": null
   },
   "lego": {
-   "checked": "2026-12-30T01:56:28Z",
+   "checked": "2026-12-30T03:58:47Z",
    "place": null
   },
   "saint louis": {
@@ -2034,15 +2034,15 @@
    "place": null
   },
   "dji neo": {
-   "checked": "2026-12-30T01:56:28Z",
+   "checked": "2026-12-30T03:58:47Z",
    "place": null
   },
   "d n": {
-   "checked": "2026-12-30T01:56:28Z",
+   "checked": "2026-12-30T03:58:47Z",
    "place": null
   },
   "dji. me": {
-   "checked": "2026-12-30T01:56:28Z",
+   "checked": "2026-12-30T03:58:47Z",
    "place": null
   },
   "canada goo": {
@@ -2162,7 +2162,7 @@
    "place": null
   },
   "memphisto": {
-   "checked": "2026-12-30T01:56:28Z",
+   "checked": "2026-12-30T03:58:47Z",
    "place": null
   },
   "men’s wat": {
@@ -2206,7 +2206,7 @@
    "place": null
   },
   "cof": {
-   "checked": "2026-12-30T01:56:28Z",
+   "checked": "2026-12-30T03:58:47Z",
    "place": null
   },
   "bugatchi duffle": {
@@ -2262,11 +2262,11 @@
    "place": null
   },
   "waxed coat": {
-   "checked": "2026-12-30T01:56:28Z",
+   "checked": "2026-12-30T03:58:47Z",
    "place": null
   },
   "waxed cotton coat": {
-   "checked": "2026-12-30T01:56:28Z",
+   "checked": "2026-12-30T03:58:47Z",
    "place": null
   },
   "marc jo": {
@@ -2274,7 +2274,7 @@
    "place": null
   },
   "construction tools": {
-   "checked": "2026-12-30T01:56:28Z",
+   "checked": "2026-12-30T03:58:47Z",
    "place": null
   },
   "coffee ma": {
