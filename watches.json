@@ -2411,15 +2411,6 @@
    "last": "2026-12-30T04:59:01Z"
   },
   {
-   "q": "vape",
-   "at": "2026-12-30T03:13:58Z",
-   "done": 0,
-   "watch": true,
-   "news": [],
-   "news_at": "2026-12-30T03:14:01Z",
-   "last": "2026-12-30T04:59:02Z"
-  },
-  {
    "q": "AirPods",
    "at": "2026-12-30T03:24:13Z",
    "done": 0,
@@ -2886,28 +2877,6 @@
    "news": [],
    "news_at": "2026-12-30T05:14:43Z",
    "last": "2026-12-30T05:14:43Z"
-  },
-  {
-   "q": "nicotine",
-   "at": "2026-12-30T05:29:48Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "Sale of nicotine pouches to children banned with immediate effect",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXdFUk5pTjc0blVlbkREUkZrNktoSTQ4WHJYWmQ5MVZmWTFDSTBaS0MzeE9QYVhJenJfelFPUjZFWU1YTGFsOWRhaUNZYXFQdVVfYUE4Q2V2VzUycmJMUWN4M3RUM0MxcDVvVUVHc0ljdl9qWElxcmhsb2ZQYjNsaGlkY0pXemZqUEFOM2h5UjJUOVlIaHh4MEpDc00tTlpWcDdTM1hOSnZlRVpZQW5DN3hn?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Minister for Health bans the sale of all nicotine products to children with immediate effect",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakp1bHliRkNkY2syTnJxT3E4YzlkZDdzSmJ5RkU0R28xOGlzaVZKX3ZHR3FTWlJXcjg0WlB1R2RubXpTSU03NXJTd2NycE44MU5IVVRvNW45RjRNSFk0OTB1RTd3cXIyTGpFVjcybk9IRTR6R1dUYVJSUmJkMlpNVlUyOHNLcE5RUTBMYWt3OThXUXdPTjAtYmxXbXJHMjZvRWdNQm1YY2VSX3JUN0RvVWoyOXc1bUc4RGpNUTB0WERVVzV5RTJad3Y0RmpyZU80MExpdEEwMDJrY1lBNlVUWmFHWQ?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-30T05:29:50Z",
-   "last": "2026-12-30T05:29:50Z"
   },
   {
    "q": "football cleats",
