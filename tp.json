@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-30T18:24:33Z",
+  "checked": "2026-12-30T20:26:48Z",
   "trips": [
    {
     "depart": "2027-02-18",
@@ -192,12 +192,12 @@
    {
     "depart": "2027-02-25",
     "return": "2027-03-03",
-    "from": "JFK",
-    "price": 145,
+    "from": "LGA",
+    "price": 142,
     "airline": "AA",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2502MIA03031?t=AA18035817001803594000000205JFKMIA18040929001804104000000185MIALGA_dc1261c65ed78c42c1a2895302285235_11877&search_date=29122026&expected_price_uuid=01a2c421-ce80-8030-e538-939166afcef8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HMJsaW36gV0dNwEimy_bcA&expected_price_source=share&expected_price_currency=usd&expected_price=145&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC2502MIA03031?t=AA18035374801803549420000199LGAMIA18040929001804104000000185MIALGA_f6e515e52aa83c9d0ab7ee1322c1e1f3_11787&search_date=30122026&expected_price_uuid=01a2c837-5b84-8030-62fb-8e9d0947344c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xEGW-fZubI7Wf2SE-Sp93Q&expected_price_source=share&expected_price_currency=usd&expected_price=142&marker=824481",
     "to": "MIA"
    },
    {
@@ -2520,15 +2520,15 @@
    "place": null
   },
   "gotrax g3 max": {
-   "checked": "2026-12-30T18:24:33Z",
+   "checked": "2026-12-30T20:26:48Z",
    "place": null
   },
   "ray-ban meta": {
-   "checked": "2026-12-30T18:24:33Z",
+   "checked": "2026-12-30T20:26:48Z",
    "place": null
   },
   "bose quietcomfort sandstone": {
-   "checked": "2026-12-30T18:24:33Z",
+   "checked": "2026-12-30T20:26:48Z",
    "place": null
   },
   "gotrax cosmos": {
@@ -2692,15 +2692,15 @@
    "place": null
   },
   "comicics": {
-   "checked": "2026-12-30T18:24:33Z",
+   "checked": "2026-12-30T20:26:48Z",
    "place": null
   },
   "sefurim": {
-   "checked": "2026-12-30T18:24:33Z",
+   "checked": "2026-12-30T20:26:48Z",
    "place": null
   },
   "judai": {
-   "checked": "2026-12-30T18:24:33Z",
+   "checked": "2026-12-30T20:26:48Z",
    "place": null
   },
   "originalgrand max platform": {
