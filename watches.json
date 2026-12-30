@@ -416,7 +416,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T17:42:18Z",
-   "last": "2026-12-30T17:42:18Z"
+   "last": "2026-12-30T19:42:22Z"
   },
   {
    "q": "Alexander mcq",
@@ -1037,8 +1037,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T15:40:54Z",
-   "last": "2026-12-30T17:42:20Z"
+   "news_at": "2026-12-30T19:42:25Z",
+   "last": "2026-12-30T19:42:25Z"
   },
   {
    "q": "girls sequin hat",
@@ -1046,17 +1046,24 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T15:40:56Z",
-   "last": "2026-12-30T17:42:23Z"
+   "news_at": "2026-12-30T19:42:28Z",
+   "last": "2026-12-30T19:42:28Z"
   },
   {
    "q": "rainbow earmuffs",
    "at": "2026-12-29T17:48:54Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T15:40:58Z",
-   "last": "2026-12-30T17:42:25Z"
+   "news": [
+    {
+     "title": "These On-Sale Gap Sweatpants Come in Every Color of the Rainbow",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUJDRGEtUmo0Ny1ycVJvb1pKdGFxWXREcnFOVW5NZ2wxbU9EZjd1TldwQ3RLclc0LTFYeDBzaUp0STBLdzVYMGxvWmhkSlN0OWkzZjdObDlhaHp0cDJFUlM5Z0hMZC1QRmRXbHBBQ3JrZ3JkUERhSFpuUElVU2cya1FRSV9wRTdmWTY2X09B?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T19:42:30Z",
+   "last": "2026-12-30T19:42:30Z"
   },
   {
    "q": "unicorn earmuffs",
@@ -1071,8 +1078,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-30T15:47:07Z",
-   "last": "2026-12-30T17:42:28Z"
+   "news_at": "2026-12-30T19:42:33Z",
+   "last": "2026-12-30T19:42:33Z"
   },
   {
    "q": "hearts pom-pom hat",
@@ -1093,8 +1100,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-30T15:47:10Z",
-   "last": "2026-12-30T17:49:14Z"
+   "news_at": "2026-12-30T19:42:36Z",
+   "last": "2026-12-30T19:42:36Z"
   },
   {
    "q": "girls rhinestone star gloves",
@@ -1465,7 +1472,7 @@
     }
    ],
    "news_at": "2026-12-30T17:42:16Z",
-   "last": "2026-12-30T17:42:16Z"
+   "last": "2026-12-30T19:42:21Z"
   },
   {
    "q": "coffee pods",
@@ -2103,7 +2110,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T17:42:26Z",
-   "last": "2026-12-30T17:42:26Z"
+   "last": "2026-12-30T19:42:31Z"
   },
   {
    "q": "traeger",
@@ -2988,6 +2995,6 @@
    "last": "2026-12-30T18:09:34Z"
   }
  ],
- "auto_i": 147,
- "inbox_since": 1798658456942
+ "auto_i": 159,
+ "inbox_since": 1798659358053
 }
