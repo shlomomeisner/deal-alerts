@@ -192,9 +192,28 @@
    "at": "2026-12-25T04:49:13Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T04:01:37Z",
-   "last": "2026-12-30T05:42:42Z"
+   "news": [
+    {
+     "title": "Best Buy’s Year-End Tablet Sale Can Save You Hundreds on iPads, Galaxy Tabs and More",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TFpvQ3ljYWlXV0RVTkZWUVlhNEpXelhwd2lNTktLNG9HU2c0MXJmRjBIWFo1NlVFTy1Ham0yUVFhNU9wOURja2tkZzNaTEEteVh3OFQ3VkNmaV96UW1sS19oTUZBV0tlbUcyR25YOW96MmZo?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Beyer says only Congress can authorize the Red Cross headquarters sale",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdVB5UWdNclpseWxmUXZyNDM0cU5TY3J2MzhidGd5YmVBWUNEZjBGMk4yaGVuZFg1NTlUc0FTSXdjRVFrdUpMT0NxLU01RFJwQnNZUEhDQ005Zmp5bzVIaC1MY05QLUpOX2xrMzk4eENOQWxCVGFGaDRoTUhIOFp4MmtSNWFLWUptVTAtdXZLREs3RkVHb3J4bjh2YkpyUUh6ODFNVE93?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXFWTVFCVWlRS0ppYjNCTmhEMVZfX0N1elZQdWZ0UnV1ZHFneFJpN2I5NGJ2ZlV4MHRiNFNWc3ZuVEJJTUJOYThCNFNMZ0hUVlZnSkpjanF1Zm5PQmlaRUdTUGYxaEkwb1pmcXo0YnotN0RPdEJESmhrdzFGbURwMTFvb3VySlQtb3lYSTQ4Y3ZJVlh1VldLbUpDdEtjQjduVnp4RFY1LTNWblN0MlRYVkhSTUjSAboBQVVfeXFMT0E5YVVZelloV1dzN1NnSEh2bmJGRkFoQlVBemlYLTYxSU5YMC1najM3aF84YWJDY3h1NUhfWXJCR1dWNldaT1I5T0JJUU8wR0k1eXBmcmRFT0NMbHVhcWFqaDhKVGJpN3Z4WjE3cC05VW8wY05DR0xsZ0Z0VVlNc280NzFubGNrX3RNNVE2QUhDQ1ZCSkJPOXJPZEM1MkZ0S0dkNnZxRHB0TEtyRVRWLURDZWt2MlFFSlNB?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-30T07:29:07Z",
+   "last": "2026-12-30T07:29:07Z"
   },
   {
    "q": "Canada goo",
@@ -258,7 +277,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T05:47:54Z",
-   "last": "2026-12-30T05:47:54Z"
+   "last": "2026-12-30T07:29:08Z"
   },
   {
    "q": "Rudsak Dallas sr",
@@ -879,7 +898,7 @@
     }
    ],
    "news_at": "2026-12-30T05:42:38Z",
-   "last": "2026-12-30T05:42:38Z"
+   "last": "2026-12-30T07:29:02Z"
   },
   {
    "q": "Save the duc",
@@ -925,7 +944,7 @@
     }
    ],
    "news_at": "2026-12-30T05:42:40Z",
-   "last": "2026-12-30T05:42:40Z"
+   "last": "2026-12-30T07:29:05Z"
   },
   {
    "q": "Varrryom",
@@ -934,7 +953,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T05:47:54Z",
-   "last": "2026-12-30T05:47:54Z"
+   "last": "2026-12-30T07:29:10Z"
   },
   {
    "q": "Luhhage",
@@ -943,7 +962,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T05:47:55Z",
-   "last": "2026-12-30T05:47:55Z"
+   "last": "2026-12-30T07:29:11Z"
   },
   {
    "q": "mens cloudtilt eclipse black",
@@ -1064,7 +1083,7 @@
     }
    ],
    "news_at": "2026-12-30T05:42:34Z",
-   "last": "2026-12-30T05:42:34Z"
+   "last": "2026-12-30T07:29:00Z"
   },
   {
    "q": "Cof",
@@ -2728,8 +2747,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T04:06:50Z",
-   "last": "2026-12-30T05:47:56Z"
+   "news_at": "2026-12-30T07:29:12Z",
+   "last": "2026-12-30T07:29:12Z"
   },
   {
    "q": "rovsun",
@@ -2911,6 +2930,6 @@
    "last": "2026-12-30T07:17:29Z"
   }
  ],
- "auto_i": 183,
- "inbox_since": 1798614594697
+ "auto_i": 6,
+ "inbox_since": 1798615733358
 }
