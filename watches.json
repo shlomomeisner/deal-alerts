@@ -4,161 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Pai",
-   "at": "2026-12-23T05:08:11Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T00:03:46Z",
-   "last": "2026-12-30T00:03:46Z"
-  },
-  {
-   "q": "Pana",
-   "at": "2026-12-23T05:08:11Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T23:13:30Z",
-   "last": "2026-12-29T23:13:30Z"
-  },
-  {
-   "q": "Paj",
-   "at": "2026-12-23T05:08:11Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T23:18:48Z",
-   "last": "2026-12-29T23:18:48Z"
-  },
-  {
-   "q": "Pajar coa",
-   "at": "2026-12-23T05:08:11Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T21:45:54Z",
-   "last": "2026-12-29T23:35:02Z"
-  },
-  {
-   "q": "Bel",
-   "at": "2026-12-23T11:25:46Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T23:35:07Z",
-   "last": "2026-12-29T23:35:07Z"
-  },
-  {
-   "q": "Swea",
-   "at": "2026-12-23T11:25:46Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T23:46:15Z",
-   "last": "2026-12-29T23:46:15Z"
-  },
-  {
-   "q": "Sweater",
-   "at": "2026-12-23T11:25:46Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "Abercrombie’s bestselling sweaters are on sale for the holidays, with prices starting at $51",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMU5QYV80aUFYdGZ6QThfY3lZVWJYM2ZUMmxTdmpyc192VGFWcklpUFZkQkg5emZXOWg1cFFzVG51RTh4RFZmOVJNRERXNEZrQ1pzZEdlcTBYWTNtX00xQmluRFlqY1dPbHlEV18tVVhBS2IwekRYUFp3T3Z5MjJWbVY4RjRXTmhrdnJxTTREYkwxaU9VOWZyNm0xYTBUSmlCTlBsNXhRekNlUjFSUWtXdjJDa19GSlJGTjk4aGVUYUFhb3pjTTYyU1JkWW9RQ243bWkxTjMxWUZKQQ?oc=5",
-     "upcoming": true,
-     "exact": true
-    },
-    {
-     "title": "Cozy Socks, a Sweater for Everyone, DIY Erasers, and More Gifts on Sale",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdUhnRFZOTEliZmZPbFdZenhEU0JSNzlEUFlwMVRaOVlDUWYwVnI1bjFfTlJxblVpcFVybGtPNzVaaWo0NWpDR1dWRmpyTHQ2M011TnE2NXRmQk1ZSmpjY3NpSElsUUx4QlNuN1hLTk9qUThwWFFHTXc2VmhmcHJfbWdB?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "This Season, I've Traded J.Crew's Classic Rollneck for This On-Sale Fair Isle Sweater",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHI0MmRTUnE5clhERXlPYUhIZHl0Vk1Mak9VOG9NLUFqenV6V0o4U1Q2TGRDMGpqNWxPT1VERXhuVWtDVXZ3Ujc1RmFLVWF2djVTUHl5aHpZb1huT3JTN3owQWhLZzRCODNsODF6V2hqTXh6akFKZ2R4Z3daaXhobkxlTkdYa0VXbzN5dndWR0ZUa1Na?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Huckberry’s Midweight Full-Button Cardigan Sweater Is 50% Off",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYXZkek5MOXRjWkV2Q2JHWU5OT1Zaam42MTN4NV94VWxTZ2JneF9fNlhZYXplZDUySVpTXzV6MXFUQ19pNlMxRnA4V2YxSWxmVVN2Wll0V3JLaTVJS1JfTUxwbjNwTW9BZDRzNHBTTUNwbEoxSFNQaWtfOEc2eG44ODFIXzdES0NiMDJ3N0xRYTRNRXRDeUFFNElhOWZ4ZWlkcEE?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Quince's Boxing Day sale includes a 'cozy' sweater for under $50 — plus 15 more deals to shop in Canada",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdUhVUkN5WktTcC1WVUw3cnRHLXg4ck5ZcHkxTXZEc0xSdmNXRzRnRHJPdV95RmxKX1N4eGF3MkxfQm9hcDRmNXlZYzZiV184MXdzN21ReVYydE11U3lveVFhZExKTFRJdVYxV1RZSW93NXZEMWltY0gtbEdGN2dEWDh5QVpfQVA2X0NRdGVZQ2s3Vlk2Y3RiN3g0NmJkQ0szaVFlcGNiX3dCNFhWWVZRS0tFTWtTQ3B1ZFU2cFlzMHVHWFluUWpQRGlBX1FwbW9XT084LWJPYw?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Holiday-Party Dresses and Giftable Cashmere Sweaters Are on Sale at Reformation",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5idVh4aGpoNmpoU3RnQmxwN0sxaVU3MTVJNE4xT0ZRN0F1WTMzdFhNcUhPeGNaY1JSeUJ3cnBDcXdGQUpFYWwwckh3dXVFSDNoMDVJQTN0YVR2Wk1HbnRteU9ZbVNNSC1ZN1hxRHhaRjJFNVRiNjNmSFNoaEw?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-29T22:40:11Z",
-   "last": "2026-12-29T22:40:11Z"
-  },
-  {
-   "q": "Air",
-   "at": "2026-12-23T11:25:46Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "Beyond Air Announces Closing of Sale of NeuroNOS Stake to UNIVO Pharmaceutical Industries",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOelN3YVVTdFgzSXJPR3RodGoxR2FnNVNPNy1SdlV3WlI5WF80RUh5d09TRVFVMWZsMmhEZ080VDFxS29nYzFIS05TaEM5Q2VEMWlWdXgtYnFlT2lKMm91UndwMGo5ZHdvSjJNMmJNUWF4VW1mSERoR1NVVjNmQ2ZqMVZsUV8tdjl1S0M0TFhGZG1GcGRiTzZsSE56WGlUYzA5QV80WHhDSFozbUIta2ZtRWt3?oc=5",
-     "upcoming": true,
-     "exact": true
-    },
-    {
-     "title": "Fitbit Air discount cuts the price to $89 with free second band included",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTXl0dktwQnF2QnFtMDRPRjJzbW1Vc3lMaUlaTWhCRm02UEdrWXNYemVuTlBRR3NSN3JrUElhVUtmVGtkRmxzcDh6akF0WVNJRklWdlo4VEFBTnQ3NGsxNHZtN1JGQ3lZYUdIbXZEQlozMFRqRmx3MFVZaU5DZmVSQVpuanc1c3dlT1BwcW91azNqUTRESi1RdmdrNUw1U2g0SGxFc0t6TXhuQQ?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTklfWW5lZnEtT2gzTjY2bm1lMU9oeDVxcE91MVZYSGt3UXBLek1waEVsTlgtT0o3NnhnTXlPQzcwSElZTC1mVnd1RG9KVDRxUVFiUUE2RFZFTjFBaEZBeUdJRE41ZlBPekhHYkZqZ3JFMzVmVnhDRjJGZmlSQTdtcEIybVRISklVdTR5S3FseERhMWMybU9OaEpQc1lvNkY0aVRJRnNn?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Ditch All Your Countertop Appliances — You Only Need an Air Fryer Toaster Oven, and These Ones Are on Sale",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN3JGYlRadXp4NEcxOG5ZY0tMOWpLMEMyY2hobmlTS2Zka0YzLWpxdExUMjZTUjB3bDhaMHVVZEhrelRObkpnWEc5SEFKcVF4bzRiZmRQclU4LVJzY0ZCSHdvUHJtOExqdGlsa2lYdGFLNEtTVzFDS0RWdmU2MWM0OUVCSDRaaXZKb2hhRjFURTNNaFZ5TTBwSmttcWxRR3RjLUpybw?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Score a Google Fitbit Air for 23% Off With This Limited-Time Deal",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ21XcW40ZGZNVjlPMVRlOHFhMEw4VEl2MHlNay1tNUpBYTRMR09VQmVtNGNiZkZQUURHTXg0YXVDWEQ2NWFxSVY2M01haDJ0UHM4SlJpd2NMeWxfZDNMekMyZ3RRaHQyVHJOaHlucldPcTlCX2ZfT240bG1CbzhXMGpScw?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Amazon’s Winter Sale just dropped the M5 MacBook Air back to its Black Friday price",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcWZTelZNTVdpTy1SbkphdUlvdm9YMnhEc0NEYXRCeTRqd1U4dFMxUGhBX2NfUGxkdGtJV194dThFMkxob3plcTdSYkRUSjhkaFcxQUVkdElMRVJrWS0xMm9qRmtfWkFOWC1FRzd1V3piRlEyWjZIT0duNXpOREJVV1JJdHkxT2pMV0ZNSDdoVmMxdFB1V2VFaUhpOEhGblJ1YVVxcWpEekJLMDZ5aTlwOFlCVVRPcl9JMmNScUJhTk9SdkoxTTh4etIB3AFBVV95cUxQdTJOclQzZHhBb01JeVB5T3hVWENLekxaTVBLVzRDZ3JVbWtSdVF4NlJibWtVT2VlSnBWSFA4QUI3cEJmVHdBM1hycnhDdmhrbU5WX0lDUHhOS2RCRmx1cExxTVl3SmlPUURwNWNSVFcxSDVrNFBYWWxoOTlCaTRYajlwaTJoNXlncnRpM3ZRWUU4Z2NLTk05NmZfX3lZa0lZdGlJeDl3NjhKRG9GUjIyMWE1bnozN0RybnltTGdSQUx6MkdPRE9HWUk0N2l0QWd5czFLVTU4eGtyLXkx?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-29T23:51:45Z",
-   "last": "2026-12-29T23:51:45Z"
-  },
-  {
-   "q": "Wal",
-   "at": "2026-12-23T11:25:46Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-29T23:07:45Z",
-   "last": "2026-12-29T23:07:45Z"
-  },
-  {
    "q": "Chanel Purse",
    "at": "2026-12-23T21:48:06Z",
    "done": 0,
@@ -2921,8 +2766,136 @@
    ],
    "news_at": "2026-12-29T22:56:13Z",
    "last": "2026-12-29T22:56:13Z"
+  },
+  {
+   "q": "coffee pods",
+   "at": "2026-12-30T00:20:15Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "The Ninja Pods and Grounds coffee maker is on sale at Amazon for under $100, brewing up easy drinks in time for Christmas",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQU14WkFtSms2amF1MlQwUFV1YTcxWENxM2hOSGFsTWpZMC1lY0JCaXFqNGpBazh5UFBiVWppUEV4TFNxMy1sRGNieHpvaFdmZVE2elZ2aXFmT29fQ0g0bHZzM0x1Tm5WY1BSUHBHMExicDRjTUZhdUloeW53VVlEUnpybXIwbUswTzdNS1k0M1dyUUs3RjhqUkFiY0R4NjZIcmw5Zw?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Forget the Expensive Café Trips! These 10 Coffee Makers Are Secretly on Sale at Amazon, Starting at $25",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nVVhhWi1HWGgxREpiWXpNSlpZSjNGTjFZVk14NEU4TjBudnZpdGRHMEtYRGl6S0g1bU9WMDM4OWpqRXZDa1B2dWZHRUpuWVFUVS1XaGNzWTZNeXpGdHRxaU1xMDFWcGd5MHJrdlhUUC1PWEhEUXc?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
+     "title": "Ninja’s popular DualBrew Pro coffee maker dropped to $150, but the 42% discount disappears tomorrow",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX2VlZ21MVmg3ZVlqUmpxMUJKTkZ3dVZyY24yT1BrYnRLMkhFdUdIODVIVjQ1d1QxdXJhSW81ZHZ2QnRPazF0NmpmNUM4czdObnNZNWU1TmlySVNfc21RNENVYl9sRE05VXIyMmpuUUY2U0RSdThBOUFsMEVXTDlHaTh3UGF3U005LW14MGpzM014cFpZU0otS1UzUHA2cHpPR25kN1FnWENueHNLSFFTT2xxQTJNcVhfZERwMThRVUpZV2g3OWRuTWtnQnpIN3BJRHpBT0lOQ2dNOUo3blVaeHNkdTTSAfgBQVVfeXFMTjhDNUdYUVVuZ2JtemgxQ2owM09mUjVCQWIwWXd2U1pZYmRaQkNRal9WLWRyZG1GTC03aXk5bUhzTy1La0FVY05OcDBiYUpmaTRlSnBwbmNBX3JVdEU1TzUtSExNMXZQalVZNFhQODNJYUs5alI0ckRRZjNVN2tuV2ZnNDBOamZKMVhrYVFNOGNRWE9nSy05aG1rXy1vNlRGU1RPYUxCakxfYkpzR3pTQjBkZ3F5akJUYkFzanBzU29CZGR1T3duclN5dFJvR0VZeDh5RG9zektwaUhybmJQWEZPbjRjVHVTNTRxaHp3RDNPdnk4c3VTbFo?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Judge stops sale of Boulder-area coffee shops",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XQVhoeWJsbjFQd09pczFOMVByTkZ1Z0laVFlsRGR0dXQxMG1RQ3BuTklaV2tOVnVZQ0VtcURSSzNic3NVQ0RXOWZja3NabzRSZjhjODF6T2RaOVJoWm9MZTF0dzZwN29yVzdIeHM3SzkyZnFOQ0FES2ZB?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Miracle Car Wash Advisors Represents McBee’s Coffee N Carwash in Sale to Club Car Wash",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUDdNc1NQOVBRZ1pZN2xENGFWY1VyYlJURS1qNmJuWmJ0c19QbDBVdks3Y3oyWkZDdGNFUXl6YXkzcEVYX3hrYkFJTzgzLTdoaHBxcnlZc2NHam00SWVQbW9qa1lYMTJhVjk1cW8wS3NBbjBKMnd2Zjh3dUNOU3ZzZHFxR1hONzBGUXpkeXlpMEFwLXZZT1psWUE4YXpCN2h5MmZSYnFfNEpRT1FMS1o1UDRMWmVnZVlTWHI3ZHFVVy15ampzdjR1Nm1WX1NqempBRjV3dm1faUdNSzQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-30T00:20:20Z",
+   "last": "2026-12-30T00:20:20Z"
+  },
+  {
+   "q": "amazonfresh hazelnut",
+   "at": "2026-12-30T00:20:15Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T00:20:23Z",
+   "last": "2026-12-30T00:20:23Z"
+  },
+  {
+   "q": "bestpresso",
+   "at": "2026-12-30T00:20:15Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T00:20:24Z",
+   "last": "2026-12-30T00:20:24Z"
+  },
+  {
+   "q": "rosso caffe",
+   "at": "2026-12-30T00:20:15Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T00:20:27Z",
+   "last": "2026-12-30T00:20:27Z"
+  },
+  {
+   "q": "mccafe",
+   "at": "2026-12-30T00:20:15Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T00:20:28Z",
+   "last": "2026-12-30T00:20:28Z"
+  },
+  {
+   "q": "black rifle",
+   "at": "2026-12-30T00:20:15Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Federal Judge Sends Haverhill Man to Prison 5 Years for AR-15 Style Rifle Sale",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFQyS2hDZFVkNVZfZDYwREJBaTA3Q3c5MGV0REtLV0pEdDBTMHRwOGJ3R0dwT3Awb3ZNZThKczl0SENkbFBkTDE2eGJTRHVSaTF0bVVKTk9LTDgtX096azZaelNBQjlkOTB2Ym41Q1NzR19IOXpzM0NJbGNLUjVMakNDdnhBQ0s1RURzaGFzdDZOMzZ0cGZ6bmZFdEFST1pnRDQ5S3V3YjQ3RzA?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Aero Precision M4e1 Rifle - For Sale, Used - Very-good Condition",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4NXlVWHA1RmJsMkNRZDBzaWZuUmxiVG9tTS1EUkpfSTFTaFZqcURUOWgtOXZGRkZkUHFKbF8tMFM0bENWZm5tdkJSNHpiRDBQejBCX0tmY05tSXdvWlFGTUV0Z3NpdVpXd1BJTThrOHBYamU0Vmc?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Harrington & Richardson Handi Rifle Sb2 - For Sale, Used - Very-good Condition",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM0dTbksyeThpbWRVUHA4cFE4YnNmcEtUSEMtWHM1dmhYVXRTRmdCN1dNaVlpZl9GWThuOFRpV2ROSFFmc2VReUVaNzdSV2xEcVhIOEg4SmROS0ZCa3U2Yi1TVXVHVHZTMkdZeGNoZFM1UE1teGpOUG1fTmZpNjFCemxGTHZUdw?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-30T00:20:31Z",
+   "last": "2026-12-30T00:20:31Z"
+  },
+  {
+   "q": "k-mini mate",
+   "at": "2026-12-30T00:20:15Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T00:20:34Z",
+   "last": "2026-12-30T00:20:34Z"
+  },
+  {
+   "q": "vertuo pop",
+   "at": "2026-12-30T00:20:15Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-30T00:20:37Z",
+   "last": "2026-12-30T00:20:37Z"
+  },
+  {
+   "q": "vertuo next",
+   "at": "2026-12-30T00:20:15Z",
+   "done": 0,
+   "watch": false
   }
  ],
- "auto_i": 51,
- "inbox_since": 1798589546155
+ "auto_i": 63,
+ "inbox_since": 1798589765547
 }
