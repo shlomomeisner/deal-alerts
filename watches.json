@@ -1939,7 +1939,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T01:31:27Z",
-   "last": "2026-12-31T01:31:27Z"
+   "last": "2026-12-31T03:17:02Z"
   },
   {
    "q": "sim2 max irons",
@@ -1948,7 +1948,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T01:37:02Z",
-   "last": "2026-12-31T01:37:02Z"
+   "last": "2026-12-31T03:17:13Z"
   },
   {
    "q": "taylormade qi irons",
@@ -1970,7 +1970,7 @@
     }
    ],
    "news_at": "2026-12-31T01:37:04Z",
-   "last": "2026-12-31T01:37:04Z"
+   "last": "2026-12-31T03:17:15Z"
   },
   {
    "q": "p790",
@@ -2685,8 +2685,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-30T23:49:48Z",
-   "last": "2026-12-31T01:31:30Z"
+   "news_at": "2026-12-31T03:17:05Z",
+   "last": "2026-12-31T03:17:05Z"
   },
   {
    "q": "mamma mia covers",
@@ -2707,8 +2707,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-30T23:49:50Z",
-   "last": "2026-12-31T01:31:31Z"
+   "news_at": "2026-12-31T03:17:08Z",
+   "last": "2026-12-31T03:17:08Z"
   },
   {
    "q": "cloudfur",
@@ -2716,8 +2716,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T23:49:51Z",
-   "last": "2026-12-31T01:31:32Z"
+   "news_at": "2026-12-31T03:17:08Z",
+   "last": "2026-12-31T03:17:08Z"
   },
   {
    "q": "barefoot dreams throw",
@@ -2729,17 +2729,17 @@
      "title": "These Snuggly Throw Blankets from Ugg, Barefoot Dreams, and Eddie Bauer Are on Sale from $25",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOczlsMGFaN3V4Sk1tOHRybzZrTExwOHJKSDdrSWc4WGJDa1BoT2xpSThsY1VzSHM1SXZNaUFYUUR3a0psNkw5VnlNSnppakdwTWtQeHpHd1BNVlk3V256ZGx6RmlXMzRMYm1XeGkyQ0RjY282QTJRX3NPcE44eTZ2Smp0cDRFLUlhOUNZMHZBWXZKdw?oc=5",
      "upcoming": false,
-     "exact": true
+     "exact": false
     },
     {
      "title": "My favorite Barefoot Dreams throw is 50% off for the holidays",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQWxnb1NMcDlOREh4WFRZZUxuMENaWmNaZ09za0h6c0xGQjFiQUMyYmJIOGdjbWFuUVJSUm9hNUpzZGcwNjhGOGRQWlRuTHd3LWZxd09VbTZKX2xhT2ZRUW9zT0UtOG1iMGw0clRMZ0tyNEh2SW1LcWtPU2xZaUJXMUo2X3BQYmRhNkluRjA3X1hCVFdmVHV0d05zN05GdmduSlpJM1RONWZnbDFjS25tS2E1REhlMy1xNDBzdUhvYw?oc=5",
      "upcoming": false,
-     "exact": true
+     "exact": false
     }
    ],
-   "news_at": "2026-12-30T23:49:54Z",
-   "last": "2026-12-31T01:31:33Z"
+   "news_at": "2026-12-31T03:17:11Z",
+   "last": "2026-12-31T03:17:11Z"
   },
   {
    "q": "saranoni",
@@ -2747,8 +2747,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T23:54:23Z",
-   "last": "2026-12-31T01:31:34Z"
+   "news_at": "2026-12-31T03:17:12Z",
+   "last": "2026-12-31T03:17:12Z"
   },
   {
    "q": "Burberry hero",
@@ -2888,6 +2888,6 @@
    "last": "2026-12-31T01:58:15Z"
   }
  ],
- "auto_i": 138,
- "inbox_since": 1798686360506
+ "auto_i": 150,
+ "inbox_since": 1798686933832
 }
