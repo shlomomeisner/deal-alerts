@@ -1684,7 +1684,7 @@
    "place": null
   },
   "ale": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "paj": {
@@ -2327,7 +2327,7 @@
    "place": null
   },
   "unicorn earmuffs": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "rainbow earmuffs": {
@@ -2335,11 +2335,11 @@
    "place": null
   },
   "girls sequin hat": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "girls earmuffs": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "ferragamo tie": {
@@ -2371,23 +2371,23 @@
    "place": null
   },
   "walkie talkies": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "radar detector": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "dash cam": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "canali suit": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "ferragamo card holder": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "ferragamo loafers": {
@@ -2403,19 +2403,19 @@
    "place": null
   },
   "two-way radio": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "escort max 4": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "garmin dash cam": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "weather radio": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "vertuo pop": {
@@ -2455,7 +2455,7 @@
    "place": null
   },
   "lg oled c6": {
-   "checked": "2026-12-31T05:33:09Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "apple watch series 12": {
@@ -2515,7 +2515,7 @@
    "place": null
   },
   "extradose": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "born in roma intense": {
@@ -2539,7 +2539,7 @@
    "place": null
   },
   "caoe": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "valentino yellow dream": {
@@ -2719,7 +2719,7 @@
    "place": null
   },
   "explorer platinum": {
-   "checked": "2026-12-31T07:04:36Z",
+   "checked": "2026-12-31T09:06:37Z",
    "place": null
   },
   "ben ch": {
@@ -3561,7 +3561,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-31T07:04:36Z",
+  "checked": "2026-12-31T09:06:37Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -3652,17 +3652,6 @@
     "to": "MCO"
    },
    {
-    "depart": "2027-02-17",
-    "return": "2027-02-24",
-    "from": "EWR",
-    "price": 95,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1702MCO24021?t=F918028645801802875140000176EWRMCO18035007601803510840000168MCOLGA_e972bdf9ee6906d4828b595d24422148_7871&search_date=24122026&expected_price_uuid=01a2a749-7826-8040-2cfb-bcdde6efd228&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NGl9PNpRc5zHDN10WWUX7A&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=95&marker=824481",
-    "to": "MCO"
-   },
-   {
     "depart": "2027-01-31",
     "return": "2027-02-02",
     "from": "LGA",
@@ -3737,6 +3726,17 @@
     "stops": 0,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC1901MCO22011?t=F918003960001800406320000172EWRMCO18006334801800662520000484MCOATLEWR_5bca500002f0f2f84269914238a08479_8938&search_date=30122026&expected_price_uuid=01a2c596-f89c-8030-e104-9b7c984185f7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rs5Zc_qNeDfzcNDiHQvqIw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=109&marker=824481",
+    "to": "MCO"
+   },
+   {
+    "depart": "2027-01-31",
+    "return": "2027-02-10",
+    "from": "LGA",
+    "price": 110,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC3101MCO10021?t=F918013770001801387680000178LGAMCO18022830601802293140000168MCOLGA_bfd9764b06c74e56c56d61693ed3a6f1_9021&search_date=26122026&expected_price_uuid=01a2b34a-e52e-8040-a80b-ba9c0bfa49f8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eJ7xkYCXGp5UcyOyLwINjw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=110&marker=824481",
     "to": "MCO"
    },
    {
