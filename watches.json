@@ -4,33 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Memphisto",
-   "at": "2026-12-25T18:02:30Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T22:28:10Z",
-   "last": "2026-12-30T22:28:10Z"
-  },
-  {
-   "q": "mens coats size large",
-   "at": "2026-12-25T18:42:37Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T21:59:06Z",
-   "last": "2026-12-30T23:59:20Z"
-  },
-  {
-   "q": "bose headphones",
-   "at": "2026-12-25T19:56:29Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T22:44:06Z",
-   "last": "2026-12-30T22:44:06Z"
-  },
-  {
    "q": "ninja air fryer",
    "at": "2026-12-25T19:56:29Z",
    "done": 0,
@@ -125,7 +98,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T22:19:37Z",
-   "last": "2026-12-30T22:19:37Z"
+   "last": "2026-12-31T00:14:44Z"
   },
   {
    "q": "Ale",
@@ -1982,7 +1955,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T22:19:55Z",
-   "last": "2026-12-30T22:19:55Z"
+   "last": "2026-12-31T00:14:44Z"
   },
   {
    "q": "Nex",
@@ -1991,7 +1964,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T22:20:11Z",
-   "last": "2026-12-30T22:20:11Z"
+   "last": "2026-12-31T00:14:46Z"
   },
   {
    "q": "Heart Necklace",
@@ -2000,7 +1973,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-30T22:20:34Z",
-   "last": "2026-12-30T22:20:34Z"
+   "last": "2026-12-31T00:14:48Z"
   },
   {
    "q": "ivation",
@@ -2653,20 +2626,20 @@
      "exact": true
     },
     {
-     "title": "Commute, gym, or flight: Apple's AirPods Pro 3 are 40% off",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBISzZycWVyNkhURUVkWVdXNEdpbUNQT0E0RnRKTTdPZl8yQ0o4WmJYSzlxcnlITjNqbmktTmVYTFRxSzF3allhS1dKRXY2ZFQwSk5QSmJNSGNfZDNsXzRJeVQ4RWptaE1MV2JqWlEwNV9oRHN4cF9r?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
      "title": "AirPods Max 2 are 27% off — a great gift for Apple fans",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01b0tNTWIwSEJfN1h4QkVDQU5oVEJSY1ZJLXdBM2pYSE1qdHBOM0JReXBaN1c4bklPd0tXeGNFcUlsVWx6UXhYNHZKYWc1bHZEZHVNSTN1ZVNXTnE2QUxWYTlNUQ?oc=5",
      "upcoming": false,
      "exact": true
+    },
+    {
+     "title": "AirPods 5 dip to $99 in Amazon's year-end sale",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXlHSzgzZ1BSaFJydlkxOTN3Z1o2VXRiZFQyc3pLTktIYlNMSER1ZGlsQTFMMi1yWC1HdTdPaER0dGNqekxSaXBiMThKTEdCbVBfZEM1b0xlWG1WRHlzTHY4Z0c5OVRPUkhsX3N4SmpFZnhHc2FlT0hXTzJCMTl0QWFPUmhqc1FyczMyMVFEZUh6RFE?oc=5",
+     "upcoming": false,
+     "exact": true
     }
    ],
-   "news_at": "2026-12-30T20:23:57Z",
-   "last": "2026-12-30T22:19:20Z"
+   "news_at": "2026-12-31T00:14:42Z",
+   "last": "2026-12-31T00:14:42Z"
   },
   {
    "q": "can opener",
@@ -2701,8 +2674,56 @@
    ],
    "news_at": "2026-12-30T23:59:17Z",
    "last": "2026-12-30T23:59:17Z"
+  },
+  {
+   "q": "scott paper towels",
+   "at": "2026-12-31T00:14:32Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Local church announces send-off event for Scott Colom",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBRkdhNUZaZk0zUmxucFNuYjNpTnd5QzgwbjZKU2RxX0x4QW95WllyXzMzNjlHcXhBYVV2TTR6eFVzSEc2bVJrODRvdFZhYlRRZDc4UWtDMDRyTTZrTUdxajVSZ1Y3eUpZOGwwcGJZQzhjMFd6MnlFZEVtZ1HSAZABQVVfeXFMTW1fMU1fRkg2TFVWOTBiUS1OQXozdVFYR2Qta0U5ZkZQWW5NbGdVQmlCR29rVWVhTXhhWXlHRFZhWGNhSnFmbktyX3l2RnhBQU5pVWx4T0hXMmRTbjZOS0V3MktWekNqbTk2ajdkWXF4SmR6WWtuTFlBc0pnMjdqNTNPdU93eFRfQTd6QVM3Q29j?oc=5",
+     "upcoming": true,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-31T00:14:36Z",
+   "last": "2026-12-31T00:14:36Z"
+  },
+  {
+   "q": "pisa 2 tier dish rack",
+   "at": "2026-12-31T00:14:32Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Palermo-Empoli tickets on sale: 20% off for the Pisa match",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0xhMlZHUVBmUzktdEdZWi1KbXZHZ20tYnBIazcyV3hkYUxFXzI0MHFmRmJNMkYxRlI2YThtaXFlQTFGMVdSQWdKRm1QRXdOemtrU3NrSkxZakNqcks5bVcxZWkwamFBUmRKcG43UnE4T0lBcHp6bnZLX1ZoNEV3X2hBSTRZbUQwc2sydXZfdm1tZnBwc21IazluS0tMeHdG?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-31T00:14:38Z",
+   "last": "2026-12-31T00:14:38Z"
+  },
+  {
+   "q": "household",
+   "at": "2026-12-31T00:14:32Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "7 Sam’s Club Household Staples on Sale Until December 29",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLTd3Q0UtNWlVM1FfcVBzZ1VPaUp1SEdwX2NsQVI5a0Z4a2VmcG1vVWRJRVFXeGtuejZvdU5Zc2FBcXNpYVNvWlp3djVwZ0xmWkF2T3cwYWZGWk5lUHJ1VURvME1SRVAwa29CTzhWcjFrSnk3OHdsVUNXczJvSVJCbQ?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-31T00:14:40Z",
+   "last": "2026-12-31T00:14:40Z"
   }
  ],
- "auto_i": 120,
- "inbox_since": 1798675512035
+ "auto_i": 132,
+ "inbox_since": 1798675934353
 }
