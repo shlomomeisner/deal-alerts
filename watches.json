@@ -207,7 +207,7 @@
     }
    ],
    "news_at": "2026-12-31T00:25:07Z",
-   "last": "2026-12-31T00:25:07Z"
+   "last": "2026-12-31T02:03:26Z"
   },
   {
    "q": "Save the duc",
@@ -287,18 +287,32 @@
    "at": "2026-12-28T23:26:31Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T22:27:55Z",
-   "last": "2026-12-31T00:20:12Z"
+   "news": [
+    {
+     "title": "Huckberry’s Quilted Waxed Western Jacket Is 50% Off",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGRPWlUySElCUzVqc2toY1BhWGZLVlBrT1NaaTdGU0xJX2x2YzBfOGt1d3hJb3lyNXFKMHJRci1fTGp4V1VEZlVESElWZ2tfZFlTc280cW1TTXNpdXloVXVfR0J5ZTJpbGZ4eTNoUUFoZmRoazBiLVpKTDhmZmVjYmJkV3lHaVVzNFpfdW9POS1HNi0tTzRfUUZSVkN6S05MZ2VyNTZpUER2Ym1yRTc1RQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-31T02:03:17Z",
+   "last": "2026-12-31T02:03:17Z"
   },
   {
    "q": "Waxed coat",
    "at": "2026-12-28T23:26:31Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T22:28:28Z",
-   "last": "2026-12-31T00:20:14Z"
+   "news": [
+    {
+     "title": "Huckberry’s Quilted Waxed Western Jacket Is 50% Off",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGRPWlUySElCUzVqc2toY1BhWGZLVlBrT1NaaTdGU0xJX2x2YzBfOGt1d3hJb3lyNXFKMHJRci1fTGp4V1VEZlVESElWZ2tfZFlTc280cW1TTXNpdXloVXVfR0J5ZTJpbGZ4eTNoUUFoZmRoazBiLVpKTDhmZmVjYmJkV3lHaVVzNFpfdW9POS1HNi0tTzRfUUZSVkN6S05MZ2VyNTZpUER2Ym1yRTc1RQ?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-31T02:03:19Z",
+   "last": "2026-12-31T02:03:19Z"
   },
   {
    "q": "Marc jo",
@@ -335,7 +349,7 @@
     }
    ],
    "news_at": "2026-12-31T00:25:04Z",
-   "last": "2026-12-31T00:25:04Z"
+   "last": "2026-12-31T02:03:23Z"
   },
   {
    "q": "Cof",
@@ -343,8 +357,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T22:28:47Z",
-   "last": "2026-12-31T00:20:15Z"
+   "news_at": "2026-12-31T02:03:21Z",
+   "last": "2026-12-31T02:03:21Z"
   },
   {
    "q": "moncler cordee",
@@ -352,8 +366,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T22:27:35Z",
-   "last": "2026-12-31T00:20:11Z"
+   "news_at": "2026-12-31T02:03:15Z",
+   "last": "2026-12-31T02:03:15Z"
   },
   {
    "q": "Coffee ma",
@@ -2464,7 +2478,7 @@
     }
    ],
    "news_at": "2026-12-31T00:20:07Z",
-   "last": "2026-12-31T00:20:07Z"
+   "last": "2026-12-31T02:03:11Z"
   },
   {
    "q": "Ben Ch",
@@ -2504,7 +2518,7 @@
     }
    ],
    "news_at": "2026-12-31T00:20:10Z",
-   "last": "2026-12-31T00:20:10Z"
+   "last": "2026-12-31T02:03:13Z"
   },
   {
    "q": "wilson prestige basketball",
@@ -2756,6 +2770,6 @@
    "last": "2026-12-31T01:58:15Z"
   }
  ],
- "auto_i": 171,
- "inbox_since": 1798682059367
+ "auto_i": 183,
+ "inbox_since": 1798682529745
 }
