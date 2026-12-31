@@ -1281,8 +1281,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T22:59:54Z",
-   "last": "2026-12-31T00:42:43Z"
+   "news_at": "2026-12-31T02:24:44Z",
+   "last": "2026-12-31T02:24:44Z"
   },
   {
    "q": "bestpresso",
@@ -1290,8 +1290,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T22:59:55Z",
-   "last": "2026-12-31T00:42:44Z"
+   "news_at": "2026-12-31T02:24:46Z",
+   "last": "2026-12-31T02:24:46Z"
   },
   {
    "q": "rosso caffe",
@@ -1299,8 +1299,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T22:59:57Z",
-   "last": "2026-12-31T00:42:46Z"
+   "news_at": "2026-12-31T02:24:48Z",
+   "last": "2026-12-31T02:24:48Z"
   },
   {
    "q": "mccafe",
@@ -1308,8 +1308,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T23:00:05Z",
-   "last": "2026-12-31T00:42:51Z"
+   "news_at": "2026-12-31T02:24:55Z",
+   "last": "2026-12-31T02:24:55Z"
   },
   {
    "q": "black rifle",
@@ -1340,10 +1340,16 @@
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM0dTbksyeThpbWRVUHA4cFE4YnNmcEtUSEMtWHM1dmhYVXRTRmdCN1dNaVlpZl9GWThuOFRpV2ROSFFmc2VReUVaNzdSV2xEcVhIOEg4SmROS0ZCa3U2Yi1TVXVHVHZTMkdZeGNoZFM1UE1teGpOUG1fTmZpNjFCemxGTHZUdw?oc=5",
      "upcoming": false,
      "exact": true
+    },
+    {
+     "title": "Heritage Mfg. Rough Rider Rancher - Rifle - For Sale, Used - Excellent Condition",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS1R0RUlDcVhXXzBDa2liX1A0V0sxb0NnRnNObG5hRVh1OHc5RTVtMlhOTmswZzIyWEwtTUZLVkJxQWlfSXluSzJCbUpVUmpEbm5tU2dUNEJzVEd2R2xpa1NYX2tzRkRfRGd3QXllN05BOWlPSUhiaHVtODZyTDRsNktqd29vZWs?oc=5",
+     "upcoming": false,
+     "exact": true
     }
    ],
-   "news_at": "2026-12-30T23:05:14Z",
-   "last": "2026-12-31T00:48:06Z"
+   "news_at": "2026-12-31T02:24:58Z",
+   "last": "2026-12-31T02:24:58Z"
   },
   {
    "q": "k-mini mate",
@@ -1351,8 +1357,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T23:05:17Z",
-   "last": "2026-12-31T00:48:08Z"
+   "news_at": "2026-12-31T02:25:00Z",
+   "last": "2026-12-31T02:25:00Z"
   },
   {
    "q": "vertuo pop",
@@ -2406,8 +2412,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-30T23:00:00Z",
-   "last": "2026-12-31T00:42:48Z"
+   "news_at": "2026-12-31T02:24:51Z",
+   "last": "2026-12-31T02:24:51Z"
   },
   {
    "q": "vince knee-high boot",
@@ -2433,8 +2439,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T23:00:03Z",
-   "last": "2026-12-31T00:42:50Z"
+   "news_at": "2026-12-31T02:24:53Z",
+   "last": "2026-12-31T02:24:53Z"
   },
   {
    "q": "max mara mm0141",
@@ -2931,6 +2937,6 @@
    "last": "2026-12-31T01:58:15Z"
   }
  ],
- "auto_i": 30,
- "inbox_since": 1798683479758
+ "auto_i": 42,
+ "inbox_since": 1798683534189
 }
