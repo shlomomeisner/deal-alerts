@@ -4,15 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "bugatchi duffle",
-   "at": "2026-12-27T01:44:55Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-31T02:13:59Z",
-   "last": "2026-12-31T04:04:29Z"
-  },
-  {
    "q": "Thiago",
    "at": "2026-12-27T01:59:49Z",
    "done": 0,
@@ -1194,7 +1185,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T02:24:44Z",
-   "last": "2026-12-31T02:24:44Z"
+   "last": "2026-12-31T04:17:09Z"
   },
   {
    "q": "bestpresso",
@@ -1203,7 +1194,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T02:24:46Z",
-   "last": "2026-12-31T02:24:46Z"
+   "last": "2026-12-31T04:17:10Z"
   },
   {
    "q": "rosso caffe",
@@ -1212,7 +1203,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T02:24:48Z",
-   "last": "2026-12-31T02:24:48Z"
+   "last": "2026-12-31T04:17:12Z"
   },
   {
    "q": "mccafe",
@@ -1221,7 +1212,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T02:24:55Z",
-   "last": "2026-12-31T02:24:55Z"
+   "last": "2026-12-31T04:17:17Z"
   },
   {
    "q": "black rifle",
@@ -1261,7 +1252,7 @@
     }
    ],
    "news_at": "2026-12-31T02:24:58Z",
-   "last": "2026-12-31T02:24:58Z"
+   "last": "2026-12-31T04:17:19Z"
   },
   {
    "q": "k-mini mate",
@@ -2325,7 +2316,7 @@
     }
    ],
    "news_at": "2026-12-31T02:24:51Z",
-   "last": "2026-12-31T02:24:51Z"
+   "last": "2026-12-31T04:17:14Z"
   },
   {
    "q": "vince knee-high boot",
@@ -2352,7 +2343,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T02:24:53Z",
-   "last": "2026-12-31T02:24:53Z"
+   "last": "2026-12-31T04:17:16Z"
   },
   {
    "q": "max mara mm0141",
@@ -2925,8 +2916,42 @@
    ],
    "news_at": "2026-12-31T04:09:21Z",
    "last": "2026-12-31T04:09:21Z"
+  },
+  {
+   "q": "Tory Birch",
+   "at": "2026-12-31T04:17:05Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Tory Burch Riding Boots On Sale (+ More)",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qT2gzUFV4SjFCQU9SeGE2OC1keW1PS2RoaElVOVc0S2pOTnB2cmVFbmVBSk5EbUJfWF94TzEwblllU09sWmtZcEM0dUd0Uml1c1FZTWFhMlo5QXI2RWMzbGtxQ1ZMdjVUcUNONGdvWQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Tory Burch Coupon Codes & Discounts for December 2026 — Score Up to 50% Off at Their Semi-Annual Sale",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzllM0lqcmg5N0hQQkgtcUU2ckRjODJqY1pTeWdmcWdfb3BNc0UwNlVoSzA4R0tNMEFxZWNPNlZtdGpoN0VNdUtlazNiT0pvTW9LbWRQRHlTY1RSWjVRa1Y2Ty1VcUlnZlpXSmNqRFd3NDd1M0VpYUZFU19qOGFCeFYwRl94aF9kMGdOUHBNVEhjalVw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Tory Burch's online sale prices are not real discounts, a new class action claims.",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckVVX3lyTEliVFhvUHhzUTlwdzNCZzJ4OFFoQ0E0ZlNVQlhiVGlHMmhyTWxWS25JN0hxWHZzcUF2WVZ5SGduUHVQckRSMTNCNThKR0s1d3ZRcGpoYkozdlpzVlpENFdxRmJ1WHQzQTZ5bGZUWVM5XzdyLWdhS1JCSHFDVUs5WHVsS1hrMkw0UUw5dG12d2F1THJvZkpOY0ZiUzRodE5MOV9rUQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Nordstrom Saved Some of Its Best Deals for After Christmas—Shop Ugg, Tory Burch, and More Up to 70% Off",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONjdOM2E5eHllaWZUbzFMbWh6dmU1OXA1bFJ6Z21iOG1XSjY5QTRwVGVmMUJNMG1sTEZkX0tzYTNTNUE3Z19OZHp6ZWdTMGl2bHItMjVES0xXazJYaUNUSUNuNEJIbGs0LUJEV1V3bkVmR0JMdDBrT0V3SmY0RTVDVUNsVVZoeW8?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-31T04:17:07Z",
+   "last": "2026-12-31T04:17:07Z"
   }
  ],
- "auto_i": 69,
- "inbox_since": 1798690152348
+ "auto_i": 81,
+ "inbox_since": 1798690159350
 }
