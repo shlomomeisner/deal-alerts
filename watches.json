@@ -388,8 +388,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T21:16:08Z",
-   "last": "2026-12-30T23:15:34Z"
+   "news_at": "2026-12-31T00:59:18Z",
+   "last": "2026-12-31T00:59:18Z"
   },
   {
    "q": "apple 20w",
@@ -434,8 +434,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-30T21:16:11Z",
-   "last": "2026-12-30T23:15:36Z"
+   "news_at": "2026-12-31T00:59:21Z",
+   "last": "2026-12-31T00:59:21Z"
   },
   {
    "q": "anker 100w",
@@ -443,6 +443,12 @@
    "done": 0,
    "watch": false,
    "news": [
+    {
+     "title": "Anker's 3-port 100W charger with a smart display is 34% off",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ERzNxSC03eHBhRDY1OHd2ZTFpZTZSVFNnemlINWl0QUJpVDZEanNKZTVuXzBYUGE1VUZva3pGWnlBV2c0ekowMHRmcmV5UkpUQXEyY28yV1BLSVUwODB4U0czZFFqMG9WbWhubzBrMkpOSmJ2cTR2eQ?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
     {
      "title": "Anker’s 100W 3-port charger with display and touch-control is back to its Black Friday price at $46",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1IyTlpOMHZNWXREdGNhUEIyX1lUaXV4WGt1TGVxWWFDOWNFeUNHaUdRWmdJdVZtZmt0R2s0SDdvQUtPRkNJRGtMTUNVNDcxSldCNkpFTkpKSzlrVm1EbGhWc3cyQXJCdnF2MFBTdjk5Y3pxVmlIOXhWOHJsWTh3VWJ4UUdfd3FJMjllRzlERGppc1NCcWdBMmZubERrM1RCa2NhVk84RXFjeUhtRTY0eUtB?oc=5",
@@ -462,26 +468,20 @@
      "exact": true
     },
     {
-     "title": "My Favorite Anker Tech Gifts Are Discounted for Super Sunday, Up to 44% Off",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yMXpOMjVYVDdEa21oLWd1clg1WDRDWmV1dzZ4UHd0M2dtYS1Zd3ZpRVhoUmVxa2JjMkJHemJoT2tObFVPbkpmc0VxenpuQTZkR1kyV2RCR3o3TUo1TjlWYnJB?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
      "title": "Anker's New Year Sale Has Low Prices on 2026's Best Charging Accessories",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZSFdKWjc4Yjl6bW1iNERWY3lxM2Y1XzNXZE5EOHd2eURkVDVVZzRNMkpBR3VYVVk1U0FLeVRHLTc5QXZBNWpQUlBqM1lMSExhY2RNcmFSMXo1ZFdGdERWZnVVTmY2UDBmNVc5ag?oc=5",
      "upcoming": false,
      "exact": false
     },
     {
-     "title": "Anker SOLIX Christmas Sale drops new 5kWh S5000 power station to exclusive $2,660 ($940 off), more from $530",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcFpLVjRDOGFINHJ1MXhoVFk1YmFKUjk0M2tYZ1RydTUyN3FFMTMxOXBpRHU1YjRFUTZXQXQ0QkN5RDVoUXFOdnB0aUZrZ0F4UHBhbXpFOXR6dXBVbkFrVnNUR0pmZ29mazZDbGNiQjNvcEpIZWR5ZHpLZXdjLW9xWTdDRlJWMmZma185LQ?oc=5",
+     "title": "My Favorite Anker Tech Gifts Are Discounted for Super Sunday, Up to 44% Off",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yMXpOMjVYVDdEa21oLWd1clg1WDRDWmV1dzZ4UHd0M2dtYS1Zd3ZpRVhoUmVxa2JjMkJHemJoT2tObFVPbkpmc0VxenpuQTZkR1kyV2RCR3o3TUo1TjlWYnJB?oc=5",
      "upcoming": false,
      "exact": false
     }
    ],
-   "news_at": "2026-12-30T21:16:14Z",
-   "last": "2026-12-30T23:15:38Z"
+   "news_at": "2026-12-31T00:59:24Z",
+   "last": "2026-12-31T00:59:24Z"
   },
   {
    "q": "airtag",
@@ -506,16 +506,10 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRmJia3NpalRub1FMSHVxaUhKR2ZvM1Q0NTdqdE50ZC1USXJpVTJTRU05NE15akpSM0ZaU1lwczVnMWxRcmxsY19YUEN0Mk1QcDBWcF9xbi1kcG5yUklzOWhnNEtUekRmTUtlZ1VXMU1BRldEcl9qTkxrc3AtRjctUWVuUkwtR2FBcTlFRlRSNElXeFNXWHBnSVNBZXdfVmNmY3FF?oc=5",
      "upcoming": false,
      "exact": true
-    },
-    {
-     "title": "Apple’s Japan-Only New Year Sale Brings a Heart-Eyed Daruma AirTag",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YUVotSjYtb2ZRazRQRWRWVVBMeUZORl9OUzZkZEpFd0N6cjkzR2xyd1dRTjBKQldqbEo2a20za3NVemN2RWR3ckN4LWZNVVhBVS1HbXlR?oc=5",
-     "upcoming": false,
-     "exact": true
     }
    ],
-   "news_at": "2026-12-30T21:16:16Z",
-   "last": "2026-12-30T23:15:39Z"
+   "news_at": "2026-12-31T00:59:25Z",
+   "last": "2026-12-31T00:59:25Z"
   },
   {
    "q": "tide pods",
@@ -536,8 +530,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-30T21:21:17Z",
-   "last": "2026-12-30T23:15:41Z"
+   "news_at": "2026-12-31T00:59:28Z",
+   "last": "2026-12-31T00:59:28Z"
   },
   {
    "q": "crock-pot",
@@ -545,17 +539,24 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T21:21:18Z",
-   "last": "2026-12-30T23:15:43Z"
+   "news_at": "2026-12-31T00:59:30Z",
+   "last": "2026-12-31T00:59:30Z"
   },
   {
    "q": "sylvania",
    "at": "2026-12-29T15:58:15Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-30T21:21:20Z",
-   "last": "2026-12-30T23:20:54Z"
+   "news": [
+    {
+     "title": "Sylvania’s Only Dog Park Faces Uncertain Future as Mercy Health Weighs Land Sale",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUm1VcE50UmZ0UFZsbTNFdmJKM0ZscW1YaWNIaHhpNVhFNnd5VmdTQ3MzMTV2eDNDNExOdjBDU09qUmVHeFV5QVhrWTZTRTdGX1FVaXBuQU1iUk5UNFdEbGV2emNmbE5tS0tTdGkxbEhGNk50bUFCVHplT1BDMlljazRDMEU0YnN5QU9XVUp1eUxfcUc5ajcyWWNJN1NtU0tySy1vVEU1cTBINXBWRjBkQXh4S29ZSFZSNlNMQ0psODdTQjhERXRiX01KcTd3WmJSQWlyQ0hrNmI4ZzVzSWc?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-31T00:59:32Z",
+   "last": "2026-12-31T00:59:32Z"
   },
   {
    "q": "oster",
@@ -1601,8 +1602,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-30T21:16:05Z",
-   "last": "2026-12-30T23:15:31Z"
+   "news_at": "2026-12-31T00:59:15Z",
+   "last": "2026-12-31T00:59:15Z"
   },
   {
    "q": "coral fantasy",
@@ -2724,6 +2725,6 @@
    "last": "2026-12-31T00:14:40Z"
   }
  ],
- "auto_i": 27,
- "inbox_since": 1798676231749
+ "auto_i": 39,
+ "inbox_since": 1798678740726
 }
