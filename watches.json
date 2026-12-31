@@ -10,7 +10,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T13:27:43Z",
-   "last": "2026-12-31T13:27:43Z"
+   "last": "2026-12-31T15:11:17Z"
   },
   {
    "q": "Flights from jfk to Tlv",
@@ -75,7 +75,7 @@
     }
    ],
    "news_at": "2026-12-31T13:27:47Z",
-   "last": "2026-12-31T13:27:47Z"
+   "last": "2026-12-31T15:11:19Z"
   },
   {
    "q": "Alexander mcqueen shoes",
@@ -1156,7 +1156,7 @@
     }
    ],
    "news_at": "2026-12-31T13:27:50Z",
-   "last": "2026-12-31T13:27:50Z"
+   "last": "2026-12-31T15:11:22Z"
   },
   {
    "q": "amazonfresh hazelnut",
@@ -1165,7 +1165,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T13:27:53Z",
-   "last": "2026-12-31T13:27:53Z"
+   "last": "2026-12-31T15:11:25Z"
   },
   {
    "q": "bestpresso",
@@ -1174,7 +1174,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T13:33:03Z",
-   "last": "2026-12-31T13:33:03Z"
+   "last": "2026-12-31T15:11:26Z"
   },
   {
    "q": "rosso caffe",
@@ -1183,7 +1183,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T13:33:05Z",
-   "last": "2026-12-31T13:33:05Z"
+   "last": "2026-12-31T15:11:28Z"
   },
   {
    "q": "mccafe",
@@ -2331,7 +2331,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T13:27:45Z",
-   "last": "2026-12-31T13:27:45Z"
+   "last": "2026-12-31T15:11:18Z"
   },
   {
    "q": "vince dani",
@@ -2909,9 +2909,28 @@
    "at": "2026-12-31T04:17:05Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-31T11:46:12Z",
-   "last": "2026-12-31T13:27:51Z"
+   "news": [
+    {
+     "title": "Tory Burch Coupon Codes & Discounts for December 2026 — Score Up to 50% Off at Their Semi-Annual Sale",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzllM0lqcmg5N0hQQkgtcUU2ckRjODJqY1pTeWdmcWdfb3BNc0UwNlVoSzA4R0tNMEFxZWNPNlZtdGpoN0VNdUtlazNiT0pvTW9LbWRQRHlTY1RSWjVRa1Y2Ty1VcUlnZlpXSmNqRFd3NDd1M0VpYUZFU19qOGFCeFYwRl94aF9kMGdOUHBNVEhjalVw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Tory Burch's online sale prices are not real discounts, a new class action claims.",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckVVX3lyTEliVFhvUHhzUTlwdzNCZzJ4OFFoQ0E0ZlNVQlhiVGlHMmhyTWxWS25JN0hxWHZzcUF2WVZ5SGduUHVQckRSMTNCNThKR0s1d3ZRcGpoYkozdlpzVlpENFdxRmJ1WHQzQTZ5bGZUWVM5XzdyLWdhS1JCSHFDVUs5WHVsS1hrMkw0UUw5dG12d2F1THJvZkpOY0ZiUzRodE5MOV9rUQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Nordstrom Saved Some of Its Best Deals for After Christmas—Shop Ugg, Tory Burch, and More Up to 70% Off",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONjdOM2E5eHllaWZUbzFMbWh6dmU1OXA1bFJ6Z21iOG1XSjY5QTRwVGVmMUJNMG1sTEZkX0tzYTNTNUE3Z19OZHp6ZWdTMGl2bHItMjVES0xXazJYaUNUSUNuNEJIbGs0LUJEV1V3bkVmR0JMdDBrT0V3SmY0RTVDVUNsVVZoeW8?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-31T15:11:24Z",
+   "last": "2026-12-31T15:11:24Z"
   },
   {
    "q": "comicics",
@@ -2945,6 +2964,6 @@
    "last": "2026-12-31T14:50:01Z"
   }
  ],
- "auto_i": 90,
- "inbox_since": 1798729283117
+ "auto_i": 102,
+ "inbox_since": 1798729739173
 }
