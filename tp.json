@@ -521,7 +521,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-31T08:10:38Z",
+  "checked": "2026-12-31T10:12:57Z",
   "trips": [
    {
     "depart": "2027-01-26",
@@ -2800,7 +2800,7 @@
   }
  },
  "israel": {
-  "checked": "2026-12-31T08:10:38Z",
+  "checked": "2026-12-31T10:12:57Z",
   "trips": [
    {
     "depart": "2027-01-20",
@@ -2990,6 +2990,17 @@
     "to": "TLV"
    },
    {
+    "depart": "2027-01-25",
+    "return": "2027-02-24",
+    "from": "JFK",
+    "price": 1140,
+    "airline": "LY",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2501TLV24021?t=LY18008838001800945900000615JFKTLV18034599001803477900000720TLVJFK_1ffbcaa335f42a3a4bb4121fe4f41860_94647&search_date=31122026&expected_price_uuid=01a2cb28-24db-8031-666e-15bc00bf9efa&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=5FTqNpQBWB-XV8CC7liwnQ&expected_price_source=share&expected_price_currency=usd&expected_price=1140&marker=824481",
+    "to": "TLV"
+   },
+   {
     "depart": "2027-01-18",
     "return": "2027-01-24",
     "from": "JFK",
@@ -3009,17 +3020,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0401TLV17011?t=UA17990781001799140800000625EWRTLV18001854001800203700000725TLVEWR_0a2ec4672be6e13f7843b9e5c2f05ee2_101737&search_date=29122026&expected_price_uuid=01a2bf94-619e-8040-aa3e-5967ae964089&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=SJjU4gcJ-oi-ysBr3bHuBQ&expected_price_source=share&expected_price_currency=usd&expected_price=1242&marker=824481",
-    "to": "TLV"
-   },
-   {
-    "depart": "2027-01-06",
-    "return": "2027-01-17",
-    "from": "EWR",
-    "price": 1243,
-    "airline": "UA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0601TLV17011?t=UA17992785001799341200000625EWRTLV18001854001800203700000725TLVEWR_115893bf82c11d39f912858642b08568_101885&search_date=28122026&expected_price_uuid=01a2ba5d-90fa-8040-2055-ec0d05fa4c31&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=gNejvOdhBpZ-Y-X8A337Hw&expected_price_source=share&expected_price_currency=usd&expected_price=1243&marker=824481",
     "to": "TLV"
    }
   ]
