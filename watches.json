@@ -747,8 +747,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T03:04:07Z",
-   "last": "2026-12-31T04:59:36Z"
+   "news_at": "2026-12-31T07:00:44Z",
+   "last": "2026-12-31T07:00:44Z"
   },
   {
    "q": "bari lynn",
@@ -763,8 +763,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T03:04:04Z",
-   "last": "2026-12-31T04:59:34Z"
+   "news_at": "2026-12-31T07:00:41Z",
+   "last": "2026-12-31T07:00:41Z"
   },
   {
    "q": "ted baker tie",
@@ -1274,8 +1274,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T03:04:09Z",
-   "last": "2026-12-31T04:59:37Z"
+   "news_at": "2026-12-31T07:00:46Z",
+   "last": "2026-12-31T07:00:46Z"
   },
   {
    "q": "echo dot max",
@@ -1320,8 +1320,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T03:04:12Z",
-   "last": "2026-12-31T04:59:39Z"
+   "news_at": "2026-12-31T07:00:49Z",
+   "last": "2026-12-31T07:00:49Z"
   },
   {
    "q": "crusher 540",
@@ -1342,8 +1342,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T03:04:20Z",
-   "last": "2026-12-31T05:08:13Z"
+   "news_at": "2026-12-31T07:00:58Z",
+   "last": "2026-12-31T07:00:58Z"
   },
   {
    "q": "sony ult wear",
@@ -1388,8 +1388,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T03:10:51Z",
-   "last": "2026-12-31T05:08:15Z"
+   "news_at": "2026-12-31T07:01:01Z",
+   "last": "2026-12-31T07:01:01Z"
   },
   {
    "q": "apple watch series 12",
@@ -1490,12 +1490,6 @@
    "watch": false,
    "news": [
     {
-     "title": "Best smart home deal: The Echo Show 8 is on sale for a new all-time low price",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55QVpkOHpocGhqQWpQUmdxVEhadzhIb1puOElQSGpsa2w2UGdCVWFsTF8xOUc5cFdTajJQbmw0R2lxYldhN3AwQ0YyZ2Q5NlBuVEdsSDZNZllJYVhtaEk5X1d3?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
      "title": "The New Amazon Echo Studio Speaker Is 30% Off Right Now",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vVmxHT3FyRUt1ODVRSkwyQlhUWWFOLWY4UGpka1JlOS0ySnA2UDZTa0ZWcVRuTnVCNWI4UldITmcyeS1jUDNRTzJmRFdOdXNwcWhLNnUwVEphOGY1Y3BPNEtnQVUwamIybnF3WXNGbG9aeWc?oc=5",
      "upcoming": false,
@@ -1524,10 +1518,16 @@
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAta2F6VjJVWVQ0VnJpN3hzN3NqMlUycU9aSkVqTkl6eWwtaUdCaXpNazc1Q2ZSd1dkVVZ5UnM2Z1F0MFBnYll2NzRXLWhVa0NTcDRxUkhTX0ZXa1FYY0plRThiWVRtVU9PWHB3TU5waHptMEtadVQ5NWpzaw?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "Amazon Echo Show 16 is 25% off: a 16-inch smart display with built-in Fire TV - How-To Geek",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdThIWkJPZ1NZOFg3R1drQWdHRXdsc0hGZHdpRS1iX2VVdUh1VXpLNXZhWkJMT1lyank1eXhLdXYtakRRZEV3TTN6Q2NQZWlfNnR1VVd1T2hyeHljbEx6V1UtMWpneFJ3ZzhnTVpnYk1CSmFtNzlKamRIbHE4aTZwR2RPTmVTS19hRnY1RVRVTW9BVEhVQWlIcXNGVl9tZnBxMUk0VA?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-31T03:04:15Z",
-   "last": "2026-12-31T04:59:42Z"
+   "news_at": "2026-12-31T07:00:52Z",
+   "last": "2026-12-31T07:00:52Z"
   },
   {
    "q": "soundlink flex",
@@ -2548,8 +2548,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T03:04:17Z",
-   "last": "2026-12-31T04:59:44Z"
+   "news_at": "2026-12-31T07:00:55Z",
+   "last": "2026-12-31T07:00:55Z"
   },
   {
    "q": "Ben Ch",
@@ -3027,6 +3027,6 @@
    "last": "2026-12-31T05:52:26Z"
   }
  ],
- "auto_i": 3,
+ "auto_i": 15,
  "inbox_since": 1798700029165
 }
