@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-31T21:05:05Z",
+  "checked": "2026-12-31T23:11:27Z",
   "trips": [
    {
     "depart": "2027-02-18",
@@ -202,17 +202,6 @@
    },
    {
     "depart": "2027-01-20",
-    "return": "2027-01-27",
-    "from": "JFK",
-    "price": 140,
-    "airline": "AA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2001MIA27011?t=AA18004248001800436500000195JFKMIA18010331401801043940000180MIALGA_d3f014af1b8f71f1b2a4d9735139b227_11621&search_date=30122026&expected_price_uuid=01a2c8f3-a953-8040-29b0-eca9377b3fad&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ddwtWoZhaFn3WkzN3Q_O7g&expected_price_source=share&expected_price_currency=usd&expected_price=140&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-01-20",
     "return": "2027-01-26",
     "from": "JFK",
     "price": 140,
@@ -220,6 +209,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2001MIA26011?t=AA18004248001800436500000195JFKMIA18009502201800961200000183MIAJFK_28902435a31aa64a6c4eb58b29407c18_11509&search_date=29122026&expected_price_uuid=01a2c24c-23fa-8040-a615-990d1ec43c37&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IKn760dIvrtSTQ46pLsN-Q&expected_price_source=share&expected_price_currency=usd&expected_price=140&marker=824481",
+    "to": "MIA"
+   },
+   {
+    "depart": "2027-01-26",
+    "return": "2027-02-05",
+    "from": "JFK",
+    "price": 141,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2601MIA05021?t=AA18009432001800954900000195JFKMIA18018142201801825200000183MIAJFK_1f9d785bbdae635db981d064a8a7de23_11563&search_date=30122026&expected_price_uuid=01a2c63a-c495-8040-abc9-e1f2899f6996&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s408QUgeL7TpplYWi_ohaw&expected_price_source=share&expected_price_currency=usd&expected_price=141&marker=824481",
     "to": "MIA"
    }
   ]
@@ -2371,11 +2371,11 @@
    "place": null
   },
   "walkie talkies": {
-   "checked": "2026-12-31T21:05:05Z",
+   "checked": "2026-12-31T23:11:27Z",
    "place": null
   },
   "radar detector": {
-   "checked": "2026-12-31T21:05:05Z",
+   "checked": "2026-12-31T23:11:27Z",
    "place": null
   },
   "dash cam": {
@@ -2403,7 +2403,7 @@
    "place": null
   },
   "two-way radio": {
-   "checked": "2026-12-31T21:05:05Z",
+   "checked": "2026-12-31T23:11:27Z",
    "place": null
   },
   "escort max 4": {
@@ -2471,7 +2471,7 @@
    "place": null
   },
   "echo time": {
-   "checked": "2026-12-31T19:40:50Z",
+   "checked": "2026-12-31T23:11:27Z",
    "place": null
   },
   "echo dot max": {
@@ -2719,7 +2719,7 @@
    "place": null
   },
   "explorer platinum": {
-   "checked": "2026-12-31T19:40:50Z",
+   "checked": "2026-12-31T23:11:27Z",
    "place": null
   },
   "ben ch": {
@@ -2803,11 +2803,11 @@
    "place": null
   },
   "isea": {
-   "checked": "2026-12-31T19:40:50Z",
+   "checked": "2026-12-31T23:11:27Z",
    "place": null
   },
   "ultra mini crafted boot": {
-   "checked": "2026-12-31T19:40:50Z",
+   "checked": "2026-12-31T23:11:27Z",
    "place": null
   },
   "kilian": {
