@@ -42,9 +42,16 @@
    "at": "2026-12-27T16:03:56Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-31T09:34:19Z",
-   "last": "2026-12-31T11:18:42Z"
+   "news": [
+    {
+     "title": "SaleSpy: Take A Peek At the Gymshark Warehouse Sale",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWFKR2R2YmpzRF9xYmcyOW5zanVubC12bEZhelBSTnN2VWhFZ20tQXgwTlJKYUJ1MEpiZjNpaG5vNVhKU1c2aE5mcWlidFlXWDlaZ3JxSlg4VFBoR01VbWgxRUVYcnhxeFJ3bV9XX1l0T0QtemZCUEIxZU9PeEJzaWRxSm5PZkpnanI5b2hMX1dqdUdX?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2026-12-31T13:06:55Z",
+   "last": "2026-12-31T13:06:55Z"
   },
   {
    "q": "Ale",
@@ -1988,8 +1995,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T09:34:20Z",
-   "last": "2026-12-31T11:18:43Z"
+   "news_at": "2026-12-31T13:06:56Z",
+   "last": "2026-12-31T13:06:56Z"
   },
   {
    "q": "Nex",
@@ -2010,8 +2017,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-31T09:39:41Z",
-   "last": "2026-12-31T11:18:45Z"
+   "news_at": "2026-12-31T13:06:58Z",
+   "last": "2026-12-31T13:06:58Z"
   },
   {
    "q": "Heart Necklace",
@@ -2056,8 +2063,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T09:39:44Z",
-   "last": "2026-12-31T11:18:47Z"
+   "news_at": "2026-12-31T13:07:01Z",
+   "last": "2026-12-31T13:07:01Z"
   },
   {
    "q": "ivation",
@@ -2223,7 +2230,7 @@
     }
    ],
    "news_at": "2026-12-31T11:24:12Z",
-   "last": "2026-12-31T11:24:12Z"
+   "last": "2026-12-31T13:07:04Z"
   },
   {
    "q": "football gloves",
@@ -2239,7 +2246,7 @@
     }
    ],
    "news_at": "2026-12-31T11:24:14Z",
-   "last": "2026-12-31T11:24:14Z"
+   "last": "2026-12-31T13:07:06Z"
   },
   {
    "q": "milwaukee pruning",
@@ -2863,7 +2870,7 @@
     }
    ],
    "news_at": "2026-12-31T11:18:39Z",
-   "last": "2026-12-31T11:18:39Z"
+   "last": "2026-12-31T13:06:51Z"
   },
   {
    "q": "Construction boots",
@@ -2885,7 +2892,7 @@
     }
    ],
    "news_at": "2026-12-31T11:18:41Z",
-   "last": "2026-12-31T11:18:41Z"
+   "last": "2026-12-31T13:06:53Z"
   },
   {
    "q": "Tor",
@@ -2971,6 +2978,6 @@
    "last": "2026-12-31T11:24:17Z"
   }
  ],
- "auto_i": 3,
- "inbox_since": 1798722072787
+ "auto_i": 15,
+ "inbox_since": 1798722267620
 }
