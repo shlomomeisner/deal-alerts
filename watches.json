@@ -272,7 +272,7 @@
     }
    ],
    "news_at": "2026-12-31T09:39:56Z",
-   "last": "2026-12-31T09:39:56Z"
+   "last": "2026-12-31T11:24:22Z"
   },
   {
    "q": "Waxed coat",
@@ -288,7 +288,7 @@
     }
    ],
    "news_at": "2026-12-31T09:44:56Z",
-   "last": "2026-12-31T09:44:56Z"
+   "last": "2026-12-31T11:24:24Z"
   },
   {
    "q": "Marc jo",
@@ -371,7 +371,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T09:44:57Z",
-   "last": "2026-12-31T09:44:57Z"
+   "last": "2026-12-31T11:24:26Z"
   },
   {
    "q": "moncler cordee",
@@ -380,7 +380,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T09:39:54Z",
-   "last": "2026-12-31T09:39:54Z"
+   "last": "2026-12-31T11:24:21Z"
   },
   {
    "q": "Coffee ma",
@@ -2213,9 +2213,16 @@
    "at": "2026-12-30T05:36:50Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-31T07:47:19Z",
-   "last": "2026-12-31T09:39:47Z"
+   "news": [
+    {
+     "title": "Report: JMU football offensive line coach Rob Sale set to depart for Florida State - Daily News-Record",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQa0NkQXYtNlhzVmdQX1E2T0ttQktiRFA2eHU4dTZ3bTRRSy1Jak9nWGprRlNydjJEd1FSd1RlWVJBa3hEbTJOdkxYTUZ1RkQ1NlpMZkRHTTZNS2lKaU1nY2cwWkY2UF9Hb3kwUzcwLTFCSU9BU3dXM2dFNC1HM1drV0xWVE0wSEdoblFLbEFpZmREcEs5bGViaDZZcXRFUHc4VUFua09mMS11SzM2b2FzbmlOaTRyTHBJZkJ5NTRYRGFvMEFDNDBMV2VSZG0wcWZnSFhybkpNTk5ZT3NZWG41N25FLS1fbVgweGpWV0s3cUVxaFgzM293VnFiTUFzeUFUMk1YN1BUQWVpRmxTdDA3dHA1VFNjQmNpOE0yMmZHbFFuaDgyeGZMZmYwWQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-31T11:24:12Z",
+   "last": "2026-12-31T11:24:12Z"
   },
   {
    "q": "football gloves",
@@ -2230,8 +2237,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T07:47:23Z",
-   "last": "2026-12-31T09:39:49Z"
+   "news_at": "2026-12-31T11:24:14Z",
+   "last": "2026-12-31T11:24:14Z"
   },
   {
    "q": "milwaukee pruning",
@@ -2559,10 +2566,16 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLOGFheE9CSjliYmFVejlKU09DMGtaMVZsd2Z2T01TcExrelhpbHduVWlLMm5UdDgwZXVibURVeDBpT2xHUEVhbkt1bmU0RUpPOFpER3lETEZTdmdYMnhlZQ?oc=5",
      "upcoming": false,
      "exact": false
+    },
+    {
+     "title": "Self portrait (2026) by Yuval Ben Shlosh - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DaGpJWGp1WFpYRG15NlNyY0twSGRhcXR4YlF1cFJwbkItelRWR291Q3BuRzBxdTRRQU9nZk51OUZ2bDROc3lfM05qVUtFUEFsbVJvRzFvenQzRTkzYXFkaVByMVptVTF2c3d5SA?oc=5",
+     "upcoming": false,
+     "exact": false
     }
    ],
-   "news_at": "2026-12-31T07:47:29Z",
-   "last": "2026-12-31T09:39:52Z"
+   "news_at": "2026-12-31T11:24:19Z",
+   "last": "2026-12-31T11:24:19Z"
   },
   {
    "q": "wilson prestige basketball",
@@ -2972,10 +2985,10 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T07:47:25Z",
-   "last": "2026-12-31T09:39:50Z"
+   "news_at": "2026-12-31T11:24:17Z",
+   "last": "2026-12-31T11:24:17Z"
   }
  ],
- "auto_i": 165,
- "inbox_since": 1798715245294
+ "auto_i": 177,
+ "inbox_since": 1798716157613
 }
