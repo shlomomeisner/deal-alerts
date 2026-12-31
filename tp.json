@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-31T04:34:54Z",
+  "checked": "2026-12-31T06:39:07Z",
   "trips": [
    {
     "depart": "2027-02-18",
@@ -69,17 +69,6 @@
     "to": "MIA"
    },
    {
-    "depart": "2027-02-02",
-    "return": "2027-02-09",
-    "from": "EWR",
-    "price": 120,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0202MIA09021?t=F918015481201801575900000463EWRATLMIA18021940801802217720000394MIAATLEWR_35d43b9d57db172564c5ca976b37a200_10029&search_date=30122026&expected_price_uuid=01a2c7b2-9da0-8031-6936-c9cb8aab3232&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Bvzz7FZUJ9lkWuzwjfbaSg&expected_price_source=share&expected_price_currency=usd&expected_price=120&marker=824481",
-    "to": "MIA"
-   },
-   {
     "depart": "2027-02-09",
     "return": "2027-02-16",
     "from": "EWR",
@@ -110,6 +99,17 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2601MIA27011?t=F918009433201800971100000463EWRATLMIA18010708801801094520000394MIAATLEWR_f4b3afc471169aaea538e5f0d52e1780_9994&search_date=29122026&expected_price_uuid=01a2bfbb-330d-8040-641f-cfb627d63bcb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EMlQ6IfXixbCeGwkAok2xw&expected_price_source=share&expected_price_currency=usd&expected_price=122&marker=824481",
+    "to": "MIA"
+   },
+   {
+    "depart": "2027-02-02",
+    "return": "2027-02-09",
+    "from": "EWR",
+    "price": 122,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC0202MIA09021?t=F918015481201801575900000463EWRATLMIA18021940801802217720000394MIAATLEWR_35d43b9d57db172564c5ca976b37a200_10127&search_date=31122026&expected_price_uuid=01a2ca75-fe7b-8040-6dba-a17373e938f9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Bvzz7FZUJ9lkWuzwjfbaSg&expected_price_source=share&expected_price_currency=usd&expected_price=122&marker=824481",
     "to": "MIA"
    },
    {
@@ -2223,7 +2223,7 @@
    "place": null
   },
   "alexander mcqueen shoes": {
-   "checked": "2026-12-31T04:34:54Z",
+   "checked": "2026-12-31T06:39:07Z",
    "place": null
   },
   "alexander mcq": {
@@ -2247,7 +2247,7 @@
    "place": null
   },
   "mens cloudtilt eclipse black": {
-   "checked": "2026-12-31T04:34:54Z",
+   "checked": "2026-12-31T06:39:07Z",
    "place": null
   },
   "waxed coat": {
@@ -2275,31 +2275,31 @@
    "place": null
   },
   "oster": {
-   "checked": "2026-12-31T04:34:54Z",
+   "checked": "2026-12-31T06:39:07Z",
    "place": null
   },
   "sylvania": {
-   "checked": "2026-12-31T04:34:54Z",
+   "checked": "2026-12-31T06:39:07Z",
    "place": null
   },
   "crock-pot": {
-   "checked": "2026-12-31T04:34:54Z",
+   "checked": "2026-12-31T06:39:07Z",
    "place": null
   },
   "tide pods": {
-   "checked": "2026-12-31T04:34:54Z",
+   "checked": "2026-12-31T06:39:07Z",
    "place": null
   },
   "airtag": {
-   "checked": "2026-12-31T04:34:54Z",
+   "checked": "2026-12-31T06:39:07Z",
    "place": null
   },
   "anker 100w": {
-   "checked": "2026-12-31T04:34:54Z",
+   "checked": "2026-12-31T06:39:07Z",
    "place": null
   },
   "apple 20w": {
-   "checked": "2026-12-31T04:34:54Z",
+   "checked": "2026-12-31T06:39:07Z",
    "place": null
   },
   "aa batteries": {
@@ -2683,7 +2683,7 @@
    "place": null
   },
   "vince knee-high boot": {
-   "checked": "2026-12-31T04:34:54Z",
+   "checked": "2026-12-31T06:39:07Z",
    "place": null
   },
   "afnan": {
@@ -2711,7 +2711,7 @@
    "place": null
   },
   "rebecca minkoff perfect leather tote": {
-   "checked": "2026-12-31T04:34:54Z",
+   "checked": "2026-12-31T06:39:07Z",
    "place": null
   },
   "max mara mm0141": {
