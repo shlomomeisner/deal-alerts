@@ -521,7 +521,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-31T04:02:27Z",
+  "checked": "2026-12-31T06:07:34Z",
   "trips": [
    {
     "depart": "2027-01-26",
@@ -733,14 +733,14 @@
     "to": "LIR"
    },
    {
-    "depart": "2027-01-07",
+    "depart": "2027-01-02",
     "return": "2027-01-10",
     "from": "JFK",
-    "price": 594,
+    "price": 571,
     "airline": "B6",
     "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0701LIR10011?t=B617993186401799335200000336JFKLIR17996016001799623500000305LIREWR_389e7639819d965f867c254d3910dd18_48695&search_date=30122026&expected_price_uuid=01a2c4ce-92cf-8040-6c98-5945cc8d545d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qj5yVM40ghnu2wsRDQ1Fjg&expected_price_source=share&expected_price_currency=usd&expected_price=594&marker=824481",
+    "stops_back": 2,
+    "url": "https://www.aviasales.com/search/NYC0201LIR10011?t=B617988732001798888680000318JFKLIR17995941601799672340001243LIRDFWORDJFK_2dcb6b5b3ed8f607c3f661141c8fcf27_47394&search_date=31122026&expected_price_uuid=01a2ca88-fd21-8040-2754-a1d9d79db30f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pTDAGTFkyoUjhAGsidyD0Q&expected_price_source=share&expected_price_currency=usd&expected_price=571&marker=824481",
     "to": "LIR"
    },
    {
@@ -2195,7 +2195,7 @@
    "place": null
   },
   "cof": {
-   "checked": "2026-12-31T04:06:53Z",
+   "checked": "2026-12-31T06:07:34Z",
    "place": null
   },
   "bugatchi duffle": {
@@ -2219,7 +2219,7 @@
    "place": null
   },
   "gymshark puffer": {
-   "checked": "2026-12-31T04:02:27Z",
+   "checked": "2026-12-31T06:07:34Z",
    "place": null
   },
   "alexander mcqueen shoes": {
@@ -2235,7 +2235,7 @@
    "place": null
   },
   "save the duck": {
-   "checked": "2026-12-31T04:06:53Z",
+   "checked": "2026-12-31T06:07:34Z",
    "place": null
   },
   "luhhage": {
@@ -2251,11 +2251,11 @@
    "place": null
   },
   "waxed coat": {
-   "checked": "2026-12-31T04:06:53Z",
+   "checked": "2026-12-31T06:07:34Z",
    "place": null
   },
   "waxed cotton coat": {
-   "checked": "2026-12-31T04:06:53Z",
+   "checked": "2026-12-31T06:07:34Z",
    "place": null
   },
   "marc jo": {
@@ -2263,7 +2263,7 @@
    "place": null
   },
   "construction tools": {
-   "checked": "2026-12-31T04:06:53Z",
+   "checked": "2026-12-31T06:07:34Z",
    "place": null
   },
   "coffee ma": {
@@ -2271,7 +2271,7 @@
    "place": null
   },
   "moncler cordee": {
-   "checked": "2026-12-31T04:06:53Z",
+   "checked": "2026-12-31T06:07:34Z",
    "place": null
   },
   "oster": {
@@ -2587,15 +2587,15 @@
    "place": null
   },
   "heart necklace": {
-   "checked": "2026-12-31T04:02:27Z",
+   "checked": "2026-12-31T06:07:34Z",
    "place": null
   },
   "nex": {
-   "checked": "2026-12-31T04:02:27Z",
+   "checked": "2026-12-31T06:07:34Z",
    "place": null
   },
   "nexkcklae": {
-   "checked": "2026-12-31T04:02:27Z",
+   "checked": "2026-12-31T06:07:34Z",
    "place": null
   },
   "10502b": {
@@ -2723,11 +2723,11 @@
    "place": null
   },
   "ben ch": {
-   "checked": "2026-12-31T04:06:53Z",
+   "checked": "2026-12-31T06:07:34Z",
    "place": null
   },
   "lola blankets": {
-   "checked": "2026-12-31T04:06:53Z",
+   "checked": "2026-12-31T06:07:34Z",
    "place": null
   },
   "wilson prestige basketball": {
@@ -2800,7 +2800,7 @@
   }
  },
  "israel": {
-  "checked": "2026-12-31T04:02:27Z",
+  "checked": "2026-12-31T06:07:34Z",
   "trips": [
    {
     "depart": "2027-01-20",
