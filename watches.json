@@ -435,8 +435,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T00:59:18Z",
-   "last": "2026-12-31T02:36:45Z"
+   "news_at": "2026-12-31T04:32:25Z",
+   "last": "2026-12-31T04:32:25Z"
   },
   {
    "q": "apple 20w",
@@ -481,8 +481,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T00:59:21Z",
-   "last": "2026-12-31T02:41:11Z"
+   "news_at": "2026-12-31T04:32:28Z",
+   "last": "2026-12-31T04:32:28Z"
   },
   {
    "q": "anker 100w",
@@ -527,8 +527,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T00:59:24Z",
-   "last": "2026-12-31T02:41:14Z"
+   "news_at": "2026-12-31T04:32:31Z",
+   "last": "2026-12-31T04:32:31Z"
   },
   {
    "q": "airtag",
@@ -555,8 +555,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-31T00:59:25Z",
-   "last": "2026-12-31T02:41:15Z"
+   "news_at": "2026-12-31T04:32:33Z",
+   "last": "2026-12-31T04:32:33Z"
   },
   {
    "q": "tide pods",
@@ -577,8 +577,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T00:59:28Z",
-   "last": "2026-12-31T02:41:18Z"
+   "news_at": "2026-12-31T04:32:36Z",
+   "last": "2026-12-31T04:32:36Z"
   },
   {
    "q": "crock-pot",
@@ -586,24 +586,17 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T00:59:30Z",
-   "last": "2026-12-31T02:41:19Z"
+   "news_at": "2026-12-31T04:32:38Z",
+   "last": "2026-12-31T04:32:38Z"
   },
   {
    "q": "sylvania",
    "at": "2026-12-29T15:58:15Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "Sylvania’s Only Dog Park Faces Uncertain Future as Mercy Health Weighs Land Sale",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUm1VcE50UmZ0UFZsbTNFdmJKM0ZscW1YaWNIaHhpNVhFNnd5VmdTQ3MzMTV2eDNDNExOdjBDU09qUmVHeFV5QVhrWTZTRTdGX1FVaXBuQU1iUk5UNFdEbGV2emNmbE5tS0tTdGkxbEhGNk50bUFCVHplT1BDMlljazRDMEU0YnN5QU9XVUp1eUxfcUc5ajcyWWNJN1NtU0tySy1vVEU1cTBINXBWRjBkQXh4S29ZSFZSNlNMQ0psODdTQjhERXRiX01KcTd3WmJSQWlyQ0hrNmI4ZzVzSWc?oc=5",
-     "upcoming": false,
-     "exact": true
-    }
-   ],
-   "news_at": "2026-12-31T00:59:32Z",
-   "last": "2026-12-31T02:41:20Z"
+   "news": [],
+   "news_at": "2026-12-31T04:32:40Z",
+   "last": "2026-12-31T04:32:40Z"
   },
   {
    "q": "oster",
@@ -618,8 +611,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-31T01:04:37Z",
-   "last": "2026-12-31T02:41:22Z"
+   "news_at": "2026-12-31T04:32:42Z",
+   "last": "2026-12-31T04:32:42Z"
   },
   {
    "q": "greenworks standing light",
@@ -2952,6 +2945,6 @@
    "last": "2026-12-31T04:17:07Z"
   }
  ],
- "auto_i": 105,
- "inbox_since": 1798690944001
+ "auto_i": 117,
+ "inbox_since": 1798691514211
 }
