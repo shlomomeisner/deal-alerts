@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2026-12-31T19:52:57Z",
+  "checked": "2026-12-31T21:55:15Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2026-12-31T19:52:57Z",
+  "checked": "2026-12-31T21:55:15Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -2343,15 +2343,15 @@
    "place": null
   },
   "ferragamo tie": {
-   "checked": "2026-12-31T18:22:53Z",
+   "checked": "2026-12-31T21:55:15Z",
    "place": null
   },
   "isaia tie": {
-   "checked": "2026-12-31T18:22:53Z",
+   "checked": "2026-12-31T21:55:15Z",
    "place": null
   },
   "brooks brothers tie": {
-   "checked": "2026-12-31T18:22:53Z",
+   "checked": "2026-12-31T21:55:15Z",
    "place": null
   },
   "canali tie": {
@@ -2767,11 +2767,11 @@
    "place": null
   },
   "pisa 2 tier dish rack": {
-   "checked": "2026-12-31T18:28:45Z",
+   "checked": "2026-12-31T21:55:15Z",
    "place": null
   },
   "scott paper towels": {
-   "checked": "2026-12-31T18:22:53Z",
+   "checked": "2026-12-31T21:55:15Z",
    "place": null
   },
   "construction boots": {
@@ -2808,6 +2808,18 @@
   },
   "ultra mini crafted boot": {
    "checked": "2026-12-31T19:40:50Z",
+   "place": null
+  },
+  "kilian": {
+   "checked": "2026-12-31T21:55:15Z",
+   "place": null
+  },
+  "creed": {
+   "checked": "2026-12-31T21:55:15Z",
+   "place": null
+  },
+  "killia": {
+   "checked": "2026-12-31T21:55:15Z",
    "place": null
   }
  },
@@ -3015,7 +3027,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2026-12-31T19:52:57Z",
+  "checked": "2026-12-31T21:55:15Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -3075,23 +3087,12 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2026-12-31T19:52:57Z",
+  "checked": "2026-12-31T21:55:15Z",
   "trips": []
  },
  "la": {
-  "checked": "2026-12-31T19:52:57Z",
+  "checked": "2026-12-31T21:55:15Z",
   "trips": [
-   {
-    "depart": "2027-01-13",
-    "return": "2027-01-24",
-    "from": "EWR",
-    "price": 146,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1301LAX24011?t=F917998406401799887260000957EWRATLLAX18008269801800873180000590LAXATLEWR_f8ca0e506543e241132d31d238367a7e_12238&search_date=31122026&expected_price_uuid=01a2cca9-cb8a-8040-2170-e17795f95a2c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=herk-IoM87Zm5Cpf9ALdPA&expected_price_source=share&expected_price_currency=usd&expected_price=146&marker=824481",
-    "to": "LAX"
-   },
    {
     "depart": "2027-01-14",
     "return": "2027-01-15",
@@ -3104,17 +3105,6 @@
     "to": "LAX"
    },
    {
-    "depart": "2027-01-13",
-    "return": "2027-01-24",
-    "from": "EWR",
-    "price": 174,
-    "airline": "AS",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1301LAX24011?t=AS17998649401799877300000386EWRLAX18007767001800806760000321LAXEWR_c4c301c2d63e1310b6b1b58bc6c379ad_14599&search_date=31122026&expected_price_uuid=01a2cca9-cb8a-8040-2170-e17795f95a2c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iJpO8Cfnp6Kqfj71sJha5A&expected_price_source=share&expected_price_currency=usd&expected_price=174&marker=824481",
-    "to": "LAX"
-   },
-   {
     "depart": "2027-02-16",
     "return": "2027-02-23",
     "from": "EWR",
@@ -3123,6 +3113,17 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC1602LAX23021?t=F918027576001802780340000559EWRATLLAX18034209601803465480000562LAXATLEWR_f16dff0a7cdd44068f9c4cb4b518ad16_15773&search_date=31122026&expected_price_uuid=01a2ccd2-acc9-8040-2f5c-d1a08fefe053&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sMCOwXWACBH36LTPGLxNcw&expected_price_source=share&expected_price_currency=usd&expected_price=188&marker=824481",
+    "to": "LAX"
+   },
+   {
+    "depart": "2027-02-23",
+    "return": "2027-03-02",
+    "from": "EWR",
+    "price": 191,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC2302LAX02031?t=F918033624001803385140000559EWRATLLAX18040257601804070280000562LAXATLEWR_4235637c72ebb056c9e0b3d7a9a71507_16026&search_date=31122026&expected_price_uuid=01a2cdc6-0ace-8040-6ab9-bb08cfaa9716&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sMCOwXWACBH36LTPGLxNcw&expected_price_source=share&expected_price_currency=usd&expected_price=191&marker=824481",
     "to": "LAX"
    },
    {
@@ -3145,6 +3146,17 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC0302LAX10021?t=F918016883401801731660000902LGADFWLAX18022446001802289840000574LAXDFWLGA_03746974c885d3d57a15be678d89b787_16352&search_date=31122026&expected_price_uuid=01a2ca66-94b0-8040-6b12-d37d6c646f25&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iAgPbp-qxAfUqGIHQ8UTNw&expected_price_source=share&expected_price_currency=usd&expected_price=197&marker=824481",
+    "to": "LAX"
+   },
+   {
+    "depart": "2027-01-22",
+    "return": "2027-01-24",
+    "from": "JFK",
+    "price": 211,
+    "airline": "B6",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2201LAX24011?t=B618005976001800609720000382JFKLAX18007710001800800880000318LAXJFK_930b622a43d5adbeb950a04d5d5ba460_17708&search_date=31122026&expected_price_uuid=01a2cdf8-1081-8040-66ea-dc40753ad29f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ngkId6pyBmt-Tk-GCETk4g&expected_price_source=share&expected_price_currency=usd&expected_price=211&marker=824481",
     "to": "LAX"
    },
    {
@@ -3225,14 +3237,14 @@
     "to": "LAX"
    },
    {
-    "depart": "2027-01-25",
-    "return": "2027-02-08",
+    "depart": "2027-02-18",
+    "return": "2027-02-22",
     "from": "LGA",
-    "price": 225,
+    "price": 224,
     "airline": "F9",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2501LAX08021?t=F918008691001800908520000837LGAATLLAX18021229801802169180000590LAXATLEWR_09b122272df466e6785c4e7a8a347d76_18675&search_date=31122026&expected_price_uuid=01a2cae5-b298-8030-2272-7c71b1b56629&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Bi98KLfwKWIANEnXW-2vyg&expected_price_source=share&expected_price_currency=usd&expected_price=225&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC1802LAX22021?t=F918029880001803027060000831LGADFWLAX18033345601803379080000562LAXATLEWR_74cb706e70d55af06c81956d68229a93_18794&search_date=31122026&expected_price_uuid=01a2ce15-1da6-8040-a192-af5ac5f1c984&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N7AzVy4OeUOK3xYbxHEN9Q&expected_price_source=share&expected_price_currency=usd&expected_price=224&marker=824481",
     "to": "LAX"
    },
    {
@@ -3304,7 +3316,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2026-12-31T19:52:57Z",
+  "checked": "2026-12-31T21:55:15Z",
   "trips": [
    {
     "depart": "2027-01-25",
