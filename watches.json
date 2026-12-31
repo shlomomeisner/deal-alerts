@@ -395,8 +395,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T15:26:39Z",
-   "last": "2026-12-31T17:11:52Z"
+   "news_at": "2026-12-31T18:59:00Z",
+   "last": "2026-12-31T18:59:00Z"
   },
   {
    "q": "apple 20w",
@@ -404,12 +404,6 @@
    "done": 0,
    "watch": false,
    "news": [
-    {
-     "title": "Best Buy’s Flash Sale Discounts Apple, Samsung, Beats and More, With Pickup in 1 Hour",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbVl1N1dVMk5rVUx0VmdWd2pJOHBCMzBTaGZRb0NOYXY2dXRVWV9Iajk4TzN2Uy1RMmxUUXUtdjl1VWxEZGtoSF9TMjlhcXhpUlRVdHlvQWlLRTBycUxJT1Nn?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
     {
      "title": "The Amazon Winter Sale has major deals on brands like Apple, Ninja, Shark and more with up to 60% off",
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbERLclhqU1NXLTRkdDMtRXRwbWtOT2gyNDBUQ3JZam5mOFRVTmdkMmpFei04Z29oa1RNUXFwR1J0dVpPeEFSWVE1RlEyQmI1VlVsMmprY0dsRC1VX3dySlBJU0pqd0JBQkVyU0RNTkZDMzRKZzNEN0RUVnlDR0RmUjNPQVpPSE9qb3AtX3VaNnNKTFUyTTBYdkNWS0FfVWZ3SV80R3VZSEhrcGJmeHA2OUZheVJpNHZVTkVqWmhVbzREcGVBTDQ4bGJMSVVvR09qY1VBQ2R4N25nYW5peEFpTHQ4ZVpSQ0RhVzNGYUdQdVhoUGVvaHJqMnB6QUc?oc=5",
@@ -419,6 +413,12 @@
     {
      "title": "AirPods Pro 3 Are Still Going for a Steal at 40% Off, but Apple Could Pull the Plug on This Deal at Any Moment",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcmhjSUdubTI1N1hlT0lObXdXT3ZmdVgxVVFQY1VKS2NieE9PSVNoRl9UOUV5ZmRmYzJEZXlXZHF2SnFsMlhwdTBWcWtEUmpQekVlR255dTdtdjVmamZhS3VjWGZBU0pubGVQalNCUnE3X1J1VlNYYlJiOUhuS0JxZDg3bWtFdkxnNElaRU1FWmxwd3lUWVNTbUtZWXpqUUdfYTJBWEs5VTJHdnRWMTd1ZzZkUF9TN2FPa1Z4Rld4UFI4RVFnS01oYkF3WG1qcTcwZ2R3cHZn?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Best Buy’s Flash Sale Discounts Apple, Samsung, Beats and More, With Pickup in 1 Hour",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbVl1N1dVMk5rVUx0VmdWd2pJOHBCMzBTaGZRb0NOYXY2dXRVWV9Iajk4TzN2Uy1RMmxUUXUtdjl1VWxEZGtoSF9TMjlhcXhpUlRVdHlvQWlLRTBycUxJT1Nn?oc=5",
      "upcoming": false,
      "exact": false
     },
@@ -435,14 +435,14 @@
      "exact": false
     },
     {
-     "title": "Time Is Ticking on This End-of-Year Deal: Take 31% Off an Apple Watch Ultra 3",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT3BBVzZZY1JXd3F1Zk04ZURzQnVjY2U0UjB3RzUxSDYyUnFScTlKTVpfbGpfd3kzbjNoUjUwVkFLcVBOMGVCRG9QYUkxbldCVTE3TmpEaG44Ym93M1dPeHRwUFdIYWxwbGNzRFIxdlYtd1d1dnVBTkE4MlVQT2hYMmhSTFFzcnRKUWJmSk41ZUtPUQ?oc=5",
+     "title": "Apple’s most affordable MacBook gets a rare discount — here’s which color and size to buy",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdy1faFowSnJUVGNpS3dCSXRENDZLRGl2cVc0ZG92M2x0Q2liUlBlVDctX2oxNWVKeXdmVDBzc3RnOVgwSDkxbWh1b3VEMTMyVmlGaTZ5SVpTVzVVUUtTUHpPcXRTcFo4Tm9wY2dEUEg3LVc2V0tPZGlHZ3hKVV9hZ3JlVFpiV0ZmSEVDN1RMY2JnZkk2b01fZ1dnQnBtMmlMRFplQTA0VmlsNFJ5LVdTZXl4X043cUx6VDUzVGNkaVBHZE1FSFRNTkVUeXXSAeABQVVfeXFMUHZSa0RtNFFMQmlJT0ZCWTVLNVlxUHoyR1ptSnU3dHVZWmZVTzRwZTlYLU5yQU9YMWxDakxVendSV2poMlVYSUZ3eFZHZjVXNXNlTFZEMHljakVqaEhHeDFvYWUwMWFrakk0XzJtYWZ5Z29HYVFJNnNaeExvYzZuM0kwT2FtZVdmSnN1Q3pMX0FMeExrNVFIR3dyXzh5WnpCR3l3bVJvV3NvUF9GMHdoZXd5b3czVno1R3hLUDZGMEZzbWZldWFXX1Q5SlhPQzZsbHVBQ2t2OTdKOGNsMFV0NlY?oc=5",
      "upcoming": false,
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T15:26:43Z",
-   "last": "2026-12-31T17:11:54Z"
+   "news_at": "2026-12-31T18:59:03Z",
+   "last": "2026-12-31T18:59:03Z"
   },
   {
    "q": "anker 100w",
@@ -487,8 +487,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T15:26:46Z",
-   "last": "2026-12-31T17:11:56Z"
+   "news_at": "2026-12-31T18:59:06Z",
+   "last": "2026-12-31T18:59:06Z"
   },
   {
    "q": "airtag",
@@ -515,8 +515,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-31T15:26:48Z",
-   "last": "2026-12-31T17:11:57Z"
+   "news_at": "2026-12-31T18:59:08Z",
+   "last": "2026-12-31T18:59:08Z"
   },
   {
    "q": "tide pods",
@@ -537,8 +537,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T15:33:18Z",
-   "last": "2026-12-31T17:12:00Z"
+   "news_at": "2026-12-31T18:59:10Z",
+   "last": "2026-12-31T18:59:10Z"
   },
   {
    "q": "crock-pot",
@@ -546,8 +546,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T15:33:20Z",
-   "last": "2026-12-31T17:16:39Z"
+   "news_at": "2026-12-31T18:59:12Z",
+   "last": "2026-12-31T18:59:12Z"
   },
   {
    "q": "sylvania",
@@ -555,8 +555,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T15:33:22Z",
-   "last": "2026-12-31T17:16:41Z"
+   "news_at": "2026-12-31T18:59:14Z",
+   "last": "2026-12-31T18:59:14Z"
   },
   {
    "q": "oster",
@@ -1571,8 +1571,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T15:26:37Z",
-   "last": "2026-12-31T17:11:49Z"
+   "news_at": "2026-12-31T18:58:57Z",
+   "last": "2026-12-31T18:58:57Z"
   },
   {
    "q": "coral fantasy",
@@ -2956,6 +2956,6 @@
    "last": "2026-12-31T17:38:08Z"
   }
  ],
- "auto_i": 15,
- "inbox_since": 1798743192892
+ "auto_i": 27,
+ "inbox_since": 1798743524368
 }
