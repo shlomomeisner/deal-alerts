@@ -2379,7 +2379,7 @@
    "place": null
   },
   "dash cam": {
-   "checked": "2026-12-31T17:23:46Z",
+   "checked": "2026-12-31T19:23:50Z",
    "place": null
   },
   "canali suit": {
@@ -2479,7 +2479,7 @@
    "place": null
   },
   "g502": {
-   "checked": "2026-12-31T15:56:59Z",
+   "checked": "2026-12-31T19:23:50Z",
    "place": null
   },
   "gotrax fitz16": {
@@ -2523,15 +2523,15 @@
    "place": null
   },
   "purple melancholia": {
-   "checked": "2026-12-31T17:23:46Z",
+   "checked": "2026-12-31T19:23:50Z",
    "place": null
   },
   "green stravaganza": {
-   "checked": "2026-12-31T17:23:46Z",
+   "checked": "2026-12-31T19:23:50Z",
    "place": null
   },
   "coral fantasy": {
-   "checked": "2026-12-31T17:23:46Z",
+   "checked": "2026-12-31T19:23:50Z",
    "place": null
   },
   "vape": {
@@ -3529,7 +3529,7 @@
   ]
  },
  "florida": {
-  "checked": "2026-12-31T17:23:46Z",
+  "checked": "2026-12-31T19:23:50Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -3697,6 +3697,17 @@
     "to": "MCO"
    },
    {
+    "depart": "2027-02-16",
+    "return": "2027-02-23",
+    "from": "LGA",
+    "price": 124,
+    "airline": "F9",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC1602FLL23021?t=F918027990001802824740000429LGADTWFLL18034001401803427800000461FLLATLEWR_13f1d14bd10ce27872caa7d83e7a0e51_10404&search_date=31122026&expected_price_uuid=01a2cd7b-1cee-8040-6f7b-d3d779aa0278&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dOjd9WgPGG8LkcdzTszljg&expected_price_source=share&expected_price_currency=usd&expected_price=124&marker=824481",
+    "to": "FLL"
+   },
+   {
     "depart": "2027-02-03",
     "return": "2027-02-10",
     "from": "LGA",
@@ -3738,17 +3749,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2401FLL25011?t=B618008241001800835620000192LGAFLL18008641801800874620000174FLLEWR_a838539e5f597a8a55b9a0825ef77276_10542&search_date=29122026&expected_price_uuid=01a2c432-3257-8040-6e1f-17924b79cc9c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Pa3J-z_nNYsfxsfOHJFlcQ&expected_price_source=share&expected_price_currency=usd&expected_price=129&marker=824481",
-    "to": "FLL"
-   },
-   {
-    "depart": "2027-01-20",
-    "return": "2027-01-26",
-    "from": "JFK",
-    "price": 132,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2001FLL26011?t=B618004248001800436140000189JFKFLL18009987601801038600000664FLLATLLGA_fb794ccde6078728995a5dacd00e425d_10933&search_date=30122026&expected_price_uuid=01a2c85c-78b4-8030-a5f1-fef100fa4adc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=f1F94PsyY08nj2_whKCP9A&expected_price_source=share&expected_price_currency=usd&expected_price=132&marker=824481",
     "to": "FLL"
    },
    {
