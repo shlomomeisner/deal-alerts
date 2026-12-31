@@ -1415,8 +1415,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T14:16:13Z",
-   "last": "2026-12-31T15:54:24Z"
+   "news_at": "2026-12-31T17:43:04Z",
+   "last": "2026-12-31T17:43:04Z"
   },
   {
    "q": "echo time",
@@ -1724,7 +1724,7 @@
     }
    ],
    "news_at": "2026-12-31T15:58:57Z",
-   "last": "2026-12-31T15:58:57Z"
+   "last": "2026-12-31T17:43:05Z"
   },
   {
    "q": "pellet grill",
@@ -1740,7 +1740,7 @@
     }
    ],
    "news_at": "2026-12-31T15:59:00Z",
-   "last": "2026-12-31T15:59:00Z"
+   "last": "2026-12-31T17:43:07Z"
   },
   {
    "q": "electric smoker",
@@ -1786,7 +1786,7 @@
     }
    ],
    "news_at": "2026-12-31T15:59:03Z",
-   "last": "2026-12-31T15:59:03Z"
+   "last": "2026-12-31T17:43:10Z"
   },
   {
    "q": "valentino yellow dream",
@@ -1802,7 +1802,7 @@
     }
    ],
    "news_at": "2026-12-31T15:59:09Z",
-   "last": "2026-12-31T15:59:09Z"
+   "last": "2026-12-31T17:43:13Z"
   },
   {
    "q": "sim2 max irons",
@@ -2209,7 +2209,7 @@
     }
    ],
    "news_at": "2026-12-31T15:59:06Z",
-   "last": "2026-12-31T15:59:06Z"
+   "last": "2026-12-31T17:43:12Z"
   },
   {
    "q": "judai",
@@ -2508,37 +2508,31 @@
    "at": "2026-12-30T19:58:56Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2026-12-31T14:21:43Z",
-   "last": "2026-12-31T15:59:11Z"
+   "news": [
+    {
+     "title": "M&S shoppers nab £85 'plush' faux fur coat for £42 in winter sale",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWJZall0d0tkeXhFbHhQYW9NSlVKUW1pMUFFczFXLUJUZlRGQzdSeDFWVmxxYmRNWE5IdmFyZmZHa3d5aGtJVmpqM09MajdDZHRmczNuLXFwQk9XekVTcGk3YnhFTnBTVk9hMXBWNUxVdnJrMzQ0U01YR19WNUxNRTNrZi1fMUxBQUhJ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "The Range reduces £25 faux fur 'cuddle chair' by 45% in winter sale",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUdPV3c1UkhqM0Y0b0FoTTNNY2ZCT0ItQ0tmSlhmQXpNUHZ0NHgtR0RkR1kwbUJPcWVGS2Y0blp6S1gwd2NTVzlXZzBibUxnbEVwWTFvcnpHeVYwVlUtY0RGNmgxNU5JWU9FbG5fQWpmcmtyQ0dDbzMtbWtfVVYyZVJSanBRaHdLMENEeNIBkgFBVV95cUxQVWlJX3JXeFUxdlR3and0Y2RiM1lwNjhHOGZHNnZsd2kxTm9oVFBHOFNIcjFjYkdkRnNmZlRDeUFieldGNzJDc2pjTkljUnM4VXlPUjFJemx5YjFoNFdCOFRmb1Q1MEZHWkJnQVFic0hteGtkWk5qa1R0LU84YUtESjlTSlBBTGpSV0ppdW8zdWtfUQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-31T17:43:16Z",
+   "last": "2026-12-31T17:43:16Z"
   },
   {
    "q": "mamma mia covers",
    "at": "2026-12-30T19:58:56Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "Mamma Mia! Knoxville tickets on sale at Tennessee Theatre",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUU9saHMyc0NVLVNFYVRSZmFfTGo4eUFsajBsamx0cXNkYmhaXzhfaXlnNHotWEN5UXZzVHhHVXgtU2doYXVGUVIzMDlVaXhkNm02aGtmQVhDNDZKWUFaY0JNeGNERE42SGRjYWNjQmJMa09YSllyLVJrUmV3dDdyeEhyVHJFNDE3MkdEWXlaZUNjWGx5eXZZ?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Mamma Mia! Honolulu tickets on sale at Blaisdell Concert Hall",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQek92WWRRSGM1SjJ3Mm92R3hUeDVuUzdxcEJjcTFsUHdjVTRmNm04WEo1MGE3OEY2MmtubFM2V1dzeWc1cTQ5a0RUSVBETkpLbnh3Qk5MVjVHMUwya2RUUy13Q0hqVWMzamRJZGI2Q1ROM0JqOXZmc1FPZlp4MHRueUgzNjhYRGd6WWM5a1pYd0FEdV9KTjNlNk1COVg?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Mamma Mia! Fort Lauderdale tickets on sale at Broward Center",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVTRPelFFVVB2TXp2dzA4Tl9vVjd6M3I5OC0zMGdKWGtKSWo1TmRScmVyRGFTQnVWbno5bjM0UC1rRUh1bW9kRmZ0THJRUnE4MlhWemxlZ1lNcld6NjlySTdRYWMzbFdjVW9qNXlvZVFHaS1EdldJMmh5cXhDbWFfT0ZMU0swam9IbXpBVXVSbWxCcWNjemxEQkNYRQ?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-31T14:21:45Z",
-   "last": "2026-12-31T15:59:13Z"
+   "news": [],
+   "news_at": "2026-12-31T17:43:18Z",
+   "last": "2026-12-31T17:43:18Z"
   },
   {
    "q": "cloudfur",
@@ -2974,6 +2968,6 @@
    "last": "2026-12-31T17:38:08Z"
   }
  ],
- "auto_i": 48,
- "inbox_since": 1798738575391
+ "auto_i": 60,
+ "inbox_since": 1798738715738
 }
