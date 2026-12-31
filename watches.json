@@ -253,7 +253,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T15:22:01Z",
-   "last": "2026-12-31T15:22:01Z"
+   "last": "2026-12-31T17:07:00Z"
   },
   {
    "q": "Waxed cotton coat",
@@ -1599,7 +1599,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T15:22:03Z",
-   "last": "2026-12-31T15:22:03Z"
+   "last": "2026-12-31T17:07:02Z"
   },
   {
    "q": "crome hearts",
@@ -2331,78 +2331,27 @@
    "at": "2026-12-30T15:15:39Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "MAX FASHION ANNOUNCES END OF SEASON SALE WITH UP TO 70% OFF",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUjlBa3laaE5BTV9ZTlYtRFVQTWEzZkxtUTZ4X3FvdldMZG1IbWxrUDA5VnlIblhWcHBaOG1EZWVfNEZZd0VQdWZjYnMxZHZsM3E5S2JsMi1YdzlkdVN2NWFsY21MS2U4OC1KQlRLdWFpUERMMTdXLTNkLW5BaHlRaGVGT044SVE?oc=5",
-     "upcoming": true,
-     "exact": false
-    },
-    {
-     "title": "Last-minute shoppers can snag Apple’s luxurious AirPods Max 2 for rare $150 off - but this holiday flash sale won’t last long",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSktRSGRTc1UxYWNoWmdtR0RWUEQ1aVZUODN3OTVtTnVxbHhycHJpREdQdEJXMEt6T2lvNklNZVFFdGR4WjI1dm1oTWNLclFkZjM5MnB4QVJqTC1sYzNoanZ4Y1pua25Ic0I3M3NxLU9ybHl4R1FuckVyaGFaU1NEcnNPVHYzeWZtTVBETlZodUY4NFllS2M4X1hkWFRUaTVNcGQ0SHFFQ1FQRk1TS3poUWZuMmdqZFBEdUtSdGJrQ1RBWXRRdU1KMm1xZHpSZGpWMzhSVDZCbnpRbGZLdDM0MXlxV1ZJMFpENzVoODZrbWVmLWdtMjFIYmtBY3k?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "AirPods Max 2 are 27% off — a great gift for Apple fans",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01b0tNTWIwSEJfN1h4QkVDQU5oVEJSY1ZJLXdBM2pYSE1qdHBOM0JReXBaN1c4bklPd0tXeGNFcUlsVWx6UXhYNHZKYWc1bHZEZHVNSTN1ZVNXTnE2QUxWYTlNUQ?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Amazon Cuts 58% Off the Echo Dot Max to Clear Out Its Best-Selling Alexa Speaker Ahead of Christmas",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNzFVdE1HaEZMR2NxT29qRjBlM2xya0dNZDc3S1lvU0xZaWxQUlpVN1N2MHNSQTBsVG5QTzd5ZlJTXzgxd3ZfOTI4TFNuM0draC1BYlVNNjhXTnVNcF9lV1ZYVGpKZUdxQ3Z6aVQ4YTluaW0zbDRFbnRIUXZVWldLOV8wR0pEUTdBcG5kYnFZeVdacG5JaUhkazRLcVJEMlVzV0VqY042WEJDRDQxTXVxSWI2cHc5eEtmS1ZBTnk4V00wTE42QWxrRQ?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Deal: the Apple AirPods Max 2 are 27% off - GSMArena.com news",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeEw3MXhIQlpOWmJxLUo0S016S2lrR1BXRUxUTTg0X09vTnJXRVpUTmRBZkRaa2VyWl9acFVJbkFKSXpSWGpjZzBGT1VkMFJPOTFNdkNtQU5nb3p1VWVkS2Y5QWE1WkVDU2V1TUEwby10aXdqZkxUNm5QNUZTaWs1Uk9NbzgxZ9IBggFBVV95cUxNZjBFQXlWUFlnMjUyNzYtcGpDQXJVTm1JZ0ZFaUJfNk9ZMEExb2FZSEYzMy1XS3VUOVdvUk5lR1VyOVJGanJITzYzNjdObzc0eFVMVVVuT0xLQ1hod0MxcGV1d3B3ZWlnM1FCSGt0Umd6OS12TFk4c0htUXhRM19xUEln?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "These Apple Mac Studio with M4 Max Models are On Sale and Going Fast",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FY3BWZ1RCSmZUdFRRWGdJQXRUVnROZDh0LUtQTWJxWFlQLTZhYkpUbTlhSTAtM0pCZ3BlU1U1REFVTF9jNkhiaHFBOWFPMVVTX1ZrQWdjOTNEMC1WNWN0V3RBTGJrUnh6aGc?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-31T13:38:11Z",
-   "last": "2026-12-31T15:22:05Z"
+   "news": [],
+   "news_at": "2026-12-31T17:07:04Z",
+   "last": "2026-12-31T17:07:04Z"
   },
   {
    "q": "rebecca minkoff perfect leather tote",
    "at": "2026-12-30T15:15:39Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "Demeter (2026) by Rebecca Goldberg - For Sale",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rMERnR0Fma1hidUlGWXdwbldkQ0pOdHlwbUJtRWFBWklaSk83WlRGZHZ4T2tnQ05FQXVMOEZFdkhZMThfd2psZUpHNnJNWEVrSTQ3UGdhQy1xbmw1clZ1Sml1SVI?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-31T13:38:14Z",
-   "last": "2026-12-31T15:22:06Z"
+   "news": [],
+   "news_at": "2026-12-31T17:07:07Z",
+   "last": "2026-12-31T17:07:07Z"
   },
   {
    "q": "rebecca minkoff rivington",
    "at": "2026-12-30T15:15:39Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "Demeter (2026) by Rebecca Goldberg - For Sale",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rMERnR0Fma1hidUlGWXdwbldkQ0pOdHlwbUJtRWFBWklaSk83WlRGZHZ4T2tnQ05FQXVMOEZFdkhZMThfd2psZUpHNnJNWEVrSTQ3UGdhQy1xbmw1clZ1Sml1SVI?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2026-12-31T13:38:15Z",
-   "last": "2026-12-31T15:22:08Z"
+   "news": [],
+   "news_at": "2026-12-31T17:07:09Z",
+   "last": "2026-12-31T17:07:09Z"
   },
   {
    "q": "schutz vick",
@@ -2417,8 +2366,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T13:42:47Z",
-   "last": "2026-12-31T15:22:09Z"
+   "news_at": "2026-12-31T17:07:10Z",
+   "last": "2026-12-31T17:07:10Z"
   },
   {
    "q": "saint laurent 54mm cat eye",
@@ -2439,8 +2388,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T13:42:49Z",
-   "last": "2026-12-31T15:22:10Z"
+   "news_at": "2026-12-31T17:07:13Z",
+   "last": "2026-12-31T17:07:13Z"
   },
   {
    "q": "coach samuel sling",
@@ -2448,6 +2397,12 @@
    "done": 0,
    "watch": false,
    "news": [
+    {
+     "title": "Report: JMU football offensive line coach Rob Sale set to depart for Florida State - Daily News-Record",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQa0NkQXYtNlhzVmdQX1E2T0ttQktiRFA2eHU4dTZ3bTRRSy1Jak9nWGprRlNydjJEd1FSd1RlWVJBa3hEbTJOdkxYTUZ1RkQ1NlpMZkRHTTZNS2lKaU1nY2cwWkY2UF9Hb3kwUzcwLTFCSU9BU3dXM2dFNC1HM1drV0xWVE0wSEdoblFLbEFpZmREcEs5bGViaDZZcXRFUHc4VUFua09mMS11SzM2b2FzbmlOaTRyTHBJZkJ5NTRYRGFvMEFDNDBMV2VSZG0wcWZnSFhybkpNTk5ZT3NZWG41N25FLS1fbVgweGpWV0s3cUVxaFgzM293VnFiTUFzeUFUMk1YN1BUQWVpRmxTdDA3dHA1VFNjQmNpOE0yMmZHbFFuaDgyeGZMZmYwWQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
     {
      "title": "Florida State expected to hire Rob Sale as assistant OL coach",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZEhMd3cwdy1FUGhEaWFrMEtlUUZGajV2cDFzckhqbGx2Z0tHbHh2aXR0M2JXZlp0TkxkamFqdFNySi1SVzVMUWtTS3RzYUNTdGVRM3cyYlBYNHo3dDc4S01tdHJ2X1oyX2RHbEtVTjA1RFBReVpZZ1dOQ3ViV1piaTBSa05yU0xxbExZU3VNcks2WlVaNDhobFBJSzJjY1hXakl0b3hxT1hNU1ZBYThtcGhBT1ZMeW1l?oc=5",
@@ -2461,20 +2416,14 @@
      "exact": false
     },
     {
-     "title": "Report: JMU football offensive line coach Rob Sale set to depart for Florida State - Daily News-Record",
-     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQa0NkQXYtNlhzVmdQX1E2T0ttQktiRFA2eHU4dTZ3bTRRSy1Jak9nWGprRlNydjJEd1FSd1RlWVJBa3hEbTJOdkxYTUZ1RkQ1NlpMZkRHTTZNS2lKaU1nY2cwWkY2UF9Hb3kwUzcwLTFCSU9BU3dXM2dFNC1HM1drV0xWVE0wSEdoblFLbEFpZmREcEs5bGViaDZZcXRFUHc4VUFua09mMS11SzM2b2FzbmlOaTRyTHBJZkJ5NTRYRGFvMEFDNDBMV2VSZG0wcWZnSFhybkpNTk5ZT3NZWG41N25FLS1fbVgweGpWV0s3cUVxaFgzM293VnFiTUFzeUFUMk1YN1BUQWVpRmxTdDA3dHA1VFNjQmNpOE0yMmZHbFFuaDgyeGZMZmYwWQ?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
      "title": "Florida State to hire JMU's Rob Sale as assistant offensive line coach",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSG1XdG14d0ZSdzQxUTVoSnlzeDJKYlBIMVpoQ2tvUFgxQ0YwNk1VazhpaDBoTW5nUnVuTE8tcUFkX3J4d0IwUXpjYXZOVElFSG1jVXExdkp0cWpQODlRUU1NSVFrQ0xzVldlbEVlNTQ2dmhuczFMLTdCZm8wbWVFckJIYjZKOXF0UjlvbWxrVVpUU3ZMaDNwd3QwYUY3SHpFVk52SkYxenVuQkoxZ3NLT042TzgydmRUdno3MmFMVUhTQlo4cTUyaXlRU3AtTGdZZ2JaZjE5Nm9kRU9lRl9Qd0hOYw?oc=5",
      "upcoming": false,
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T13:42:50Z",
-   "last": "2026-12-31T15:26:32Z"
+   "news_at": "2026-12-31T17:07:15Z",
+   "last": "2026-12-31T17:07:15Z"
   },
   {
    "q": "stuart weitzman lenora",
@@ -2994,6 +2943,6 @@
    "last": "2026-12-31T16:56:37Z"
   }
  ],
- "auto_i": 153,
+ "auto_i": 165,
  "inbox_since": 1798735799341
 }
