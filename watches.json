@@ -50,8 +50,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-31T01:58:19Z",
-   "last": "2026-12-31T03:45:39Z"
+   "news_at": "2026-12-31T05:46:57Z",
+   "last": "2026-12-31T05:46:57Z"
   },
   {
    "q": "Ale",
@@ -2013,8 +2013,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T01:58:19Z",
-   "last": "2026-12-31T03:45:40Z"
+   "news_at": "2026-12-31T05:46:58Z",
+   "last": "2026-12-31T05:46:58Z"
   },
   {
    "q": "Nex",
@@ -2035,8 +2035,8 @@
      "exact": true
     }
    ],
-   "news_at": "2026-12-31T01:58:21Z",
-   "last": "2026-12-31T03:45:41Z"
+   "news_at": "2026-12-31T05:47:00Z",
+   "last": "2026-12-31T05:47:00Z"
   },
   {
    "q": "Heart Necklace",
@@ -2063,6 +2063,12 @@
      "exact": true
     },
     {
+     "title": "In the heart of Surf City, Plaza Almeria lists for $32M, with 22 nearby lots for sale",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMFRpMXptalRWM3lpd0R3eVhiVkhyN2VNMF93YzEwQlhFYkI4cU9FeGs1R09TbnJtNzRYc1YydEJOZmYwQ191LXZGQTQ2YUw2RnVxclNRazZNdjRqbTFveWpQVy1FWEc2bFAzZXQ0YVNzQTRYZVBObjFQN2MyUU1zNGQwT19JODdMUnpRUkhJbzVpRTduak1hQzVwZjBucnREUmVKd3pDN2VQZDhQUHBWT2hQcG9maVZId3RrcXBybHdYNGtXc1NBV0JB?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
      "title": "Heart Head (2025) by Hyeyoung Hwang - For Sale",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxb1F3S2NjaDlxZDBpb2ZjWEkyUUZhNlQ0dlBwQW83MFhPLUR6cjJPaFVjOHRWZFFBdWFQM2dwaVhsRFBYR1RhSWItUzBmVXhjYXM3OGtGdmNYb1RwNnJuQm85UG9fdEVi?oc=5",
      "upcoming": false,
@@ -2075,8 +2081,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T01:58:25Z",
-   "last": "2026-12-31T03:45:43Z"
+   "news_at": "2026-12-31T05:47:03Z",
+   "last": "2026-12-31T05:47:03Z"
   },
   {
    "q": "ivation",
@@ -2242,7 +2248,7 @@
     }
    ],
    "news_at": "2026-12-31T03:45:46Z",
-   "last": "2026-12-31T03:45:46Z"
+   "last": "2026-12-31T05:47:05Z"
   },
   {
    "q": "football gloves",
@@ -2258,7 +2264,7 @@
     }
    ],
    "news_at": "2026-12-31T03:54:11Z",
-   "last": "2026-12-31T03:54:11Z"
+   "last": "2026-12-31T05:47:07Z"
   },
   {
    "q": "milwaukee pruning",
@@ -2850,7 +2856,7 @@
     }
    ],
    "news_at": "2026-12-31T03:45:36Z",
-   "last": "2026-12-31T03:45:36Z"
+   "last": "2026-12-31T05:46:53Z"
   },
   {
    "q": "Construction boots",
@@ -2878,7 +2884,7 @@
     }
    ],
    "news_at": "2026-12-31T03:45:38Z",
-   "last": "2026-12-31T03:45:38Z"
+   "last": "2026-12-31T05:46:55Z"
   },
   {
    "q": "Tor",
@@ -2983,6 +2989,6 @@
    "last": "2026-12-31T03:54:14Z"
   }
  ],
- "auto_i": 48,
+ "auto_i": 60,
  "inbox_since": 1798695099604
 }
