@@ -4,15 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Thiago",
-   "at": "2026-12-27T01:59:49Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-31T16:46:39Z",
-   "last": "2026-12-31T16:46:39Z"
-  },
-  {
    "q": "Flights from jfk to Tlv",
    "at": "2026-12-27T02:34:22Z",
    "done": 0,
@@ -74,8 +65,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T13:27:47Z",
-   "last": "2026-12-31T15:11:19Z"
+   "news_at": "2026-12-31T16:56:39Z",
+   "last": "2026-12-31T16:56:39Z"
   },
   {
    "q": "Alexander mcqueen shoes",
@@ -1148,8 +1139,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T13:27:50Z",
-   "last": "2026-12-31T15:11:22Z"
+   "news_at": "2026-12-31T16:56:42Z",
+   "last": "2026-12-31T16:56:42Z"
   },
   {
    "q": "amazonfresh hazelnut",
@@ -1157,8 +1148,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T13:27:53Z",
-   "last": "2026-12-31T15:11:25Z"
+   "news_at": "2026-12-31T16:56:46Z",
+   "last": "2026-12-31T16:56:46Z"
   },
   {
    "q": "bestpresso",
@@ -1166,8 +1157,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T13:33:03Z",
-   "last": "2026-12-31T15:11:26Z"
+   "news_at": "2026-12-31T16:56:47Z",
+   "last": "2026-12-31T16:56:47Z"
   },
   {
    "q": "rosso caffe",
@@ -1175,8 +1166,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2026-12-31T13:33:05Z",
-   "last": "2026-12-31T15:11:28Z"
+   "news_at": "2026-12-31T16:56:49Z",
+   "last": "2026-12-31T16:56:49Z"
   },
   {
    "q": "mccafe",
@@ -2305,8 +2296,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T13:33:08Z",
-   "last": "2026-12-31T15:16:49Z"
+   "news_at": "2026-12-31T16:56:52Z",
+   "last": "2026-12-31T16:56:52Z"
   },
   {
    "q": "vince knee-high boot",
@@ -2923,7 +2914,7 @@
     }
    ],
    "news_at": "2026-12-31T15:11:24Z",
-   "last": "2026-12-31T15:11:24Z"
+   "last": "2026-12-31T16:56:43Z"
   },
   {
    "q": "comicics",
@@ -2955,8 +2946,54 @@
    ],
    "news_at": "2026-12-31T14:50:01Z",
    "last": "2026-12-31T16:29:07Z"
+  },
+  {
+   "q": "ugg tasman lug",
+   "at": "2026-12-31T16:56:34Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "UGG boots, slippers & more are up to 60% off at Nordstrom, prices start under $30",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOamJpRnJ0Zl8tcVlseUR6S083cGswdkJiUy1HZEhUcEdnTXJaTmxYTGlPZFV5aDNvNEVlWWJJTjdiaFZfY3kzdjRXMEdGNEtRaF9MMENXZWlxb3lFTmVCMVZkRjk1akhIY1ZGeHVvUEFQNVpOOG1pUk02Q2g3b3VZbWpBRndxLVRFY3NuRjZHb0JxYUpxNWdNdU1jdk4ydXltMUN6SGRLaXB4Mlloc0oycnZUTS1ULTR5cmJXN2FqRdIB0wFBVV95cUxOeUdWVHpubEhiVXZfd0Z6azhVMlBfNXVpdnZTVUNxYldnSDRWMEVtMnFEa1lHb0JMT05uMnVHZGJBWXpwbEZrUlozQUs3aGpIbWZRcW9ZTTRGNkFNV0ZtbU83eWZVNUJUOFlRTFFDazR0VkM1bXV1aFAzTGo3VHZjRnkxOWU5QUgwWHBZTm4wVjFOcjlSY3pXMjF6bWtFWmVjRTRnNzNZQ3gwYnk5NjhFSEEtdmR5c1NNWUdHQWUzTWljMXpCbE13R0lVWXdVcW92NzNJ?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
+     "title": "There’s An Unofficial Ugg Sale Happening Today",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44X3F0NjE4czlxdnN4akNXZjBNM3RnOWZXVlRLckJ3WUlURzNQbXhnaXRiLXpEZ1NrY2o4amFJWUtXcU0wSFdvVkJLTUh0cWl4MjE2cjdsZ2lIT213R28xV2pjYllmaGg0elFqR2tQQVJVUXd1bXdramx0VlVGQQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Ugg Rebuilt Its Best Men’s Boot to Use Outside, and It’s 40% Off at Nordstrom",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN09zSnNqVEMtVDRGV2NPcWVEcXh3RE5JUl9oNnpZeGFISmNLLXJKc1ctQTVlZWMzZE1RdVRjR21nVDJickhqWUU1UUtobksybl9xbmNEeXNiV2FtZlVrd3d2YWtoRHprbkhfVU5QYTBXM25waXhlQ2E0RG1ZNTVJWUhjNG93UjdOOUt1N2NsQ004QnUyM2ZKVWJ1WGVpMThz?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Cozy up by the fireplace this Christmas in a fuzzy Ugg blanket, now 25% off",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMm00WjQ1YlVuZS1lMTBqZGpQQ3ljSmNqSi1temZvUG41bXlYVG5GTk1tNHpNdWl3VWxLTWNxQm50M0ZxeDdhY3FkRXNTai1vWVFLM1FDVDRxbW9NdDdTdVlWVlBaWE01ZGFoRk5RdkUzWTd2ZkxtNFg5WFo5MTZTTE5xeUhjYkNMRThIdERhWW5Ta1pqTWZaX1VuNDZOU1ViSmduZ3N2Rk5nZUxPazA4Tnl3a25JU2c?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Ugg's Waterproof Tasman Shoes Combine Plush Comfort With Protection From Winter Slush, and They're 36% Off",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2RVbGVjTHlfZW43cHR2T1RZdXNYTGcxNUpkZkZHZ2xPaVpSQ3FkRERMNGFOWldKRzVJOTU4TTMzOVA5OW9xX3pobW00cnNhaFExVGlBengtSzM4NEROUFpZMzZ1NDlpRGt5VFRZYWJxSk5YbkE3WlQtX1VCZ2FveXgzTjlkX2pneUt2cE4tZFE1aXFualE?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Ugg Has Its Own Version of Snow Boots That Are Rated for Extreme Cold, and They're 36% Off",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZG1RQkNLQTQwTTNiY0dyRnY2QW9scVk0bmdjUHhISWRDV01HVWJlbXlHNkxfZ0tVdUFad3loZjF0S3RXaW4yY1FVb2J3bG1YWFBubnNjbVdJTFNydEt4WnhqTlBzaEFVSnBkaXZDTEVXRTlyemNDZV9JMjI2OFZSQzFn?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-31T16:56:37Z",
+   "last": "2026-12-31T16:56:37Z"
   }
  ],
- "auto_i": 129,
- "inbox_since": 1798735576232
+ "auto_i": 141,
+ "inbox_since": 1798735799341
 }
