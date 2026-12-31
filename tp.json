@@ -521,7 +521,7 @@
   ]
  },
  "costarica": {
-  "checked": "2026-12-31T20:28:06Z",
+  "checked": "2026-12-31T22:32:38Z",
   "trips": [
    {
     "depart": "2027-01-26",
@@ -623,17 +623,6 @@
     "to": "LIR"
    },
    {
-    "depart": "2027-02-14",
-    "return": "2027-02-24",
-    "from": "JFK",
-    "price": 498,
-    "airline": "AV",
-    "stops": 1,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1402SJO24021?t=AV18026175001802648400000575JFKSALSJO18034857001803515100000430SJOJFK_467e74c48c228ca906a32224b62e0a5c_40817&search_date=24122026&expected_price_uuid=01a2a9d6-26e6-8040-62df-d7faf4f1232d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s7H9ClQSyS4IFDOG5XiQWw&expected_price_source=share&expected_price_currency=usd&expected_price=498&marker=824481",
-    "to": "SJO"
-   },
-   {
     "depart": "2027-01-26",
     "return": "2027-01-29",
     "from": "EWR",
@@ -708,6 +697,17 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC1501SJO21011?t=AV18000255001800056400000575JFKSALSJO18005607001800591600000455SJOSALJFK_a38d627e704d7ba735d2497afe1e468d_44072&search_date=27122026&expected_price_uuid=01a2b580-b3b2-8040-61a6-0bf493129760&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HhjdwRgqxtoPjj_pGHSWHg&expected_price_source=share&expected_price_currency=usd&expected_price=539&marker=824481",
+    "to": "SJO"
+   },
+   {
+    "depart": "2027-01-13",
+    "return": "2027-01-16",
+    "from": "JFK",
+    "price": 542,
+    "airline": "AV",
+    "stops": 1,
+    "stops_back": 1,
+    "url": "https://www.aviasales.com/search/NYC1301SJO16011?t=AV17998194001799866200000840JFKSALSJO18001287001800159600000455SJOSALJFK_aadb62f246d46ecf7c808bfa3a5959ca_44445&search_date=25122026&expected_price_uuid=01a2ac1d-d502-8040-2b0a-5c5405ec0cb3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BYnxiCDaLuMpZQ9vM9OBRw&expected_price_source=share&expected_price_currency=usd&expected_price=542&marker=824481",
     "to": "SJO"
    },
    {
@@ -2447,7 +2447,7 @@
    "place": null
   },
   "coffee pods": {
-   "checked": "2026-12-31T20:28:06Z",
+   "checked": "2026-12-31T22:32:38Z",
    "place": null
   },
   "vertuo next": {
@@ -2627,11 +2627,11 @@
    "place": null
   },
   "levella wine": {
-   "checked": "2026-12-31T20:28:06Z",
+   "checked": "2026-12-31T22:32:38Z",
    "place": null
   },
   "wine fridge": {
-   "checked": "2026-12-31T20:28:06Z",
+   "checked": "2026-12-31T22:32:38Z",
    "place": null
   },
   "radar": {
@@ -2683,7 +2683,7 @@
    "place": null
   },
   "vince knee-high boot": {
-   "checked": "2026-12-31T19:06:01Z",
+   "checked": "2026-12-31T22:32:38Z",
    "place": null
   },
   "afnan": {
@@ -2787,7 +2787,7 @@
    "place": null
   },
   "tory burtcg": {
-   "checked": "2026-12-31T20:28:06Z",
+   "checked": "2026-12-31T22:32:38Z",
    "place": null
   },
   "tor": {
@@ -2795,11 +2795,11 @@
    "place": null
   },
   "tory birch": {
-   "checked": "2026-12-31T20:28:06Z",
+   "checked": "2026-12-31T22:32:38Z",
    "place": null
   },
   "ugg tasman lug": {
-   "checked": "2026-12-31T20:28:06Z",
+   "checked": "2026-12-31T22:32:38Z",
    "place": null
   },
   "isea": {
@@ -2824,17 +2824,17 @@
   }
  },
  "israel": {
-  "checked": "2026-12-31T20:28:06Z",
+  "checked": "2026-12-31T22:32:38Z",
   "trips": [
    {
     "depart": "2027-01-20",
     "return": "2027-01-25",
     "from": "EWR",
-    "price": 532,
+    "price": 552,
     "airline": "EK",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2001TLV25011?t=EK18004887001800616800001715EWRATHTLV18008796001800911400000950TLVATHEWR_17cbe321a9935209bb49986802cba15f_43872&search_date=29122026&expected_price_uuid=01a2c271-d2e1-8040-2a05-d18c2888f768&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=1zJ3UnIW0DqPlTO9SitDaQ&expected_price_source=share&expected_price_currency=usd&expected_price=532&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC2001TLV25011?t=EK18004887001800616800001715EWRATHTLV18008796001800911400000950TLVATHEWR_17cbe321a9935209bb49986802cba15f_46290&search_date=31122026&expected_price_uuid=01a2cdf7-fab2-8040-a4ee-497fd69d77ee&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=1zJ3UnIW0DqPlTO9SitDaQ&expected_price_source=share&expected_price_currency=usd&expected_price=552&marker=824481",
     "to": "TLV"
    },
    {
@@ -2981,6 +2981,17 @@
     "to": "TLV"
    },
    {
+    "depart": "2027-01-14",
+    "return": "2027-01-20",
+    "from": "EWR",
+    "price": 1052,
+    "airline": "LY",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC1401TLV20011?t=LY17999568001800018900000615EWRTLV18004359001800453900000720TLVJFK_a966e759c161d74616804be1eb2c312e_88264&search_date=31122026&expected_price_uuid=01a2ce37-0048-8030-2d6e-a685b5e232fb&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=JNCYl4h7_eOe0Gs87_sk5w&expected_price_source=share&expected_price_currency=usd&expected_price=1052&marker=824481",
+    "to": "TLV"
+   },
+   {
     "depart": "2027-01-12",
     "return": "2027-01-20",
     "from": "JFK",
@@ -3011,17 +3022,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1801TLV26011?t=LY18002781001800340200000615EWRTLV18009693001800987300000720TLVJFK_7b5ac925779aaa912aacd5993c1aee7e_92015&search_date=30122026&expected_price_uuid=01a2c7ef-f571-8040-686b-b706b0f89aa5&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=ZyG5Ibc2VqhbOoCA1gFFvQ&expected_price_source=share&expected_price_currency=usd&expected_price=1101&marker=824481",
-    "to": "TLV"
-   },
-   {
-    "depart": "2027-01-19",
-    "return": "2027-01-25",
-    "from": "EWR",
-    "price": 1136,
-    "airline": "LY",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1901TLV25011?t=LY18003645001800426600000615EWRTLV18008679001800885900000720TLVJFK_a75b336b819d67af8ad10c47d818d8d3_93054&search_date=29122026&expected_price_uuid=01a2bfac-7467-8040-677e-bfb28a7ca073&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=xYjBaP_FIpAbxF-V3Zrpfg&expected_price_source=share&expected_price_currency=usd&expected_price=1136&marker=824481",
     "to": "TLV"
    }
   ]
