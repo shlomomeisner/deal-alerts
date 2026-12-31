@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2026-12-31T00:32:13Z",
+  "checked": "2026-12-31T02:33:57Z",
   "trips": [
    {
     "depart": "2027-02-18",
@@ -168,6 +168,17 @@
     "to": "MIA"
    },
    {
+    "depart": "2027-01-27",
+    "return": "2027-01-30",
+    "from": "EWR",
+    "price": 138,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2701MIA30011?t=AA18010296001801041300000195EWRMIA18012996601801310400000179MIALGA_7ff9fac2ef8f5670dd1eaf1433d56c3e_11454&search_date=31122026&expected_price_uuid=01a2c9cc-68a1-8031-6e52-3435e0ae7338&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YHpdio_a7QhO1KUWofpmTg&expected_price_source=share&expected_price_currency=usd&expected_price=138&marker=824481",
+    "to": "MIA"
+   },
+   {
     "depart": "2027-01-20",
     "return": "2027-01-27",
     "from": "JFK",
@@ -209,17 +220,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2502MIA03031?t=AA18035374801803549420000199LGAMIA18040929001804104000000185MIALGA_f6e515e52aa83c9d0ab7ee1322c1e1f3_11787&search_date=30122026&expected_price_uuid=01a2c837-5b84-8030-62fb-8e9d0947344c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xEGW-fZubI7Wf2SE-Sp93Q&expected_price_source=share&expected_price_currency=usd&expected_price=142&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-01-31",
-    "return": "2027-02-03",
-    "from": "EWR",
-    "price": 145,
-    "airline": "AA",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC3101MIA03021?t=AA18013824001801394400000200EWRMIA18016379401801648740000180MIALGA_2f43b1f0ce0b9bbbba5420b6b0d9f5a5_11890&search_date=30122026&expected_price_uuid=01a2c709-7fa5-8040-a9e4-fb3b4d03e787&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xXULXwMBVyrWttG0JVptNA&expected_price_source=share&expected_price_currency=usd&expected_price=145&marker=824481",
     "to": "MIA"
    }
   ]
@@ -2223,7 +2223,7 @@
    "place": null
   },
   "alexander mcqueen shoes": {
-   "checked": "2026-12-30T23:23:37Z",
+   "checked": "2026-12-31T02:33:57Z",
    "place": null
   },
   "alexander mcq": {
@@ -2247,7 +2247,7 @@
    "place": null
   },
   "mens cloudtilt eclipse black": {
-   "checked": "2026-12-30T23:08:05Z",
+   "checked": "2026-12-31T02:33:57Z",
    "place": null
   },
   "waxed coat": {
@@ -2683,7 +2683,7 @@
    "place": null
   },
   "vince knee-high boot": {
-   "checked": "2026-12-30T23:23:37Z",
+   "checked": "2026-12-31T02:33:57Z",
    "place": null
   },
   "afnan": {
@@ -2711,7 +2711,7 @@
    "place": null
   },
   "rebecca minkoff perfect leather tote": {
-   "checked": "2026-12-30T23:29:07Z",
+   "checked": "2026-12-31T02:33:57Z",
    "place": null
   },
   "max mara mm0141": {
