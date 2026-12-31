@@ -4,24 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "Flights from jfk to Tlv",
-   "at": "2026-12-27T02:34:22Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-31T14:16:16Z",
-   "last": "2026-12-31T15:58:56Z"
-  },
-  {
-   "q": "CameThe a",
-   "at": "2026-12-27T07:15:56Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2026-12-31T15:05:49Z",
-   "last": "2026-12-31T16:46:28Z"
-  },
-  {
    "q": "Gymshark puffer",
    "at": "2026-12-27T16:03:56Z",
    "done": 0,
@@ -1273,8 +1255,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T14:10:26Z",
-   "last": "2026-12-31T15:54:11Z"
+   "news_at": "2026-12-31T17:38:11Z",
+   "last": "2026-12-31T17:38:11Z"
   },
   {
    "q": "crusher 540",
@@ -1295,8 +1277,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T14:10:33Z",
-   "last": "2026-12-31T15:54:17Z"
+   "news_at": "2026-12-31T17:38:18Z",
+   "last": "2026-12-31T17:38:18Z"
   },
   {
    "q": "sony ult wear",
@@ -1341,8 +1323,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T14:10:36Z",
-   "last": "2026-12-31T15:54:19Z"
+   "news_at": "2026-12-31T17:38:21Z",
+   "last": "2026-12-31T17:38:21Z"
   },
   {
    "q": "apple watch series 12",
@@ -1351,14 +1333,20 @@
    "watch": false,
    "news": [
     {
-     "title": "Best Buy’s Flash Sale Discounts Apple, Samsung, Beats and More, With Pickup in 1 Hour",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbVl1N1dVMk5rVUx0VmdWd2pJOHBCMzBTaGZRb0NOYXY2dXRVWV9Iajk4TzN2Uy1RMmxUUXUtdjl1VWxEZGtoSF9TMjlhcXhpUlRVdHlvQWlLRTBycUxJT1Nn?oc=5",
+     "title": "Apple Watch Series 12 Cyber Monday Deals: Save $100 on Apple's latest smartwatch.",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UWnpkU0RtbG8zeEpWZ0c2UFBhQWtwaUpIa3dlWXRXY2JiMWZ0SVh3OTZZRjlWODJTQ0ZJZkRSejR0MVcxaUVaMTF3YmVVMmh4N3lvNGpZY2NpZ2ZMRkYxM2J1d0Y3Wl93ZVRZRw?oc=5",
      "upcoming": false,
-     "exact": false
+     "exact": true
     },
     {
-     "title": "The best Apple deals in Amazon's Super Sunday sale: AirPods, Apple Watches, and more with fast delivery",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVVlTX2swSlNfYjdWeV9LS2lIMEYwXzg1SmtLYmVZUC1vU09ueGRkbHpEdlkyV1MwUkpWYV9YbHRIWEhjeDZ2S1lpUm5PVDJDWkZKNjhrRFJ6U3R4elh5VmlFWmswNmhzS19UcjRjVDd6NUVCa2NHUUtOd2Q2WTBIOFlza1gtZnc5OVVZZWk2RDM?oc=5",
+     "title": "Apple Watch Series 12 now back at Black Friday all-time lows from $299 ($100 off)",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU2luWnhvRU40aWtNeU9rdHlDQWhVLVJ1bERZY2I4d2hHMElPZ3pYenE4WHV3TDUwRmIzd0NLU0NiNHJnR2Vyd0o2c1FibUp4TjFSVlpySXNMQV94UDczZnpld2VGVlZVUUE4Z2FQZC1rMnB2QUdwYkZsb1Ftc1dKVlRpQWhQdw?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "The Amazon Winter Sale has major deals on brands like Apple, Ninja, Shark and more with up to 60% off",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbERLclhqU1NXLTRkdDMtRXRwbWtOT2gyNDBUQ3JZam5mOFRVTmdkMmpFei04Z29oa1RNUXFwR1J0dVpPeEFSWVE1RlEyQmI1VlVsMmprY0dsRC1VX3dySlBJU0pqd0JBQkVyU0RNTkZDMzRKZzNEN0RUVnlDR0RmUjNPQVpPSE9qb3AtX3VaNnNKTFUyTTBYdkNWS0FfVWZ3SV80R3VZSEhrcGJmeHA2OUZheVJpNHZVTkVqWmhVbzREcGVBTDQ4bGJMSVVvR09qY1VBQ2R4N25nYW5peEFpTHQ4ZVpSQ0RhVzNGYUdQdVhoUGVvaHJqMnB6QUc?oc=5",
      "upcoming": false,
      "exact": false
     },
@@ -1369,26 +1357,20 @@
      "exact": false
     },
     {
-     "title": "The Most Affordable Apple Smartwatch Is 20% Off Right Now",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xMzJ4MS1PcDExbndVRTJ0UU1wMjB6MmxsWUYwdUJfbmFkMHM1NTlpaWhsNHNOTXRKTlhRSXdNRks0SGdlU045S2d0X09XUXVubXhzM1pWM3IycEl1d3JuQlVodklrOVJlYW1ZUUd0Y28?oc=5",
+     "title": "Apple’s most affordable MacBook gets a rare discount — here’s which color and size to buy",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdy1faFowSnJUVGNpS3dCSXRENDZLRGl2cVc0ZG92M2x0Q2liUlBlVDctX2oxNWVKeXdmVDBzc3RnOVgwSDkxbWh1b3VEMTMyVmlGaTZ5SVpTVzVVUUtTUHpPcXRTcFo4Tm9wY2dEUEg3LVc2V0tPZGlHZ3hKVV9hZ3JlVFpiV0ZmSEVDN1RMY2JnZkk2b01fZ1dnQnBtMmlMRFplQTA0VmlsNFJ5LVdTZXl4X043cUx6VDUzVGNkaVBHZE1FSFRNTkVUeXXSAeABQVVfeXFMUHZSa0RtNFFMQmlJT0ZCWTVLNVlxUHoyR1ptSnU3dHVZWmZVTzRwZTlYLU5yQU9YMWxDakxVendSV2poMlVYSUZ3eFZHZjVXNXNlTFZEMHljakVqaEhHeDFvYWUwMWFrakk0XzJtYWZ5Z29HYVFJNnNaeExvYzZuM0kwT2FtZVdmSnN1Q3pMX0FMeExrNVFIR3dyXzh5WnpCR3l3bVJvV3NvUF9GMHdoZXd5b3czVno1R3hLUDZGMEZzbWZldWFXX1Q5SlhPQzZsbHVBQ2t2OTdKOGNsMFV0NlY?oc=5",
      "upcoming": false,
      "exact": false
     },
     {
-     "title": "The Amazon Winter Sale has major deals on brands like Apple, Ninja, Shark and more with up to 60% off",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbERLclhqU1NXLTRkdDMtRXRwbWtOT2gyNDBUQ3JZam5mOFRVTmdkMmpFei04Z29oa1RNUXFwR1J0dVpPeEFSWVE1RlEyQmI1VlVsMmprY0dsRC1VX3dySlBJU0pqd0JBQkVyU0RNTkZDMzRKZzNEN0RUVnlDR0RmUjNPQVpPSE9qb3AtX3VaNnNKTFUyTTBYdkNWS0FfVWZ3SV80R3VZSEhrcGJmeHA2OUZheVJpNHZVTkVqWmhVbzREcGVBTDQ4bGJMSVVvR09qY1VBQ2R4N25nYW5peEFpTHQ4ZVpSQ0RhVzNGYUdQdVhoUGVvaHJqMnB6QUc?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "Time Is Ticking on This End-of-Year Deal: Take 31% Off an Apple Watch Ultra 3",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT3BBVzZZY1JXd3F1Zk04ZURzQnVjY2U0UjB3RzUxSDYyUnFScTlKTVpfbGpfd3kzbjNoUjUwVkFLcVBOMGVCRG9QYUkxbldCVTE3TmpEaG44Ym93M1dPeHRwUFdIYWxwbGNzRFIxdlYtd1d1dnVBTkE4MlVQT2hYMmhSTFFzcnRKUWJmSk41ZUtPUQ?oc=5",
+     "title": "Best Buy’s Flash Sale Discounts Apple, Samsung, Beats and More, With Pickup in 1 Hour",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbVl1N1dVMk5rVUx0VmdWd2pJOHBCMzBTaGZRb0NOYXY2dXRVWV9Iajk4TzN2Uy1RMmxUUXUtdjl1VWxEZGtoSF9TMjlhcXhpUlRVdHlvQWlLRTBycUxJT1Nn?oc=5",
      "upcoming": false,
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T14:16:10Z",
-   "last": "2026-12-31T15:54:21Z"
+   "news_at": "2026-12-31T17:38:24Z",
+   "last": "2026-12-31T17:38:24Z"
   },
   {
    "q": "lg oled c6",
@@ -1479,8 +1461,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T14:10:28Z",
-   "last": "2026-12-31T15:54:13Z"
+   "news_at": "2026-12-31T17:38:13Z",
+   "last": "2026-12-31T17:38:13Z"
   },
   {
    "q": "soundlink flex",
@@ -2450,8 +2432,8 @@
      "exact": false
     }
    ],
-   "news_at": "2026-12-31T14:10:31Z",
-   "last": "2026-12-31T15:54:15Z"
+   "news_at": "2026-12-31T17:38:16Z",
+   "last": "2026-12-31T17:38:16Z"
   },
   {
    "q": "Ben Ch",
@@ -2935,8 +2917,63 @@
    ],
    "news_at": "2026-12-31T16:56:37Z",
    "last": "2026-12-31T16:56:37Z"
+  },
+  {
+   "q": "Ultra mini crafted booT",
+   "at": "2026-12-31T17:38:01Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Samsung’s Galaxy Tab S10 Ultra Smart Book Cover Is 30% Off",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44ZGs4NEJBZFlwZE1ST2tHSFFrWkFHbHNiSGVXblRLMTB1MEM0WGNYc3Y2U2NZNVVRSjlKYmFyTzRaTWhEb3Zfa3FYTFQyMzNfVmZWYVhOYUxtc0UxVDhmSXJneGxYdnV4T1JKTmdMalJEbDNUbE5kaENLcw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Galaxy Book6 Ultra Deal on Amazon Reportedly Shows 22% Off; Saving Against April Price Is 10 Percent",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT3FqcmVmSWhoQ0FxNDlMU1VsWWtEMVFtX200M0g1RzlpT3A0SDZ5YmNZbXgybkFWY0VXYk8xQS13Slhfb0RmOGQ4TlNZZ21hWjFzR0RfaUt2VEZpQ1ByNXVLeDZjVWp5VjBWYl9vTTRISThpVjI3VEpHbzhINGdsaHg4TXVTelZkVHdhVDdndWpOYXZERURXZ2lwUlhSaW1TSlVYNmRKaTQ1OHZDVjJWNjFsMG9NTW9LM0FFR2UzMjFhLU5zejlpaEEwTE9qNGg5M2V1RUlMSlZwUVlfY2NXRg?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Galaxy S26 Ultra gets an eye-popping discount, but it won't last long",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeWhLNjB4M0Z1ZDhiT0N6dC1CdEM4LVcweE1tRHNVcGw3WmRxcWpNWlFrekZaSzF3SlJnYmdCWTZ3azhoVnJfT0JUeFVSZy1wMnM4anR4Z2xQamFxQlh0X3V4S2FhQWtKSDNfdUJqRmhYRE9zcjhVNUtWVUx5a0h6TU1sZ3o?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Time Is Ticking on This End-of-Year Deal: Take 31% Off an Apple Watch Ultra 3",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT3BBVzZZY1JXd3F1Zk04ZURzQnVjY2U0UjB3RzUxSDYyUnFScTlKTVpfbGpfd3kzbjNoUjUwVkFLcVBOMGVCRG9QYUkxbldCVTE3TmpEaG44Ym93M1dPeHRwUFdIYWxwbGNzRFIxdlYtd1d1dnVBTkE4MlVQT2hYMmhSTFFzcnRKUWJmSk41ZUtPUQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Need a discount on the Galaxy Watch Ultra 2 LTE? Walmart's got you sorted",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU1dmdVJmRjhidmM4SUNlLTg1RDhHVmE2LWh2azB4LTNTZGtSQktJYVNBOUdmMW5OMm5GS3BpQVp0SmlqQzhBWWZCUWpzVW1yQ2dHMjZheWl3SnRyNGJYRDhCcVlUVTlUdEtJdXJoWFZsUTFVbFQ1aUtMdjlrTlNsUUVXbW1kOGRrLWN4cWJpYUN6Ym5uRmFXSlJqMC1sSHFvUjY5QVVB?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Parents swear by this ultra-lightweight stroller — and it’s 20% off at Nordstrom",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZWkxakk2SzkwdmJHQVNpYmF5cnBZcGhKR0JvSHdRbmxWMUxUOXQ2XzlHbGJsbHNpdkRkckRqM0VWcENibWVzVkR0U0J1ekFacFBzN0JBeTBhbnc0cmNBbHRocGs0eko2N2wyQ1lreTBGeks0c1ZNWlRuZlBNdDhzUWdwdVp4cTFWYlBrb0xiQ3F5cnB5S0xVbndUMnM5RGp2eWZPVE54TlRHc0lzLU5kTG1aWnlOd3RYbjZ0aHkyWU8tMkdJQ0FHWA?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2026-12-31T17:38:06Z",
+   "last": "2026-12-31T17:38:06Z"
+  },
+  {
+   "q": "Isea",
+   "at": "2026-12-31T17:38:01Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2026-12-31T17:38:08Z",
+   "last": "2026-12-31T17:38:08Z"
   }
  ],
- "auto_i": 36,
- "inbox_since": 1798738370886
+ "auto_i": 48,
+ "inbox_since": 1798738575391
 }
