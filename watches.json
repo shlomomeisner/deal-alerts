@@ -1006,7 +1006,7 @@
     }
    ],
    "news_at": "2027-01-01T06:27:55Z",
-   "last": "2027-01-01T06:27:55Z"
+   "last": "2027-01-01T08:07:02Z"
   },
   {
    "q": "p790",
@@ -1015,7 +1015,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T06:27:57Z",
-   "last": "2027-01-01T06:27:57Z"
+   "last": "2027-01-01T08:07:03Z"
   },
   {
    "q": "p770",
@@ -1024,7 +1024,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T06:27:58Z",
-   "last": "2027-01-01T06:27:58Z"
+   "last": "2027-01-01T08:07:04Z"
   },
   {
    "q": "masterbuilt",
@@ -1316,9 +1316,16 @@
    "at": "2026-12-30T05:14:37Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T04:31:07Z",
-   "last": "2027-01-01T06:28:00Z"
+   "news": [
+    {
+     "title": "Eschweiler lakefront estate sale shatters Milwaukee single-family record",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS180Q0Nwd1NhUzl6RmNLdDFPVG0zdUswbUN4dHNDQWRaaVZnYmZEUkpxeFdVUWlqc2Voa1Y4SVZBYnRCWGFZUVQyNzRWbkRYNTBxTG4xRlJPcFJEYzdoTTBMMHFYUzBIUnppdFBpaV9rb2dSM3IxS1VZaVBLeGRZZw?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-01T08:07:07Z",
+   "last": "2027-01-01T08:07:07Z"
   },
   {
    "q": "Radar",
@@ -1326,8 +1333,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T04:31:09Z",
-   "last": "2027-01-01T06:28:02Z"
+   "news_at": "2027-01-01T08:07:09Z",
+   "last": "2027-01-01T08:07:09Z"
   },
   {
    "q": "football cleats",
@@ -1698,7 +1705,7 @@
     }
    ],
    "news_at": "2027-01-01T06:28:05Z",
-   "last": "2027-01-01T06:28:05Z"
+   "last": "2027-01-01T08:07:10Z"
   },
   {
    "q": "faux fur throw blanket",
@@ -2743,7 +2750,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T06:32:57Z",
-   "last": "2027-01-01T06:32:57Z"
+   "last": "2027-01-01T08:07:11Z"
   },
   {
    "q": "cows in space",
@@ -2752,7 +2759,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T06:33:00Z",
-   "last": "2027-01-01T06:33:00Z"
+   "last": "2027-01-01T08:07:13Z"
   },
   {
    "q": "twister",
@@ -2934,6 +2941,6 @@
    "last": "2027-01-01T06:38:20Z"
   }
  ],
- "auto_i": 6,
+ "auto_i": 18,
  "inbox_since": 1798789120901
 }
