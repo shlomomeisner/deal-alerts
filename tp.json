@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2027-01-01T01:12:54Z",
+  "checked": "2027-01-01T03:14:54Z",
   "trips": [
    {
     "depart": "2027-02-18",
@@ -39,11 +39,11 @@
     "depart": "2027-02-20",
     "return": "2027-02-23",
     "from": "LGA",
-    "price": 102,
+    "price": 104,
     "airline": "F9",
     "stops": 0,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2002MIA23021?t=F918031569001803168840000199LGAMIA18033843001803411360000451MIAATLLGA_baa03fe6be3dcc1ab100e4fe3ff77ebe_8358&search_date=29122026&expected_price_uuid=01a2bf79-dbbc-8040-abef-23ed878fd079&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AnUu6_Ly8MPGRBMQgk6fjw&expected_price_source=share&expected_price_currency=usd&expected_price=102&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC2002MIA23021?t=F918031569001803168840000199LGAMIA18033843001803427800000725MIAATLEWR_3f87eba589f8634c1b6d306cd1c35712_8726&search_date=01012027&expected_price_uuid=01a2cf2b-a93e-8040-20b7-124f98c91b97&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qXLbriGJ2Jh2qSPzmZkMMg&expected_price_source=share&expected_price_currency=usd&expected_price=104&marker=824481",
     "to": "MIA"
    },
    {
@@ -66,6 +66,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2302MIA01031?t=F918034155001803427440000199LGAMIA18039201001803931200000185MIALGA_ebfd3cb596c1db67474cf33ef1e2921f_9145&search_date=31122026&expected_price_uuid=01a2ccb2-c1c3-8040-a7e2-698910da6868&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=slew6PUlD84-DMi-HatVYg&expected_price_source=share&expected_price_currency=usd&expected_price=109&marker=824481",
+    "to": "MIA"
+   },
+   {
+    "depart": "2027-02-20",
+    "return": "2027-02-23",
+    "from": "LGA",
+    "price": 111,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2002MIA23021?t=F918031569001803168840000199LGAMIA18033726001803384000000190MIALGA_9755557f5406e2b3641528c85f023dd2_9313&search_date=01012027&expected_price_uuid=01a2cf2b-a93e-8040-20b7-124f98c91b97&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Jd1kjK4gr8kamXEhmjWinQ&expected_price_source=share&expected_price_currency=usd&expected_price=111&marker=824481",
     "to": "MIA"
    },
    {
@@ -154,17 +165,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2601MIA27011?t=F918009433201800971100000463EWRATLMIA18010708801801094520000394MIAATLEWR_f4b3afc471169aaea538e5f0d52e1780_9994&search_date=29122026&expected_price_uuid=01a2bfbb-330d-8040-641f-cfb627d63bcb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EMlQ6IfXixbCeGwkAok2xw&expected_price_source=share&expected_price_currency=usd&expected_price=122&marker=824481",
-    "to": "MIA"
-   },
-   {
-    "depart": "2027-02-20",
-    "return": "2027-02-23",
-    "from": "LGA",
-    "price": 122,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2002MIA23021?t=F918031569001803168840000199LGAMIA18033964201803407580000186MIALGA_45a303c205f0a2d71e11e30835873bc9_10030&search_date=29122026&expected_price_uuid=01a2bf79-dbbc-8040-abef-23ed878fd079&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5k0ZlD_JewO8mpxnjHJfaQ&expected_price_source=share&expected_price_currency=usd&expected_price=122&marker=824481",
     "to": "MIA"
    },
    {
@@ -2387,11 +2387,11 @@
    "place": null
   },
   "ferragamo tie": {
-   "checked": "2026-12-31T23:58:27Z",
+   "checked": "2027-01-01T03:14:54Z",
    "place": null
   },
   "isaia tie": {
-   "checked": "2026-12-31T23:58:27Z",
+   "checked": "2027-01-01T03:14:54Z",
    "place": null
   },
   "brooks brothers tie": {
@@ -2619,11 +2619,11 @@
    "place": null
   },
   "east oak": {
-   "checked": "2027-01-01T01:12:54Z",
+   "checked": "2027-01-01T03:14:54Z",
    "place": null
   },
   "pit boss": {
-   "checked": "2027-01-01T01:12:54Z",
+   "checked": "2027-01-01T03:14:54Z",
    "place": null
   },
   "masterbuilt": {
@@ -2811,11 +2811,11 @@
    "place": null
   },
   "pisa 2 tier dish rack": {
-   "checked": "2026-12-31T23:58:27Z",
+   "checked": "2027-01-01T03:14:54Z",
    "place": null
   },
   "scott paper towels": {
-   "checked": "2026-12-31T23:58:27Z",
+   "checked": "2027-01-01T03:14:54Z",
    "place": null
   },
   "construction boots": {
