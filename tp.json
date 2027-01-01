@@ -532,7 +532,7 @@
   ]
  },
  "costarica": {
-  "checked": "2027-01-01T12:55:00Z",
+  "checked": "2027-01-01T14:58:40Z",
   "trips": [
    {
     "depart": "2027-01-26",
@@ -2477,19 +2477,19 @@
    "place": null
   },
   "lg oled c6": {
-   "checked": "2027-01-01T12:55:00Z",
+   "checked": "2027-01-01T14:58:40Z",
    "place": null
   },
   "apple watch series 12": {
-   "checked": "2027-01-01T12:55:00Z",
+   "checked": "2027-01-01T14:58:40Z",
    "place": null
   },
   "sony ult wear": {
-   "checked": "2027-01-01T12:55:00Z",
+   "checked": "2027-01-01T14:58:40Z",
    "place": null
   },
   "crusher 540": {
-   "checked": "2027-01-01T12:55:00Z",
+   "checked": "2027-01-01T14:58:40Z",
    "place": null
   },
   "echo time": {
@@ -3002,7 +3002,7 @@
   }
  },
  "israel": {
-  "checked": "2027-01-01T12:55:00Z",
+  "checked": "2027-01-01T14:58:40Z",
   "trips": [
    {
     "depart": "2027-03-08",
@@ -3111,7 +3111,7 @@
     "airline": "EK",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0703TLV17031?t=EK18044631001804560900001210EWRATHTLV18052608001805318400001320TLVATHEWR_ab0b750a2d1c23e6437cd2c16e21f917_47898&search_date=31122026&expected_price_uuid=01a2ce35-56a8-8040-6cdc-d92f6c4fbca1&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=mYqa0g7yKBFxO66es5Az4A&expected_price_source=share&expected_price_currency=usd&expected_price=571&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0703TLV17031?t=EK18044631001804560900001210EWRATHTLV18052608001805318400001320TLVATHEWR_ab0b750a2d1c23e6437cd2c16e21f917_47897&search_date=01012027&expected_price_uuid=01a2d1a3-df40-8040-6bf5-831f8dbc941e&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=mYqa0g7yKBFxO66es5Az4A&expected_price_source=share&expected_price_currency=usd&expected_price=571&marker=824481",
     "to": "TLV"
    },
    {
@@ -3123,6 +3123,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2202TLV04031?t=6H18033066001803370200000640JFKTLV18041202001804140000000750TLVJFK_5e45bb0ac832beaf664187ebd5cf1abf_63596&search_date=01012027&expected_price_uuid=01a2d059-2579-8040-6907-64c0ad7c023c&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=jr9Z_J_xPXu6N5ssU81eEA&expected_price_source=share&expected_price_currency=usd&expected_price=758&marker=824481",
+    "to": "TLV"
+   },
+   {
+    "depart": "2027-02-21",
+    "return": "2027-03-03",
+    "from": "JFK",
+    "price": 763,
+    "airline": "6H",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2102TLV03031?t=6H18032202001803283800000640JFKTLV18040338001804053600000750TLVJFK_7d59bb0106892b476016ec20869ec52e_64016&search_date=01012027&expected_price_uuid=01a2d16d-b2ce-8040-2f32-475ef7d2ce9b&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=jr9Z_J_xPXu6N5ssU81eEA&expected_price_source=share&expected_price_currency=usd&expected_price=763&marker=824481",
     "to": "TLV"
    },
    {
@@ -3211,17 +3222,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2401TLV07021?t=IZ18008169001800879900000630JFKTLV18019587001801976100000710TLVJFK_8bd544dd4b2c726b19697bb39f937a1e_77084&search_date=27122026&expected_price_uuid=01a2b853-8265-8030-aaa6-2b02183f7ebe&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=3Js4M0FAmO3ImJ5AH9zRcw&expected_price_source=share&expected_price_currency=usd&expected_price=943&marker=824481",
-    "to": "TLV"
-   },
-   {
-    "depart": "2027-01-25",
-    "return": "2027-02-05",
-    "from": "JFK",
-    "price": 976,
-    "airline": "6H",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2501TLV05021?t=6H18008874001800951000000640JFKTLV18017874001801807200000750TLVJFK_0e3c893b01c75df6cb913092a5f4a3e8_81847&search_date=31122026&expected_price_uuid=01a2cd9f-8728-8030-21fd-afc2de638328&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YFhdS5RWhcuzRyhuxbs7YQ&expected_price_source=share&expected_price_currency=usd&expected_price=976&marker=824481",
     "to": "TLV"
    }
   ]
