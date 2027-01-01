@@ -1412,7 +1412,7 @@
     }
    ],
    "news_at": "2027-01-01T02:44:17Z",
-   "last": "2027-01-01T02:44:17Z"
+   "last": "2027-01-01T04:25:24Z"
   },
   {
    "q": "electric smoker",
@@ -1458,7 +1458,7 @@
     }
    ],
    "news_at": "2027-01-01T02:44:20Z",
-   "last": "2027-01-01T02:44:20Z"
+   "last": "2027-01-01T04:25:26Z"
   },
   {
    "q": "valentino yellow dream",
@@ -1474,7 +1474,7 @@
     }
    ],
    "news_at": "2027-01-01T02:44:25Z",
-   "last": "2027-01-01T02:44:25Z"
+   "last": "2027-01-01T04:25:30Z"
   },
   {
    "q": "sim2 max irons",
@@ -1868,7 +1868,7 @@
     }
    ],
    "news_at": "2027-01-01T02:44:23Z",
-   "last": "2027-01-01T02:44:23Z"
+   "last": "2027-01-01T04:25:28Z"
   },
   {
    "q": "judai",
@@ -2198,22 +2198,9 @@
    "at": "2026-12-30T19:58:56Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "M&S shoppers nab £85 'plush' faux fur coat for £42 in winter sale",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWJZall0d0tkeXhFbHhQYW9NSlVKUW1pMUFFczFXLUJUZlRGQzdSeDFWVmxxYmRNWE5IdmFyZmZHa3d5aGtJVmpqM09MajdDZHRmczNuLXFwQk9XekVTcGk3YnhFTnBTVk9hMXBWNUxVdnJrMzQ0U01YR19WNUxNRTNrZi1fMUxBQUhJ?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "The Range reduces £25 faux fur 'cuddle chair' by 45% in winter sale",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUdPV3c1UkhqM0Y0b0FoTTNNY2ZCT0ItQ0tmSlhmQXpNUHZ0NHgtR0RkR1kwbUJPcWVGS2Y0blp6S1gwd2NTVzlXZzBibUxnbEVwWTFvcnpHeVYwVlUtY0RGNmgxNU5JWU9FbG5fQWpmcmtyQ0dDbzMtbWtfVVYyZVJSanBRaHdLMENEeNIBkgFBVV95cUxQVWlJX3JXeFUxdlR3and0Y2RiM1lwNjhHOGZHNnZsd2kxTm9oVFBHOFNIcjFjYkdkRnNmZlRDeUFieldGNzJDc2pjTkljUnM4VXlPUjFJemx5YjFoNFdCOFRmb1Q1MEZHWkJnQVFic0hteGtkWk5qa1R0LU84YUtESjlTSlBBTGpSV0ppdW8zdWtfUQ?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2027-01-01T01:04:43Z",
-   "last": "2027-01-01T02:44:27Z"
+   "news": [],
+   "news_at": "2027-01-01T04:25:33Z",
+   "last": "2027-01-01T04:25:33Z"
   },
   {
    "q": "mamma mia covers",
@@ -2240,8 +2227,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T01:04:45Z",
-   "last": "2027-01-01T02:44:29Z"
+   "news_at": "2027-01-01T04:25:35Z",
+   "last": "2027-01-01T04:25:35Z"
   },
   {
    "q": "cloudfur",
@@ -2249,8 +2236,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T01:04:46Z",
-   "last": "2027-01-01T02:49:38Z"
+   "news_at": "2027-01-01T04:25:36Z",
+   "last": "2027-01-01T04:25:36Z"
   },
   {
    "q": "barefoot dreams throw",
@@ -2265,8 +2252,8 @@
      "exact": true
     }
    ],
-   "news_at": "2027-01-01T01:04:49Z",
-   "last": "2027-01-01T02:49:40Z"
+   "news_at": "2027-01-01T04:25:38Z",
+   "last": "2027-01-01T04:25:38Z"
   },
   {
    "q": "saranoni",
@@ -3016,6 +3003,6 @@
    "last": "2027-01-01T03:22:11Z"
   }
  ],
- "auto_i": 93,
+ "auto_i": 105,
  "inbox_since": 1798777049979
 }
