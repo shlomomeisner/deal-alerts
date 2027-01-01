@@ -981,7 +981,7 @@
     }
    ],
    "news_at": "2027-01-01T06:22:17Z",
-   "last": "2027-01-01T06:22:17Z"
+   "last": "2027-01-01T08:02:04Z"
   },
   {
    "q": "sim2 max irons",
@@ -990,7 +990,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T06:27:53Z",
-   "last": "2027-01-01T06:27:53Z"
+   "last": "2027-01-01T08:02:15Z"
   },
   {
    "q": "taylormade qi irons",
@@ -1375,7 +1375,7 @@
     }
    ],
    "news_at": "2027-01-01T06:22:14Z",
-   "last": "2027-01-01T06:22:14Z"
+   "last": "2027-01-01T08:02:02Z"
   },
   {
    "q": "judai",
@@ -1705,9 +1705,34 @@
    "at": "2026-12-30T19:58:56Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T04:25:33Z",
-   "last": "2027-01-01T06:22:19Z"
+   "news": [
+    {
+     "title": "M&S shoppers nab £85 'plush' faux fur coat for £42 in winter sale",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWJZall0d0tkeXhFbHhQYW9NSlVKUW1pMUFFczFXLUJUZlRGQzdSeDFWVmxxYmRNWE5IdmFyZmZHa3d5aGtJVmpqM09MajdDZHRmczNuLXFwQk9XekVTcGk3YnhFTnBTVk9hMXBWNUxVdnJrMzQ0U01YR19WNUxNRTNrZi1fMUxBQUhJ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "The Range reduces £25 faux fur 'cuddle chair' by 45% in winter sale",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUdPV3c1UkhqM0Y0b0FoTTNNY2ZCT0ItQ0tmSlhmQXpNUHZ0NHgtR0RkR1kwbUJPcWVGS2Y0blp6S1gwd2NTVzlXZzBibUxnbEVwWTFvcnpHeVYwVlUtY0RGNmgxNU5JWU9FbG5fQWpmcmtyQ0dDbzMtbWtfVVYyZVJSanBRaHdLMENEeNIBkgFBVV95cUxQVWlJX3JXeFUxdlR3and0Y2RiM1lwNjhHOGZHNnZsd2kxTm9oVFBHOFNIcjFjYkdkRnNmZlRDeUFieldGNzJDc2pjTkljUnM4VXlPUjFJemx5YjFoNFdCOFRmb1Q1MEZHWkJnQVFic0hteGtkWk5qa1R0LU84YUtESjlTSlBBTGpSV0ppdW8zdWtfUQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Orolay Women's Thickened Down Jacket with faux fur trim is about 33% off at $110",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSmJCdjV3YVdJa0ZjLVFCYkdYb3hiWmxWcWQ0RzQ1cXRVZFV1SV82WHUzbmdLUEotR2owQzdSZUx2Q3lEX3AtZ211N1oxcW9ucDFJLU9rUWp6UWlOb1RuYVhxemNLbEZKM0prb1dzT3UxaHRPcDAydy1JNzAxSnRvWmdZZ0RBZ2t3MzVNd0lYTmhMWTY5cTVyajZpalluWU1vb195S0pPTlRqSC1POTI3NkpJYWxqY2Q4WXk3R240Z3c0ZDJ6dWVDNUg1V05QV1NIalZJQ3pydURKT181c1JsV3Vn?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Orolay Women's Thickened Down Jacket Winter Hooded Coat with Faux Fur Trim is about 33% off",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOVpzaU4zcjVndW9PTC1KS3pVMjllUy1QeHh1U1NiQVowQVZLbDBla2xuaDRIdGhqanBtajQzQ0ViY1QydFlwZkFBdVZfUi0wZHFwTlBPS2o3ZWdsUVVHbkcwd3hRV2RVZWVoV04xUTNJQkJ2TFFmUU1rcFBxcVRsSEVMMUpCUEFUaW8zVGNfcTdKVkRJOENfOS1LbFRGdXU4cnNNRTlKZkRlbE94bU91ejcyN011WjJoSWtISERJVUhPMEt0S3gzUTVQYVp4eU83andVNDVqNVlqS2hteEd6UnRyV2JvdU00Zl82RG9PNnI?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-01T08:02:07Z",
+   "last": "2027-01-01T08:02:07Z"
   },
   {
    "q": "mamma mia covers",
@@ -1734,8 +1759,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T04:25:35Z",
-   "last": "2027-01-01T06:22:21Z"
+   "news_at": "2027-01-01T08:02:09Z",
+   "last": "2027-01-01T08:02:09Z"
   },
   {
    "q": "cloudfur",
@@ -1743,8 +1768,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T04:25:36Z",
-   "last": "2027-01-01T06:22:22Z"
+   "news_at": "2027-01-01T08:02:10Z",
+   "last": "2027-01-01T08:02:10Z"
   },
   {
    "q": "barefoot dreams throw",
@@ -1759,8 +1784,8 @@
      "exact": true
     }
    ],
-   "news_at": "2027-01-01T04:25:38Z",
-   "last": "2027-01-01T06:22:24Z"
+   "news_at": "2027-01-01T08:02:13Z",
+   "last": "2027-01-01T08:02:13Z"
   },
   {
    "q": "saranoni",
@@ -1768,8 +1793,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T04:30:59Z",
-   "last": "2027-01-01T06:27:51Z"
+   "news_at": "2027-01-01T08:02:14Z",
+   "last": "2027-01-01T08:02:14Z"
   },
   {
    "q": "Burberry hero",
@@ -2909,6 +2934,6 @@
    "last": "2027-01-01T06:38:20Z"
   }
  ],
- "auto_i": 183,
+ "auto_i": 6,
  "inbox_since": 1798789120901
 }
