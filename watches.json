@@ -154,8 +154,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T13:48:30Z",
-   "last": "2027-01-01T15:32:25Z"
+   "news_at": "2027-01-01T17:21:44Z",
+   "last": "2027-01-01T17:21:44Z"
   },
   {
    "q": "mccafe",
@@ -163,8 +163,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T13:53:27Z",
-   "last": "2027-01-01T15:32:30Z"
+   "news_at": "2027-01-01T17:21:51Z",
+   "last": "2027-01-01T17:21:51Z"
   },
   {
    "q": "black rifle",
@@ -197,8 +197,8 @@
      "exact": true
     }
    ],
-   "news_at": "2027-01-01T13:53:30Z",
-   "last": "2027-01-01T15:32:31Z"
+   "news_at": "2027-01-01T17:21:54Z",
+   "last": "2027-01-01T17:21:54Z"
   },
   {
    "q": "k-mini mate",
@@ -206,8 +206,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T13:53:32Z",
-   "last": "2027-01-01T15:36:53Z"
+   "news_at": "2027-01-01T17:21:56Z",
+   "last": "2027-01-01T17:21:56Z"
   },
   {
    "q": "vertuo pop",
@@ -215,8 +215,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T13:53:34Z",
-   "last": "2027-01-01T15:36:55Z"
+   "news_at": "2027-01-01T17:21:59Z",
+   "last": "2027-01-01T17:21:59Z"
   },
   {
    "q": "vertuo next",
@@ -224,8 +224,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T13:53:37Z",
-   "last": "2027-01-01T15:36:56Z"
+   "news_at": "2027-01-01T17:22:01Z",
+   "last": "2027-01-01T17:22:01Z"
   },
   {
    "q": "g502",
@@ -1168,14 +1168,14 @@
    "watch": false,
    "news": [
     {
-     "title": "Cole Haan’s Cozy Down-And-Feather Coat Is on Sale for 66% Off at Nordstrom Rack",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOenZPYjZZcGRpVFF0V0toYzlFOHdrQ09qc0FSR3dGeGllaTdhNUxvb0RLclpBcTBzX2FmbzZSYmpJcEJSa0FRalgwXzEwdHdjOXp5a2UtcDk4T3phVFlrNmNGWGcyR1VWLTU0Sk1hYjdENEwyV0FtRVJnUTEtRDJmZW1OZGt6ekNOcGNIQTA4UnBBMUZZU1ExOEJR?oc=5",
+     "title": "Cole Haan's Most Comfortable Dress Shoes Are up to 64% Off Ahead of Christmas",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ReHZ6MW0tTmQxUnRfdXF3VEhHSjRET0xya2tKZWFHUWdxb2tiNGIxV0NxcnJFVXBKR240UmQ0RmZvQzROUHFpemFzQ1JSWmhvOTB6bjBKa3pCVGJHaVJEa1BpWmZfakZWRmRKdTI4U1VGcFJqRjVQNFl0NFI?oc=5",
      "upcoming": false,
      "exact": false
     },
     {
-     "title": "Cole Haan's Most Comfortable Dress Shoes Are up to 64% Off Ahead of Christmas",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ReHZ6MW0tTmQxUnRfdXF3VEhHSjRET0xya2tKZWFHUWdxb2tiNGIxV0NxcnJFVXBKR240UmQ0RmZvQzROUHFpemFzQ1JSWmhvOTB6bjBKa3pCVGJHaVJEa1BpWmZfakZWRmRKdTI4U1VGcFJqRjVQNFl0NFI?oc=5",
+     "title": "Cole Haan’s Cozy Down-And-Feather Coat Is on Sale for 66% Off at Nordstrom Rack",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOenZPYjZZcGRpVFF0V0toYzlFOHdrQ09qc0FSR3dGeGllaTdhNUxvb0RLclpBcTBzX2FmbzZSYmpJcEJSa0FRalgwXzEwdHdjOXp5a2UtcDk4T3phVFlrNmNGWGcyR1VWLTU0Sk1hYjdENEwyV0FtRVJnUTEtRDJmZW1OZGt6ekNOcGNIQTA4UnBBMUZZU1ExOEJR?oc=5",
      "upcoming": false,
      "exact": false
     },
@@ -1186,14 +1186,20 @@
      "exact": false
     },
     {
-     "title": "Cole Haan's genuine leather jacket is nearly 50% off at Walmart",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc3IxakZOa3dNbEZERjBUWlZKeG5wcWh5dEFvdkNhbnE1VmFsRVVzWEhNZjdVNk5NRDlReEtyOUFwQ1lTOUxrX0M5c1J1c0c2ZGl1UzctWTc5OWlXOUVWTGNEbTBKQVhIcWVodTd4UDdWTG5wOUVNazRQcU1YUUxNdmdTbw?oc=5",
+     "title": "Nordstrom Is Selling Cole Haan’s Waterproof Leather Chelsea Boots for Over 50% Off",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHZaZVZMSnFNUzJveEQ0M3AwcHJvOEZvQm9RZ3R5V1NxMXFkRFN5emtoYnBuZEVmS1RXSXhEYV8yVWlvTXlQWUtVMEd1Ty1JVzFWTGo4V1R3cjQySnBORkt1RndQNkw1dGNTRm1PVHNqTm9rR3FrYzA4TlViRmZiY0YwdFdlcGZzR3pEZEtUWXFLdUN4TG1VWjAyVTRYc3ZtSXZsRjlaN1VYeWsxblE?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Cole Haan’s genuine leather jacket is nearly 50% off at Walmart",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCSmdaNEV2emRweEJnRkExaDQ5LXB0UWRNWHRERnNka3BYdmNRbnUtNW51N1JSQWFUWlAwZ0lMM19YSWc3N1VYZ2prb3FtOXMzNm0xZkNPT1pZR0ZBdnRDNWhZSXlFbVBsUVdxZzZNVndrX0gxR2x2Sw?oc=5",
      "upcoming": false,
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T13:48:32Z",
-   "last": "2027-01-01T15:32:27Z"
+   "news_at": "2027-01-01T17:21:47Z",
+   "last": "2027-01-01T17:21:47Z"
   },
   {
    "q": "vince knee-high boot",
@@ -1219,8 +1225,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T13:48:34Z",
-   "last": "2027-01-01T15:32:29Z"
+   "news_at": "2027-01-01T17:21:49Z",
+   "last": "2027-01-01T17:21:49Z"
   },
   {
    "q": "max mara mm0141",
@@ -2982,6 +2988,6 @@
    "last": "2027-01-01T16:51:05Z"
   }
  ],
- "auto_i": 108,
- "inbox_since": 1798822097920
+ "auto_i": 120,
+ "inbox_since": 1798823949144
 }
