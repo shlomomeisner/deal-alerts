@@ -1609,7 +1609,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T03:17:14Z",
-   "last": "2027-01-01T03:17:14Z"
+   "last": "2027-01-01T04:51:43Z"
   },
   {
    "q": "Nex",
@@ -2309,8 +2309,8 @@
      "exact": true
     }
    ],
-   "news_at": "2027-01-01T01:25:52Z",
-   "last": "2027-01-01T03:12:24Z"
+   "news_at": "2027-01-01T04:51:35Z",
+   "last": "2027-01-01T04:51:35Z"
   },
   {
    "q": "can opener",
@@ -2359,8 +2359,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T01:25:47Z",
-   "last": "2027-01-01T03:12:20Z"
+   "news_at": "2027-01-01T04:51:29Z",
+   "last": "2027-01-01T04:51:29Z"
   },
   {
    "q": "pisa 2 tier dish rack",
@@ -2375,8 +2375,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T01:25:49Z",
-   "last": "2027-01-01T03:12:21Z"
+   "news_at": "2027-01-01T04:51:31Z",
+   "last": "2027-01-01T04:51:31Z"
   },
   {
    "q": "household",
@@ -2397,17 +2397,30 @@
      "exact": true
     }
    ],
-   "news_at": "2027-01-01T01:25:50Z",
-   "last": "2027-01-01T03:12:23Z"
+   "news_at": "2027-01-01T04:51:33Z",
+   "last": "2027-01-01T04:51:33Z"
   },
   {
    "q": "Boots construction",
    "at": "2026-12-31T03:45:31Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T01:31:18Z",
-   "last": "2027-01-01T03:12:26Z"
+   "news": [
+    {
+     "title": "Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS29Mc3FHNEY4djdaaHNheWFHN0RONTk3dDlpZTFpOXoxV3FlOUVYTTd0LWJneS1RdS1nbnZFNVQ5VWFnQ29ETXktZFN4TVpSYU9TNGoyT055RGxiMWZfSXZZcEJoeFRoZVVKam1Rd3QwQTdZcnNWODV0QWFqY1dkOHVqaFRHX0tqMFJJOWYyNzhLaTF0UUZ1ZmRPaE51VWJMdjlWZFc2dDZ3QnRsaDhBUFpXX1g?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "RPL Closes Nearly $3 Million Sale of New Construction on East Side",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdG5KcENPUEVPYjV5bFlwa1ZOTHp4Z2hzSHdqd0x2a21PRHNxTXloQkpsaVUyZnFBUWwxd0E2V1hBdVlwdjdaZHFHb0VJS0t3VWtYX29QRkdNQmtJaUdCQ2YzQlJRR1d1VUVxTGNPeVptNjk5SDFLeFVhd2FxcEJZVW41Nk4yY2lVNzgxLUZJUXFRN0NPcy04ajc5dmU0eHh1YXF6ag?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2027-01-01T04:51:38Z",
+   "last": "2027-01-01T04:51:38Z"
   },
   {
    "q": "Construction bootz",
@@ -2428,17 +2441,30 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T01:31:21Z",
-   "last": "2027-01-01T03:12:28Z"
+   "news_at": "2027-01-01T04:51:40Z",
+   "last": "2027-01-01T04:51:40Z"
   },
   {
    "q": "Construction boots",
    "at": "2026-12-31T03:45:31Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T01:31:23Z",
-   "last": "2027-01-01T03:17:13Z"
+   "news": [
+    {
+     "title": "Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS29Mc3FHNEY4djdaaHNheWFHN0RONTk3dDlpZTFpOXoxV3FlOUVYTTd0LWJneS1RdS1nbnZFNVQ5VWFnQ29ETXktZFN4TVpSYU9TNGoyT055RGxiMWZfSXZZcEJoeFRoZVVKam1Rd3QwQTdZcnNWODV0QWFqY1dkOHVqaFRHX0tqMFJJOWYyNzhLaTF0UUZ1ZmRPaE51VWJMdjlWZFc2dDZ3QnRsaDhBUFpXX1g?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "RPL Closes Nearly $3 Million Sale of New Construction on East Side",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdG5KcENPUEVPYjV5bFlwa1ZOTHp4Z2hzSHdqd0x2a21PRHNxTXloQkpsaVUyZnFBUWwxd0E2V1hBdVlwdjdaZHFHb0VJS0t3VWtYX29QRkdNQmtJaUdCQ2YzQlJRR1d1VUVxTGNPeVptNjk5SDFLeFVhd2FxcEJZVW41Nk4yY2lVNzgxLUZJUXFRN0NPcy04ajc5dmU0eHh1YXF6ag?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2027-01-01T04:51:42Z",
+   "last": "2027-01-01T04:51:42Z"
   },
   {
    "q": "Tor",
@@ -2996,6 +3022,6 @@
    "last": "2027-01-01T03:22:11Z"
   }
  ],
- "auto_i": 153,
- "inbox_since": 1798778498575
+ "auto_i": 165,
+ "inbox_since": 1798778973617
 }
