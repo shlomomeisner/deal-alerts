@@ -4,22 +4,13 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "ferragamo belt",
-   "at": "2026-12-29T19:23:32Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T09:20:35Z",
-   "last": "2027-01-01T10:55:03Z"
-  },
-  {
    "q": "ferragamo sneakers",
    "at": "2026-12-29T19:23:32Z",
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T09:20:36Z",
-   "last": "2027-01-01T10:59:25Z"
+   "news_at": "2027-01-01T12:30:50Z",
+   "last": "2027-01-01T12:30:50Z"
   },
   {
    "q": "ferragamo loafers",
@@ -2277,7 +2268,7 @@
     }
    ],
    "news_at": "2027-01-01T10:54:52Z",
-   "last": "2027-01-01T10:54:52Z"
+   "last": "2027-01-01T12:30:41Z"
   },
   {
    "q": "fanttik x10",
@@ -2299,7 +2290,7 @@
     }
    ],
    "news_at": "2027-01-01T10:54:54Z",
-   "last": "2027-01-01T10:54:54Z"
+   "last": "2027-01-01T12:30:42Z"
   },
   {
    "q": "fanttik e1 nex",
@@ -2321,7 +2312,7 @@
     }
    ],
    "news_at": "2027-01-01T10:54:55Z",
-   "last": "2027-01-01T10:54:55Z"
+   "last": "2027-01-01T12:30:43Z"
   },
   {
    "q": "airtag 4 pack",
@@ -2349,7 +2340,7 @@
     }
    ],
    "news_at": "2027-01-01T10:54:58Z",
-   "last": "2027-01-01T10:54:58Z"
+   "last": "2027-01-01T12:30:45Z"
   },
   {
    "q": "anker nano",
@@ -2395,7 +2386,7 @@
     }
    ],
    "news_at": "2027-01-01T10:55:00Z",
-   "last": "2027-01-01T10:55:00Z"
+   "last": "2027-01-01T12:30:47Z"
   },
   {
    "q": "fanttik b10",
@@ -2417,7 +2408,7 @@
     }
    ],
    "news_at": "2027-01-01T10:55:01Z",
-   "last": "2027-01-01T10:55:01Z"
+   "last": "2027-01-01T12:30:49Z"
   },
   {
    "q": "Ultra mini crafted booT",
@@ -2901,8 +2892,54 @@
    ],
    "news_at": "2027-01-01T12:15:49Z",
    "last": "2027-01-01T12:15:49Z"
+  },
+  {
+   "q": "Ninja espresso",
+   "at": "2027-01-01T12:30:35Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Price plummets on ‘exceptional’ Ninja Luxe Cafe Premier Espresso Machine in Amazon Boxing Day sale",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ0RNeWpmTUNaa1ViZzIzbjFHclpLZmFIc3lBbkthLUNCaDEzeGxhVEpERlFETnlfUHFqME9oMUd0a1hiQlhNNjlEZ3NKTHEtbk9DSEI0NnliZlJSVmVNOE5WUU1uYmdFVWRsN3Bra3VKX3dGb0ZmTHlKTGVZdkRFVTMxT2pzZzJkT2xLQjRuQXdBUUxzeDhuUnJtYjJYYVY3VF9QVUYxTThwQ0p1QS1aVkFVYm9NSWQ4T29TamZZakNCTkg3SDZoQ0tNc2RGYVgyQXp3MNIB2gFBVV95cUxNdnFrbnAzSUtKeXZqMGZ2UF93WHN2SzMzSmNfZFkxSEpPOFJQcWpVeGgtMU1GcFhiLVZNRFUxRVdhSHRlbFd6ZmRUU0lROXNrN3diUXRrZzFLSWRKLWZoNXRKNjVnM295WG4wWkVvMDh3dUd2bVdOY3VFQTA5Tm5LX1lkMFJ3TVVKVHg3YlBKLU4zRlY5UXViaS1zWlR6amdIMDVTN1J6enkwUHB1LWF4YlQzOE5OaWpJbk9tam0xVDJ3bk8tZlhBZHZwR3pzUkJRdHJOWlNrTVFaUQ?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Ninja’s popular DualBrew Pro coffee maker dropped to $150, but the 42% discount disappears tomorrow",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX2VlZ21MVmg3ZVlqUmpxMUJKTkZ3dVZyY24yT1BrYnRLMkhFdUdIODVIVjQ1d1QxdXJhSW81ZHZ2QnRPazF0NmpmNUM4czdObnNZNWU1TmlySVNfc21RNENVYl9sRE05VXIyMmpuUUY2U0RSdThBOUFsMEVXTDlHaTh3UGF3U005LW14MGpzM014cFpZU0otS1UzUHA2cHpPR25kN1FnWENueHNLSFFTT2xxQTJNcVhfZERwMThRVUpZV2g3OWRuTWtnQnpIN3BJRHpBT0lOQ2dNOUo3blVaeHNkdTTSAfgBQVVfeXFMTjhDNUdYUVVuZ2JtemgxQ2owM09mUjVCQWIwWXd2U1pZYmRaQkNRal9WLWRyZG1GTC03aXk5bUhzTy1La0FVY05OcDBiYUpmaTRlSnBwbmNBX3JVdEU1TzUtSExNMXZQalVZNFhQODNJYUs5alI0ckRRZjNVN2tuV2ZnNDBOamZKMVhrYVFNOGNRWE9nSy05aG1rXy1vNlRGU1RPYUxCakxfYkpzR3pTQjBkZ3F5akJUYkFzanBzU29CZGR1T3duclN5dFJvR0VZeDh5RG9zektwaUhybmJQWEZPbjRjVHVTNTRxaHp3RDNPdnk4c3VTbFo?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "The Amazon Winter Sale has major deals on brands like Apple, Ninja, Shark and more with up to 60% off",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbERLclhqU1NXLTRkdDMtRXRwbWtOT2gyNDBUQ3JZam5mOFRVTmdkMmpFei04Z29oa1RNUXFwR1J0dVpPeEFSWVE1RlEyQmI1VlVsMmprY0dsRC1VX3dySlBJU0pqd0JBQkVyU0RNTkZDMzRKZzNEN0RUVnlDR0RmUjNPQVpPSE9qb3AtX3VaNnNKTFUyTTBYdkNWS0FfVWZ3SV80R3VZSEhrcGJmeHA2OUZheVJpNHZVTkVqWmhVbzREcGVBTDQ4bGJMSVVvR09qY1VBQ2R4N25nYW5peEFpTHQ4ZVpSQ0RhVzNGYUdQdVhoUGVvaHJqMnB6QUc?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Ninja Kitchen discount codes for January 2027 – get up to 15% off",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1URHlHV3pIQ25CbW5DUlhPM1ByaFpFeDVqc1piektRQmpXX2lGd05CMUUzX29IUFBTUWp3b2wxRmdjek1zbE5WelJScVlOaEhlWFNEbUw2MFBTYURaQzhXLURqX2lmLXBwcl8zWFprUnBNNTd4Mm9ndw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Amazon Just Rolled Out a Secret Winter Sale With Major Savings on Dyson, Ninja, NordicTrack and More",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOME9tWlBjdTVpaXY2V1NaNnFtMHJiaTAxTmdxX1I3bXhpeUNSY09xZUtJdFlqQWJVM0lBbnVMNVFaSHZJX1gydVhSZVlwNzJuak5EdUpfNXBkOVVYRElkcDJmYVBWeGhzVUhQakNTbUV2TE14ck41emNsUEtIQVB0cQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "13 best Ninja deals to make meal prep easier in the new year — and they’re up to 43% off on Amazon",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNb3hVbVUxNkRnQmhFdV9MRFJHT0VTTEZGYXlQTVlZc1pjdFJnZ3pBREhFYUJLSGQ5RzVTUG9sQldqNUgxTUhpNXdCeUVmRzl1dnJoR283b3lMek9EaWhTSlNaaWJXSFlwUFNRem9lbDJWbG1KTVZ3R3RvOWEyVTVOWEN6RzNQcXAyUzhENlAwREMzYnZEaUZucV90MGtmdWhhN2cxVXQxMFp4c29md05Id2ZWVTFsTUJlSGF2V3hYNFB5NFViREVzdHBxcTlfVWxnRWw5Ql9nNTIyT0RLZERMYTNR?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-01T12:30:39Z",
+   "last": "2027-01-01T12:30:39Z"
   }
  ],
- "auto_i": 39,
- "inbox_since": 1798806290277
+ "auto_i": 51,
+ "inbox_since": 1798806631495
 }
