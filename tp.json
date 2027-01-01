@@ -2626,7 +2626,7 @@
    "place": null
   },
   "sim2 max irons": {
-   "checked": "2027-01-01T18:33:18Z",
+   "checked": "2027-01-01T21:59:17Z",
    "place": null
   },
   "east oak": {
@@ -2786,7 +2786,7 @@
    "place": null
   },
   "wilson prestige basketball": {
-   "checked": "2027-01-01T18:39:28Z",
+   "checked": "2027-01-01T21:59:17Z",
    "place": null
   },
   "saranoni": {
@@ -3014,7 +3014,7 @@
    "place": null
   },
   "kanoodle": {
-   "checked": "2027-01-01T18:39:28Z",
+   "checked": "2027-01-01T21:59:17Z",
    "place": null
   },
   "number hunter": {
@@ -3791,8 +3791,19 @@
   ]
  },
  "florida": {
-  "checked": "2027-01-01T19:56:39Z",
+  "checked": "2027-01-01T21:59:17Z",
   "trips": [
+   {
+    "depart": "2027-02-06",
+    "return": "2027-02-11",
+    "from": "EWR",
+    "price": 59,
+    "airline": "F9",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0602MCO11021?t=F918019134001801923960000176EWRMCO18023702401802380620000173MCOEWR_c183b02e55d8e2249c2b98668c170d15_4951&search_date=01012027&expected_price_uuid=01a2d317-4129-8031-6313-a3fe3b5ee2ec&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=db4CKmVLuLbUmp4n8vzM5g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=59&marker=824481",
+    "to": "MCO"
+   },
    {
     "depart": "2027-03-02",
     "return": "2027-03-08",
@@ -3802,17 +3813,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0203MCO08031?t=F918039690001803979680000178LGAMCO18045380401804547700000161MCOLGA_4a75c1b0027ecabdc09ddd6c88e88048_4956&search_date=29122026&expected_price_uuid=01a2c207-853f-8040-25d4-d9cecb7c9ebd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=03YXmBzYCN3AzLfHHywYAA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=60&marker=824481",
-    "to": "MCO"
-   },
-   {
-    "depart": "2027-02-06",
-    "return": "2027-02-11",
-    "from": "EWR",
-    "price": 62,
-    "airline": "F9",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0602MCO11021?t=F918019134001801923960000176EWRMCO18023702401802380620000173MCOEWR_c183b02e55d8e2249c2b98668c170d15_5202&search_date=01012027&expected_price_uuid=01a2d2cc-b2a5-8031-286b-2c786894ae4f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=db4CKmVLuLbUmp4n8vzM5g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=62&marker=824481",
     "to": "MCO"
    },
    {
