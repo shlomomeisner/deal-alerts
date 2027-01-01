@@ -172,8 +172,8 @@
      "exact": false
     },
     {
-     "title": "The Garmin smartwatch with unlimited battery life is now just $250 thanks to a steep 44% discount",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT2I3Ym1oUi0wV29SVlFCZkJ4eHFhVnJ6THRQM052a3A4bThuYldTcDNEeTgzV2ZJc1JYLVo0d3d0RkJ5cDItT0FiVGVMNExIVWhNSDZMdmJ2ZjZhQ2RjWHNhTnFFOVhIMV9IaXdKZTN6LVpiajRWcG8tZ3diN1I1SzR0Z1FhSTg4THQ4SWZMdHFGTWZBeUdxd0ZSTmQ?oc=5",
+     "title": "Garmin Forerunner 70 drops to $199.99, a 20% discount on a feature-packed running watch",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHTElLc3YwU2tQdmhQa0dZZ0s3d2dNbk5idnhtUE1fZndreHotc1dzYy1sdk9iNE1LRnZjdlpoOWV1T3h1ckZabzNZSXl3V2E2V2FCSXpIeHRLUEJ0OVFYNGZlMkJOMHgyRDdrbg?oc=5",
      "upcoming": false,
      "exact": false
     },
@@ -190,8 +190,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T05:53:37Z",
-   "last": "2027-01-01T07:45:17Z"
+   "news_at": "2027-01-01T09:30:47Z",
+   "last": "2027-01-01T09:30:47Z"
   },
   {
    "q": "weather radio",
@@ -206,8 +206,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T05:53:41Z",
-   "last": "2027-01-01T07:45:19Z"
+   "news_at": "2027-01-01T09:30:51Z",
+   "last": "2027-01-01T09:30:51Z"
   },
   {
    "q": "coffee pods",
@@ -341,7 +341,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T07:45:21Z",
-   "last": "2027-01-01T07:45:21Z"
+   "last": "2027-01-01T09:30:53Z"
   },
   {
    "q": "echo dot max",
@@ -862,8 +862,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T05:59:52Z",
-   "last": "2027-01-01T07:45:19Z"
+   "news_at": "2027-01-01T09:30:52Z",
+   "last": "2027-01-01T09:30:52Z"
   },
   {
    "q": "traeger",
@@ -2694,8 +2694,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T06:10:25Z",
-   "last": "2027-01-01T07:45:23Z"
+   "news_at": "2027-01-01T09:30:56Z",
+   "last": "2027-01-01T09:30:56Z"
   },
   {
    "q": "catan seafarers",
@@ -2703,8 +2703,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T06:10:27Z",
-   "last": "2027-01-01T07:45:24Z"
+   "news_at": "2027-01-01T09:30:59Z",
+   "last": "2027-01-01T09:30:59Z"
   },
   {
    "q": "catan cities knights",
@@ -2712,8 +2712,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T06:10:29Z",
-   "last": "2027-01-01T07:50:07Z"
+   "news_at": "2027-01-01T09:31:01Z",
+   "last": "2027-01-01T09:31:01Z"
   },
   {
    "q": "catan junior",
@@ -2721,8 +2721,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T06:10:32Z",
-   "last": "2027-01-01T07:50:08Z"
+   "news_at": "2027-01-01T09:31:04Z",
+   "last": "2027-01-01T09:31:04Z"
   },
   {
    "q": "splendor",
@@ -2947,6 +2947,6 @@
    "last": "2027-01-01T08:12:06Z"
   }
  ],
- "auto_i": 186,
+ "auto_i": 9,
  "inbox_since": 1798794794231
 }
