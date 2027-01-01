@@ -930,8 +930,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T13:00:10Z",
-   "last": "2027-01-01T14:44:50Z"
+   "news_at": "2027-01-01T16:26:38Z",
+   "last": "2027-01-01T16:26:38Z"
   },
   {
    "q": "sim2 max irons",
@@ -939,24 +939,17 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T13:05:37Z",
-   "last": "2027-01-01T14:51:05Z"
+   "news_at": "2027-01-01T16:26:49Z",
+   "last": "2027-01-01T16:26:49Z"
   },
   {
    "q": "taylormade qi irons",
    "at": "2026-12-30T03:29:03Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "F&F passes on TaylorMade, clearing way for $2.85 billion sale",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY3FJbGJySjhfdlBONHBFWDliWF82WkR0aTgwTDRqaC1iVFdEVmRJaDFJaDBqSWlXcTZLUWNnUE5iNlJ4X2MwdjVOV1JtaEo3NU9CLUFxbDhUUktCSlItZXY3M1ZBTnM0cEY5UmNVR3AzWE9FX3A4RlFYWVdkclV0R01sQWVxZm9mZFp6THRNMThHeFBVZEZRblJpX1ZMSUx2M1Y4MHV4UWpsVEl5QUVDNkh4bDdreEQ0aklNT09zMXFXTXRpVHE3Y3F3blFwUXRBZUZhdXJ3bXhBYmZpU1JCLU1oTDkwZw?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2027-01-01T13:05:39Z",
-   "last": "2027-01-01T14:51:07Z"
+   "news": [],
+   "news_at": "2027-01-01T16:26:51Z",
+   "last": "2027-01-01T16:26:51Z"
   },
   {
    "q": "p790",
@@ -1665,7 +1658,7 @@
     }
    ],
    "news_at": "2027-01-01T14:44:53Z",
-   "last": "2027-01-01T14:44:53Z"
+   "last": "2027-01-01T16:26:41Z"
   },
   {
    "q": "mamma mia covers",
@@ -1693,7 +1686,7 @@
     }
    ],
    "news_at": "2027-01-01T14:44:55Z",
-   "last": "2027-01-01T14:44:55Z"
+   "last": "2027-01-01T16:26:43Z"
   },
   {
    "q": "cloudfur",
@@ -1702,7 +1695,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T14:44:56Z",
-   "last": "2027-01-01T14:44:56Z"
+   "last": "2027-01-01T16:26:43Z"
   },
   {
    "q": "barefoot dreams throw",
@@ -1718,7 +1711,7 @@
     }
    ],
    "news_at": "2027-01-01T14:44:59Z",
-   "last": "2027-01-01T14:44:59Z"
+   "last": "2027-01-01T16:26:45Z"
   },
   {
    "q": "saranoni",
@@ -1727,7 +1720,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T14:45:00Z",
-   "last": "2027-01-01T14:45:00Z"
+   "last": "2027-01-01T16:26:46Z"
   },
   {
    "q": "Burberry hero",
@@ -2982,6 +2975,6 @@
    "last": "2027-01-01T15:55:55Z"
   }
  ],
- "auto_i": 177,
+ "auto_i": 0,
  "inbox_since": 1798820361880
 }
