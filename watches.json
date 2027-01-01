@@ -362,7 +362,7 @@
     }
    ],
    "news_at": "2027-01-01T14:34:51Z",
-   "last": "2027-01-01T14:34:51Z"
+   "last": "2027-01-01T16:14:38Z"
   },
   {
    "q": "crusher 540",
@@ -568,7 +568,7 @@
     }
    ],
    "news_at": "2027-01-01T14:34:54Z",
-   "last": "2027-01-01T14:34:54Z"
+   "last": "2027-01-01T16:14:40Z"
   },
   {
    "q": "soundlink flex",
@@ -1581,7 +1581,7 @@
     }
    ],
    "news_at": "2027-01-01T14:39:56Z",
-   "last": "2027-01-01T14:39:56Z"
+   "last": "2027-01-01T16:14:48Z"
   },
   {
    "q": "Ben Ch",
@@ -2111,7 +2111,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T14:34:48Z",
-   "last": "2027-01-01T14:34:48Z"
+   "last": "2027-01-01T16:14:35Z"
   },
   {
    "q": "creed",
@@ -2423,7 +2423,7 @@
     }
    ],
    "news_at": "2027-01-01T14:34:47Z",
-   "last": "2027-01-01T14:34:47Z"
+   "last": "2027-01-01T16:14:34Z"
   },
   {
    "q": "kilian",
@@ -2579,8 +2579,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T12:47:40Z",
-   "last": "2027-01-01T14:34:44Z"
+   "news_at": "2027-01-01T16:14:31Z",
+   "last": "2027-01-01T16:14:31Z"
   },
   {
    "q": "splendor",
@@ -2588,24 +2588,17 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T12:52:15Z",
-   "last": "2027-01-01T14:34:56Z"
+   "news_at": "2027-01-01T16:14:42Z",
+   "last": "2027-01-01T16:14:42Z"
   },
   {
    "q": "monopoly classic",
    "at": "2027-01-01T06:16:13Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "DJ MONOPZ (Orange Variant) (2026) by Alec Monopoly - For Sale",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YbzJOYV9Dd3NDcVNYZkNoSTVVX1B0VG1uN3lJVVg1UEVRN2lSV0o1SEZMaHNmQTIwcGhOU3d4NjJ1eUxFRUYwYm04TFB0VHJrVjBtWWhNd3BMWGFJbXA2TzYxUjYwWVU1VkN0Zi1Ldm1LdHYxMFZGNnN3?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2027-01-01T12:52:18Z",
-   "last": "2027-01-01T14:39:53Z"
+   "news": [],
+   "news_at": "2027-01-01T16:14:46Z",
+   "last": "2027-01-01T16:14:46Z"
   },
   {
    "q": "cows in space",
@@ -2989,6 +2982,6 @@
    "last": "2027-01-01T15:55:55Z"
   }
  ],
- "auto_i": 153,
+ "auto_i": 165,
  "inbox_since": 1798819641096
 }
