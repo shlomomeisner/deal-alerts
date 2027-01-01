@@ -398,8 +398,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T07:50:15Z",
-   "last": "2027-01-01T09:37:49Z"
+   "news_at": "2027-01-01T11:15:16Z",
+   "last": "2027-01-01T11:15:16Z"
   },
   {
    "q": "crusher 540",
@@ -420,8 +420,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T07:56:55Z",
-   "last": "2027-01-01T09:38:01Z"
+   "news_at": "2027-01-01T11:15:25Z",
+   "last": "2027-01-01T11:15:25Z"
   },
   {
    "q": "sony ult wear",
@@ -466,8 +466,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T07:56:57Z",
-   "last": "2027-01-01T09:44:04Z"
+   "news_at": "2027-01-01T11:15:27Z",
+   "last": "2027-01-01T11:15:27Z"
   },
   {
    "q": "apple watch series 12",
@@ -488,6 +488,12 @@
      "exact": true
     },
     {
+     "title": "Apple Watch Series 12 Hits $299, Plus More Apple Watch Deals to Grab in Year-End Sale",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XaWpjdFFXaTgtOG9TeFhmOUZnNURMalJhc2lDYWk1ZDBKNURkd1J3MFd0MjhUZlFFNUwyUEUzZmxibHFrOU5ldkpTcUVzQTBmdGFkbDJFRERVS19TNlRr?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
      "title": "The Amazon Winter Sale has major deals on brands like Apple, Ninja, Shark and more with up to 60% off",
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbERLclhqU1NXLTRkdDMtRXRwbWtOT2gyNDBUQ3JZam5mOFRVTmdkMmpFei04Z29oa1RNUXFwR1J0dVpPeEFSWVE1RlEyQmI1VlVsMmprY0dsRC1VX3dySlBJU0pqd0JBQkVyU0RNTkZDMzRKZzNEN0RUVnlDR0RmUjNPQVpPSE9qb3AtX3VaNnNKTFUyTTBYdkNWS0FfVWZ3SV80R3VZSEhrcGJmeHA2OUZheVJpNHZVTkVqWmhVbzREcGVBTDQ4bGJMSVVvR09qY1VBQ2R4N25nYW5peEFpTHQ4ZVpSQ0RhVzNGYUdQdVhoUGVvaHJqMnB6QUc?oc=5",
      "upcoming": false,
@@ -504,16 +510,10 @@
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xMzJ4MS1PcDExbndVRTJ0UU1wMjB6MmxsWUYwdUJfbmFkMHM1NTlpaWhsNHNOTXRKTlhRSXdNRks0SGdlU045S2d0X09XUXVubXhzM1pWM3IycEl1d3JuQlVodklrOVJlYW1ZUUd0Y28?oc=5",
      "upcoming": false,
      "exact": false
-    },
-    {
-     "title": "The best Apple deals in Amazon's Super Saturday sale: AirPods, Apple Watches, and more with fast delivery",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmgzNDg3bDF1anNkYlRsU3RVbDJPa0lqcFVpT1Y2ZkpVS2ZaU1BobmdVbzZiN1l1VFF4WEl1djQtd1l1LTk5eDN0ZFI0WWRrVnVGZ1FCdER2bmJrdDB3Y1dhT1NVYkx5ZDJmUUM5bElud3QxUG1HemlnQl9SYWluR1o3VVZ5ZmhhR2lZb082Zlgwdw?oc=5",
-     "upcoming": false,
-     "exact": false
     }
    ],
-   "news_at": "2027-01-01T07:57:01Z",
-   "last": "2027-01-01T09:44:06Z"
+   "news_at": "2027-01-01T11:15:30Z",
+   "last": "2027-01-01T11:15:30Z"
   },
   {
    "q": "lg oled c6",
@@ -604,8 +604,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T07:50:18Z",
-   "last": "2027-01-01T09:37:52Z"
+   "news_at": "2027-01-01T11:15:18Z",
+   "last": "2027-01-01T11:15:18Z"
   },
   {
    "q": "soundlink flex",
@@ -1598,8 +1598,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T07:56:52Z",
-   "last": "2027-01-01T09:37:59Z"
+   "news_at": "2027-01-01T11:15:24Z",
+   "last": "2027-01-01T11:15:24Z"
   },
   {
    "q": "Ben Ch",
@@ -2693,7 +2693,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T09:37:54Z",
-   "last": "2027-01-01T09:37:54Z"
+   "last": "2027-01-01T11:15:20Z"
   },
   {
    "q": "monopoly classic",
@@ -2709,7 +2709,7 @@
     }
    ],
    "news_at": "2027-01-01T09:37:57Z",
-   "last": "2027-01-01T09:37:57Z"
+   "last": "2027-01-01T11:15:21Z"
   },
   {
    "q": "kanoodle",
@@ -2903,6 +2903,6 @@
    "last": "2027-01-01T09:59:30Z"
   }
  ],
- "auto_i": 48,
+ "auto_i": 60,
  "inbox_since": 1798801100790
 }
