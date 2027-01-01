@@ -289,7 +289,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T13:53:32Z",
-   "last": "2027-01-01T13:53:32Z"
+   "last": "2027-01-01T15:36:53Z"
   },
   {
    "q": "vertuo pop",
@@ -298,7 +298,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T13:53:34Z",
-   "last": "2027-01-01T13:53:34Z"
+   "last": "2027-01-01T15:36:55Z"
   },
   {
    "q": "vertuo next",
@@ -307,7 +307,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T13:53:37Z",
-   "last": "2027-01-01T13:53:37Z"
+   "last": "2027-01-01T15:36:56Z"
   },
   {
    "q": "g502",
@@ -674,8 +674,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T12:15:51Z",
-   "last": "2027-01-01T13:53:43Z"
+   "news_at": "2027-01-01T15:37:03Z",
+   "last": "2027-01-01T15:37:03Z"
   },
   {
    "q": "crome hearts",
@@ -1387,7 +1387,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T13:53:39Z",
-   "last": "2027-01-01T13:53:39Z"
+   "last": "2027-01-01T15:36:58Z"
   },
   {
    "q": "originalgrand max platform",
@@ -1451,7 +1451,7 @@
     }
    ],
    "news_at": "2027-01-01T13:58:32Z",
-   "last": "2027-01-01T13:58:32Z"
+   "last": "2027-01-01T15:37:05Z"
   },
   {
    "q": "rebecca minkoff perfect leather tote",
@@ -1460,7 +1460,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T13:58:35Z",
-   "last": "2027-01-01T13:58:35Z"
+   "last": "2027-01-01T15:37:07Z"
   },
   {
    "q": "rebecca minkoff rivington",
@@ -2802,12 +2802,6 @@
    "watch": false,
    "news": [
     {
-     "title": "Chico’s Is Ending the Year With a Huge Sale—Here Are 22 Travel Pants, Dresses, and Tops to Buy for 2027 Trips",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORzk1U20xOHpPcjA0ak55MWRhSEFUamNSVVhlOVhMMFZsdEFZcnFuWkJzYU5VRFJGU1VHVmVuR01KbkdXelItZVFoeVlhbG1QbG9XQWRQUjgyVDluVkd2OW9YTDlPX2UzU2FVU1JiQTZCNnU4XzhGSVZCTnU5N25qRW5vWDlXZw?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
      "title": "Meghan Markle's velvet Christmas dress is on sale - and everyone wants this style",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVGVhQTdmUEpuUXdPZU5TSmVJVXFMTFkzTzl6RDVVODZ2UDRCeHdtVGxMNlQ0djVoVFVGb1BySWV6WXh1aExmVGlSM20tMnlFLWdlV21aVGFkUFRnRmdPanFUcTR6Q05JTXg2c0hBN010Y3ZacXdxQXNoZjdJMlpiQ1pfTVdjQjdxbDZla0lPMHJTa2M?oc=5",
      "upcoming": false,
@@ -2816,6 +2810,12 @@
     {
      "title": "Cole Haan's Most Comfortable Dress Shoes Are up to 64% Off Ahead of Christmas",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ReHZ6MW0tTmQxUnRfdXF3VEhHSjRET0xya2tKZWFHUWdxb2tiNGIxV0NxcnJFVXBKR240UmQ0RmZvQzROUHFpemFzQ1JSWmhvOTB6bjBKa3pCVGJHaVJEa1BpWmZfakZWRmRKdTI4U1VGcFJqRjVQNFl0NFI?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Chico’s Is Ending the Year With a Huge Sale—Here Are 22 Travel Pants, Dresses, and Tops to Buy for 2027 Trips",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORzk1U20xOHpPcjA0ak55MWRhSEFUamNSVVhlOVhMMFZsdEFZcnFuWkJzYU5VRFJGU1VHVmVuR01KbkdXelItZVFoeVlhbG1QbG9XQWRQUjgyVDluVkd2OW9YTDlPX2UzU2FVU1JiQTZCNnU4XzhGSVZCTnU5N25qRW5vWDlXZw?oc=5",
      "upcoming": false,
      "exact": true
     },
@@ -2838,8 +2838,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T12:15:49Z",
-   "last": "2027-01-01T13:53:42Z"
+   "news_at": "2027-01-01T15:37:02Z",
+   "last": "2027-01-01T15:37:02Z"
   },
   {
    "q": "Ninja espresso",
@@ -2989,6 +2989,6 @@
    "last": "2027-01-01T14:19:08Z"
   }
  ],
- "auto_i": 69,
+ "auto_i": 81,
  "inbox_since": 1798817055087
 }
