@@ -620,20 +620,14 @@
    "watch": false,
    "news": [
     {
-     "title": "The Bose SoundLink Flex Bluetooth Speaker Is on Sale for $99 Right Now",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV1U3UUgwemVheDJfaFd5RkNmWHJ0NUVGTzN5aS15NFNGSFRkOWN3cWF2QXgyc0pqdmY3eGh2V1VOTHYxZWhpWkxoUV9BRXFqSnJFWkdLZWcxTEg5dnZWdmpNQXp2eERrbzlual9WaEszbFJ0bHBaZGtGQUFibkxsZUY1TnhnRnNvcUdrTg?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
      "title": "Bose SoundLink Max Bluetooth Speaker Gets One Final Price Cut, Hitting Its Lowest Price of the Year",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY0dYM2ZLVEdfMVhDZVRrRS1xMmtGZmlKY25nTkdEVnpEbjJ6a2haUnhhdGlLM3pTYjg4ekpncm1HV0Z0Zi1LNmpnXzRGSEJhT1BHamRnWWJkQmd6bmVwOHA0cnpLWVl4SW9haXUxZDVhRnpKZVAwT28wSXJQdUJVSkRvT2tVRUQ4N1JOVVozcWlaNGl6YVkzekJySndIS3NJdm45cjFJVHdNamF4M2VnWDJCQVBXMzFRdjVFTmRSVXBhZzlvLVl3?oc=5",
      "upcoming": false,
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T04:41:10Z",
-   "last": "2027-01-01T06:43:52Z"
+   "news_at": "2027-01-01T08:17:37Z",
+   "last": "2027-01-01T08:17:37Z"
   },
   {
    "q": "gotrax cosmos",
@@ -1033,7 +1027,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T06:38:22Z",
-   "last": "2027-01-01T06:38:22Z"
+   "last": "2027-01-01T08:17:24Z"
   },
   {
    "q": "pit boss",
@@ -1061,7 +1055,7 @@
     }
    ],
    "news_at": "2027-01-01T06:38:27Z",
-   "last": "2027-01-01T06:38:27Z"
+   "last": "2027-01-01T08:17:30Z"
   },
   {
    "q": "east oak",
@@ -1107,7 +1101,7 @@
     }
    ],
    "news_at": "2027-01-01T06:38:31Z",
-   "last": "2027-01-01T06:38:31Z"
+   "last": "2027-01-01T08:17:32Z"
   },
   {
    "q": "Nexkcklae",
@@ -1391,7 +1385,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T06:38:32Z",
-   "last": "2027-01-01T06:38:32Z"
+   "last": "2027-01-01T08:17:33Z"
   },
   {
    "q": "sefurim",
@@ -1400,7 +1394,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T06:38:33Z",
-   "last": "2027-01-01T06:38:33Z"
+   "last": "2027-01-01T08:17:34Z"
   },
   {
    "q": "cole haan womens max platform sneakers",
@@ -1883,8 +1877,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T04:35:50Z",
-   "last": "2027-01-01T06:38:24Z"
+   "news_at": "2027-01-01T08:17:28Z",
+   "last": "2027-01-01T08:17:28Z"
   },
   {
    "q": "scott paper towels",
@@ -2084,7 +2078,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T06:43:50Z",
-   "last": "2027-01-01T06:43:50Z"
+   "last": "2027-01-01T08:17:35Z"
   },
   {
    "q": "Lola blankets",
@@ -2941,6 +2935,6 @@
    "last": "2027-01-01T08:12:06Z"
   }
  ],
- "auto_i": 30,
+ "auto_i": 42,
  "inbox_since": 1798790913839
 }
