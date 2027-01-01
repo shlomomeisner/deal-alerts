@@ -4,88 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "ferragamo sneakers",
-   "at": "2026-12-29T19:23:32Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T15:56:02Z",
-   "last": "2027-01-01T15:56:02Z"
-  },
-  {
-   "q": "ferragamo loafers",
-   "at": "2026-12-29T19:23:32Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T15:56:04Z",
-   "last": "2027-01-01T15:56:04Z"
-  },
-  {
-   "q": "ferragamo card holder",
-   "at": "2026-12-29T19:23:32Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T16:02:02Z",
-   "last": "2027-01-01T16:02:02Z"
-  },
-  {
-   "q": "canali suit",
-   "at": "2026-12-29T19:23:32Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T16:02:04Z",
-   "last": "2027-01-01T16:02:04Z"
-  },
-  {
-   "q": "dash cam",
-   "at": "2026-12-29T19:23:32Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "The Garmin Dash Cam Mini 3 is on sale at Amazon for under $85 — save $65",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HV3JvVEd3bDJOY3RmbXU1MmY5ay00aER3TmxfVGNxN2RXWnljZVZqSFRrYlc1WUxRVmhOMG1iN0Y3bzFGRndoeEZCdy1Fb056WDRrU1BmRmVWam9QbUNOclozd3g2Q2ZzQ0dsUA?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Staples' Holiday Deals Start Now! With Weekly Dash Deals, Black Friday and Cyber Week Deals Up to 50% Off",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNQ1BMU2VzZkphWlBITEVRcmhobHQ1SmFPMTdYQ0s3ZEJHMy1fa0ppQ0VOY3o3VWhMbnI3d01mWlJHbDVUbjNYWEdtUGk0eXNDUHk3NHczWmxyaWtOVEd1SjQ2U3E5UUhDbnNtVk5hV19zaVFHNXJsMGdlQldZX1h5bFlZVWd1OWtOUjNnQVpDR0g0TW40RTdUNWRfaS1vd1Q3MDVOdjJRNUFoV2oyajAwcE56MFdSSGtjVk1UTDlDeHlhYWtSR3JjOS1nWnZOSlVXTk16YjJwZ0VGQkpKRVFlLWRHaFRFcXIyVmo2WWROR2lHSGRHamotdFB2NEd4Y2F2b3RoMHpBZ3U1WVczaXI0RHQ3QkpITTZwekE?oc=5",
-     "upcoming": true,
-     "exact": false
-    },
-    {
-     "title": "The Dash Mickey Santa mini waffle maker is on sale for under $10, and it'll arrive before Christmas morning breakfast",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbDBpeXpjYVNFcVRsMG5qOHhaS3BTTThQWW1RQ2ZnendISEUyVUs2TkI0SmMxbTJiS2VPeU5Mc3BVeW05NXpBSjVrZ3NxWUFoTVJxZWF0NUtqRTVJelk2RXRNdTAzbjVaMXlFZDVPdVJjak5sME1OcFZBSVAwMm0tcGZoWDhVajdJa2xqR2ZqZEpuU3Z6cVlldjRUNXYzNWJ4aWc?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2027-01-01T16:02:08Z",
-   "last": "2027-01-01T16:02:08Z"
-  },
-  {
-   "q": "radar detector",
-   "at": "2026-12-29T19:23:32Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T16:02:12Z",
-   "last": "2027-01-01T16:02:12Z"
-  },
-  {
-   "q": "walkie talkies",
-   "at": "2026-12-29T19:23:32Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T16:02:15Z",
-   "last": "2027-01-01T16:02:15Z"
-  },
-  {
    "q": "two-way radio",
    "at": "2026-12-29T19:23:32Z",
    "done": 0,
@@ -433,52 +351,6 @@
    "last": "2027-01-01T16:19:45Z"
   },
   {
-   "q": "apple watch series 12",
-   "at": "2026-12-30T01:07:53Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "Apple Watch Series 12 Cyber Monday Deals: Save $100 on Apple's latest smartwatch.",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UWnpkU0RtbG8zeEpWZ0c2UFBhQWtwaUpIa3dlWXRXY2JiMWZ0SVh3OTZZRjlWODJTQ0ZJZkRSejR0MVcxaUVaMTF3YmVVMmh4N3lvNGpZY2NpZ2ZMRkYxM2J1d0Y3Wl93ZVRZRw?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Apple Watch Series 12 now back at Black Friday all-time lows from $299 ($100 off)",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU2luWnhvRU40aWtNeU9rdHlDQWhVLVJ1bERZY2I4d2hHMElPZ3pYenE4WHV3TDUwRmIzd0NLU0NiNHJnR2Vyd0o2c1FibUp4TjFSVlpySXNMQV94UDczZnpld2VGVlZVUUE4Z2FQZC1rMnB2QUdwYkZsb1Ftc1dKVlRpQWhQdw?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "Apple Watch Series 12 Hits $299, Plus More Apple Watch Deals to Grab in Year-End Sale",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XaWpjdFFXaTgtOG9TeFhmOUZnNURMalJhc2lDYWk1ZDBKNURkd1J3MFd0MjhUZlFFNUwyUEUzZmxibHFrOU5ldkpTcUVzQTBmdGFkbDJFRERVS19TNlRr?oc=5",
-     "upcoming": false,
-     "exact": true
-    },
-    {
-     "title": "The Amazon Winter Sale has major deals on brands like Apple, Ninja, Shark and more with up to 60% off",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbERLclhqU1NXLTRkdDMtRXRwbWtOT2gyNDBUQ3JZam5mOFRVTmdkMmpFei04Z29oa1RNUXFwR1J0dVpPeEFSWVE1RlEyQmI1VlVsMmprY0dsRC1VX3dySlBJU0pqd0JBQkVyU0RNTkZDMzRKZzNEN0RUVnlDR0RmUjNPQVpPSE9qb3AtX3VaNnNKTFUyTTBYdkNWS0FfVWZ3SV80R3VZSEhrcGJmeHA2OUZheVJpNHZVTkVqWmhVbzREcGVBTDQ4bGJMSVVvR09qY1VBQ2R4N25nYW5peEFpTHQ4ZVpSQ0RhVzNGYUdQdVhoUGVvaHJqMnB6QUc?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "AirPods Pro 3 Are Still Going for a Steal at 40% Off, but Apple Could Pull the Plug on This Deal at Any Moment",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcmhjSUdubTI1N1hlT0lObXdXT3ZmdVgxVVFQY1VKS2NieE9PSVNoRl9UOUV5ZmRmYzJEZXlXZHF2SnFsMlhwdTBWcWtEUmpQekVlR255dTdtdjVmamZhS3VjWGZBU0pubGVQalNCUnE3X1J1VlNYYlJiOUhuS0JxZDg3bWtFdkxnNElaRU1FWmxwd3lUWVNTbUtZWXpqUUdfYTJBWEs5VTJHdnRWMTd1ZzZkUF9TN2FPa1Z4Rld4UFI4RVFnS01oYkF3WG1qcTcwZ2R3cHZn?oc=5",
-     "upcoming": false,
-     "exact": false
-    },
-    {
-     "title": "The Most Affordable Apple Smartwatch Is 20% Off Right Now",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xMzJ4MS1PcDExbndVRTJ0UU1wMjB6MmxsWUYwdUJfbmFkMHM1NTlpaWhsNHNOTXRKTlhRSXdNRks0SGdlU045S2d0X09XUXVubXhzM1pWM3IycEl1d3JuQlVodklrOVJlYW1ZUUd0Y28?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2027-01-01T14:40:05Z",
-   "last": "2027-01-01T16:19:47Z"
-  },
-  {
    "q": "lg oled c6",
    "at": "2026-12-30T01:07:53Z",
    "done": 0,
@@ -639,7 +511,7 @@
     }
    ],
    "news_at": "2027-01-01T15:06:32Z",
-   "last": "2027-01-01T15:06:32Z"
+   "last": "2027-01-01T16:51:07Z"
   },
   {
    "q": "ray-ban meta",
@@ -2973,8 +2845,193 @@
    ],
    "news_at": "2027-01-01T14:19:08Z",
    "last": "2027-01-01T15:55:55Z"
+  },
+  {
+   "q": "apple watch series 12",
+   "at": "2027-01-01T16:50:46Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Apple Watch Series 12 Cyber Monday Deals: Save $100 on Apple's latest smartwatch.",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UWnpkU0RtbG8zeEpWZ0c2UFBhQWtwaUpIa3dlWXRXY2JiMWZ0SVh3OTZZRjlWODJTQ0ZJZkRSejR0MVcxaUVaMTF3YmVVMmh4N3lvNGpZY2NpZ2ZMRkYxM2J1d0Y3Wl93ZVRZRw?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Apple Watch Series 12 now back at Black Friday all-time lows from $299 ($100 off)",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU2luWnhvRU40aWtNeU9rdHlDQWhVLVJ1bERZY2I4d2hHMElPZ3pYenE4WHV3TDUwRmIzd0NLU0NiNHJnR2Vyd0o2c1FibUp4TjFSVlpySXNMQV94UDczZnpld2VGVlZVUUE4Z2FQZC1rMnB2QUdwYkZsb1Ftc1dKVlRpQWhQdw?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Apple Watch Series 12 Hits $299, Plus More Apple Watch Deals to Grab in Year-End Sale",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XaWpjdFFXaTgtOG9TeFhmOUZnNURMalJhc2lDYWk1ZDBKNURkd1J3MFd0MjhUZlFFNUwyUEUzZmxibHFrOU5ldkpTcUVzQTBmdGFkbDJFRERVS19TNlRr?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "The Amazon Winter Sale has major deals on brands like Apple, Ninja, Shark and more with up to 60% off",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbERLclhqU1NXLTRkdDMtRXRwbWtOT2gyNDBUQ3JZam5mOFRVTmdkMmpFei04Z29oa1RNUXFwR1J0dVpPeEFSWVE1RlEyQmI1VlVsMmprY0dsRC1VX3dySlBJU0pqd0JBQkVyU0RNTkZDMzRKZzNEN0RUVnlDR0RmUjNPQVpPSE9qb3AtX3VaNnNKTFUyTTBYdkNWS0FfVWZ3SV80R3VZSEhrcGJmeHA2OUZheVJpNHZVTkVqWmhVbzREcGVBTDQ4bGJMSVVvR09qY1VBQ2R4N25nYW5peEFpTHQ4ZVpSQ0RhVzNGYUdQdVhoUGVvaHJqMnB6QUc?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "AirPods Pro 3 Are Still Going for a Steal at 40% Off, but Apple Could Pull the Plug on This Deal at Any Moment",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcmhjSUdubTI1N1hlT0lObXdXT3ZmdVgxVVFQY1VKS2NieE9PSVNoRl9UOUV5ZmRmYzJEZXlXZHF2SnFsMlhwdTBWcWtEUmpQekVlR255dTdtdjVmamZhS3VjWGZBU0pubGVQalNCUnE3X1J1VlNYYlJiOUhuS0JxZDg3bWtFdkxnNElaRU1FWmxwd3lUWVNTbUtZWXpqUUdfYTJBWEs5VTJHdnRWMTd1ZzZkUF9TN2FPa1Z4Rld4UFI4RVFnS01oYkF3WG1qcTcwZ2R3cHZn?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "The Most Affordable Apple Smartwatch Is 20% Off Right Now",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xMzJ4MS1PcDExbndVRTJ0UU1wMjB6MmxsWUYwdUJfbmFkMHM1NTlpaWhsNHNOTXRKTlhRSXdNRks0SGdlU045S2d0X09XUXVubXhzM1pWM3IycEl1d3JuQlVodklrOVJlYW1ZUUd0Y28?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-01T14:40:05Z",
+   "last": "2027-01-01T16:19:47Z"
+  },
+  {
+   "q": "keurig mini mate",
+   "at": "2027-01-01T16:50:46Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "The Keurig K-Mini Go is 44% off at Target & you can get it in as little as 2 hours",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUUw1b3RYRk1iaVZybnM3N25Sc08xeU5sSlRlTnZNWHRNLTltVHVVa2huY0tXZWFQWTdqMDJqMmlWN09hNHBNWS1FRVF3Uk9wU19obUJ6M09fTDZiZ3JMaVp1RlpiTFliUHFIbWQ5R3FmcEN4STJKVGJLUzJSX1FRby1pZVpUTkhnY1IxQXpydnJQRUNaMnBtQnVxTjUwd2ZzS05PeHJyZ3JrR3VsdXVRb1hlT1U3cVZLR0dYZ1ZaSXMzRHYz0gHYAUFVX3lxTFBVWTlwM0JIekN5MzBxWUo0OENtUFlxSVdrS1VfU2Z4V0VOZXAwUHlnM1M1QXY0TWdKQUQ0NnY1N2xfMmJ5aTZtbUlIUFVqMG91c3lJX3J0azBoWEhDMmlDb3RFeHJlUnhOZjVzQjJ5aWtGV1ZPYjFqZ1J6ejNYVDR2SnVCOUFJOFRNYndtV3ZVTXNzRU50MENEYlRuZTdHSS1OYVQxSzgzRG41b1hKd3RtN21vLTV1OHViUDV2MWFxcUh3ZVhZeHZ1LXhjSmZKRnFoTEpib0NIYw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Walmart Canada is selling an electric bathroom scrubber for 85% off, a Keurig for $70, plus 17 more great Boxing Day deals",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX1BfUlBkeE1LYi02ZFJWZzlUV3VMYzg2MEJlaXFHdmVmQnlnSXBOcTE3QXNkX1FLUFM4Y2E0Zm1aVjNwR3FOTElBTmxUdjdKRklRckpnVWxlTEVJQzhQWXBlU0ZoY0pBNkt4TDFFY0FlMDV2aDkzQmlRQXd4MzRPb0NSN2Rqbl9jRTg1ZTlOZmRYdGpHdUdQQ3J5MGR1T0dJRnQtYjNqbTdLbE1wSEhuSjJHYUFtYUtzVVNFLVBuMjBudU9LZjBMLUZXR3J6NnZaYnNHYUxBS2hyYzROa1VWUW9nUUNEbnh4bTc3YXMwSXdsZw?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-01T16:50:50Z",
+   "last": "2027-01-01T16:50:50Z"
+  },
+  {
+   "q": "zwilling four star chefs knife",
+   "at": "2027-01-01T16:50:46Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2027-01-01T16:50:53Z",
+   "last": "2027-01-01T16:50:53Z"
+  },
+  {
+   "q": "vince elora",
+   "at": "2027-01-01T16:50:46Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2027-01-01T16:50:54Z",
+   "last": "2027-01-01T16:50:54Z"
+  },
+  {
+   "q": "gretta zip satchel",
+   "at": "2027-01-01T16:50:46Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2027-01-01T16:50:57Z",
+   "last": "2027-01-01T16:50:57Z"
+  },
+  {
+   "q": "staub 4-quart cherry",
+   "at": "2027-01-01T16:50:46Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Staub’s End-of-Year Deals Include Dutch Ovens, Cookware Sets, and More (Up to 61% Off!)",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RZVUhMYTJEdGU2dTN3eXNBVnU1blFOUXRkSmtJTVU3MVdFY1JvRno4S01JcVFLOEcySzlmR2VhMktNZkFoT201eW1LWFhBZW1GaG9WUERyMnBpOXhTLVRuWThvSlFqLTJiWkxBMFRpYUhGZzJrUTU3NTA2d0ZwekhlQ2xMbTQxWjlIaDVmSzBycTltUGtac1FBTmtmSEU?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Score 50% off Green Chef and get a free Staub French oven",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYkV6R2JkQ3BreGtFRWE2LU1Ua1dFeUktSzZYNndYXzhFdVZzY0oxNDVUbGVCNGRiWkdKa1BmcDRjSUE0STJmclY2dkh2ZnU3VXhsMnBjUmp1OWNuaVFCY09oTHdIcjBkNFVEOUp4OUY1V1k3aWFDTERmTXFLN2cxUzBUU2lEd2IwdUI3WW9LUHFBbkRUMVFhWEpVZFlJVzZuaC1NNmRzODh0em5ZYmpiLTF3UjFNWWVwWlNLSXk1ZG9YQVhSdkJFOA?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Brooks, Staub and More Are Up to 80% Off at Amazon — If You Order Today, You Could Get Them by Christmas",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaVGFqR1VFMXJ3SHdUYlhtLVVJdjQ5S0dueFdwMXNhQTlFa05uZVloaFdraDdKeXp2cHdzaWlJY0ZXdHlhM0tLQjE1YWlWNjJaQkxBd0tMOXFrWUU1SjJUTmlXNTE2Q0JDU1B3VExPTEVQWTdtczJn?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "I Found 49 of Williams Sonoma’s Best After-Christmas Deals: Save Up to 60% Off Staub, Le Creuset, and More",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWXZpUHJWRVJlY1NWTkZwR0FZdkNQbFRIalhHYU1KVUl4SHBLVnFIdDlIMUc4ejlMenItbkE3eURMMm1JdV9wU1BmX3p0ZVQ0V3ZvbUhvMmRwMWh3SnlHQVA4UWhpYkFMMm81ZlRGb0MteERncHNtckhqeHktMW9tZUV2MktaYkg2VlpQRVI3Wm4?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "The Amazon Outlet Rarely Has Big Deals on Breville, Staub, and Shun — but Its After-Christmas Sale Does",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkIzWFRjT2RYU190RWZGNjVkNVNRX2ZFbkVibUdOWmkzakJ0NVE1WW5pRW5lQlV5NGpVemdJcGQzRmNTOExDdTRfS3pka2kwYmNmXzVVUVg0TS1ENG94TWpNWlB3azU2YzZOMWxaN29YU1FYa2gyc01jbXN2WGVSWURWVVptRHc0ZFllcG5n?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Nordstrom Quietly Slashed Prices on Le Creuset, Staub, Ninja, and More to Wrap Up 2026 — Up to 79% Off",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT3VvTFMwVG0wa1laOFpPcEJjT29XNzZaZ2VCNUtfdTd4eDV5MmdxM1k3T1F5U1UtSmlxa0kzdGJ3MHFocmhIa2I3LWEzZXF4WFk4WmNYNU5rU1Q3dXZrc0d6c1JwSjl3Y2VfNEZJQ0JZdFM5blVualExTXA4Y2VrbERHbkFrRmlRRlJ4a0tRaXNsbHpjaUxVSi1B?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-01T16:51:00Z",
+   "last": "2027-01-01T16:51:00Z"
+  },
+  {
+   "q": "beats studio pro",
+   "at": "2027-01-01T16:50:46Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Don’t Miss Your Chance at 53% Off Beats Studio Pro Headphones Before 2027",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV3FEMktCWnhnQ2RvdkFBQ0oxdTN0dUVWNW9TazJ4dEU5c3ZqTmplSldxQXFjOEJxUDZ2cGpVQ3dvNWNiMmlUSkVTV0RwNXZHYm9Yai1RQmQtWm5WS2NBZGhjZXJJQm1IY1JNLW8zSmw5QVlIN2otUG9mY3R4TmVkZklnWmhLTW9FWnhONWk3S29UejlEV3c?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "The Beats Studio Pro headphones are 56% off at Best Buy but the deal won’t last long",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY2tyNi1NX1hmUVUzY3d0M0p4dlVkVy1raTJsTm53d0FaU3dqOXUwdzd3Q2NVajFZelczZTYxd2pja25jVmxjSnUta3VLRVl2QnVlTkwzd1JKa2xCTUlmNTNOWlVDakxIOEpWZVZYSDZFc1FZQ1FwcktoMWplSDRhZTAzX0tBUVNLTjYyTzJUQzFqNGQyU3YwNHEzc3BHTEdnbUtyNS1DUThUamtfclVhdGdmT0NxanUtVk5xMjNhT01udVRwUW5nV2dZaVJJbms0?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2027-01-01T16:51:03Z",
+   "last": "2027-01-01T16:51:03Z"
+  },
+  {
+   "q": "bruno magli vici",
+   "at": "2027-01-01T16:50:46Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "Man Utd Legend Evra Urges Sale of Captain Bruno Fernandes in January",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUhmNjlMbjUyb0NIVjQ2Zm5jQW51bHF4bEE3YTBMS0ZJX3llekUzeW81U01NYkNob3NId3Y2MlRXWW9tWDBVMzUzYlZkOTIxdHJsa1FxdUdqdHFLbmZ0a0lma2tkeWRQcTZRYlAyYnpsajhpLTdKTnhlQm9Rbi1UdFpmUk1Ddw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Talleres' Andrés Fassi tells Colo Colo: Bruno Barticciotto only leaves on a permanent sale",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41VDJoVnNyWkVoNUx2cUhJazZoQV9aeTZad1hHTGlqbVBaUVBNOTg5VGo0dHMyekY3YjVDR0VBN2hoekozRHFBR3hvaU9OeGM?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-01T16:51:05Z",
+   "last": "2027-01-01T16:51:05Z"
   }
  ],
- "auto_i": 36,
- "inbox_since": 1798820361880
+ "auto_i": 48,
+ "inbox_since": 1798822097920
 }
