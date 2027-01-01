@@ -532,7 +532,7 @@
   ]
  },
  "costarica": {
-  "checked": "2027-01-01T10:51:49Z",
+  "checked": "2027-01-01T12:55:00Z",
   "trips": [
    {
     "depart": "2027-01-26",
@@ -2477,23 +2477,23 @@
    "place": null
   },
   "lg oled c6": {
-   "checked": "2027-01-01T09:46:36Z",
+   "checked": "2027-01-01T12:55:00Z",
    "place": null
   },
   "apple watch series 12": {
-   "checked": "2027-01-01T09:46:36Z",
+   "checked": "2027-01-01T12:55:00Z",
    "place": null
   },
   "sony ult wear": {
-   "checked": "2027-01-01T09:46:36Z",
+   "checked": "2027-01-01T12:55:00Z",
    "place": null
   },
   "crusher 540": {
-   "checked": "2027-01-01T09:40:41Z",
+   "checked": "2027-01-01T12:55:00Z",
    "place": null
   },
   "echo time": {
-   "checked": "2027-01-01T09:40:41Z",
+   "checked": "2027-01-01T12:55:00Z",
    "place": null
   },
   "echo dot max": {
@@ -2741,7 +2741,7 @@
    "place": null
   },
   "explorer platinum": {
-   "checked": "2027-01-01T09:40:41Z",
+   "checked": "2027-01-01T12:55:00Z",
    "place": null
   },
   "ben ch": {
@@ -2945,11 +2945,11 @@
    "place": null
   },
   "monopoly classic": {
-   "checked": "2027-01-01T09:40:41Z",
+   "checked": "2027-01-01T12:55:00Z",
    "place": null
   },
   "splendor": {
-   "checked": "2027-01-01T09:40:41Z",
+   "checked": "2027-01-01T12:55:00Z",
    "place": null
   },
   "sounds fishy": {
@@ -3002,7 +3002,7 @@
   }
  },
  "israel": {
-  "checked": "2027-01-01T10:51:49Z",
+  "checked": "2027-01-01T12:55:00Z",
   "trips": [
    {
     "depart": "2027-03-08",
@@ -3126,6 +3126,17 @@
     "to": "TLV"
    },
    {
+    "depart": "2027-02-07",
+    "return": "2027-02-17",
+    "from": "JFK",
+    "price": 795,
+    "airline": "6H",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC0702TLV17021?t=6H18020106001802074200000640JFKTLV18028242001802844000000750TLVJFK_bcf7f6790cb5db32db54c1afa31a7fe3_66700&search_date=01012027&expected_price_uuid=01a2d138-f7ce-8040-2401-b026b7839fa0&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=jr9Z_J_xPXu6N5ssU81eEA&expected_price_source=share&expected_price_currency=usd&expected_price=795&marker=824481",
+    "to": "TLV"
+   },
+   {
     "depart": "2027-01-31",
     "return": "2027-02-25",
     "from": "JFK",
@@ -3211,17 +3222,6 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC2501TLV05021?t=6H18008874001800951000000640JFKTLV18017874001801807200000750TLVJFK_0e3c893b01c75df6cb913092a5f4a3e8_81847&search_date=31122026&expected_price_uuid=01a2cd9f-8728-8030-21fd-afc2de638328&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YFhdS5RWhcuzRyhuxbs7YQ&expected_price_source=share&expected_price_currency=usd&expected_price=976&marker=824481",
-    "to": "TLV"
-   },
-   {
-    "depart": "2027-01-07",
-    "return": "2027-01-17",
-    "from": "JFK",
-    "price": 1051,
-    "airline": "6H",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0701TLV17011?t=IZ17993322001799395800000640JFKTLV18001443001800161700000710TLVJFK_205fe4af5e76d47189ff93a6e62d188f_86169&search_date=29122026&expected_price_uuid=01a2c38e-9f59-8040-af75-d0189562db42&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=EyB2YVR0Xbzc4ROaPGOkmg&expected_price_source=share&expected_price_currency=usd&expected_price=1051&marker=824481",
     "to": "TLV"
    }
   ]
