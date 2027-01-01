@@ -4,31 +4,6 @@
  "texts_ready": false,
  "searches": [
   {
-   "q": "girls sequin hat",
-   "at": "2026-12-29T17:48:54Z",
-   "done": 0,
-   "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T04:08:20Z",
-   "last": "2027-01-01T05:59:49Z"
-  },
-  {
-   "q": "rainbow earmuffs",
-   "at": "2026-12-29T17:48:54Z",
-   "done": 0,
-   "watch": false,
-   "news": [
-    {
-     "title": "These On-Sale Gap Sweatpants Come in Every Color of the Rainbow",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUJDRGEtUmo0Ny1ycVJvb1pKdGFxWXREcnFOVW5NZ2wxbU9EZjd1TldwQ3RLclc0LTFYeDBzaUp0STBLdzVYMGxvWmhkSlN0OWkzZjdObDlhaHp0cDJFUlM5Z0hMZC1QRmRXbHBBQ3JrZ3JkUERhSFpuUElVU2cya1FRSV9wRTdmWTY2X09B?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2027-01-01T04:08:23Z",
-   "last": "2027-01-01T05:59:51Z"
-  },
-  {
    "q": "unicorn earmuffs",
    "at": "2026-12-29T17:48:54Z",
    "done": 0,
@@ -637,7 +612,7 @@
     }
    ],
    "news_at": "2027-01-01T04:19:35Z",
-   "last": "2027-01-01T04:19:35Z"
+   "last": "2027-01-01T06:16:22Z"
   },
   {
    "q": "sony ult wear",
@@ -683,7 +658,7 @@
     }
    ],
    "news_at": "2027-01-01T04:19:37Z",
-   "last": "2027-01-01T04:19:37Z"
+   "last": "2027-01-01T06:16:24Z"
   },
   {
    "q": "apple watch series 12",
@@ -729,7 +704,7 @@
     }
    ],
    "news_at": "2027-01-01T04:19:40Z",
-   "last": "2027-01-01T04:19:40Z"
+   "last": "2027-01-01T06:16:27Z"
   },
   {
    "q": "lg oled c6",
@@ -775,7 +750,7 @@
     }
    ],
    "news_at": "2027-01-01T04:19:43Z",
-   "last": "2027-01-01T04:19:43Z"
+   "last": "2027-01-01T06:16:29Z"
   },
   {
    "q": "echo time",
@@ -1112,8 +1087,8 @@
      "exact": true
     }
    ],
-   "news_at": "2027-01-01T02:44:15Z",
-   "last": "2027-01-01T04:19:45Z"
+   "news_at": "2027-01-01T06:16:31Z",
+   "last": "2027-01-01T06:16:31Z"
   },
   {
    "q": "pellet grill",
@@ -1846,7 +1821,7 @@
     }
    ],
    "news_at": "2027-01-01T04:19:32Z",
-   "last": "2027-01-01T04:19:32Z"
+   "last": "2027-01-01T06:16:20Z"
   },
   {
    "q": "Ben Ch",
@@ -2895,8 +2870,33 @@
    "news": [],
    "news_at": "2027-01-01T06:10:32Z",
    "last": "2027-01-01T06:10:32Z"
+  },
+  {
+   "q": "splendor",
+   "at": "2027-01-01T06:16:13Z",
+   "done": 0,
+   "watch": false,
+   "news": [],
+   "news_at": "2027-01-01T06:16:15Z",
+   "last": "2027-01-01T06:16:15Z"
+  },
+  {
+   "q": "monopoly classic",
+   "at": "2027-01-01T06:16:13Z",
+   "done": 0,
+   "watch": false,
+   "news": [
+    {
+     "title": "DJ MONOPZ (Orange Variant) (2026) by Alec Monopoly - For Sale",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YbzJOYV9Dd3NDcVNYZkNoSTVVX1B0VG1uN3lJVVg1UEVRN2lSV0o1SEZMaHNmQTIwcGhOU3d4NjJ1eUxFRUYwYm04TFB0VHJrVjBtWWhNd3BMWGFJbXA2TzYxUjYwWVU1VkN0Zi1Ldm1LdHYxMFZGNnN3?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-01T06:16:18Z",
+   "last": "2027-01-01T06:16:18Z"
   }
  ],
- "auto_i": 132,
- "inbox_since": 1798783805955
+ "auto_i": 144,
+ "inbox_since": 1798784013976
 }
