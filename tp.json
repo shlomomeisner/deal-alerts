@@ -554,7 +554,7 @@
   ]
  },
  "costarica": {
-  "checked": "2027-01-01T00:35:42Z",
+  "checked": "2027-01-01T02:35:47Z",
   "trips": [
    {
     "depart": "2027-01-26",
@@ -2351,19 +2351,19 @@
    "place": null
   },
   "greenworks standing light": {
-   "checked": "2027-01-01T00:35:42Z",
+   "checked": "2027-01-01T02:35:47Z",
    "place": null
   },
   "dyson v9": {
-   "checked": "2027-01-01T00:35:42Z",
+   "checked": "2027-01-01T02:35:47Z",
    "place": null
   },
   "girls rhinestone star gloves": {
-   "checked": "2026-12-31T23:23:01Z",
+   "checked": "2027-01-01T02:35:47Z",
    "place": null
   },
   "bari lynn": {
-   "checked": "2026-12-31T23:23:01Z",
+   "checked": "2027-01-01T02:35:47Z",
    "place": null
   },
   "hearts pom-pom hat": {
@@ -2371,15 +2371,15 @@
    "place": null
   },
   "unicorn earmuffs": {
-   "checked": "2026-12-31T23:17:13Z",
+   "checked": "2027-01-01T02:35:47Z",
    "place": null
   },
   "rainbow earmuffs": {
-   "checked": "2026-12-31T23:17:13Z",
+   "checked": "2027-01-01T02:35:47Z",
    "place": null
   },
   "girls sequin hat": {
-   "checked": "2026-12-31T23:17:13Z",
+   "checked": "2027-01-01T02:35:47Z",
    "place": null
   },
   "girls earmuffs": {
@@ -2583,7 +2583,7 @@
    "place": null
   },
   "caoe": {
-   "checked": "2026-12-31T23:17:13Z",
+   "checked": "2027-01-01T02:35:47Z",
    "place": null
   },
   "valentino yellow dream": {
@@ -2908,7 +2908,7 @@
   }
  },
  "israel": {
-  "checked": "2027-01-01T00:35:42Z",
+  "checked": "2027-01-01T02:35:47Z",
   "trips": [
    {
     "depart": "2027-03-08",
@@ -3120,14 +3120,14 @@
     "to": "TLV"
    },
    {
-    "depart": "2027-02-14",
+    "depart": "2027-02-15",
     "return": "2027-02-24",
     "from": "JFK",
-    "price": 950,
-    "airline": "6H",
+    "price": 957,
+    "airline": "LY",
     "stops": 0,
     "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC1402TLV24021?t=6H18026154001802679000000640JFKTLV18034290001803448800000750TLVJFK_d064e57af2f995f66cf7d2770083f327_78046&search_date=29122026&expected_price_uuid=01a2c2a8-fb0e-8040-af61-9b54308664ce&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=jr9Z_J_xPXu6N5ssU81eEA&expected_price_source=share&expected_price_currency=usd&expected_price=950&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC1502TLV24021?t=LY18026982001802760300000615JFKTLV18034740001803492000000720TLVJFK_566bc9409b6185597f2c3faac09a26f3_78621&search_date=29122026&expected_price_uuid=01a2c2a7-0cfb-8040-2a2a-6c1fbc7aeb5c&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=wsegFzvoAG0QGZMMFoQkEA&expected_price_source=share&expected_price_currency=usd&expected_price=957&marker=824481",
     "to": "TLV"
    }
   ]
