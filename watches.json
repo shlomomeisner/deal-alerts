@@ -2478,7 +2478,7 @@
     }
    ],
    "news_at": "2027-01-01T03:48:00Z",
-   "last": "2027-01-01T03:48:00Z"
+   "last": "2027-01-01T05:36:30Z"
   },
   {
    "q": "solar speaker fan",
@@ -2524,7 +2524,7 @@
     }
    ],
    "news_at": "2027-01-01T03:48:03Z",
-   "last": "2027-01-01T03:48:03Z"
+   "last": "2027-01-01T05:36:32Z"
   },
   {
    "q": "coast headlamp",
@@ -2533,7 +2533,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T03:48:06Z",
-   "last": "2027-01-01T03:48:06Z"
+   "last": "2027-01-01T05:36:34Z"
   },
   {
    "q": "anker 70w",
@@ -2579,7 +2579,7 @@
     }
    ],
    "news_at": "2027-01-01T03:48:09Z",
-   "last": "2027-01-01T03:48:09Z"
+   "last": "2027-01-01T05:36:36Z"
   },
   {
    "q": "fanttik air duster",
@@ -2601,7 +2601,7 @@
     }
    ],
    "news_at": "2027-01-01T03:52:42Z",
-   "last": "2027-01-01T03:52:42Z"
+   "last": "2027-01-01T05:36:38Z"
   },
   {
    "q": "fanttik x10",
@@ -2623,7 +2623,7 @@
     }
    ],
    "news_at": "2027-01-01T03:52:43Z",
-   "last": "2027-01-01T03:52:43Z"
+   "last": "2027-01-01T05:36:41Z"
   },
   {
    "q": "fanttik e1 nex",
@@ -2645,7 +2645,7 @@
     }
    ],
    "news_at": "2027-01-01T03:52:45Z",
-   "last": "2027-01-01T03:52:45Z"
+   "last": "2027-01-01T05:36:42Z"
   },
   {
    "q": "airtag 4 pack",
@@ -2892,9 +2892,37 @@
    "q": "one blade",
    "at": "2027-01-01T05:30:43Z",
    "done": 0,
-   "watch": false
+   "watch": false,
+   "news": [
+    {
+     "title": "Peloton New Year's App Discount for 2027: App One From $3.49/Month, App+ $9.99/Month",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZNlAxSnU4R0J4Q3NFbXhoVk1tTW1pUW8yTlpvS3pGTU5sbXpPWFphNGZ0bEVOT3B6ZU1OQ2ZWTjFRWVJEaHF1bG9FVXRINDUwSVJWbXdPdw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "ONE Gas, Inc. Expects to Settle Forward Sale Agreements and Receive Net Proceeds of Approximately $41.5 Million",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ19LT2RDVGJGdnZucUdyY19GRW5KalRrNEhSWXJVYlpVVlpEY2NiYVFhM0JTb202LW5ROUt2S29NWnhSMG93bEJHcHRzVkVtc1NLb3p2RF82c25iWlBKM25HenRzVUhLaWRUbG9hWDA3MW9kUUZ5UWY4dnZwRHQ4Qko4bXVQNW43Rks2RUtqWVZGaUVOeFdHOTYxSVRjemFDQlI1eWI4Q3kzRjU5dFhEcXAtNkdvLVZBWjhhS1Vn?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Amnon Shashua stands to lose just $15 million in One Zero sale, while later investors take the hit",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5OVZOa2VTTHNaa0c0X0R1YXIycmlxeEpaQ3N4OVVvaVpTekxyejgtNnpSc2J5ckh1Mm5fUUZFN0ltSlE5NDVsdjRkMVRObU5rclhCU2IyV2x1cFFQSEVId3hSRVF0Mjg?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Nordstrom is selling Hoka sneakers for 20% off, and one shopper called them 'the most comfortable shoes I've ever worn'",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcTlCOXVqWkhRbmtEenJfNXFmS1FtSE5VTEJ6bUJCMC1FZWNtZ0NpYnl4cXVaaUtfXzh6RWR6LTNTb0wzYXZ6bk5zMjE1WGhVdk9zV3IxeVAwSGtOMThQcWpxOUhlTFlDZVNUQUQ0M1pqRHNDN25wTC1UbFpqdVI4Y2pla0xhMGY5M0ZmQUEwNUkxeFFKMXltclVqT3ZNZjNzMzFVMXBaTURJNHFuMkNuV2czTC1wNktidXl6NDJQaC1YVEJDSjdyR2t6a1VWTURxU2ZfbGthaUtPellTdUVIQ3NDbjhuZ1NfN2N4NEphNFN3Tko2ZG50MEhZT1Y4U0pCZ1Rmci1ZUQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-01T05:36:27Z",
+   "last": "2027-01-01T05:36:27Z"
   }
  ],
- "auto_i": 60,
- "inbox_since": 1798781250935
+ "auto_i": 72,
+ "inbox_since": 1798781777618
 }
