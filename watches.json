@@ -19,7 +19,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T03:22:13Z",
-   "last": "2027-01-01T03:22:13Z"
+   "last": "2027-01-01T04:56:50Z"
   },
   {
    "q": "Coffee ma",
@@ -1631,7 +1631,7 @@
     }
    ],
    "news_at": "2027-01-01T03:17:16Z",
-   "last": "2027-01-01T03:17:16Z"
+   "last": "2027-01-01T04:56:35Z"
   },
   {
    "q": "Heart Necklace",
@@ -1677,7 +1677,7 @@
     }
    ],
    "news_at": "2027-01-01T03:17:19Z",
-   "last": "2027-01-01T03:17:19Z"
+   "last": "2027-01-01T04:56:37Z"
   },
   {
    "q": "ivation",
@@ -1835,17 +1835,24 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T01:31:31Z",
-   "last": "2027-01-01T03:17:21Z"
+   "news_at": "2027-01-01T04:56:40Z",
+   "last": "2027-01-01T04:56:40Z"
   },
   {
    "q": "football gloves",
    "at": "2026-12-30T14:03:21Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2027-01-01T01:31:33Z",
-   "last": "2027-01-01T03:17:23Z"
+   "news": [
+    {
+     "title": "Report: JMU football offensive line coach Rob Sale set to depart for Florida State - Daily News-Record",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQa0NkQXYtNlhzVmdQX1E2T0ttQktiRFA2eHU4dTZ3bTRRSy1Jak9nWGprRlNydjJEd1FSd1RlWVJBa3hEbTJOdkxYTUZ1RkQ1NlpMZkRHTTZNS2lKaU1nY2cwWkY2UF9Hb3kwUzcwLTFCSU9BU3dXM2dFNC1HM1drV0xWVE0wSEdoblFLbEFpZmREcEs5bGViaDZZcXRFUHc4VUFua09mMS11SzM2b2FzbmlOaTRyTHBJZkJ5NTRYRGFvMEFDNDBMV2VSZG0wcWZnSFhybkpNTk5ZT3NZWG41N25FLS1fbVgweGpWV0s3cUVxaFgzM293VnFiTUFzeUFUMk1YN1BUQWVpRmxTdDA3dHA1VFNjQmNpOE0yMmZHbFFuaDgyeGZMZmYwWQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-01T04:56:43Z",
+   "last": "2027-01-01T04:56:43Z"
   },
   {
    "q": "milwaukee pruning",
@@ -2161,8 +2168,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T01:36:30Z",
-   "last": "2027-01-01T03:17:26Z"
+   "news_at": "2027-01-01T04:56:48Z",
+   "last": "2027-01-01T04:56:48Z"
   },
   {
    "q": "wilson prestige basketball",
@@ -2559,8 +2566,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T01:36:26Z",
-   "last": "2027-01-01T03:17:24Z"
+   "news_at": "2027-01-01T04:56:45Z",
+   "last": "2027-01-01T04:56:45Z"
   },
   {
    "q": "ugg tasman lug",
@@ -3019,9 +3026,9 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T03:22:11Z",
-   "last": "2027-01-01T03:22:11Z"
+   "last": "2027-01-01T04:56:49Z"
   }
  ],
- "auto_i": 165,
- "inbox_since": 1798778973617
+ "auto_i": 177,
+ "inbox_since": 1798779304475
 }
