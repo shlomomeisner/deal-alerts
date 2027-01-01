@@ -226,7 +226,7 @@
     }
    ],
    "news_at": "2026-12-31T22:41:40Z",
-   "last": "2026-12-31T22:41:40Z"
+   "last": "2027-01-01T00:33:06Z"
   },
   {
    "q": "crock-pot",
@@ -235,7 +235,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T22:41:42Z",
-   "last": "2026-12-31T22:41:42Z"
+   "last": "2027-01-01T00:33:07Z"
   },
   {
    "q": "sylvania",
@@ -244,7 +244,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T22:41:44Z",
-   "last": "2026-12-31T22:41:44Z"
+   "last": "2027-01-01T00:33:08Z"
   },
   {
    "q": "oster",
@@ -260,7 +260,7 @@
     }
    ],
    "news_at": "2026-12-31T22:41:45Z",
-   "last": "2026-12-31T22:41:45Z"
+   "last": "2027-01-01T00:33:09Z"
   },
   {
    "q": "greenworks standing light",
@@ -269,7 +269,7 @@
    "watch": false,
    "news": [],
    "news_at": "2026-12-31T22:41:47Z",
-   "last": "2026-12-31T22:41:47Z"
+   "last": "2027-01-01T00:33:11Z"
   },
   {
    "q": "dyson v9",
@@ -315,7 +315,7 @@
     }
    ],
    "news_at": "2026-12-31T22:41:50Z",
-   "last": "2026-12-31T22:41:50Z"
+   "last": "2027-01-01T00:33:13Z"
   },
   {
    "q": "girls earmuffs",
@@ -3008,15 +3008,71 @@
    "q": "anker nano",
    "at": "2027-01-01T00:27:04Z",
    "done": 0,
-   "watch": false
+   "watch": false,
+   "news": [
+    {
+     "title": "Anker's compact 100W Nano Universal Charger lands in Canada with discount",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSl84cDFsWHlYYk5TWmI1bDd2a284TFhSTC1vSWhxNktRY0VnMUU2Ri1JQjU4MUVTcDMzbHhSRGxTTkxIV0t0SGlJWTNWMHY2R2xWbmwtWjlLYmk0WUVYUXhreWY4VmhQb3RCV082bnBlaFc4eDVxa1B4d3BCb01ieVY5SWxYdFNjazFWX25LcXU0OFliUS1IQkh1ZlFUZlFreHphMjVyOGRpNnhrUUVrcDExX2c5alNXLVE?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Anker's Apple-like Dynamic 65W Nano Charger is iPhone 18 Pro/Duo-ready at just $16 (38% off)",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzRtVWZ5c2R6cHNlQ0pLZnltNllLdUd0NUtPYVFIcHp3UmtzdEhrTU1jTThSVllhVkxsOWV3enc4R3lyOE4tbU04Nm9iaHRIZDFBWHoxMV9mM0pOVUcyaVFPdUk4dHVJNjBtS2REZDlIVGRYRU1NZlNqUXNNT1BnRVQ4aUNWVHlD?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Anker's New Year Sale Has Low Prices on 2026's Best Charging Accessories",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZSFdKWjc4Yjl6bW1iNERWY3lxM2Y1XzNXZE5EOHd2eURkVDVVZzRNMkpBR3VYVVk1U0FLeVRHLTc5QXZBNWpQUlBqM1lMSExhY2RNcmFSMXo1ZFdGdERWZnVVTmY2UDBmNVc5ag?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "My Favorite Anker Tech Gifts Are Discounted for Super Sunday, Up to 44% Off",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yMXpOMjVYVDdEa21oLWd1clg1WDRDWmV1dzZ4UHd0M2dtYS1Zd3ZpRVhoUmVxa2JjMkJHemJoT2tObFVPbkpmc0VxenpuQTZkR1kyV2RCR3o3TUo1TjlWYnJB?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Anker's 3-port 100W charger with a smart display is 34% off",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ERzNxSC03eHBhRDY1OHd2ZTFpZTZSVFNnemlINWl0QUJpVDZEanNKZTVuXzBYUGE1VUZva3pGWnlBV2c0ekowMHRmcmV5UkpUQXEyY28yV1BLSVUwODB4U0czZFFqMG9WbWhubzBrMkpOSmJ2cTR2eQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Anker SOLIX Christmas Sale drops new 5kWh S5000 power station to exclusive $2,660 ($940 off), more from $530",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcFpLVjRDOGFINHJ1MXhoVFk1YmFKUjk0M2tYZ1RydTUyN3FFMTMxOXBpRHU1YjRFUTZXQXQ0QkN5RDVoUXFOdnB0aUZrZ0F4UHBhbXpFOXR6dXBVbkFrVnNUR0pmZ29mazZDbGNiQjNvcEpIZWR5ZHpLZXdjLW9xWTdDRlJWMmZma185LQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-01T00:33:02Z",
+   "last": "2027-01-01T00:33:02Z"
   },
   {
    "q": "fanttik b10",
    "at": "2027-01-01T00:27:04Z",
    "done": 0,
-   "watch": false
+   "watch": false,
+   "news": [
+    {
+     "title": "Tired of tightening screws by hand? Get 20% off Fanttik's S1 Capsule Cordless Electric Screwdriver - How-To Geek",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdzlHVTZ2WU8zSEFaUkJFa0poV05TWl9ta3Bxc0IzVmktaWw5QnZuRnRzYnd2bHdrQV85SE9WeTZMVERIWXFmcEV1YTN2SHZJUnRlQVZPRkRhTUJxXzZzVWNwelJLZmFnMElaWGlMU2dnaXRTMDJiM2ZVVGFtanhwVXNIMlF5MjBQRmY4?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "Fanttik Slim V8 APEX Cordless Car Vacuum & Air Duster is 40% off, with 19kPa max suction - How-To Geek",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXdaVnl4VEJ6ZlRLR215ekRDWHJDWXFEejNlY1FjMmRCNl9wZi1aY0UyeHdLNmpXdzJXOS1kSk9hQWtSXzAyUmhWYkdOMjgzZi1oN21KcXhjNjV3UXp6clBuZnNjdnEweGU4QXBJR1ZhY0psNThFRUw5eVJMR0liS0dtNGxhaFZmR0V5RzhYWlJyeU45d3dtRFc1ekttYlZjcmNqbkwtSVlUVlpwUHBTUQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-01T00:33:04Z",
+   "last": "2027-01-01T00:33:04Z"
   }
  ],
- "auto_i": 144,
- "inbox_since": 1798763099702
+ "auto_i": 156,
+ "inbox_since": 1798763475091
 }
