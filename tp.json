@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2027-01-01T10:17:09Z",
+  "checked": "2027-01-01T12:17:52Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2027-01-01T10:17:09Z",
+  "checked": "2027-01-01T12:17:52Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -2721,11 +2721,11 @@
    "place": null
   },
   "saint laurent 54mm cat eye": {
-   "checked": "2027-01-01T09:06:55Z",
+   "checked": "2027-01-01T12:17:52Z",
    "place": null
   },
   "schutz vick": {
-   "checked": "2027-01-01T09:06:55Z",
+   "checked": "2027-01-01T12:17:52Z",
    "place": null
   },
   "rebecca minkoff rivington": {
@@ -2991,6 +2991,10 @@
   "bop it": {
    "checked": "2027-01-01T10:01:53Z",
    "place": null
+  },
+  "men’s dress boots": {
+   "checked": "2027-01-01T12:17:52Z",
+   "place": null
   }
  },
  "israel": {
@@ -3219,7 +3223,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2027-01-01T10:17:09Z",
+  "checked": "2027-01-01T12:17:52Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -3268,11 +3272,11 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2027-01-01T10:17:09Z",
+  "checked": "2027-01-01T12:17:52Z",
   "trips": []
  },
  "la": {
-  "checked": "2027-01-01T10:17:09Z",
+  "checked": "2027-01-01T12:17:52Z",
   "trips": [
    {
     "depart": "2027-01-14",
@@ -3374,17 +3378,6 @@
     "to": "LAX"
    },
    {
-    "depart": "2027-01-21",
-    "return": "2027-01-23",
-    "from": "LGA",
-    "price": 212,
-    "airline": "F9",
-    "stops": 1,
-    "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2101LAX23011?t=F918005235001800562920000837LGAATLLAX18006894001800734640000574LAXDFWLGA_1656f6e49dcb72937b98cce5dce230ab_17778&search_date=31122026&expected_price_uuid=01a2ce75-1676-8030-6710-7b0b48f003bd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8adiI-DBxewuDsdz8yO7ig&expected_price_source=share&expected_price_currency=usd&expected_price=212&marker=824481",
-    "to": "LAX"
-   },
-   {
     "depart": "2027-02-09",
     "return": "2027-02-24",
     "from": "EWR",
@@ -3426,6 +3419,17 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2401LAX10021?t=F918008243401800867660000902LGADFWLAX18022446001802289840000574LAXDFWLGA_22c4d1ef764597e6384ecab0eb4ab103_18571&search_date=31122026&expected_price_uuid=01a2ce7d-a553-8030-a547-35f32c4604f7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XxSxQ18Nj-0Q4FXQQvxioQ&expected_price_source=share&expected_price_currency=usd&expected_price=221&marker=824481",
+    "to": "LAX"
+   },
+   {
+    "depart": "2027-02-23",
+    "return": "2027-02-24",
+    "from": "EWR",
+    "price": 222,
+    "airline": "F9",
+    "stops": 2,
+    "stops_back": 2,
+    "url": "https://www.aviasales.com/search/NYC2302LAX24021?t=F918033624001803417000001090EWRATLLASLAX18034827001803552180000978LAXLASATLEWR_6de27af50eed6eb5305d3bda1d8aa139_18567&search_date=30122026&expected_price_uuid=01a2c7aa-5ba0-8030-2341-25da0c9ece65&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_T-D0gTzv5xUoQsHJQDcSA&expected_price_source=share&expected_price_currency=usd&expected_price=222&marker=824481",
     "to": "LAX"
    },
    {
@@ -3497,7 +3501,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2027-01-01T10:17:09Z",
+  "checked": "2027-01-01T12:17:52Z",
   "trips": [
    {
     "depart": "2027-01-25",
