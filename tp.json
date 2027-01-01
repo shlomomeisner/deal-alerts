@@ -225,7 +225,7 @@
   ]
  },
  "cancun": {
-  "checked": "2027-01-01T04:06:01Z",
+  "checked": "2027-01-01T06:13:18Z",
   "trips": [
    {
     "depart": "2027-02-06",
@@ -450,7 +450,7 @@
   ]
  },
  "panama": {
-  "checked": "2027-01-01T04:06:01Z",
+  "checked": "2027-01-01T06:13:18Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -2423,15 +2423,15 @@
    "place": null
   },
   "dash cam": {
-   "checked": "2027-01-01T04:06:01Z",
+   "checked": "2027-01-01T06:13:18Z",
    "place": null
   },
   "canali suit": {
-   "checked": "2027-01-01T04:06:01Z",
+   "checked": "2027-01-01T06:13:18Z",
    "place": null
   },
   "ferragamo card holder": {
-   "checked": "2027-01-01T04:06:01Z",
+   "checked": "2027-01-01T06:13:18Z",
    "place": null
   },
   "ferragamo loafers": {
@@ -2459,7 +2459,7 @@
    "place": null
   },
   "weather radio": {
-   "checked": "2027-01-01T04:10:51Z",
+   "checked": "2027-01-01T06:13:18Z",
    "place": null
   },
   "vertuo pop": {
@@ -2519,7 +2519,7 @@
    "place": null
   },
   "echo dot max": {
-   "checked": "2027-01-01T02:41:39Z",
+   "checked": "2027-01-01T06:13:18Z",
    "place": null
   },
   "g502": {
@@ -2567,11 +2567,11 @@
    "place": null
   },
   "purple melancholia": {
-   "checked": "2027-01-01T04:06:01Z",
+   "checked": "2027-01-01T06:13:18Z",
    "place": null
   },
   "green stravaganza": {
-   "checked": "2027-01-01T04:06:01Z",
+   "checked": "2027-01-01T06:13:18Z",
    "place": null
   },
   "coral fantasy": {
@@ -2949,6 +2949,22 @@
   "one blade": {
    "checked": "2027-01-01T05:34:09Z",
    "place": null
+  },
+  "catan junior": {
+   "checked": "2027-01-01T06:13:18Z",
+   "place": null
+  },
+  "catan cities knights": {
+   "checked": "2027-01-01T06:13:18Z",
+   "place": null
+  },
+  "catan seafarers": {
+   "checked": "2027-01-01T06:13:18Z",
+   "place": null
+  },
+  "catan 5-6 player": {
+   "checked": "2027-01-01T06:13:18Z",
+   "place": null
   }
  },
  "israel": {
@@ -3177,7 +3193,7 @@
   ]
  },
  "bahamas": {
-  "checked": "2027-01-01T04:06:01Z",
+  "checked": "2027-01-01T06:13:18Z",
   "trips": [
    {
     "depart": "2027-01-30",
@@ -3226,11 +3242,11 @@
   ]
  },
  "lagbaomer": {
-  "checked": "2027-01-01T04:06:01Z",
+  "checked": "2027-01-01T06:13:18Z",
   "trips": []
  },
  "la": {
-  "checked": "2027-01-01T04:06:01Z",
+  "checked": "2027-01-01T06:13:18Z",
   "trips": [
    {
     "depart": "2027-01-14",
@@ -3291,11 +3307,11 @@
     "depart": "2027-03-02",
     "return": "2027-03-09",
     "from": "EWR",
-    "price": 196,
+    "price": 195,
     "airline": "F9",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC0203LAX09031?t=F918039672001803989940000559EWRATLLAX18046138801804671480000780LAXATLEWR_8edbf75892f9d94ebfb90e42104d80e1_16445&search_date=01012027&expected_price_uuid=01a2cf47-bbd2-8040-693b-b10677d4cb35&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cwiW6-jPzYAcOtbwgLhSBA&expected_price_source=share&expected_price_currency=usd&expected_price=196&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC0203LAX09031?t=F918039672001803989940000559EWRATLLAX18046138801804671480000780LAXATLEWR_8edbf75892f9d94ebfb90e42104d80e1_16361&search_date=01012027&expected_price_uuid=01a2cfd7-80d8-8040-af3c-58e3c32e0b5b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cwiW6-jPzYAcOtbwgLhSBA&expected_price_source=share&expected_price_currency=usd&expected_price=195&marker=824481",
     "to": "LAX"
    },
    {
@@ -3455,7 +3471,7 @@
   ]
  },
  "caribbean": {
-  "checked": "2027-01-01T04:06:01Z",
+  "checked": "2027-01-01T06:13:18Z",
   "trips": [
    {
     "depart": "2027-01-25",
