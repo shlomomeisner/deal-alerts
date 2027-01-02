@@ -1,0 +1,19 @@
+name: Check
+on: {push: {branches: [check]}}
+permissions: {contents: write}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q cryptography requests || pip install -q cryptography requests
+      - env:
+          LOCK: ${{ secrets.LOCK }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: |
+          python boot.py check
+          mkdir o && mv out.bin o/ && cd o && git init -q -b check-out && git add . && git -c user.name=x -c user.email=x@users.noreply.github.com commit -qm out
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" check-out
