@@ -2718,11 +2718,11 @@
    "place": null
   },
   "rebecca minkoff rivington": {
-   "checked": "2027-01-02T02:57:36Z",
+   "checked": "2027-01-02T04:59:12Z",
    "place": null
   },
   "rebecca minkoff perfect leather tote": {
-   "checked": "2027-01-02T02:57:36Z",
+   "checked": "2027-01-02T04:59:12Z",
    "place": null
   },
   "max mara mm0141": {
@@ -2882,27 +2882,27 @@
    "place": null
   },
   "norelco sh71": {
-   "checked": "2027-01-02T01:08:07Z",
+   "checked": "2027-01-02T04:59:12Z",
    "place": null
   },
   "norelco sh50": {
-   "checked": "2027-01-02T01:08:07Z",
+   "checked": "2027-01-02T04:59:12Z",
    "place": null
   },
   "norelco 7200": {
-   "checked": "2027-01-02T02:43:17Z",
+   "checked": "2027-01-02T04:59:12Z",
    "place": null
   },
   "norelco 5400": {
-   "checked": "2027-01-02T02:43:17Z",
+   "checked": "2027-01-02T04:59:12Z",
    "place": null
   },
   "norelco 7000": {
-   "checked": "2027-01-02T02:43:17Z",
+   "checked": "2027-01-02T04:59:12Z",
    "place": null
   },
   "oneblade blades": {
-   "checked": "2027-01-02T02:43:17Z",
+   "checked": "2027-01-02T04:59:12Z",
    "place": null
   },
   "oneblade body": {
@@ -3319,7 +3319,7 @@
   "trips": []
  },
  "la": {
-  "checked": "2027-01-02T02:37:38Z",
+  "checked": "2027-01-02T04:59:12Z",
   "trips": [
    {
     "depart": "2027-01-14",
@@ -3385,17 +3385,6 @@
     "stops": 1,
     "stops_back": 1,
     "url": "https://www.aviasales.com/search/NYC2601LAX02021?t=F918009555001800994920000837LGAATLLAX18016045801801650780000590LAXATLEWR_095e70d8d82cf97eb8118a69a56c7844_16774&search_date=01012027&expected_price_uuid=01a2d090-0bc9-8030-6796-96970e0bb21f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mZrq07alfv-wojABytBnFA&expected_price_source=share&expected_price_currency=usd&expected_price=200&marker=824481",
-    "to": "LAX"
-   },
-   {
-    "depart": "2027-01-22",
-    "return": "2027-01-24",
-    "from": "JFK",
-    "price": 211,
-    "airline": "B6",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2201LAX24011?t=B618005976001800609720000382JFKLAX18007710001800800880000318LAXJFK_930b622a43d5adbeb950a04d5d5ba460_17708&search_date=31122026&expected_price_uuid=01a2cdf8-1081-8040-66ea-dc40753ad29f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ngkId6pyBmt-Tk-GCETk4g&expected_price_source=share&expected_price_currency=usd&expected_price=211&marker=824481",
     "to": "LAX"
    },
    {
@@ -3539,6 +3528,17 @@
     "stops": 0,
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC1601LAX23011?t=AA18000906001800102660000381JFKLAX18006984001800728940000329LAXJFK_3c7a2093154c3026d39c7e502454c4c1_19984&search_date=31122026&expected_price_uuid=01a2ca02-8aec-8040-aa82-4b75b5629c1e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=b8a76P9KU-Z5LKdPuhTpkA&expected_price_source=share&expected_price_currency=usd&expected_price=241&marker=824481",
+    "to": "LAX"
+   },
+   {
+    "depart": "2027-01-15",
+    "return": "2027-01-17",
+    "from": "JFK",
+    "price": 241,
+    "airline": "B6",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC1501LAX17011?t=B618000462001800058680000388JFKLAX18001713001800201420000322LAXJFK_c8bc0eb7dfc758b0744c6c54fea37f47_19744&search_date=30122026&expected_price_uuid=01a2c5bb-cf05-8040-2a74-37f583e467f6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iFF6mrPeZllWGqBQWSVJXQ&expected_price_source=share&expected_price_currency=usd&expected_price=241&marker=824481",
     "to": "LAX"
    }
   ]
