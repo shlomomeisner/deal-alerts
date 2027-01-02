@@ -2152,8 +2152,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T21:21:48Z",
-   "last": "2027-01-01T23:07:41Z"
+   "news_at": "2027-01-02T00:51:45Z",
+   "last": "2027-01-02T00:51:45Z"
   },
   {
    "q": "fanttik air duster",
@@ -2174,8 +2174,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T21:21:53Z",
-   "last": "2027-01-01T23:07:46Z"
+   "news_at": "2027-01-02T00:51:50Z",
+   "last": "2027-01-02T00:51:50Z"
   },
   {
    "q": "fanttik x10",
@@ -2196,8 +2196,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T21:21:55Z",
-   "last": "2027-01-01T23:07:47Z"
+   "news_at": "2027-01-02T00:51:53Z",
+   "last": "2027-01-02T00:51:53Z"
   },
   {
    "q": "fanttik e1 nex",
@@ -2218,8 +2218,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T21:27:05Z",
-   "last": "2027-01-01T23:07:49Z"
+   "news_at": "2027-01-02T00:51:55Z",
+   "last": "2027-01-02T00:51:55Z"
   },
   {
    "q": "anker nano",
@@ -2264,8 +2264,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T21:27:11Z",
-   "last": "2027-01-01T23:12:39Z"
+   "news_at": "2027-01-02T00:52:02Z",
+   "last": "2027-01-02T00:52:02Z"
   },
   {
    "q": "fanttik b10",
@@ -2286,8 +2286,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T21:27:13Z",
-   "last": "2027-01-01T23:12:40Z"
+   "news_at": "2027-01-02T00:52:05Z",
+   "last": "2027-01-02T00:52:05Z"
   },
   {
    "q": "Ultra mini crafted booT",
@@ -2788,7 +2788,7 @@
     }
    ],
    "news_at": "2027-01-01T23:07:44Z",
-   "last": "2027-01-01T23:07:44Z"
+   "last": "2027-01-02T00:51:47Z"
   },
   {
    "q": "anker 65w",
@@ -2882,14 +2882,20 @@
      "exact": false
     },
     {
+     "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOeTc4QU5aZjZTYVk3bjBXUVBoallmT0w1ZWRJLVRoQmVUd0FxdG13SmxEQnoxTm9EXzBnN0ZCcDZQWEZVMkxINmVkU2Rsa2pYM0k3QXQzTzZWZnItWnRPVWw4a1lVNWxGX1RYckEzQQ?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
      "title": "Apple announces its 2027 New Year sale in Japan, gift cards up to ¥48,000 and a Daruma AirTag",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSm5hWE5jOEhMMzFGeHE4WUhSM1g5VHBmWWRhY0lsZldkbzVxNW5kY2Y2S09nNWVockQ1aVFHejA3ZlJlcHF5RWd0M29CaTBTdlczZVB1MDA0QUg5Rld0NVBGSzJYODQxbWlrTjhFYWhkVnZWckxBVlpOZXkyRFVSeUdONnNwR3dhUGFqQUptM3RPUmlGSzlJdFl4ZWFvc3M?oc=5",
      "upcoming": true,
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T21:27:08Z",
-   "last": "2027-01-01T23:07:51Z"
+   "news_at": "2027-01-02T00:51:58Z",
+   "last": "2027-01-02T00:51:58Z"
   },
   {
    "q": "apple watch series 12",
@@ -3095,6 +3101,6 @@
    "last": "2027-01-01T23:57:21Z"
   }
  ],
- "auto_i": 111,
+ "auto_i": 123,
  "inbox_since": 1798837847154
 }
