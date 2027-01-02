@@ -441,16 +441,9 @@
    "at": "2026-12-30T01:26:20Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "Bose SoundLink Max Bluetooth Speaker Gets One Final Price Cut, Hitting Its Lowest Price of the Year",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY0dYM2ZLVEdfMVhDZVRrRS1xMmtGZmlKY25nTkdEVnpEbjJ6a2haUnhhdGlLM3pTYjg4ekpncm1HV0Z0Zi1LNmpnXzRGSEJhT1BHamRnWWJkQmd6bmVwOHA0cnpLWVl4SW9haXUxZDVhRnpKZVAwT28wSXJQdUJVSkRvT2tVRUQ4N1JOVVozcWlaNGl6YVkzekJySndIS3NJdm45cjFJVHdNamF4M2VnWDJCQVBXMzFRdjVFTmRSVXBhZzlvLVl3?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2027-01-01T22:14:08Z",
-   "last": "2027-01-01T23:51:31Z"
+   "news": [],
+   "news_at": "2027-01-02T01:43:37Z",
+   "last": "2027-01-02T01:43:37Z"
   },
   {
    "q": "gotrax cosmos",
@@ -458,8 +451,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T22:14:10Z",
-   "last": "2027-01-01T23:51:32Z"
+   "news_at": "2027-01-02T01:44:06Z",
+   "last": "2027-01-02T01:44:06Z"
   },
   {
    "q": "bose quietcomfort sandstone",
@@ -899,7 +892,7 @@
     }
    ],
    "news_at": "2027-01-01T23:51:25Z",
-   "last": "2027-01-01T23:51:25Z"
+   "last": "2027-01-02T01:42:52Z"
   },
   {
    "q": "Nexkcklae",
@@ -1195,7 +1188,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T23:51:26Z",
-   "last": "2027-01-01T23:51:26Z"
+   "last": "2027-01-02T01:43:00Z"
   },
   {
    "q": "sefurim",
@@ -1204,7 +1197,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T23:51:27Z",
-   "last": "2027-01-01T23:51:27Z"
+   "last": "2027-01-02T01:43:06Z"
   },
   {
    "q": "cole haan womens max platform sneakers",
@@ -1913,7 +1906,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T23:51:29Z",
-   "last": "2027-01-01T23:51:29Z"
+   "last": "2027-01-02T01:43:14Z"
   },
   {
    "q": "Lola blankets",
@@ -2938,7 +2931,7 @@
     }
    ],
    "news_at": "2027-01-01T23:57:07Z",
-   "last": "2027-01-01T23:57:07Z"
+   "last": "2027-01-02T01:44:17Z"
   },
   {
    "q": "zwilling four star chefs knife",
@@ -2947,7 +2940,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-01T23:57:10Z",
-   "last": "2027-01-01T23:57:10Z"
+   "last": "2027-01-02T01:44:26Z"
   },
   {
    "q": "vince elora",
@@ -3076,6 +3069,6 @@
    "last": "2027-01-01T23:57:21Z"
   }
  ],
- "auto_i": 18,
+ "auto_i": 30,
  "inbox_since": 1798837847154
 }
