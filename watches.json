@@ -454,7 +454,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T01:49:50Z",
-   "last": "2027-01-02T01:49:50Z"
+   "last": "2027-01-02T03:55:19Z"
   },
   {
    "q": "ray-ban meta",
@@ -463,7 +463,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T01:50:14Z",
-   "last": "2027-01-02T01:50:14Z"
+   "last": "2027-01-02T03:55:21Z"
   },
   {
    "q": "gotrax g3 max",
@@ -472,7 +472,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T01:56:34Z",
-   "last": "2027-01-02T01:56:34Z"
+   "last": "2027-01-02T03:55:23Z"
   },
   {
    "q": "gotrax fitz16",
@@ -481,7 +481,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T01:56:56Z",
-   "last": "2027-01-02T01:56:56Z"
+   "last": "2027-01-02T03:55:25Z"
   },
   {
    "q": "crime",
@@ -1530,7 +1530,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T01:50:39Z",
-   "last": "2027-01-02T01:50:39Z"
+   "last": "2027-01-02T03:55:22Z"
   },
   {
    "q": "AirPods",
@@ -2660,8 +2660,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T23:57:16Z",
-   "last": "2027-01-02T01:49:08Z"
+   "news_at": "2027-01-02T03:55:12Z",
+   "last": "2027-01-02T03:55:12Z"
   },
   {
    "q": "beats studio pro",
@@ -2682,6 +2682,12 @@
      "exact": true
     },
     {
+     "title": "A Sonic Deal: Tune Out the World With 30% Off These Beats Headphones",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ1daU1Z2LU1rWDE5ZEJ6V3JLMDVZVE1UcjdjSzBDWTRYYnk2TkdKbDRLeWdQWUF0cFpZRkVXRU1LZkJtV1pPa082MVIzTDYtN3hHbkZPczNuNHNDSHNQSFZGR3U3aTVwX29pM0VSTFZHS2NoNjFwdUNESV9kYUpqZm5WQm12MUxlVUlJ?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
      "title": "Best Buy’s Flash Sale Discounts Apple, Samsung, Beats and More, With Pickup in 1 Hour",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbVl1N1dVMk5rVUx0VmdWd2pJOHBCMzBTaGZRb0NOYXY2dXRVWV9Iajk4TzN2Uy1RMmxUUXUtdjl1VWxEZGtoSF9TMjlhcXhpUlRVdHlvQWlLRTBycUxJT1Nn?oc=5",
      "upcoming": false,
@@ -2700,8 +2706,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T23:57:19Z",
-   "last": "2027-01-02T01:49:15Z"
+   "news_at": "2027-01-02T03:55:15Z",
+   "last": "2027-01-02T03:55:15Z"
   },
   {
    "q": "bruno magli vici",
@@ -2722,10 +2728,10 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T23:57:21Z",
-   "last": "2027-01-02T01:49:22Z"
+   "news_at": "2027-01-02T03:55:17Z",
+   "last": "2027-01-02T03:55:17Z"
   }
  ],
- "auto_i": 69,
+ "auto_i": 81,
  "inbox_since": 1798837847154
 }
