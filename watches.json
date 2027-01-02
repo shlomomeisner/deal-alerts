@@ -781,8 +781,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-02T03:15:04Z",
-   "last": "2027-01-02T05:41:41Z"
+   "news_at": "2027-01-02T07:39:01Z",
+   "last": "2027-01-02T07:39:01Z"
   },
   {
    "q": "sim2 max irons",
@@ -790,24 +790,17 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-02T03:20:37Z",
-   "last": "2027-01-02T05:49:42Z"
+   "news_at": "2027-01-02T07:39:10Z",
+   "last": "2027-01-02T07:39:10Z"
   },
   {
    "q": "taylormade qi irons",
    "at": "2026-12-30T03:29:03Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "TaylorMade Sale Advances as F&F Declines Its Purchase Right",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc0VBYTUyeFVQUXAxdjBuNjgzS3B1eVNKX1VVeW5SaFQ4VVoyVE5US08xVXRjNFpJamJYckNVX3lUZUVKQ0NuN01oWmJGd0pNZzR3NnhEa1M0Nm9fUndrX1ZKSnRYQ1pYQ2FuWEVQV3h0NVd6dnlUMVZPSkF5bjdnZ3pUdnI1RTEycHNBS2hGcXVIMFJ4YWc?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2027-01-02T03:20:39Z",
-   "last": "2027-01-02T05:49:44Z"
+   "news": [],
+   "news_at": "2027-01-02T07:39:12Z",
+   "last": "2027-01-02T07:39:12Z"
   },
   {
    "q": "p790",
@@ -1566,7 +1559,7 @@
     }
    ],
    "news_at": "2027-01-02T05:41:44Z",
-   "last": "2027-01-02T05:41:44Z"
+   "last": "2027-01-02T07:39:04Z"
   },
   {
    "q": "mamma mia covers",
@@ -1594,7 +1587,7 @@
     }
    ],
    "news_at": "2027-01-02T05:41:46Z",
-   "last": "2027-01-02T05:41:46Z"
+   "last": "2027-01-02T07:39:05Z"
   },
   {
    "q": "cloudfur",
@@ -1603,7 +1596,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T05:41:47Z",
-   "last": "2027-01-02T05:41:47Z"
+   "last": "2027-01-02T07:39:05Z"
   },
   {
    "q": "barefoot dreams throw",
@@ -1619,7 +1612,7 @@
     }
    ],
    "news_at": "2027-01-02T05:41:50Z",
-   "last": "2027-01-02T05:41:50Z"
+   "last": "2027-01-02T07:39:08Z"
   },
   {
    "q": "saranoni",
@@ -1628,7 +1621,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T05:41:51Z",
-   "last": "2027-01-02T05:41:51Z"
+   "last": "2027-01-02T07:39:08Z"
   },
   {
    "q": "Burberry hero",
@@ -3092,6 +3085,6 @@
    "last": "2027-01-02T06:21:08Z"
   }
  ],
- "auto_i": 87,
+ "auto_i": 99,
  "inbox_since": 1798837847154
 }
