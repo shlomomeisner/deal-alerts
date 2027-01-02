@@ -272,8 +272,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-02T01:10:42Z",
-   "last": "2027-01-02T03:05:03Z"
+   "news_at": "2027-01-02T05:24:30Z",
+   "last": "2027-01-02T05:24:30Z"
   },
   {
    "q": "crusher 540",
@@ -432,8 +432,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-02T01:10:45Z",
-   "last": "2027-01-02T03:09:50Z"
+   "news_at": "2027-01-02T05:24:32Z",
+   "last": "2027-01-02T05:24:32Z"
   },
   {
    "q": "soundlink flex",
@@ -1707,8 +1707,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-02T01:10:38Z",
-   "last": "2027-01-02T03:05:00Z"
+   "news_at": "2027-01-02T05:24:27Z",
+   "last": "2027-01-02T05:24:27Z"
   },
   {
    "q": "creed",
@@ -1976,6 +1976,12 @@
      "exact": false
     },
     {
+     "title": "Samsung’s Galaxy Tab S10 Ultra Smart Book Cover Is 30% Off",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44ZGs4NEJBZFlwZE1ST2tHSFFrWkFHbHNiSGVXblRLMTB1MEM0WGNYc3Y2U2NZNVVRSjlKYmFyTzRaTWhEb3Zfa3FYTFQyMzNfVmZWYVhOYUxtc0UxVDhmSXJneGxYdnV4T1JKTmdMalJEbDNUbE5kaENLcw?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
      "title": "Galaxy Book6 Ultra Deal on Amazon Reportedly Shows 22% Off; Saving Against April Price Is 10 Percent",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT3FqcmVmSWhoQ0FxNDlMU1VsWWtEMVFtX200M0g1RzlpT3A0SDZ5YmNZbXgybkFWY0VXYk8xQS13Slhfb0RmOGQ4TlNZZ21hWjFzR0RfaUt2VEZpQ1ByNXVLeDZjVWp5VjBWYl9vTTRISThpVjI3VEpHbzhINGdsaHg4TXVTelZkVHdhVDdndWpOYXZERURXZ2lwUlhSaW1TSlVYNmRKaTQ1OHZDVjJWNjFsMG9NTW9LM0FFR2UzMjFhLU5zejlpaEEwTE9qNGg5M2V1RUlMSlZwUVlfY2NXRg?oc=5",
      "upcoming": false,
@@ -1998,16 +2004,10 @@
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaNWVxamhyRS1BTmxObFlidmZ0Q29GSnNVSk9oaWZxUngzdF9xODM0bEhZWHg0cHZnbzA2RnNYVVNJajEtMU9udHdaeDNFTDV4Y1RockdiVjhUWUNLTHVmbjhQbVQ5cUUyWmdLU3BHeWI3em5LZW53cA?oc=5",
      "upcoming": false,
      "exact": false
-    },
-    {
-     "title": "Galaxy S26 Ultra gets an eye-popping discount, but it won't last long",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeWhLNjB4M0Z1ZDhiT0N6dC1CdEM4LVcweE1tRHNVcGw3WmRxcWpNWlFrekZaSzF3SlJnYmdCWTZ3azhoVnJfT0JUeFVSZy1wMnM4anR4Z2xQamFxQlh0X3V4S2FhQWtKSDNfdUJqRmhYRE9zcjhVNUtWVUx5a0h6TU1sZ3o?oc=5",
-     "upcoming": false,
-     "exact": false
     }
    ],
-   "news_at": "2027-01-02T01:05:07Z",
-   "last": "2027-01-02T03:04:58Z"
+   "news_at": "2027-01-02T05:24:25Z",
+   "last": "2027-01-02T05:24:25Z"
   },
   {
    "q": "kilian",
@@ -2152,7 +2152,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T03:04:52Z",
-   "last": "2027-01-02T03:04:52Z"
+   "last": "2027-01-02T05:24:19Z"
   },
   {
    "q": "catan cities knights",
@@ -2161,7 +2161,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T03:04:54Z",
-   "last": "2027-01-02T03:04:54Z"
+   "last": "2027-01-02T05:24:21Z"
   },
   {
    "q": "catan junior",
@@ -2170,7 +2170,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T03:04:56Z",
-   "last": "2027-01-02T03:04:56Z"
+   "last": "2027-01-02T05:24:22Z"
   },
   {
    "q": "splendor",
@@ -2179,7 +2179,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T03:09:51Z",
-   "last": "2027-01-02T03:09:51Z"
+   "last": "2027-01-02T05:24:34Z"
   },
   {
    "q": "monopoly classic",
@@ -2738,6 +2738,6 @@
    "last": "2027-01-02T03:55:17Z"
   }
  ],
- "auto_i": 24,
+ "auto_i": 36,
  "inbox_since": 1798837847154
 }
