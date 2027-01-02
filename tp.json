@@ -236,7 +236,7 @@
   ]
  },
  "cancun": {
-  "checked": "2027-01-02T08:49:40Z",
+  "checked": "2027-01-02T10:50:02Z",
   "trips": [
    {
     "depart": "2027-01-25",
@@ -393,6 +393,17 @@
     "to": "CUN"
    },
    {
+    "depart": "2027-01-19",
+    "return": "2027-01-26",
+    "from": "JFK",
+    "price": 446,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC1901CUN26011?t=AA18003426001800358500000265JFKCUN18009669001800981300000240CUNJFK_e1f0483430a3dcabd3cb95dadcc3beb9_37409&search_date=02012027&expected_price_uuid=01a2d5e3-7fc6-8040-21e8-f0db902eb3e9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_QUR4PdHdpqOYdgQefX2Lg&expected_price_source=share&expected_price_currency=usd&expected_price=446&marker=824481",
+    "to": "CUN"
+   },
+   {
     "depart": "2027-01-17",
     "return": "2027-01-23",
     "from": "JFK",
@@ -446,22 +457,11 @@
     "stops_back": 0,
     "url": "https://www.aviasales.com/search/NYC0701CUN14011?t=UA17993049601799320800000264EWRCUN17999149801799928600000227CUNEWR_0cc78ff3a231757a67337e3c5cea4652_41998&search_date=31122026&expected_price_uuid=01a2c9c3-008e-8040-a68c-8ea57b3dd6ab&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=w8YjtjdTyhkDCxSWL-2eIw&expected_price_source=share&expected_price_currency=usd&expected_price=506&marker=824481",
     "to": "CUN"
-   },
-   {
-    "depart": "2027-02-05",
-    "return": "2027-02-10",
-    "from": "JFK",
-    "price": 507,
-    "airline": "AM",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC0502CUN10021?t=AM18018250801801841100000267JFKCUN18022677001802281680000233CUNJFK_7497dd710535eee88f387ccbea2a123d_41835&search_date=29122026&expected_price_uuid=01a2c271-a1ce-8030-aa39-2f998055b1b4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8ZadyARUiplaxoAM4IFnCg&expected_price_source=share&expected_price_currency=usd&expected_price=507&marker=824481",
-    "to": "CUN"
    }
   ]
  },
  "panama": {
-  "checked": "2027-01-02T08:49:40Z",
+  "checked": "2027-01-02T10:50:02Z",
   "trips": [
    {
     "depart": "2027-02-01",
