@@ -1,6 +1,6 @@
 {
  "miami": {
-  "checked": "2027-01-02T08:27:02Z",
+  "checked": "2027-01-02T10:32:10Z",
   "trips": [
    {
     "depart": "2027-02-18",
@@ -565,7 +565,7 @@
   ]
  },
  "costarica": {
-  "checked": "2027-01-02T08:33:36Z",
+  "checked": "2027-01-02T10:32:10Z",
   "trips": [
    {
     "depart": "2027-01-26",
@@ -3074,7 +3074,7 @@
   }
  },
  "israel": {
-  "checked": "2027-01-02T08:33:36Z",
+  "checked": "2027-01-02T10:32:10Z",
   "trips": [
    {
     "depart": "2027-03-08",
@@ -3139,7 +3139,7 @@
     "airline": "EK",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC1603TLV23031?t=EK18052413001805368800001765EWRATHTLV18057792001805836800001320TLVATHEWR_c0b5c90cef1f7869c4ff553ee9938ff4_45363&search_date=01012027&expected_price_uuid=01a2d322-4ec1-8040-636a-3f041188c978&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=fZsGjJKhrsBLpdvSOe0C0w&expected_price_source=share&expected_price_currency=usd&expected_price=541&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC1603TLV23031?t=EK18052413001805368800001765EWRATHTLV18057792001805836800001320TLVATHEWR_c0b5c90cef1f7869c4ff553ee9938ff4_45321&search_date=02012027&expected_price_uuid=01a2d5b6-179a-8040-61fd-0e8aaa7bd436&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=fZsGjJKhrsBLpdvSOe0C0w&expected_price_source=share&expected_price_currency=usd&expected_price=541&marker=824481",
     "to": "TLV"
    },
    {
@@ -3824,7 +3824,7 @@
   ]
  },
  "florida": {
-  "checked": "2027-01-02T08:27:02Z",
+  "checked": "2027-01-02T10:32:10Z",
   "trips": [
    {
     "depart": "2027-02-06",
