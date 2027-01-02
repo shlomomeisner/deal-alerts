@@ -887,7 +887,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T04:10:24Z",
-   "last": "2027-01-02T04:10:24Z"
+   "last": "2027-01-02T06:28:11Z"
   },
   {
    "q": "Nex",
@@ -1587,9 +1587,46 @@
    "at": "2026-12-30T21:15:57Z",
    "done": 0,
    "watch": true,
-   "news": [],
-   "news_at": "2027-01-02T02:03:52Z",
-   "last": "2027-01-02T04:02:16Z"
+   "news": [
+    {
+     "title": "AirPods Pro 3 Are Still Going for a Steal at 40% Off, but Apple Could Pull the Plug on This Deal at Any Moment",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcmhjSUdubTI1N1hlT0lObXdXT3ZmdVgxVVFQY1VKS2NieE9PSVNoRl9UOUV5ZmRmYzJEZXlXZHF2SnFsMlhwdTBWcWtEUmpQekVlR255dTdtdjVmamZhS3VjWGZBU0pubGVQalNCUnE3X1J1VlNYYlJiOUhuS0JxZDg3bWtFdkxnNElaRU1FWmxwd3lUWVNTbUtZWXpqUUdfYTJBWEs5VTJHdnRWMTd1ZzZkUF9TN2FPa1Z4Rld4UFI4RVFnS01oYkF3WG1qcTcwZ2R3cHZn?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Last-minute shoppers can snag Apple’s luxurious AirPods Max 2 for rare $150 off - but this holiday flash sale won’t last long",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSktRSGRTc1UxYWNoWmdtR0RWUEQ1aVZUODN3OTVtTnVxbHhycHJpREdQdEJXMEt6T2lvNklNZVFFdGR4WjI1dm1oTWNLclFkZjM5MnB4QVJqTC1sYzNoanZ4Y1pua25Ic0I3M3NxLU9ybHl4R1FuckVyaGFaU1NEcnNPVHYzeWZtTVBETlZodUY4NFllS2M4X1hkWFRUaTVNcGQ0SHFFQ1FQRk1TS3poUWZuMmdqZFBEdUtSdGJrQ1RBWXRRdU1KMm1xZHpSZGpWMzhSVDZCbnpRbGZLdDM0MXlxV1ZJMFpENzVoODZrbWVmLWdtMjFIYmtBY3k?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "AirPods Pro 3 at 40% Off Are Closing Out the Year With One Final Deal on Amazon, Not at the Apple Store",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMHhpNk00MWUyMW5PVkRMYmFYSkxPNWJhSGFDWm9IRjR1Um01N1JvZkFZUFFBcC04WUdaSFdHRW1JMUpvVHJUdzZBbXJPUUZjVWlfWFZNTHhHcTkyQVk4UGwzNEp6WUZNR0dqUEo5ZHFTZlFtY3J2aEczbjZ1azZ5ejRrRkoxT0JKb1JBbUE2bjZBaG9lanZ0bDdqRnQwQ0c3cnFhWW9WTTVsUklCeDJXQ2NTblNGTVYwbFlhN1NpVl91MEk3TlBidUpDVQ?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Deal: the Apple AirPods Max 2 are 27% off - GSMArena.com news",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeEw3MXhIQlpOWmJxLUo0S016S2lrR1BXRUxUTTg0X09vTnJXRVpUTmRBZkRaa2VyWl9acFVJbkFKSXpSWGpjZzBGT1VkMFJPOTFNdkNtQU5nb3p1VWVkS2Y5QWE1WkVDU2V1TUEwby10aXdqZkxUNm5QNUZTaWs1Uk9NbzgxZ9IBggFBVV95cUxNZjBFQXlWUFlnMjUyNzYtcGpDQXJVTm1JZ0ZFaUJfNk9ZMEExb2FZSEYzMy1XS3VUOVdvUk5lR1VyOVJGanJITzYzNjdObzc0eFVMVVVuT0xLQ1hod0MxcGV1d3B3ZWlnM1FCSGt0Umd6OS12TFk4c0htUXhRM19xUEln?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "Apple AirPods Max 2 Close Out the Year at a Record Low, With Even the New Silver Red Color Joining the Sale",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWW1ocVhJNXd6dnpBZ0xPZFd6Q3N5UVNUY2QzYnRCbnNrVDRlMkExVUIwZnVadUFFbHRTMF9yTmhHdWw5UTctZ3lzRE1Cb1VLaHQwWXNnT0NUQS1Cc2EwZ2s4U2RlRnR4LXVZMEZ6d2JzczNBWm1zY2F0LVZEakd4N1h1SFJaWEUwQ3J6N2ZBc21tZHMzdDZHblFhNTRDRWw3OW9yZEx6MHU1a29EYmFWYlQ5UWZOZ1ZMWWxEcllBZzM2blJYRWdkT2h6ZDNIcWlRRFE?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "AirPods 5 dip to $99 in Amazon's year-end sale",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXlHSzgzZ1BSaFJydlkxOTN3Z1o2VXRiZFQyc3pLTktIYlNMSER1ZGlsQTFMMi1yWC1HdTdPaER0dGNqekxSaXBiMThKTEdCbVBfZEM1b0xlWG1WRHlzTHY4Z0c5OVRPUkhsX3N4SmpFZnhHc2FlT0hXTzJCMTl0QWFPUmhqc1FyczMyMVFEZUh6RFE?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2027-01-02T06:28:08Z",
+   "last": "2027-01-02T06:28:08Z"
   },
   {
    "q": "can opener",
@@ -1630,45 +1667,104 @@
    "at": "2026-12-31T00:14:32Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2027-01-02T01:58:10Z",
-   "last": "2027-01-02T04:02:11Z"
+   "news": [
+    {
+     "title": "Local church announces send-off event for Scott Colom",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBRkdhNUZaZk0zUmxucFNuYjNpTnd5QzgwbjZKU2RxX0x4QW95WllyXzMzNjlHcXhBYVV2TTR6eFVzSEc2bVJrODRvdFZhYlRRZDc4UWtDMDRyTTZrTUdxajVSZ1Y3eUpZOGwwcGJZQzhjMFd6MnlFZEVtZ1HSAZABQVVfeXFMTW1fMU1fRkg2TFVWOTBiUS1OQXozdVFYR2Qta0U5ZkZQWW5NbGdVQmlCR29rVWVhTXhhWXlHRFZhWGNhSnFmbktyX3l2RnhBQU5pVWx4T0hXMmRTbjZOS0V3MktWekNqbTk2ajdkWXF4SmR6WWtuTFlBc0pnMjdqNTNPdU93eFRfQTd6QVM3Q29j?oc=5",
+     "upcoming": true,
+     "exact": false
+    },
+    {
+     "title": "Local church, supporters give Senator-elect Scott Colom send-off event",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaHU4VUdnelpVSnZCekNYRFpQX1BKX19udVFYUXRYQXZnMUdyX1gtN21VMmVRVVdPM2ZBR2pLZV94UFFGT09Cdm5EMGgtNWdNM29HWXJwOHp2MEJJTTJNbWE0MVNYWWlqZUtNZjRFbTlUYlY3X0F2TjRwckVCQ1FOQ20tRzBzX09NUmdBWjhIRWE2anNQVTN6bkFyMnBfdENzb3RqQQ?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-02T06:28:02Z",
+   "last": "2027-01-02T06:28:02Z"
   },
   {
    "q": "pisa 2 tier dish rack",
    "at": "2026-12-31T00:14:32Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2027-01-02T01:58:38Z",
-   "last": "2027-01-02T04:02:13Z"
+   "news": [
+    {
+     "title": "Palermo-Empoli tickets on sale: 20% off for the Pisa match",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0xhMlZHUVBmUzktdEdZWi1KbXZHZ20tYnBIazcyV3hkYUxFXzI0MHFmRmJNMkYxRlI2YThtaXFlQTFGMVdSQWdKRm1QRXdOemtrU3NrSkxZakNqcks5bVcxZWkwamFBUmRKcG43UnE4T0lBcHp6bnZLX1ZoNEV3X2hBSTRZbUQwc2sydXZfdm1tZnBwc21IazluS0tMeHdG?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-02T06:28:04Z",
+   "last": "2027-01-02T06:28:04Z"
   },
   {
    "q": "household",
    "at": "2026-12-31T00:14:32Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2027-01-02T01:58:53Z",
-   "last": "2027-01-02T04:02:14Z"
+   "news": [
+    {
+     "title": "7 Sam’s Club Household Staples on Sale Until December 29",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLTd3Q0UtNWlVM1FfcVBzZ1VPaUp1SEdwX2NsQVI5a0Z4a2VmcG1vVWRJRVFXeGtuejZvdU5Zc2FBcXNpYVNvWlp3djVwZ0xmWkF2T3cwYWZGWk5lUHJ1VURvME1SRVAwa29CTzhWcjFrSnk3OHdsVUNXczJvSVJCbQ?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "These 'handy' LED flashlight gloves are 50% off right now — they're 'perfect' for odd jobs and household projects",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd2xoYVNTRXhNaFhGRHZOTWxSekw3OXRTR0hSMmpEcXpnLWJiTTJ1YklZc3p0Zm9nbmZZYl9neWItT0FlLWhIbFRUMG9TZVFOcFQ0dkpWLUM1UmZOMW1Yc3YzeUdMbWllcmh5Y3BNSndlYWJoSm93RnpZNEt2RlVsTjJvbldIZFNILS1nMDlTWi1sOGUycGM5UkVyaW03WThfV1ZGSXVrRm9UY0psUnF5UFAtQ09CNmN2Q1FHc2ppRURub3B4emlMOFFpZGQ0WnEtQ2F2V1RVX2Y0Q0pFQnZhdHFn?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2027-01-02T06:28:06Z",
+   "last": "2027-01-02T06:28:06Z"
   },
   {
    "q": "Boots construction",
    "at": "2026-12-31T03:45:31Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2027-01-02T02:04:08Z",
-   "last": "2027-01-02T04:02:18Z"
+   "news": [
+    {
+     "title": "Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS29Mc3FHNEY4djdaaHNheWFHN0RONTk3dDlpZTFpOXoxV3FlOUVYTTd0LWJneS1RdS1nbnZFNVQ5VWFnQ29ETXktZFN4TVpSYU9TNGoyT055RGxiMWZfSXZZcEJoeFRoZVVKam1Rd3QwQTdZcnNWODV0QWFqY1dkOHVqaFRHX0tqMFJJOWYyNzhLaTF0UUZ1ZmRPaE51VWJMdjlWZFc2dDZ3QnRsaDhBUFpXX1g?oc=5",
+     "upcoming": false,
+     "exact": true
+    },
+    {
+     "title": "RPL Closes Nearly $3 Million Sale of New Construction on East Side",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdG5KcENPUEVPYjV5bFlwa1ZOTHp4Z2hzSHdqd0x2a21PRHNxTXloQkpsaVUyZnFBUWwxd0E2V1hBdVlwdjdaZHFHb0VJS0t3VWtYX29QRkdNQmtJaUdCQ2YzQlJRR1d1VUVxTGNPeVptNjk5SDFLeFVhd2FxcEJZVW41Nk4yY2lVNzgxLUZJUXFRN0NPcy04ajc5dmU0eHh1YXF6ag?oc=5",
+     "upcoming": false,
+     "exact": true
+    }
+   ],
+   "news_at": "2027-01-02T06:28:10Z",
+   "last": "2027-01-02T06:28:10Z"
   },
   {
    "q": "Construction bootz",
    "at": "2026-12-31T03:45:31Z",
    "done": 0,
    "watch": false,
-   "news": [],
-   "news_at": "2027-01-02T02:04:34Z",
-   "last": "2027-01-02T04:10:24Z"
+   "news": [
+    {
+     "title": "Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS29Mc3FHNEY4djdaaHNheWFHN0RONTk3dDlpZTFpOXoxV3FlOUVYTTd0LWJneS1RdS1nbnZFNVQ5VWFnQ29ETXktZFN4TVpSYU9TNGoyT055RGxiMWZfSXZZcEJoeFRoZVVKam1Rd3QwQTdZcnNWODV0QWFqY1dkOHVqaFRHX0tqMFJJOWYyNzhLaTF0UUZ1ZmRPaE51VWJMdjlWZFc2dDZ3QnRsaDhBUFpXX1g?oc=5",
+     "upcoming": false,
+     "exact": false
+    },
+    {
+     "title": "RPL Closes Nearly $3 Million Sale of New Construction on East Side",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdG5KcENPUEVPYjV5bFlwa1ZOTHp4Z2hzSHdqd0x2a21PRHNxTXloQkpsaVUyZnFBUWwxd0E2V1hBdVlwdjdaZHFHb0VJS0t3VWtYX29QRkdNQmtJaUdCQ2YzQlJRR1d1VUVxTGNPeVptNjk5SDFLeFVhd2FxcEJZVW41Nk4yY2lVNzgxLUZJUXFRN0NPcy04ajc5dmU0eHh1YXF6ag?oc=5",
+     "upcoming": false,
+     "exact": false
+    }
+   ],
+   "news_at": "2027-01-02T06:28:13Z",
+   "last": "2027-01-02T06:28:13Z"
   },
   {
    "q": "Construction boots",
@@ -2097,8 +2193,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-02T01:57:49Z",
-   "last": "2027-01-02T04:02:09Z"
+   "news_at": "2027-01-02T06:27:59Z",
+   "last": "2027-01-02T06:27:59Z"
   },
   {
    "q": "killian",
@@ -2820,6 +2916,6 @@
    "last": "2027-01-02T06:21:08Z"
   }
  ],
- "auto_i": 120,
+ "auto_i": 132,
  "inbox_since": 1798837847154
 }
