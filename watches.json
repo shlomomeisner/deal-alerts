@@ -655,24 +655,17 @@
      "exact": true
     }
    ],
-   "news_at": "2027-01-01T23:28:13Z",
-   "last": "2027-01-02T01:17:38Z"
+   "news_at": "2027-01-02T03:14:53Z",
+   "last": "2027-01-02T03:14:53Z"
   },
   {
    "q": "pellet grill",
    "at": "2026-12-30T03:24:13Z",
    "done": 0,
    "watch": false,
-   "news": [
-    {
-     "title": "Champion Iron completes first commercial sale of DR pellet feed from Bloom Lake upgrade",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNLXNReFo4QjJIMzZvSnR4ZW1WMEU5VmpGeDdZdHBnOHZ1eHI3c3pKSTJ0N1dIdjEzc1Jqclh3MlNoSHFEUVJLYkhVM1oxRzBVR0h1c3U5VzZqQk9IWGZaMC1XajRKLXVYVUFNaVhnMkJ3eHdQQmJFbDdkUXN6SGdIVHBwNjdLMVpjSHY5VVJ5V1pSdUJIeUNKMTJoaUlXZGR5MFZHWmNIejBKRVh0andlZjZkWDVQNnNpSVJfeVYweUxyLXdmMlZ1OHYtV2dKMGdmU3hMRXVPSVNrcVFUNWhnUm1ONExBYUZCMWFGRXNBQWtmYzMz?oc=5",
-     "upcoming": false,
-     "exact": false
-    }
-   ],
-   "news_at": "2027-01-01T23:28:15Z",
-   "last": "2027-01-02T01:17:40Z"
+   "news": [],
+   "news_at": "2027-01-02T03:14:56Z",
+   "last": "2027-01-02T03:14:56Z"
   },
   {
    "q": "electric smoker",
@@ -717,8 +710,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T23:28:19Z",
-   "last": "2027-01-02T01:17:43Z"
+   "news_at": "2027-01-02T03:14:59Z",
+   "last": "2027-01-02T03:14:59Z"
   },
   {
    "q": "valentino yellow dream",
@@ -726,8 +719,8 @@
    "done": 0,
    "watch": false,
    "news": [],
-   "news_at": "2027-01-01T23:34:01Z",
-   "last": "2027-01-02T01:17:48Z"
+   "news_at": "2027-01-02T03:15:04Z",
+   "last": "2027-01-02T03:15:04Z"
   },
   {
    "q": "sim2 max irons",
@@ -1089,8 +1082,8 @@
      "exact": false
     }
    ],
-   "news_at": "2027-01-01T23:28:21Z",
-   "last": "2027-01-02T01:17:46Z"
+   "news_at": "2027-01-02T03:15:02Z",
+   "last": "2027-01-02T03:15:02Z"
   },
   {
    "q": "judai",
@@ -1460,7 +1453,7 @@
     }
    ],
    "news_at": "2027-01-02T01:17:51Z",
-   "last": "2027-01-02T01:17:51Z"
+   "last": "2027-01-02T03:15:07Z"
   },
   {
    "q": "mamma mia covers",
@@ -1488,7 +1481,7 @@
     }
    ],
    "news_at": "2027-01-02T01:23:43Z",
-   "last": "2027-01-02T01:23:43Z"
+   "last": "2027-01-02T03:15:09Z"
   },
   {
    "q": "cloudfur",
@@ -1497,7 +1490,7 @@
    "watch": false,
    "news": [],
    "news_at": "2027-01-02T01:23:44Z",
-   "last": "2027-01-02T01:23:44Z"
+   "last": "2027-01-02T03:15:10Z"
   },
   {
    "q": "barefoot dreams throw",
@@ -2733,6 +2726,6 @@
    "last": "2027-01-02T01:49:22Z"
   }
  ],
- "auto_i": 9,
+ "auto_i": 21,
  "inbox_since": 1798837847154
 }
