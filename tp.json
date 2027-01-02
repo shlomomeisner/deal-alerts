@@ -236,28 +236,17 @@
   ]
  },
  "cancun": {
-  "checked": "2027-01-02T06:46:56Z",
+  "checked": "2027-01-02T08:49:40Z",
   "trips": [
    {
     "depart": "2027-01-25",
     "return": "2027-02-02",
     "from": "JFK",
-    "price": 166,
+    "price": 336,
     "airline": "AM",
     "stops": 1,
     "stops_back": 1,
-    "url": "https://www.aviasales.com/search/NYC2501CUN02021?t=AM18008886001800927120000642JFKMEXCUN18015934201801658700001088CUNMEXJFK_9315fd48fd3f81f2c0c76cab266e800f_13918&search_date=02012027&expected_price_uuid=01a2d4d1-27cf-8040-af3d-7f8929a5fc50&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UB2w7r58EAZuHkU4azqX9A&expected_price_source=share&expected_price_currency=usd&expected_price=166&marker=824481",
-    "to": "CUN"
-   },
-   {
-    "depart": "2027-01-25",
-    "return": "2027-02-02",
-    "from": "JFK",
-    "price": 287,
-    "airline": "AM",
-    "stops": 0,
-    "stops_back": 0,
-    "url": "https://www.aviasales.com/search/NYC2501CUN02021?t=AM18008746801800890700000267JFKCUN18015765001801590480000233CUNJFK_5577c1b52021446cb70ec2bf05d09b38_24025&search_date=02012027&expected_price_uuid=01a2d4d1-27cf-8040-af3d-7f8929a5fc50&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xBE3g7jy6PmfQ89l5q_G2w&expected_price_source=share&expected_price_currency=usd&expected_price=287&marker=824481",
+    "url": "https://www.aviasales.com/search/NYC2501CUN02021?t=AM18008886001800927120000642JFKMEXCUN18015934201801658700001088CUNMEXJFK_9315fd48fd3f81f2c0c76cab266e800f_28164&search_date=02012027&expected_price_uuid=01a2d535-d28e-8040-2ac3-81db7865e08b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UB2w7r58EAZuHkU4azqX9A&expected_price_source=share&expected_price_currency=usd&expected_price=336&marker=824481",
     "to": "CUN"
    },
    {
@@ -382,6 +371,17 @@
     "to": "CUN"
    },
    {
+    "depart": "2027-01-25",
+    "return": "2027-02-02",
+    "from": "JFK",
+    "price": 440,
+    "airline": "AA",
+    "stops": 0,
+    "stops_back": 0,
+    "url": "https://www.aviasales.com/search/NYC2501CUN02021?t=AA18008769001800893100000270JFKCUN18015717001801586100000240CUNJFK_0172e0b5415545ea8a02b9b3e11dc449_36882&search_date=02012027&expected_price_uuid=01a2d535-d28e-8040-2ac3-81db7865e08b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=e1uI05ixv7FTH3IVqyXzOA&expected_price_source=share&expected_price_currency=usd&expected_price=440&marker=824481",
+    "to": "CUN"
+   },
+   {
     "depart": "2027-01-30",
     "return": "2027-02-06",
     "from": "JFK",
@@ -461,7 +461,7 @@
   ]
  },
  "panama": {
-  "checked": "2027-01-02T06:46:56Z",
+  "checked": "2027-01-02T08:49:40Z",
   "trips": [
    {
     "depart": "2027-02-01",
@@ -2513,7 +2513,7 @@
    "place": null
   },
   "coffee pods": {
-   "checked": "2027-01-02T06:46:56Z",
+   "checked": "2027-01-02T08:49:40Z",
    "place": null
   },
   "vertuo next": {
@@ -2669,7 +2669,7 @@
    "place": null
   },
   "frigidaire wine": {
-   "checked": "2027-01-02T06:46:56Z",
+   "checked": "2027-01-02T08:49:40Z",
    "place": null
   },
   "nutrichef": {
@@ -2693,11 +2693,11 @@
    "place": null
   },
   "levella wine": {
-   "checked": "2027-01-02T06:46:56Z",
+   "checked": "2027-01-02T08:49:40Z",
    "place": null
   },
   "wine fridge": {
-   "checked": "2027-01-02T06:46:56Z",
+   "checked": "2027-01-02T08:49:40Z",
    "place": null
   },
   "radar": {
@@ -2737,7 +2737,7 @@
    "place": null
   },
   "originalgrand max platform": {
-   "checked": "2027-01-02T06:46:56Z",
+   "checked": "2027-01-02T08:49:40Z",
    "place": null
   },
   "vince dani": {
@@ -2853,19 +2853,19 @@
    "place": null
   },
   "tory burtcg": {
-   "checked": "2027-01-02T06:46:56Z",
+   "checked": "2027-01-02T08:49:40Z",
    "place": null
   },
   "tor": {
-   "checked": "2027-01-02T06:46:56Z",
+   "checked": "2027-01-02T08:49:40Z",
    "place": null
   },
   "tory birch": {
-   "checked": "2027-01-02T06:46:56Z",
+   "checked": "2027-01-02T08:49:40Z",
    "place": null
   },
   "ugg tasman lug": {
-   "checked": "2027-01-02T06:46:56Z",
+   "checked": "2027-01-02T08:49:40Z",
    "place": null
   },
   "isea": {
@@ -2933,7 +2933,7 @@
    "place": null
   },
   "shaver": {
-   "checked": "2027-01-02T06:46:56Z",
+   "checked": "2027-01-02T08:49:40Z",
    "place": null
   },
   "norelco sh71": {
